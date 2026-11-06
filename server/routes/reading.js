@@ -1,36 +1,15 @@
 import { Router } from 'express';
 import { glossWord, MAX_TEXT } from '../chat.js';
+import { SEED_DIR } from '../config.js';
+import { loadKnownWords, segment, wordKey } from '../known-words.js';
 import { currentLevel } from '../levels.js';
 
+export { segment, wordKey };
+
 const MAX_INT = 2 ** 31 - 1;
-const WORD = /[\p{L}\p{M}\p{N}]+(?:['’ʼ][\p{L}\p{M}\p{N}]+)*/gu;
-// L'école → L' + école; aujourd'hui stays whole.
-const ELISION = /^(jusqu|lorsqu|puisqu|quoiqu|qu|[cdjlmnst])['’ʼ](.+)$/iu;
 
 // Drill items hold a drill's answer in fr, not a word to gloss.
 const VOCAB = `i.kind <> 'grammar_drill'`;
-
-// The form a word is matched on: lowercase, with a plain apostrophe.
-export const wordKey = (text) => text.toLowerCase().replace(/[’ʼ]/g, "'");
-
-function splitElision(word) {
-  const m = word.match(ELISION);
-  return m ? [word.slice(0, m[1].length + 1), ...splitElision(m[2])] : [word];
-}
-
-// The whole text, in order, as surface runs: words (elisions split off) and the
-// spaces/punctuation between them, so joining every run's text gives the text back.
-export function segment(text) {
-  const runs = [];
-  let at = 0;
-  for (const m of text.matchAll(WORD)) {
-    if (m.index > at) runs.push({ text: text.slice(at, m.index), isWord: false });
-    for (const word of splitElision(m[0])) runs.push({ text: word, isWord: true });
-    at = m.index + m[0].length;
-  }
-  if (at < text.length) runs.push({ text: text.slice(at), isWord: false });
-  return runs;
-}
 
 function parseId(param) {
   const id = /^\d+$/.test(param) ? Number(param) : NaN;
@@ -50,8 +29,10 @@ function glossError(en) {
   return null;
 }
 
-// Every run of the text; a word run carries the item it matches, known when that item has a card.
-async function readingWords(pool, text) {
+// Every run of the text. A word run that is an item carries it, known when it has a card;
+// any other word is known when the seed text uses it (a form such as "suis" of être).
+async function readingWords(pool, text, seedDir) {
+  const known = await loadKnownWords(seedDir);
   const runs = segment(text);
   const keys = [...new Set(runs.filter((r) => r.isWord).map((r) => wordKey(r.text)))];
   const { rows } = await pool.query(
@@ -63,13 +44,16 @@ async function readingWords(pool, text) {
   const match = new Map();
   for (const row of rows) if (!match.has(row.fr)) match.set(row.fr, row);
   return runs.map(({ text, isWord }) => {
-    const item = isWord ? match.get(wordKey(text)) : undefined;
-    return { text, isWord, known: item?.known ?? false, itemId: item?.id ?? null };
+    if (!isWord) return { text, isWord, known: false, itemId: null };
+    const item = match.get(wordKey(text));
+    if (item) return { text, isWord, known: item.known, itemId: item.id };
+    return { text, isWord, known: known.has(wordKey(text)), itemId: null };
   });
 }
 
-export function readingRoutes({ pool, llm }) {
+export function readingRoutes({ pool, llm, config }) {
   const router = Router();
+  const seedDir = config?.seedDir ?? SEED_DIR;
 
   router.param('id', (req, res, next, param) => {
     const id = parseId(param);
@@ -83,7 +67,7 @@ export function readingRoutes({ pool, llm }) {
     if (!r) return res.status(404).json({ error: 'reading not found' });
     res.json({
       id: r.id, level: r.cefr_level, title: r.title, bodyFr: r.body_fr, bodyEn: r.body_en, readAt: r.read_at,
-      words: await readingWords(pool, r.body_fr),
+      words: await readingWords(pool, r.body_fr, seedDir),
     });
   });
 

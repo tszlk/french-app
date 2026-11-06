@@ -1,7 +1,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SEED_DIR } from '../server/config.js';
-import { segment, wordKey } from '../server/routes/reading.js';
+import { knownWords as seedWords, tokens } from '../server/known-words.js';
 import { loadSeed } from '../server/seed.js';
 
 export const MIN_COVERAGE = 0.95;
@@ -16,30 +16,9 @@ export const STOP_LIST = new Set([
 
 const isNumber = (token) => /^\p{N}+$/u.test(token);
 
-export function tokens(text) {
-  return segment(text).filter((run) => run.isWord).map((run) => wordKey(run.text));
-}
-
-// Every token of the A1–A2 seed text: items' fr, alt_fr and example_fr, and drill prompts and answers.
+// Every token of the A1–A2 seed text (see server/known-words.js), the words the readings may use.
 export function knownWords(seed) {
-  const known = new Set();
-  const add = (text) => {
-    if (typeof text === 'string') for (const token of tokens(text)) known.add(token);
-  };
-  for (const unit of seed.units.filter((u) => LEVELS.includes(u.level))) {
-    for (const item of unit.items ?? []) {
-      add(item.fr);
-      (item.alt_fr ?? []).forEach(add);
-      add(item.example_fr);
-    }
-  }
-  for (const lesson of seed.lessons.filter((l) => LEVELS.includes(l.level))) {
-    for (const drill of lesson.drills ?? []) {
-      add(drill.prompt);
-      (drill.answer ?? []).forEach(add);
-    }
-  }
-  return known;
+  return seedWords(seed, LEVELS);
 }
 
 export function checkReading(reading, known) {

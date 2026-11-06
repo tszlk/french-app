@@ -99,6 +99,7 @@ export function readingStep(root, reading, { signal }) {
 
       if (info.item) showItem(gloss, info);
       else if (info.itemId) lookUp(gloss, text, info);
+      else if (info.known) gloss.replaceChildren(el('p', { class: 'muted small' }, 'Known from the course: a form of a word in its lessons and examples.'));
       else offerAdd(gloss, text, info);
     }
 

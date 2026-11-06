@@ -166,6 +166,22 @@ describe('readings', () => {
     assert.notEqual(added.body.itemId, drill.id);
   });
 
+  test('a word that appears anywhere in the seed text is known, without an item', async () => {
+    // The fixture's être item has the example "Je suis content d'être ici."
+    const app = createApp({ pool, llm, config: { tz: 'Asia/Hong_Kong', seedDir: SEED } });
+    const seeded = app.listen(0);
+    await new Promise((resolve) => seeded.once('listening', resolve));
+    try {
+      const id = await insertReading('Ici', 'Je suis ici, xylophone.');
+      const res = await fetch(`http://127.0.0.1:${seeded.address().port}/api/readings/${id}`);
+      const words = Object.fromEntries((await res.json()).words.filter((w) => w.isWord).map((w) => [w.text, w]));
+      assert.deepEqual(words.suis, { text: 'suis', isWord: true, known: true, itemId: null });
+      assert.deepEqual(words.xylophone, { text: 'xylophone', isWord: true, known: false, itemId: null });
+    } finally {
+      await new Promise((resolve) => seeded.close(resolve));
+    }
+  });
+
   test('an unknown reading is 404', async () => {
     assert.equal((await call('GET', '/api/readings/999999')).status, 404);
     assert.equal((await call('GET', '/api/readings/abc')).status, 400);
