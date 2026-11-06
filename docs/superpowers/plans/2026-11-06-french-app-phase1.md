@@ -722,3 +722,40 @@ french-app/
 - [ ] **Step 2: Fresh-start check.** Drop `french_app`, run `npm start`, and confirm the DB is created, migrated and seeded, and the app serves.
 - [ ] **Step 3: Full manual session in the browser,** covering the Task 10/11 checklists, both online and offline LLM.
 - [ ] **Step 4: Commit** `docs: README and phase-building guide`.
+
+---
+
+### Task 16: Placement-check screen, gloss editing, README touch-ups (added during execution)
+
+This task was added because spec §10 needs the learner to pass the placement check through the app. Without a screen for it, the A2 completion modal can never appear.
+
+**Files:**
+- Create: `public/views/placement.js`, `public/views/my-words.js`
+- Modify: `public/app.js` (routes), `public/views/dashboard.js` (entry points), `public/views/reading.js` (link after a glossless add), `server/routes/reading.js` or a new route file (list items that have no gloss), `README.md`, `scripts/setup.js`, and tests as needed
+
+**Interfaces:**
+- Consumes:
+  - `GET /api/placement/:level` (≤ 30 items without answers)
+  - `POST /api/placement/:level {answers:[{itemId,direction,answer}]}` → `{score, passed}`
+  - `GET /api/levels`
+  - `PUT /api/items/:id {en}`
+- Produces:
+  - **`#/placement/:level`:** one item at a time, typed answers, no feedback until the end. Results show score %, passed/failed against the 80% threshold, and the per-item correct answers.
+  - **Dashboard placement button:** shown for the current level once its `mastered_pct ≥ 0.85`, labelled e.g. "Take the A1 placement check".
+  - **Level-complete flow:** after a pass, the level is marked complete. If that level is `built_up_to`, the dashboard shows the completion modal the next time it loads.
+  - **`GET /api/items/unglossed`:** returns `[{id, fr, cefrLevel, source}]` for `source = 'user'` items with empty `en`. Imported B1–B2 lexique items are excluded, since the importer fills those.
+  - **`#/my-words`:** lists those items. Each row has an input for comma-separated meanings and a Save button (`PUT /api/items/:id`). Once saved, the item becomes eligible for introduction.
+  - **Reading view:** when a word is added with no meaning, it links to "My words".
+- README fixes:
+  - Shortcut row: "`Shift+Space` (`Ctrl+Shift+Space` while typing) or `S` when not typing".
+  - "Everything else still works", not "Everything still works except role-play".
+  - Document the placement screen and My words.
+  - Add a "Not yet verified" note: the online-LLM features and microphone/real voice were only checked with fakes or offline.
+- `scripts/setup.js` final message: `Next: npm start`.
+
+- [ ] **Step 1:** Write failing tests:
+  - API: `GET /api/items/unglossed` returns only glossless `user` items.
+  - Pure helpers, if extracted, e.g. placement result summarising.
+- [ ] **Step 2:** Implement, then run `npm test` → PASS.
+- [ ] **Step 3:** Manual browser check against a throwaway DB: force A1 to 0.9, take the placement check, pass → A1 completed. Set `built_up_to = A1` in that DB to confirm the modal appears after passing. Then drop the throwaway DB.
+- [ ] **Step 4:** Commit `feat: placement-check screen and gloss editing`.
