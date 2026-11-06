@@ -38,4 +38,4 @@ Like *y*, **before the conjugated verb**:
 
 ## Sound tip
 
-*En* is a nasal vowel [ɑ̃], as in *France*. Link it to the words around it: *nous‿en avons* ("noo-zahn-a-vohn"), *il y‿en a* ("eel-yahn-na").
+*En* is a nasal vowel [ɑ̃], as in *France*. Link it to the words around it: *nous‿en‿avons* ("noo-zahn-na-vohn"), *il y‿en a* ("eel-yahn-na").

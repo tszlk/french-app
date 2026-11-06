@@ -18,7 +18,7 @@
       "example_fr": "Comment tu vas au travail ?", "example_en": "How do you get to work?" },
     { "fr": "pourquoi", "en": ["why"], "kind": "word", "pos": "adv", "gender": null,
       "example_fr": "Pourquoi tu ne manges pas ?", "example_en": "Why aren't you eating?" },
-    { "fr": "parce que", "en": ["because"], "kind": "phrase", "pos": "conj", "gender": null,
+    { "fr": "parce que", "alt_fr": ["car"], "en": ["because"], "kind": "phrase", "pos": "conj", "gender": null,
       "example_fr": "Je reste ici parce que je suis fatigué.", "example_en": "I'm staying here because I'm tired." },
     { "fr": "combien", "en": ["how much", "how many"], "kind": "word", "pos": "adv", "gender": null,
       "example_fr": "Combien coûte ce livre ?", "example_en": "How much does this book cost?" },

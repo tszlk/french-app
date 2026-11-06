@@ -39,4 +39,4 @@ title: Comparatives and superlatives
 
 ## Sound tip
 
-The *s* of *plus* is silent before a consonant (*plus cher*), but becomes [z] before a vowel: *plus‿intéressant*, *les plus‿anciens*.
+The *s* of *plus* is silent before a consonant (*plus cher*), but becomes [z] before a vowel: *plus‿intéressant*, *les plus‿anciens*. After a verb meaning "more", the s is pronounced: *il travaille plus* [plys].

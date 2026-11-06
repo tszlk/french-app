@@ -6,7 +6,7 @@
   "items": [
     { "fr": "aider", "en": ["to help"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Mon ami m'aide toujours quand j'ai un problème.", "example_en": "My friend always helps me when I have a problem." },
-    { "fr": "vivre", "en": ["to live (be alive, live a life)", "to live"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "vivre", "en": ["to live (be alive; live with, live in)", "to live"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Ils vivent ensemble depuis deux ans.", "example_en": "They've been living together for two years." },
     { "fr": "couple", "en": ["couple"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "C'est un couple très heureux.", "example_en": "They're a very happy couple." },

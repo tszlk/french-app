@@ -8,7 +8,7 @@
       "example_fr": "Vous parlez anglais ?", "example_en": "Do you speak English?" },
     { "fr": "aimer", "en": ["to like", "to love"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "J'aime beaucoup la musique.", "example_en": "I really like music." },
-    { "fr": "habiter", "en": ["to live", "to live in"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "habiter", "alt_fr": ["vivre"], "en": ["to live", "to live in"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "J'habite à Paris.", "example_en": "I live in Paris." },
     { "fr": "travailler", "en": ["to work"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Tu travailles aujourd'hui ?", "example_en": "Are you working today?" },

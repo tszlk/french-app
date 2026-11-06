@@ -35,4 +35,4 @@ The imparfait sets the scene; the passé composé interrupts it:
 
 ## Sound tip
 
-*J'ai regardé* ends in a closed [e], like *é*; *je regardais* ends in an open [ɛ], like *è* in *père*. The difference is small, but it is the whole difference between the two tenses.
+*J'ai regardé* or *je regardais*? Listen for two clues: *j'ai* [ʒe] vs *je* [ʒə] at the start, and [e] (like *é*) vs [ɛ] (like *è* in *père*) at the end.
