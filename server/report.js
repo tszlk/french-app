@@ -14,8 +14,26 @@ const WEAK_GRAMMAR_LIMIT = 10;
 const LEECH_LIMIT = 50;
 const ROLEPLAY_EXAMPLES = 3;
 const NARRATIVE_MAX_WORDS = 250;
+// "For the next phase" spec section: only points that are actually weak, on enough data.
 const SPEC_GRAMMAR = 5;
 const SPEC_CONTRASTS = 3;
+const SPEC_ERROR_TYPES = 3;
+const SPEC_LEECHES = 10;
+const WEAK_ACCURACY = 0.9;
+const CONTRAST_MIN_TRIALS = 5;
+const SKILL_GAP = 0.15;
+const SKILL_MIN_COUNT = 20;
+
+const ERROR_FOCUS = {
+  gender: 'show gender colour-coding and the article with every noun; add le/la choice drills.',
+  agreement: 'add adjective and past-participle agreement drills; highlight endings in examples.',
+  conjugation: 'add conjugation tables and drills for the verbs and tenses missed.',
+  word_order: 'add sentence-building drills (pronoun and adjective placement, questions).',
+  vocab: 'reintroduce missed words with example sentences and more production practice.',
+  spelling: 'add dictation and typing practice for the misspelled words.',
+  accent: 'add accent buttons or shortcuts and accent-focused typing drills.',
+  other: 'review these answers by hand to find the pattern.',
+};
 
 // review_log rows: a completed card review is the one row with a rating. Non-final attempts
 // and the attempt half of a self-graded answer (graded_by 'self') have rating null, so a
@@ -79,26 +97,31 @@ async function retention(pool) {
   return { target: TARGET_RETENTION, actual: row.actual };
 }
 
-async function accuracyBySkill(pool) {
+// Accuracy per skill and what it is measured on: rated reviews, pair trials or role-play turns.
+async function skillStats(pool) {
   const { rows } = await pool.query(
-    `select c.direction, ${RATE('rl.correct')} as accuracy
+    `select c.direction, ${RATE('rl.correct')} as accuracy, count(*)::int as n
        from review_log rl join cards c on c.id = rl.card_id
       where rl.${RATED}
       group by c.direction`,
   );
-  const byDirection = Object.fromEntries(rows.map((r) => [r.direction, r.accuracy]));
-  const { rows: [pairs] } = await pool.query(`select ${RATE('correct')} as accuracy from pair_log`);
+  const byDirection = Object.fromEntries(rows.map((r) => [r.direction, r]));
+  const { rows: [pairs] } = await pool.query(`select ${RATE('correct')} as accuracy, count(*)::int as n from pair_log`);
   const { rows: [chat] } = await pool.query(
-    `select ${RATE("not (correction->>'has_error')::boolean")} as accuracy
+    `select ${RATE("not (correction->>'has_error')::boolean")} as accuracy, count(*)::int as n
        from chat_messages where role = 'user' and correction is not null`,
   );
-  return {
-    recognition: byDirection.recog ?? null,
-    production: byDirection.prod ?? null,
-    drills: byDirection.drill ?? null,
-    listening: pairs.accuracy,
-    roleplay: chat.accuracy,
+  const skills = {
+    recognition: byDirection.recog,
+    production: byDirection.prod,
+    drills: byDirection.drill,
+    listening: pairs,
+    roleplay: chat,
   };
+  const pick = (key, fallback) => Object.fromEntries(
+    Object.entries(skills).map(([skill, row]) => [skill, row?.[key] ?? fallback]),
+  );
+  return { accuracyBySkill: pick('accuracy', null), countsBySkill: pick('n', 0) };
 }
 
 async function errorTypes(pool) {
@@ -133,14 +156,12 @@ async function weakGrammar(pool) {
   return rows;
 }
 
-// Lapses summed over an item's cards.
 async function leeches(pool) {
   const { rows } = await pool.query(
-    `select i.fr, array_to_string(i.en, ' / ') as en, sum(c.lapses)::int as lapses
+    `select i.fr, array_to_string(i.en, ' / ') as en, c.direction, c.lapses
        from cards c join items i on i.id = c.item_id
-      group by i.id
-     having sum(c.lapses) > 0
-      order by 3 desc, i.fr
+      where c.lapses > 0
+      order by c.lapses desc, i.fr, c.direction
       limit $1`,
     [LEECH_LIMIT],
   );
@@ -191,12 +212,12 @@ async function feedbackNotes(pool) {
 
 export async function aggregateReport(pool, { now, tz }) {
   const settings = await getSettings(pool);
-  const [time, levels, retentionStats, accuracy, errors, grammar, leechList, pairs, corrections, feedback] =
+  const [time, levels, retentionStats, skills, errors, grammar, leechList, pairs, corrections, feedback] =
     await Promise.all([
       timeStats(pool, now, tz),
       computeMastery(pool, now),
       retention(pool),
-      accuracyBySkill(pool),
+      skillStats(pool),
       errorTypes(pool),
       weakGrammar(pool),
       leeches(pool),
@@ -211,7 +232,8 @@ export async function aggregateReport(pool, { now, tz }) {
     time,
     levels,
     retention: retentionStats,
-    accuracyBySkill: accuracy,
+    accuracyBySkill: skills.accuracyBySkill,
+    countsBySkill: skills.countsBySkill,
     errorTypes: errors,
     weakGrammar: grammar,
     leeches: leechList,
@@ -225,49 +247,114 @@ export async function aggregateReport(pool, { now, tz }) {
 // ---------- markdown ----------
 
 const pct = (value) => (value === null || value === undefined ? '—' : `${Math.round(value * 100)}%`);
+// Learner text can hold newlines; keep each list item and table row on one line.
+const oneLine = (text) => String(text).replace(/\s*[\r\n]+\s*/g, ' ').trim();
 
 function table(headers, rows, empty) {
   if (rows.length === 0) return [`_${empty}_`];
   return [
     `| ${headers.join(' | ')} |`,
     `|${headers.map(() => '---').join('|')}|`,
-    ...rows.map((cells) => `| ${cells.map((c) => String(c).replaceAll('|', '\\|')).join(' | ')} |`),
+    ...rows.map((cells) => `| ${cells.map((c) => oneLine(c).replaceAll('|', '\\|')).join(' | ')} |`),
   ];
 }
 
-function specSection(data) {
-  const lines = [`## For the Phase ${data.phase + 1} spec`, ''];
-  const grammar = data.weakGrammar.slice(0, SPEC_GRAMMAR);
-  const contrasts = data.pairContrasts.slice(0, SPEC_CONTRASTS);
-  const notes = data.feedback.flatMap((f) => f.notes.map((n) => ({ ...n, screen: f.screen })));
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+const isBelow = (accuracy, ceiling) => accuracy !== null && accuracy !== undefined && accuracy < ceiling;
 
-  lines.push('### Weak grammar (top 5)', '');
-  if (grammar.length === 0) {
-    lines.push(`- No grammar lesson has ${WEAK_GRAMMAR_MIN_REVIEWS}+ drill reviews yet; no grammar rework needed.`);
+function specGrammar(data) {
+  // weakGrammar already holds only lessons with enough drill reviews.
+  if (data.weakGrammar.length === 0) {
+    return [`- Not enough data yet (needs ${WEAK_GRAMMAR_MIN_REVIEWS}+ drill reviews per lesson).`];
   }
-  for (const g of grammar) {
-    lines.push(
-      `- Rework **${g.title}** (\`${g.lessonSlug}\`): ${g.lapses} lapses over ${g.reviews} drill reviews, `
-        + `${pct(g.accuracy)} accuracy. Revisit the lesson explanation, add drills for this point, `
-        + 'and carry it into the next level\'s review mix.',
-    );
+  const weak = data.weakGrammar.filter((g) => g.lapses > 0 || isBelow(g.accuracy, WEAK_ACCURACY)).slice(0, SPEC_GRAMMAR);
+  if (weak.length === 0) return ['- No weak grammar points found.'];
+  return weak.map((g) => `- Rework **${g.title}** (\`${g.lessonSlug}\`): ${pct(g.accuracy)} accuracy, `
+    + `${plural(g.lapses, 'lapse')} over ${g.reviews} drill reviews. Revisit the lesson explanation, add drills for this point, `
+    + 'and carry it into the next level\'s review mix.');
+}
+
+function specContrasts(data) {
+  const measured = data.pairContrasts.filter((c) => c.trials >= CONTRAST_MIN_TRIALS);
+  if (measured.length === 0) return [`- Not enough data yet (needs ${CONTRAST_MIN_TRIALS}+ trials per contrast).`];
+  const weak = measured.filter((c) => isBelow(c.accuracy, WEAK_ACCURACY)).slice(0, SPEC_CONTRASTS);
+  if (weak.length === 0) return ['- No weak sound contrasts found.'];
+  return weak.map((c) => `- Train **${c.contrast}**: ${pct(c.accuracy)} correct over ${c.trials} trials. `
+    + 'Add more minimal pairs and voices for this contrast and schedule it more often.');
+}
+
+// Review errors and role-play corrections together.
+function specErrorTypes(data) {
+  const types = new Map();
+  const add = (type, field, count) => {
+    if (!types.has(type)) types.set(type, { type, count: 0, reviews: 0, roleplay: 0 });
+    const t = types.get(type);
+    t.count += count;
+    t[field] += count;
+  };
+  for (const e of data.errorTypes) add(e.type, 'reviews', e.count);
+  for (const c of data.roleplayCorrections) add(c.error_type, 'roleplay', c.count);
+  const top = [...types.values()].sort((a, b) => b.count - a.count || a.type.localeCompare(b.type)).slice(0, SPEC_ERROR_TYPES);
+  if (top.length === 0) return ['- No errors logged yet.'];
+  return top.map((t) => `- **${t.type}** × ${t.count}: ${ERROR_FOCUS[t.type] ?? ERROR_FOCUS.other} `
+    + `(${t.reviews} in reviews, ${t.roleplay} in role-play)`);
+}
+
+function specSkillBalance(data) {
+  const accuracy = data.accuracyBySkill;
+  const counts = data.countsBySkill;
+  const comparisons = [
+    { skill: 'production', label: 'Production', unit: 'rated reviews',
+      action: 'Add more French-typing (production) practice and introduce production cards sooner.' },
+    { skill: 'listening', label: 'Listening', unit: 'trials',
+      action: 'Add more listening work: minimal pairs, dictation and audio-first recognition cards.' },
+  ];
+  const lines = [];
+  for (const { skill, label, unit, action } of comparisons) {
+    const [rec, other] = [accuracy.recognition, accuracy[skill]];
+    if (counts.recognition < SKILL_MIN_COUNT || counts[skill] < SKILL_MIN_COUNT || rec === null || other === null) continue;
+    // Small epsilon: 0.9 - 0.75 must count as 15 points.
+    if (rec - other < SKILL_GAP - 1e-9) continue;
+    lines.push(`- ${label} accuracy ${pct(other)} (${counts[skill]} ${unit}) is ${Math.round((rec - other) * 100)} points `
+      + `below recognition ${pct(rec)} (${counts.recognition} rated reviews). ${action}`);
   }
-  lines.push('', '### Weakest sound contrasts (bottom 3)', '');
-  if (contrasts.length === 0) lines.push('- No minimal-pair trials yet; no contrast data.');
-  for (const c of contrasts) {
-    lines.push(
-      `- Train **${c.contrast}**: ${pct(c.accuracy)} correct over ${c.trials} trials. `
-        + 'Add more minimal pairs and voices for this contrast and schedule it more often.',
-    );
+  if (lines.length === 0) {
+    return [`- No gap of ${Math.round(SKILL_GAP * 100)}+ points between skills (each side needs ${SKILL_MIN_COUNT}+ rated reviews or trials).`];
   }
-  lines.push('', '### Learner feedback (all notes)', '');
-  if (notes.length === 0) lines.push('- No feedback notes.');
-  for (const n of notes) lines.push(`- Address on the **${n.screen}** screen (noted ${n.ts}): ${n.text}`);
   return lines;
+}
+
+function specLeeches(data) {
+  const top = data.leeches.slice(0, SPEC_LEECHES);
+  if (top.length === 0) return ['- No lapses yet.'];
+  return [
+    'Rewrite these cards (clearer prompt, example sentence, mnemonic) or split them:',
+    '',
+    ...top.map((l) => `- **${l.fr}** (${l.en}), ${l.direction} card: ${plural(l.lapses, 'lapse')}`),
+  ];
+}
+
+function specFeedback(data) {
+  const notes = data.feedback.flatMap((f) => f.notes.map((n) => ({ ...n, screen: f.screen })));
+  if (notes.length === 0) return ['- No feedback notes.'];
+  return notes.map((n) => `- Address on the **${n.screen}** screen (noted ${n.ts}): ${oneLine(n.text)}`);
+}
+
+function specSection(data) {
+  return [
+    `## For the Phase ${data.phase + 1} spec`, '',
+    `### Weak grammar (up to ${SPEC_GRAMMAR})`, '', ...specGrammar(data), '',
+    `### Weak sound contrasts (up to ${SPEC_CONTRASTS})`, '', ...specContrasts(data), '',
+    '### Top error types', '', ...specErrorTypes(data), '',
+    '### Skill balance', '', ...specSkillBalance(data), '',
+    `### Leeches (top ${SPEC_LEECHES})`, '', ...specLeeches(data), '',
+    '### Learner feedback (all notes)', '', ...specFeedback(data),
+  ];
 }
 
 export function renderReportMarkdown(data, narrative) {
   const a = data.accuracyBySkill;
+  const n = data.countsBySkill;
   const lines = [
     `# Learner report — Phase ${data.phase} (${data.builtUpTo})`,
     '',
@@ -292,12 +379,12 @@ export function renderReportMarkdown(data, narrative) {
     `Actual ${pct(data.retention.actual)} vs target ${pct(data.retention.target)} (reviews of cards seen before, not rated "again").`,
     '',
     '## Accuracy by skill', '',
-    ...table(['Skill', 'Accuracy'], [
-      ['Recognition', pct(a.recognition)],
-      ['Production', pct(a.production)],
-      ['Grammar drills', pct(a.drills)],
-      ['Listening (minimal pairs)', pct(a.listening)],
-      ['Role-play (turns without error)', pct(a.roleplay)],
+    ...table(['Skill', 'Accuracy', 'Measured on'], [
+      ['Recognition', pct(a.recognition), `${n.recognition} rated reviews`],
+      ['Production', pct(a.production), `${n.production} rated reviews`],
+      ['Grammar drills', pct(a.drills), `${n.drills} rated reviews`],
+      ['Listening (minimal pairs)', pct(a.listening), `${n.listening} trials`],
+      ['Role-play (turns without error)', pct(a.roleplay), `${n.roleplay} turns`],
     ], ''),
     '',
     '## Error types', '',
@@ -311,7 +398,11 @@ export function renderReportMarkdown(data, narrative) {
     ),
     '',
     '## Leeches', '',
-    ...table(['French', 'English', 'Lapses'], data.leeches.map((l) => [l.fr, l.en, l.lapses]), 'No lapses yet.'),
+    ...table(
+      ['French', 'English', 'Card', 'Lapses'],
+      data.leeches.map((l) => [l.fr, l.en, l.direction, l.lapses]),
+      'No lapses yet.',
+    ),
     '',
     '## Minimal-pair contrasts', '',
     ...table(
@@ -332,13 +423,13 @@ export function renderReportMarkdown(data, narrative) {
   if (data.roleplayCorrections.length === 0) lines.push('_No corrections yet._');
   for (const c of data.roleplayCorrections) {
     lines.push(`- **${c.error_type}** × ${c.count}`);
-    for (const e of c.examples) lines.push(`  - "${e.said}" → "${e.corrected ?? '?'}"`);
+    for (const e of c.examples) lines.push(`  - "${oneLine(e.said)}" → "${e.corrected ? oneLine(e.corrected) : '?'}"`);
   }
   lines.push('', '## Feedback', '');
   if (data.feedback.length === 0) lines.push('_No feedback notes._');
   for (const f of data.feedback) {
     lines.push(`- **${f.screen}**`);
-    for (const n of f.notes) lines.push(`  - ${n.ts}: ${n.text}`);
+    for (const note of f.notes) lines.push(`  - ${note.ts}: ${oneLine(note.text)}`);
   }
   lines.push('', ...specSection(data), '');
   return lines.join('\n');

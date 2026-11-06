@@ -17,6 +17,24 @@ let pool;
 let data;
 const tempDirs = [];
 
+function specOf(report) {
+  const md = renderReportMarkdown(report, null);
+  return md.slice(md.indexOf(`## For the Phase ${report.phase + 1} spec`));
+}
+
+// The bullet lines under a ### heading.
+function section(markdown, heading) {
+  const lines = markdown.split('\n');
+  const start = lines.indexOf(heading);
+  assert.notEqual(start, -1, `missing ${heading}`);
+  const out = [];
+  for (const line of lines.slice(start + 1)) {
+    if (line.startsWith('#')) break;
+    if (line.startsWith('- ')) out.push(line);
+  }
+  return out;
+}
+
 async function tempDir() {
   const dir = await mkdtemp(join(tmpdir(), 'french-report-'));
   tempDirs.push(dir);
@@ -44,7 +62,7 @@ describe('aggregateReport', () => {
   test('groups activity into local days, counting rated reviews and capped minutes', () => {
     assert.equal(data.time.days.length, 3);
     assert.deepEqual(data.time.days, [
-      { date: '2026-11-04', minutes: 1.8, reviews: 5 },
+      { date: '2026-11-04', minutes: 1.8, reviews: 37 },
       { date: '2026-11-05', minutes: 1, reviews: 6 },
       { date: '2026-11-06', minutes: 0.3, reviews: 3 },
     ]);
@@ -68,16 +86,17 @@ describe('aggregateReport', () => {
   });
 
   test('retention is the pass rate of rated reviews of already-reviewed cards', () => {
-    assert.deepEqual(data.retention, { target: 0.9, actual: 0.5 });
+    assert.deepEqual(data.retention, { target: 0.9, actual: 31 / 38 });
   });
 
   test('accuracy by skill counts only rated reviews', () => {
     const a = data.accuracyBySkill;
-    assert.equal(a.recognition, 4 / 5);
-    assert.equal(a.production, 1 / 3);
+    assert.equal(a.recognition, 19 / 20);
+    assert.equal(a.production, 14 / 20);
     assert.equal(a.drills, 4 / 6);
     assert.equal(a.listening, 6 / 10);
     assert.equal(a.roleplay, 1 / 4);
+    assert.deepEqual(data.countsBySkill, { recognition: 20, production: 20, drills: 6, listening: 10, roleplay: 4 });
   });
 
   test('error types are sorted by count, descending', () => {
@@ -91,13 +110,13 @@ describe('aggregateReport', () => {
     ]);
   });
 
-  test('leeches are items ordered by lapses', () => {
+  test('leeches are cards ordered by lapses', () => {
     assert.equal(data.leeches[0].lapses, 5);
     assert.deepEqual(data.leeches, [
-      { fr: 'le chat', en: 'cat', lapses: 5 },
-      { fr: 'je suis', en: 'I am', lapses: 2 },
-      { fr: 'ma maison est rouge', en: 'my house is red', lapses: 1 },
-      { fr: 'tu es', en: 'you are', lapses: 1 },
+      { fr: 'le chat', en: 'cat', direction: 'prod', lapses: 5 },
+      { fr: 'je suis', en: 'I am', direction: 'drill', lapses: 2 },
+      { fr: 'ma maison est rouge', en: 'my house is red', direction: 'recog', lapses: 1 },
+      { fr: 'tu es', en: 'you are', direction: 'drill', lapses: 1 },
     ]);
   });
 
@@ -148,9 +167,12 @@ describe('aggregateReport', () => {
       assert.deepEqual(report.time, { days: [], streak: 0, avgMinutes: 0 });
       assert.equal(report.retention.actual, null);
       assert.deepEqual(Object.values(report.accuracyBySkill), [null, null, null, null, null]);
+      assert.deepEqual(Object.values(report.countsBySkill), [0, 0, 0, 0, 0]);
       assert.deepEqual(report.feedback, []);
-      const markdown = renderReportMarkdown(report, null);
-      assert.match(markdown, /## For the Phase 2 spec/);
+      const spec = specOf(report);
+      assert.match(spec, /^## For the Phase 2 spec/);
+      assert.match(spec, /needs 5\+ drill reviews per lesson/);
+      assert.match(spec, /needs 5\+ trials per contrast/);
     } finally {
       await empty.end();
       // The empty pool reset the shared test schema; restore the fixture for later tests.
@@ -180,15 +202,121 @@ describe('renderReportMarkdown', () => {
     ]);
   });
 
-  test('the Phase 2 spec section lists weak grammar, weakest contrasts and every feedback note', () => {
-    const md = renderReportMarkdown(data, null);
-    const spec = md.slice(md.indexOf('## For the Phase 2 spec'));
+  test('the Phase 2 spec section has its sub-lists in order', () => {
+    const subheadings = specOf(data).split('\n').filter((line) => line.startsWith('### '));
+    assert.deepEqual(subheadings, [
+      '### Weak grammar (up to 5)',
+      '### Weak sound contrasts (up to 3)',
+      '### Top error types',
+      '### Skill balance',
+      '### Leeches (top 10)',
+      '### Learner feedback (all notes)',
+    ]);
+  });
+
+  test('the spec lists weak grammar and weak contrasts with their numbers', () => {
+    const spec = specOf(data);
+    assert.match(spec, /- Rework \*\*Être — to be\*\* \(`a1-01-etre`\): 60% accuracy, 3 lapses over 5 drill reviews\./);
+    assert.match(spec, /- Train \*\*u\/ou\*\*: 40% correct over 5 trials\./);
+    assert.match(spec, /- Train \*\*é\/è\*\*: 80% correct over 5 trials\./);
+  });
+
+  test('a lesson at 100% with no lapses and a contrast with 1 trial get no spec bullet', () => {
+    const spec = specOf({
+      ...data,
+      weakGrammar: [
+        ...data.weakGrammar,
+        { lessonSlug: 'a1-02-avoir', title: 'Avoir — to have', lapses: 0, reviews: 6, accuracy: 1 },
+      ],
+      pairContrasts: [{ contrast: 'on/an', trials: 1, accuracy: 0 }, ...data.pairContrasts],
+    });
     assert.match(spec, /Être — to be/);
-    assert.match(spec, /a1-01-etre/);
+    assert.doesNotMatch(spec, /Avoir/);
+    assert.doesNotMatch(spec, /on\/an/);
     assert.match(spec, /u\/ou/);
-    assert.match(spec, /é\/è/);
-    assert.match(spec, /Prod cards for nouns should show the gender after a miss\./);
-    assert.match(spec, /Henri's voice is hard to hear on u\/ou\./);
+  });
+
+  test('a lesson with lapses but 90%+ accuracy, or under 90% with no lapses, is still weak', () => {
+    const spec = specOf({
+      ...data,
+      weakGrammar: [
+        { lessonSlug: 'a', title: 'Lapsed', lapses: 1, reviews: 10, accuracy: 0.95 },
+        { lessonSlug: 'b', title: 'Inaccurate', lapses: 0, reviews: 10, accuracy: 0.8 },
+      ],
+    });
+    assert.match(spec, /Lapsed/);
+    assert.match(spec, /Inaccurate/);
+  });
+
+  test('empty grammar and contrast lists say whether data is missing or nothing is weak', () => {
+    const noData = specOf({ ...data, weakGrammar: [], pairContrasts: [{ contrast: 'on/an', trials: 4, accuracy: 0 }] });
+    assert.match(noData, /- Not enough data yet \(needs 5\+ drill reviews per lesson\)\./);
+    assert.match(noData, /- Not enough data yet \(needs 5\+ trials per contrast\)\./);
+    const strong = specOf({
+      ...data,
+      weakGrammar: [{ lessonSlug: 'a', title: 'Fine', lapses: 0, reviews: 9, accuracy: 0.9 }],
+      pairContrasts: [{ contrast: 'u/ou', trials: 20, accuracy: 0.95 }, { contrast: 'on/an', trials: 2, accuracy: 0 }],
+    });
+    assert.match(strong, /- No weak grammar points found\./);
+    assert.match(strong, /- No weak sound contrasts found\./);
+    assert.doesNotMatch(strong, /Not enough data/);
+  });
+
+  test('top error types combine reviews and role-play, with a suggested focus', () => {
+    const lines = section(specOf(data), '### Top error types');
+    assert.equal(lines.length, 2);
+    assert.match(lines[0], /^- \*\*gender\*\* × 7: .*article/);
+    assert.match(lines[1], /^- \*\*conjugation\*\* × 3: /);
+  });
+
+  test('skill balance flags production 15+ points below recognition, not listening under 20 trials', () => {
+    const lines = section(specOf(data), '### Skill balance');
+    assert.equal(lines.length, 1);
+    assert.match(lines[0], /^- Production accuracy 70% \(20 rated reviews\) is 25 points below recognition 95% \(20 rated reviews\)\./);
+  });
+
+  test('skill balance flags listening with 20+ trials and skips gaps under 15 points or 20 reviews', () => {
+    const balance = (accuracyBySkill, countsBySkill) => section(
+      specOf({
+        ...data,
+        accuracyBySkill: { ...data.accuracyBySkill, ...accuracyBySkill },
+        countsBySkill: { ...data.countsBySkill, ...countsBySkill },
+      }),
+      '### Skill balance',
+    );
+    const listening = balance({ recognition: 0.9, production: 0.8, listening: 0.7 }, { listening: 20 });
+    assert.equal(listening.length, 1);
+    assert.match(listening[0], /^- Listening accuracy 70% \(20 trials\) is 20 points below recognition 90% \(20 rated reviews\)\./);
+    const boundary = balance({ recognition: 0.9, production: 0.75 }, {});
+    assert.match(boundary[0], /Production accuracy 75% \(20 rated reviews\) is 15 points below/);
+    const small = balance({ recognition: 0.9, production: 0.76 }, {});
+    assert.deepEqual(small, ['- No gap of 15+ points between skills (each side needs 20+ rated reviews or trials).']);
+    const few = balance({ recognition: 0.9, production: 0.5 }, { production: 19 });
+    assert.deepEqual(few, ['- No gap of 15+ points between skills (each side needs 20+ rated reviews or trials).']);
+  });
+
+  test('the spec lists the top 10 leeches with direction', () => {
+    const leechList = Array.from({ length: 12 }, (_, i) => ({ fr: `mot${i}`, en: `word${i}`, direction: 'prod', lapses: 20 - i }));
+    const lines = section(specOf({ ...data, leeches: leechList }), '### Leeches (top 10)');
+    assert.equal(lines.length, 10);
+    assert.equal(lines[0], '- **mot0** (word0), prod card: 20 lapses');
+    const fixtureLeeches = section(specOf(data), '### Leeches (top 10)');
+    assert.equal(fixtureLeeches[0], '- **le chat** (cat), prod card: 5 lapses');
+    assert.equal(fixtureLeeches[2], '- **ma maison est rouge** (my house is red), recog card: 1 lapse');
+  });
+
+  test('the spec lists every feedback note on one line', () => {
+    const lines = section(specOf(data), '### Learner feedback (all notes)');
+    assert.equal(lines.length, 2);
+    assert.match(lines[0], /Prod cards for nouns should show the gender after a miss\./);
+    assert.match(lines[1], /Henri's voice is hard to hear on u\/ou\./);
+    const multiline = specOf({
+      ...data,
+      feedback: [{ screen: 'reading', notes: [{ ts: '2026-11-05T00:00:00.000Z', text: 'Line one.\r\nLine two.\n\nLine three.' }] }],
+    });
+    assert.deepEqual(section(multiline, '### Learner feedback (all notes)'), [
+      '- Address on the **reading** screen (noted 2026-11-05T00:00:00.000Z): Line one. Line two. Line three.',
+    ]);
   });
 
   test('a narrative gets its own section after the heading', () => {

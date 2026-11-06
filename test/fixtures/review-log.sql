@@ -49,6 +49,16 @@ insert into review_log (card_id, ts, rating, answer_given, correct, error_type, 
   (5, '2026-11-06 00:31:00+08', 'good', 'red', true, null, false, 3000, 'rule'),
   (7, '2026-11-06 00:32:00+08', 'again', 'tu est', false, 'conjugation', true, 6000, 'rule');
 
+-- Bulk rated reviews early on 2026-11-04 with no timing recorded (minutes unchanged), so
+-- recognition and production both reach 20 rated reviews: recognition 19/20, production 14/20.
+insert into review_log (card_id, ts, rating, answer_given, correct, error_type, hint_used, ms_taken, graded_by)
+select 5, timestamptz '2026-11-04 08:00:00+08' + i * interval '1 minute', 'good', 'red', true, null, false, null, 'rule'
+  from generate_series(1, 15) as i;
+insert into review_log (card_id, ts, rating, answer_given, correct, error_type, hint_used, ms_taken, graded_by)
+select 4, timestamptz '2026-11-04 08:20:00+08' + i * interval '1 minute',
+       case when i <= 13 then 'good' else 'again' end, 'Ma maison est rouge', i <= 13, null, false, null, 'rule'
+  from generate_series(1, 17) as i;
+
 insert into minimal_pairs (id, contrast, cefr_level, words, groups) values
   (1, 'u/ou', 'A1', '[{"fr":"tu","en":"you"},{"fr":"tout","en":"all"}]', '[[0,1]]'),
   (2, 'é/è', 'A1', '[{"fr":"thé","en":"tea"},{"fr":"tais","en":"(you) are quiet"}]', '[[0,1]]');
