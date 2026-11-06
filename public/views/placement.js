@@ -142,7 +142,7 @@ function resultRow(row) {
 
 function results(root, level, summary, { signal, retake }) {
   const back = el('a', { class: 'btn btn-primary', href: '#/' }, 'Back to Today ', kbd('Enter'));
-  const again = summary.passed ? null : el('button', { type: 'button', class: 'btn btn-quiet', onclick: retake }, 'Take it again');
+  const again = summary.passed ? null : el('button', { type: 'button', class: 'btn btn-quiet' }, 'Take it again');
   const keys = childSignal(signal);
   root.replaceChildren(el('article', { class: 'sheet card' },
     el('header', { class: 'card-head' },
@@ -164,7 +164,14 @@ function results(root, level, summary, { signal, retake }) {
       location.hash = '#/';
     }
   });
-  if (again) again.addEventListener('click', () => keys.abort(), { signal: keys.signal });
+  // One retake per click: a double click must not start two checks.
+  if (again) {
+    again.addEventListener('click', () => {
+      again.disabled = true;
+      keys.abort();
+      retake();
+    }, { once: true, signal: keys.signal });
+  }
 }
 
 // #/placement/:level — the level's placement check: typed answers, results at the end.

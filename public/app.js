@@ -80,6 +80,12 @@ async function pollHealth() {
   }
 }
 
+// The skip link's #view would be routed as a page; move focus there without touching the hash.
+document.querySelector('.skip-link').addEventListener('click', (e) => {
+  e.preventDefault();
+  document.getElementById('view').focus();
+});
+
 api.get('/settings').then((s) => configureAudio({ slowRate: s.slow_rate }), () => {});
 mountFeedbackButton(document.getElementById('note-host'));
 window.addEventListener('hashchange', render);

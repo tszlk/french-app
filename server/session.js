@@ -308,15 +308,16 @@ export async function buildSession(pool, llm, now, config) {
   const reading = epochDay(today) % 2 === 1 ? await unreadReading(pool, levels) : null;
   const activity = reading ? 'reading' : 'shadow';
 
-  const [reviews, pairs, shadow, forecast, streakDays, llmOnline, { phase }] = await Promise.all([
+  const [reviews, pairs, shadow, forecast, streakDays, { phase }] = await Promise.all([
     dueReviews(pool, now, tz, held),
     pairTrials(pool, levels),
     activity === 'shadow' ? shadowItems(pool) : [],
     dueForecast(pool, tz, today, held),
     streak(pool, now, tz, today),
-    llm.health(),
     levelsAndPhase(pool, now),
   ]);
+  // Never waits on the LLM: null while its first health probe is still running.
+  const llmOnline = llm.cachedHealth();
 
   return {
     reviews,

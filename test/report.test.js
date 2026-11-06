@@ -80,13 +80,40 @@ describe('aggregateReport', () => {
     assert.equal(missed.time.streak, 0);
   });
 
-  test('levels come from computeMastery', () => {
+  test('levels come from computeMastery, with the items introduced (with a card) per level', async () => {
     assert.deepEqual(data.levels.map((l) => l.level), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
-    assert.deepEqual(data.levels[0], { level: 'A1', total: 6, mastered: 0, pct: 0 });
+    const { rows: [{ n }] } = await pool.query(
+      `select count(distinct i.id)::int as n from items i join cards c on c.item_id = i.id
+        where i.cefr_level = 'A1' and cardinality(i.en) > 0`,
+    );
+    assert.ok(n > 0);
+    assert.deepEqual(data.levels[0], { level: 'A1', total: 6, introduced: n, mastered: 0, pct: 0 });
+    assert.equal(data.levels[1].introduced, 0);
+
+    const { rows: [fresh] } = await pool.query(
+      // The fixture sets ids by hand, so the sequence is behind: pick an id past them.
+      `insert into items (id, kind, fr, en, cefr_level, source)
+       select max(id) + 1, 'word', 'neuf', '{new}', 'A1', 'curated' from items returning id`,
+    );
+    try {
+      const [a1] = (await aggregateReport(pool, { now: NOW, tz: TZ })).levels;
+      assert.deepEqual([a1.total, a1.introduced], [7, n], 'an item without cards counts in total only');
+    } finally {
+      await pool.query('delete from items where id = $1', [fresh.id]);
+    }
   });
 
   test('retention is the pass rate of rated reviews of already-reviewed cards', () => {
     assert.deepEqual(data.retention, { target: 0.9, actual: 31 / 38 });
+  });
+
+  test('the target retention is the retention setting', async () => {
+    await pool.query(`update settings set value = '0.85' where key = 'retention'`);
+    try {
+      assert.equal((await aggregateReport(pool, { now: NOW, tz: TZ })).retention.target, 0.85);
+    } finally {
+      await pool.query(`update settings set value = '0.9' where key = 'retention'`);
+    }
   });
 
   test('accuracy by skill counts only rated reviews', () => {
@@ -200,6 +227,13 @@ describe('renderReportMarkdown', () => {
       '## Feedback',
       '## For the Phase 2 spec',
     ]);
+  });
+
+  test('the Levels table shows introduced next to mastered and total', () => {
+    const md = renderReportMarkdown(data, null);
+    const a1 = data.levels[0];
+    assert.match(md, /\| Level \| Introduced \| Mastered \| Total \| % \|/);
+    assert.ok(md.includes(`| A1 | ${a1.introduced} | 0 | 6 | 0% |`));
   });
 
   test('the Phase 2 spec section has its sub-lists in order', () => {

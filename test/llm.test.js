@@ -144,6 +144,33 @@ test('health: probe timeout defaults to 3000 ms', async (t) => {
   assert.equal(await result, false);
 });
 
+test('cachedHealth: null while cold, starting a probe without waiting for it', async () => {
+  let fetches = 0;
+  let answer;
+  const fetchImpl = () => { fetches++; return new Promise((resolve) => { answer = resolve; }); };
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.equal(llm.cachedHealth(), null);
+  assert.equal(fetches, 1);
+  assert.equal(llm.cachedHealth(), null, 'still probing');
+  assert.equal(fetches, 1, 'one probe at a time');
+  answer(jsonResponse({ data: [] }));
+  assert.equal(await llm.health(), true);
+  assert.equal(llm.cachedHealth(), true);
+  assert.equal(fetches, 1);
+});
+
+test('cachedHealth: a stale value is reported while a fresh probe runs', async () => {
+  let now = 1_000_000;
+  let up = true;
+  const llm = createLlmClient({ ...BASE, now: () => now, fetchImpl: async () => jsonResponse({}, up ? 200 : 500) });
+  assert.equal(await llm.health(), true);
+  now += 60_000;
+  up = false;
+  assert.equal(llm.cachedHealth(), true, 'last known value');
+  assert.equal(await llm.health(), false, 'the probe it started');
+  assert.equal(llm.cachedHealth(), false);
+});
+
 test('health: a chat failure marks the LLM unhealthy for a fresh 60 s without probing', async () => {
   let fetches = 0;
   let failing = false;

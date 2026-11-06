@@ -78,10 +78,12 @@ function statusPanel(stats, unglossed) {
   const n = unglossed.length;
   return el('section', { class: 'panel status' },
     el('h2', { class: 'section-title' }, 'Setup'),
-    el('p', {}, el('span', { class: `dot ${stats.llmOnline ? 'dot-on' : 'dot-off'}` }),
-      stats.llmOnline
-        ? 'Tutor online: sentence answers are judged, “Why?” explains mistakes.'
-        : 'Tutor offline: sentence answers you get wrong become self-rated; role-play waits.'),
+    stats.llmOnline === null
+      ? el('p', {}, el('span', { class: 'dot dot-warn' }), 'Checking the tutor… (see the top bar)')
+      : el('p', {}, el('span', { class: `dot ${stats.llmOnline ? 'dot-on' : 'dot-off'}` }),
+        stats.llmOnline
+          ? 'Tutor online: sentence answers are judged, “Why?” explains mistakes.'
+          : 'Tutor offline: sentence answers you get wrong become self-rated; role-play waits.'),
     voices.length
       ? el('p', {}, el('span', { class: 'dot dot-on' }), `French voice: ${voices[0].name}${voices.length > 1 ? ` (+${voices.length - 1} more)` : ''}`)
       : el('p', { class: 'warn' }, el('span', { class: 'dot dot-warn' }), NO_VOICE),

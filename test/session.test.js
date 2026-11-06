@@ -310,6 +310,13 @@ describe('buildSession', () => {
     assert.equal(s.stats.streak, 0);
   });
 
+  test('llmOnline is the cached health check; a cold, hanging probe does not hold the session', { timeout: 5000 }, async () => {
+    const hanging = { ...fakeLlm(), health: () => new Promise(() => {}), cachedHealth: () => null };
+    assert.equal((await buildSession(pool, hanging, NOV_6, CONFIG)).stats.llmOnline, null);
+    const known = { ...fakeLlm(), health: () => new Promise(() => {}), cachedHealth: () => true };
+    assert.equal((await buildSession(pool, known, NOV_6, CONFIG)).stats.llmOnline, true);
+  });
+
   test('reloading the same day keeps the same new block and creates no cards', async () => {
     const llm = fakeLlm();
     const first = await buildSession(pool, llm, NOV_6, CONFIG);

@@ -6,7 +6,6 @@ import { LlmError } from './llm.js';
 import { getSettings } from './settings.js';
 import { localDay } from './time.js';
 
-const TARGET_RETENTION = 0.9;
 const REVIEW_CAP_MS = 60_000;
 const PAIR_TRIAL_MS = 3000;
 const WEAK_GRAMMAR_MIN_REVIEWS = 5;
@@ -86,15 +85,27 @@ function streak(dates, today) {
 }
 
 // Pass rate (anything but 'again') of rated reviews of cards already reviewed before,
-// i.e. reviews that test retention rather than a first encounter.
-async function retention(pool) {
+// i.e. reviews that test retention rather than a first encounter. The target is the FSRS setting.
+async function retention(pool, target) {
   const { rows: [row] } = await pool.query(
     `select ${RATE("rating <> 'again'")} as actual
        from (select rating, row_number() over (partition by card_id order by ts, id) as n
                from review_log where ${RATED}) r
       where n > 1`,
   );
-  return { target: TARGET_RETENTION, actual: row.actual };
+  return { target, actual: row.actual };
+}
+
+// computeMastery's levels, each with the number of its items introduced (with at least one card).
+async function levelStats(pool, now) {
+  const levels = await computeMastery(pool, now);
+  const { rows } = await pool.query(
+    `select i.cefr_level, count(*)::int as n from items i
+      where cardinality(i.en) > 0 and exists (select 1 from cards c where c.item_id = i.id)
+      group by 1`,
+  );
+  const introduced = Object.fromEntries(rows.map((r) => [r.cefr_level, r.n]));
+  return levels.map(({ level, total, mastered, pct }) => ({ level, total, introduced: introduced[level] ?? 0, mastered, pct }));
 }
 
 // Accuracy per skill and what it is measured on: rated reviews, pair trials or role-play turns.
@@ -215,8 +226,8 @@ export async function aggregateReport(pool, { now, tz }) {
   const [time, levels, retentionStats, skills, errors, grammar, leechList, pairs, corrections, feedback] =
     await Promise.all([
       timeStats(pool, now, tz),
-      computeMastery(pool, now),
-      retention(pool),
+      levelStats(pool, now),
+      retention(pool, settings.retention),
       skillStats(pool),
       errorTypes(pool),
       weakGrammar(pool),
@@ -370,8 +381,8 @@ export function renderReportMarkdown(data, narrative) {
     '',
     '## Levels', '',
     ...table(
-      ['Level', 'Mastered', 'Total', '%'],
-      data.levels.filter((l) => l.total > 0).map((l) => [l.level, l.mastered, l.total, pct(l.pct)]),
+      ['Level', 'Introduced', 'Mastered', 'Total', '%'],
+      data.levels.filter((l) => l.total > 0).map((l) => [l.level, l.introduced, l.mastered, l.total, pct(l.pct)]),
       'No items yet.',
     ),
     '',

@@ -3,7 +3,8 @@ import { parseJsonReply } from '../../server/llm.js';
 // Stand-in for createLlmClient(). `reply` is a string (raw model text), an
 // object (the parsed JSON) or a function (messages, opts) => string|object
 // that may throw. `calls` counts chat/chatJson calls; `healthCalls` counts
-// health checks; `log` records each chat/chatJson call.
+// health() checks (cachedHealth() answers `healthy` without counting); `log`
+// records each chat/chatJson call.
 export function fakeLlm({ healthy = true, reply } = {}) {
   const fake = {
     calls: 0,
@@ -11,6 +12,9 @@ export function fakeLlm({ healthy = true, reply } = {}) {
     log: [],
     async health() {
       fake.healthCalls++;
+      return healthy;
+    },
+    cachedHealth() {
       return healthy;
     },
     async chat(messages, opts = {}) {

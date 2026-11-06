@@ -2,6 +2,7 @@ import { api } from '../api.js';
 import { nextVoiceIndex, stopAudio } from '../audio.js';
 import { el, formatClock, onKeys, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
+import { reviewQueue } from '../lib/review-queue.js';
 import { setFeedbackContext } from './feedback.js';
 import { lessonStep } from './lesson.js';
 import { newItemIntro, recogCardFromItem } from './new-item.js';
@@ -59,13 +60,17 @@ async function runNewItems(ctx) {
   }
 }
 
+// A card that ends wrong comes back once at the end of the step.
 async function runReviews(ctx) {
-  const cards = ctx.session.reviews;
-  for (const [i, card] of cards.entries()) {
+  const { queue, record } = reviewQueue(ctx.session.reviews);
+  for (let i = 0; i < queue.length; i++) {
     if (ctx.signal.aborted || ctx.timeUp()) return;
-    ctx.progress(`${i + 1} / ${cards.length}`);
+    const card = queue[i];
+    ctx.progress(`${i + 1} / ${queue.length}`);
     setFeedbackContext({ screen: 'review', cardId: card.cardId, itemId: card.itemId, direction: card.direction });
-    ctx.record(await reviewCard(ctx.stage, card, { signal: ctx.signal, llmOnline: ctx.llmOnline }));
+    const outcome = await reviewCard(ctx.stage, card, { signal: ctx.signal, llmOnline: ctx.llmOnline });
+    ctx.record(outcome);
+    record(card, outcome);
   }
 }
 

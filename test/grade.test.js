@@ -63,6 +63,20 @@ test('LLM grading request carries the prompt, english, expected and learner answ
   assert.equal(opts.temperature, 0.2);
 });
 
+test('the LLM grading prompt follows the direction: French typed, or English typed for a French prompt', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const recogItem = { ...sentence, en: ['I would like a coffee'] };
+  await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je veux un café', attempt: 1, llm });
+  await gradeAnswer({ item: recogItem, direction: 'recog', answer: 'I want one coffee', attempt: 1, llm });
+  const [prod, recog] = llm.log.map((call) => call.messages[0].content);
+  assert.notEqual(prod, recog);
+  assert.match(prod, /You grade a beginner's French/);
+  assert.match(recog, /translating French → English/);
+  assert.match(recog, /grade the English/i);
+  const user = JSON.parse(llm.log[1].messages[1].content);
+  assert.deepEqual([user.french, user.learner_answer], ['je voudrais un café', 'I want one coffee']);
+});
+
 test('sentence item the LLM rejects on attempt 1 gives the LLM hint and error, not final', async () => {
   const llm = fakeLlm({ reply: llmWrong });
   const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je voudrais une café', attempt: 1, llm });

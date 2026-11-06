@@ -112,17 +112,31 @@ export function createLlmClient({
     try {
       return await call();
     } catch (err) {
-      if (err instanceof LlmError) healthCache = { at: now(), result: Promise.resolve(false) };
+      if (err instanceof LlmError) healthCache = { at: now(), result: Promise.resolve(false), value: false };
       throw err;
     }
   }
 
+  // The current health entry, probing again once it is older than HEALTH_TTL_MS.
+  // `value` is null until its probe settles.
+  function healthEntry() {
+    if (!healthCache || now() - healthCache.at >= HEALTH_TTL_MS) {
+      const entry = { at: now(), value: null };
+      entry.result = checkHealth().then((ok) => { entry.value = ok; return ok; });
+      healthCache = entry;
+    }
+    return healthCache;
+  }
+
   return {
     health() {
-      if (!healthCache || now() - healthCache.at >= HEALTH_TTL_MS) {
-        healthCache = { at: now(), result: checkHealth() };
-      }
-      return healthCache.result;
+      return healthEntry().result;
+    },
+    // Without waiting: the last known health (true/false), or null before any probe has
+    // settled. Starts a probe when the cache is cold or stale.
+    cachedHealth() {
+      const previous = healthCache?.value ?? null;
+      return healthEntry().value ?? previous;
     },
     chat(messages, opts) {
       return markUnhealthyOnFailure(() => complete(messages, opts));

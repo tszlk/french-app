@@ -1,6 +1,6 @@
 # Carnet — learn French, one short session a day
 
-A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: about 2,000 curated words and phrases, 30 grammar lessons, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2.
+A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: 1,545 curated words and phrases, 30 grammar lessons with 496 fill-the-gap drills, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2.
 
 It runs on your own computer: you start it from a terminal and use it in the browser at <http://localhost:3000>. Your progress is saved in your local PostgreSQL database. A local LLM (Qwen) helps with a few things, but the app works fully without it.
 

@@ -6,7 +6,12 @@ export const ERROR_TYPES = ['gender', 'agreement', 'conjugation', 'word_order', 
 const TYPO_HINT = 'Almost — check your spelling.';
 const LLM_MIN_WORDS = 3;
 
-const SYSTEM_PROMPT = `You grade a beginner's French. Reply ONLY with JSON {"correct":bool,"error_span":string,"error_type":one of [${ERROR_TYPES.join(',')}],"hint":string}. Accept any natural, grammatical answer that means the same as the English. The hint must not reveal the full answer; max 20 words.`;
+const REPLY_FORMAT = `Reply ONLY with JSON {"correct":bool,"error_span":string,"error_type":one of [${ERROR_TYPES.join(',')}],"hint":string}.`;
+const HINT_RULE = 'The hint must not reveal the full answer; max 20 words.';
+const SYSTEM_PROMPTS = {
+  fr: `You grade a beginner's French. ${REPLY_FORMAT} Accept any natural, grammatical answer that means the same as the English. ${HINT_RULE}`,
+  en: `You grade a beginner learning French who is translating French → English: grade the English answer for its meaning. ${REPLY_FORMAT} Accept any natural English answer that means the same as the French. ${HINT_RULE}`,
+};
 
 export function acceptedAnswers(item, direction) {
   return direction === 'recog' ? item.en : [item.fr, ...(item.alt_fr ?? [])];
@@ -56,7 +61,7 @@ async function llmGrade(llm, item, direction, answer, expected) {
   if (item.prompt) question.prompt = item.prompt;
   const reply = await llm.chatJson(
     [
-      { role: 'system', content: SYSTEM_PROMPT },
+      { role: 'system', content: SYSTEM_PROMPTS[direction === 'recog' ? 'en' : 'fr'] },
       { role: 'user', content: JSON.stringify({ ...question, expected, learner_answer: answer }) },
     ],
     ['correct'],
