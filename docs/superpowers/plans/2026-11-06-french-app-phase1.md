@@ -111,7 +111,7 @@ french-app/
 - `items`:
   - `id serial pk`
   - `kind text check (kind in ('word','phrase','grammar_drill'))`
-  - `fr text not null`, `en text[] not null`
+  - `fr text not null`, `alt_fr text[] not null default '{}'` (other accepted French answers; for drills, `answer[1..]`), `en text[] not null`
   - `prompt text` (drills only)
   - `lesson_slug text`, `cefr_level text not null`, `unit int`, `freq_rank int`
   - `pos text`, `gender text`
@@ -195,7 +195,7 @@ french-app/
   - `newCardState(now, {delayDays:1}).due` equals `now + 24h`
   - after `review(new,'good',now)`, `state.reps === 1` and `due > now`
   - after `'again'`, due is within 1 day
-  - repeated `'good'` reviews, each at the due date, produce strictly increasing `scheduled_days`
+  - once a card reaches Review state (`state === State.Review`), 4 more `'good'` reviews, each at the due date, produce strictly increasing `scheduled_days`. Learning-step reviews before that point are excluded.
   - `isMastered([])===false`
   - `isMastered([{stability:21},{stability:30}])===true`
   - `isMastered([{stability:20.9},{stability:30}])===false`
@@ -237,6 +237,7 @@ french-app/
     - each pair set has ≥ 2 words, and groups index valid words
     - unit numbers are unique and contiguous per level
   - `applySeed(pool, seed) -> { items, lessons, pairs, readings }` counts upserted. It is idempotent: upsert on the unique keys, never touching `cards`.
+  - Drill mapping: each drill becomes an `items` row with `kind 'grammar_drill'`, `prompt = drill.prompt`, `fr = drill.answer[0]`, `alt_fr = drill.answer.slice(1)`, `en = [drill.en]`, `lesson_slug`, `cefr_level` and `unit` from the lesson frontmatter, and `pos 'drill'`. Unit items may also carry an optional `alt_fr` array.
 
 - [ ] **Step 1: Failing tests** on fixtures:
   - a valid fixture yields `[]`
@@ -262,7 +263,7 @@ french-app/
     - Every call aborts after `timeoutMs` and throws `LlmError`.
     - `health()` caches its result for 60 s.
   - `gradeAnswer({ item, direction, answer, attempt: 1|2, llm }) -> Promise<{ verdict: 'correct'|'accent'|'typo'|'wrong'|'self', final: boolean, rating: 'good'|'again'|null, expected: string|null, hint: string|null, errorType: string|null, errorSpan: string|null, diff, gradedBy: 'rule'|'llm'|'self' }>`
-    - Rules first (`checkAnswer` with `lang` = `'en'` for `recog`, else `'fr'`).
+    - Rules first (`checkAnswer` with `lang` = `'en'` for `recog`, else `'fr'`). Accepted answers: `item.en` for `recog`, and `[item.fr, ...item.alt_fr]` for `prod` and `drill`.
     - `empty` → treated as `wrong`.
     - `typo` → `final:false`, with hint `Almost — check your spelling.`
     - `correct`/`accent` → `final:true`, `rating:'good'`.
@@ -308,7 +309,8 @@ french-app/
     - Creates a `recog` card (due now) and a `prod` card (`delayDays:1`) per item.
     - When the item's unit has a lesson whose drills have no cards, also creates `drill` cards (due now) for those drills.
     - `introducedToday` is counted by `localDay(cards.introduced_at)` for `recog` and drill cards.
-  - `buildSession(pool, now, config) -> Promise<{ reviews: CardDTO[], newItems: ItemDTO[], lesson: LessonDTO|null, pairs: PairDTO[], activity: 'shadow'|'reading', shadow: ItemDTO[], reading: ReadingDTO|null, phase: PhaseStatus, stats: { dueToday, streak, llmOnline } }>`
+  - Until Task 7 replaces it, `phase` is the stub `{ kind: 'none', message: null }`. `stats.llmOnline` is `await llm.health()`, so `buildSession` takes `llm` too: `buildSession(pool, llm, now, config)`.
+  - `buildSession(pool, llm, now, config) -> Promise<{ reviews: CardDTO[], newItems: ItemDTO[], lesson: LessonDTO|null, pairs: PairDTO[], activity: 'shadow'|'reading', shadow: ItemDTO[], reading: ReadingDTO|null, phase: PhaseStatus, stats: { dueToday, streak, llmOnline } }>`
     - `reviews`: due cards (excluding ones just introduced), ordered by due, capped at 150. Drill cards are interleaved by sorting on `(due, random)` within the day.
     - `pairs`: 8 trials from the lowest-accuracy sets (unseen sets first).
     - `activity` alternates by local day parity: on odd days it is `reading`, but only when an A2 unit's items have been introduced and an unread reading exists at level ≤ `built_up_to`. Otherwise it is `shadow`.
@@ -400,7 +402,9 @@ french-app/
 
     When the LLM is offline → HTTP 503 `{error:'LLM offline'}`.
   - `explainError(llm, { prompt, expected, answer }) -> { explanation_en }` via `POST /api/explain`. Offline → 503.
-  - `GET /api/scenarios` reads `seed/scenarios.json` filtered to levels ≤ the user's current level.
+  - `GET /api/scenarios` reads `seed/scenarios.json` filtered to levels ≤ the user's current level. The current level is the lowest CEFR level whose `levels_state.completed_at` is null, or `A1` when there are no rows.
+  - Chat route: `POST /api/chat {sessionId|null, scenarioId, text}` → the `roleplayTurn` result. `GET /api/chat/:sessionId` → `{ messages }`.
+  - `PUT /api/items/:id {en: string[]}` sets the gloss of a user-added item (400 when `en` is empty).
 
 - [ ] **Step 1: Failing tests:**
   - `GET /api/lessons/a1-01-etre` returns ≥ 10 drills
@@ -672,7 +676,7 @@ french-app/
     - Groups by `lemme` + `cgram`, summing `freqlivres + freqfilms2`, then sorts by freq desc.
     - pos mapping: NOM→noun, VER→verb, ADJ→adj, ADV→adv, PRE→prep, CON→conj, PRO*→pron.
     - Rows where `cgram` is `ONO` or `NOM PROPRE`-like are skipped.
-  - `assignLevel(rank) -> 'A1'|'A2'|'B1'|'B2'|null` for imported lemmas not already curated: rank ≤ 1500 → A2 (only if not curated), ≤ 3000 → B1, ≤ 5000 → B2, else null (skip).
+  - `assignLevel(rank) -> 'B1'|'B2'|null` for imported lemmas not already curated (a lemma counts as curated when any curated item has the same `fr`): rank ≤ 3000 → B1, ≤ 5000 → B2, else null (skip). Imported items never get A1/A2. That keeps the A2 mastery percentage (and the phase trigger) based on curated content only.
   - `parseTatoebaPairs(fraTsv, engTsv, linksTsv, audioIdsSet) -> Map<fraText, {en, audioUrl|null}>`. The audio URL format is `https://audio.tatoeba.org/sentences/fra/{id}.mp3`.
   - `attachExamples(pool, pairsMap)`:
     - For items without `example_fr`, pick the shortest Tatoeba sentence (4–12 words) that contains the item's `fr` as a whole word.
