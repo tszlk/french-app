@@ -139,5 +139,131 @@
       { "fr": "froide", "en": "cold (f)" }
     ],
     "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13], [14, 15]]
+  },
+  {
+    "contrast": "e/é",
+    "level": "A2",
+    "words": [
+      { "fr": "de", "en": "of, from" },
+      { "fr": "dé", "en": "dice" },
+      { "fr": "te", "en": "you, yourself" },
+      { "fr": "thé", "en": "tea" },
+      { "fr": "que", "en": "that, what" },
+      { "fr": "quai", "en": "platform" },
+      { "fr": "demain", "en": "tomorrow" },
+      { "fr": "des mains", "en": "hands" },
+      { "fr": "dessous", "en": "underneath" },
+      { "fr": "des sous", "en": "some money (informal)" },
+      { "fr": "ce matin", "en": "this morning" },
+      { "fr": "ces matins", "en": "these mornings" },
+      { "fr": "repartir", "en": "to leave again" },
+      { "fr": "répartir", "en": "to share out" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "eu/œu",
+    "level": "A2",
+    "words": [
+      { "fr": "jeûne", "en": "fast (going without food)" },
+      { "fr": "jeune", "en": "young" },
+      { "fr": "œufs", "en": "eggs" },
+      { "fr": "œuf", "en": "egg" },
+      { "fr": "bœufs", "en": "oxen" },
+      { "fr": "bœuf", "en": "beef, ox" },
+      { "fr": "nœud", "en": "knot" },
+      { "fr": "neuf", "en": "nine; new" },
+      { "fr": "peu", "en": "little, not much" },
+      { "fr": "peur", "en": "fear" },
+      { "fr": "il pleut", "en": "it's raining" },
+      { "fr": "il pleure", "en": "he's crying" },
+      { "fr": "queue", "en": "tail; queue, line" },
+      { "fr": "cœur", "en": "heart" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "s/z",
+    "level": "A2",
+    "words": [
+      { "fr": "poisson", "en": "fish" },
+      { "fr": "poison", "en": "poison" },
+      { "fr": "dessert", "en": "dessert" },
+      { "fr": "désert", "en": "desert" },
+      { "fr": "coussin", "en": "cushion" },
+      { "fr": "cousin", "en": "cousin" },
+      { "fr": "douce", "en": "soft, sweet (f)" },
+      { "fr": "douze", "en": "twelve" },
+      { "fr": "russe", "en": "Russian" },
+      { "fr": "ruse", "en": "trick, cunning" },
+      { "fr": "basse", "en": "low (f)" },
+      { "fr": "base", "en": "base" },
+      { "fr": "ils s'aiment", "en": "they love each other" },
+      { "fr": "ils aiment", "en": "they love, they like" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "r",
+    "level": "A2",
+    "words": [
+      { "fr": "roue", "en": "wheel" },
+      { "fr": "loue", "en": "rents, hires" },
+      { "fr": "rang", "en": "row" },
+      { "fr": "lent", "en": "slow" },
+      { "fr": "rire", "en": "to laugh" },
+      { "fr": "lire", "en": "to read" },
+      { "fr": "riz", "en": "rice" },
+      { "fr": "lit", "en": "bed" },
+      { "fr": "rond", "en": "round" },
+      { "fr": "long", "en": "long" },
+      { "fr": "mer", "en": "sea" },
+      { "fr": "mais", "en": "but" },
+      { "fr": "frais", "en": "fresh, cool" },
+      { "fr": "fait", "en": "done, made" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "liaison",
+    "level": "A2",
+    "words": [
+      { "fr": "ils ont", "en": "they have" },
+      { "fr": "ils sont", "en": "they are" },
+      { "fr": "vous avez", "en": "you have" },
+      { "fr": "vous savez", "en": "you know" },
+      { "fr": "nous avons", "en": "we have" },
+      { "fr": "nous savons", "en": "we know" },
+      { "fr": "deux heures", "en": "two hours; two o'clock" },
+      { "fr": "deux sœurs", "en": "two sisters" },
+      { "fr": "deux ans", "en": "two years" },
+      { "fr": "deux cents", "en": "two hundred" },
+      { "fr": "les héros", "en": "the heroes" },
+      { "fr": "les zéros", "en": "the zeros" },
+      { "fr": "les auteurs", "en": "the authors" },
+      { "fr": "les hauteurs", "en": "the heights" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "passé composé/présent",
+    "level": "A2",
+    "words": [
+      { "fr": "je parle", "en": "I speak" },
+      { "fr": "j'ai parlé", "en": "I spoke, I have spoken" },
+      { "fr": "je finis", "en": "I finish" },
+      { "fr": "j'ai fini", "en": "I finished, I have finished" },
+      { "fr": "je fais", "en": "I do, I make" },
+      { "fr": "j'ai fait", "en": "I did, I made" },
+      { "fr": "je dis", "en": "I say" },
+      { "fr": "j'ai dit", "en": "I said" },
+      { "fr": "je choisis", "en": "I choose" },
+      { "fr": "j'ai choisi", "en": "I chose, I have chosen" },
+      { "fr": "je réussis", "en": "I succeed, I pass" },
+      { "fr": "j'ai réussi", "en": "I succeeded, I passed" },
+      { "fr": "il finit", "en": "he finishes" },
+      { "fr": "il a fini", "en": "he finished, he has finished" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
   }
 ]

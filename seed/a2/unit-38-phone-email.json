@@ -7,7 +7,7 @@
       "example_fr": "Je t'appelle ce soir.", "example_en": "I'll call you this evening." },
     { "fr": "envoyer", "en": ["to send"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je vous envoie les photos demain.", "example_en": "I'll send you the photos tomorrow." },
-    { "fr": "téléphoner", "en": ["to phone (someone)", "to phone", "to telephone", "to call", "to ring"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "téléphoner", "alt_fr": ["appeler"], "en": ["to phone (someone)", "to phone", "to telephone", "to call", "to ring"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Elle téléphone à sa mère tous les jours.", "example_en": "She phones her mother every day." },
     { "fr": "entendre", "en": ["to hear"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Parlez plus fort, je ne vous entends pas.", "example_en": "Speak up, I can't hear you." },

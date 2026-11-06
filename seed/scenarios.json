@@ -19,5 +19,40 @@
     "title": "Asking for directions",
     "setup_en": "You are lost in a French town. Stop a passer-by politely, ask the way to the train station, and check that you understood.",
     "bot_role_fr": "passante"
+  },
+  {
+    "id": "hotel",
+    "level": "A2",
+    "title": "Checking in at a hotel",
+    "setup_en": "You arrive at a small hotel in Lyon where you booked a double room for three nights. Give your name, check what time breakfast is served, ask about Wi-Fi, and ask the receptionist to recommend a restaurant nearby.",
+    "bot_role_fr": "réceptionniste"
+  },
+  {
+    "id": "doctor",
+    "level": "A2",
+    "title": "At the doctor's",
+    "setup_en": "You have felt ill for three days. Tell the doctor your symptoms and how long you have had them, answer the questions, and make sure you understand how to take the medicine.",
+    "bot_role_fr": "médecin"
+  },
+  {
+    "id": "clothes",
+    "level": "A2",
+    "title": "Shopping for clothes",
+    "setup_en": "You are in a clothes shop during the sales. Ask the shop assistant for a jacket in your size and colour, ask to try it on, say how it fits, and ask about the price and the discount.",
+    "bot_role_fr": "vendeuse"
+  },
+  {
+    "id": "train",
+    "level": "A2",
+    "title": "At the train station",
+    "setup_en": "You are at the ticket office of a French station. Buy a return ticket to Marseille for this Friday, ask about departure times and the platform, and find out whether you need to change trains.",
+    "bot_role_fr": "guichetier"
+  },
+  {
+    "id": "weekend",
+    "level": "A2",
+    "title": "Making weekend plans",
+    "setup_en": "A French friend calls you to make plans for the weekend. Suggest some activities, talk about what you did last weekend, agree on a day, a time and a place to meet, and say what you will do if it rains.",
+    "bot_role_fr": "ami"
   }
 ]
