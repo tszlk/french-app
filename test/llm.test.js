@@ -1,0 +1,140 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createLlmClient, LlmError } from '../server/llm.js';
+
+const BASE = { baseUrl: 'http://llm.test/v1', model: 'test-model', apiKey: 'k', timeoutMs: 1000 };
+
+function jsonResponse(body, status = 200) {
+  return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+}
+
+function replyWith(message) {
+  const requests = [];
+  const fetchImpl = async (url, init) => {
+    requests.push({ url, init, body: init.body ? JSON.parse(init.body) : null });
+    return jsonResponse({ choices: [{ message }] });
+  };
+  return { fetchImpl, requests };
+}
+
+test('chatJson: strips <think> and parses the JSON object', async () => {
+  const { fetchImpl } = replyWith({ content: '<think>x</think>{"correct":true,"hint":""}' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.deepEqual(await llm.chatJson([{ role: 'user', content: 'q' }], ['correct', 'hint']), { correct: true, hint: '' });
+});
+
+test('chatJson: a reply without JSON rejects with LlmError', async () => {
+  const { fetchImpl } = replyWith({ content: 'sorry' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  await assert.rejects(llm.chatJson([{ role: 'user', content: 'q' }], ['correct']), LlmError);
+});
+
+test('chatJson: a missing required key rejects with LlmError', async () => {
+  const { fetchImpl } = replyWith({ content: '{"correct":true}' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  await assert.rejects(llm.chatJson([{ role: 'user', content: 'q' }], ['correct', 'hint']), LlmError);
+});
+
+test('chatJson: takes the first balanced object and ignores surrounding prose', async () => {
+  const { fetchImpl } = replyWith({ content: 'Here: {"a":"}{","b":{"c":1}} and {"d":2}' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.deepEqual(await llm.chatJson([{ role: 'user', content: 'q' }], ['a']), { a: '}{', b: { c: 1 } });
+});
+
+test('chatJson: asks the server to skip thinking', async () => {
+  const { fetchImpl, requests } = replyWith({ content: '{"ok":true}' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  await llm.chatJson([{ role: 'user', content: 'q' }], ['ok'], { temperature: 0.2 });
+  assert.deepEqual(requests[0].body.chat_template_kwargs, { enable_thinking: false });
+  assert.equal(requests[0].body.temperature, 0.2);
+});
+
+test('chat: posts to /chat/completions with model and bearer key', async () => {
+  const { fetchImpl, requests } = replyWith({ content: 'Bonjour' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  const messages = [{ role: 'user', content: 'hi' }];
+  assert.equal(await llm.chat(messages, { temperature: 0.5, maxTokens: 50 }), 'Bonjour');
+  const [req] = requests;
+  assert.equal(req.url, 'http://llm.test/v1/chat/completions');
+  assert.equal(req.init.method, 'POST');
+  assert.equal(req.init.headers.authorization, 'Bearer k');
+  assert.deepEqual(req.body, { model: 'test-model', messages, temperature: 0.5, max_tokens: 50 });
+});
+
+test('chat: strips think blocks and ignores reasoning_content', async () => {
+  const { fetchImpl } = replyWith({ reasoning_content: 'pondering', content: '<think>a\nb</think>\n\nSalut !' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.equal(await llm.chat([{ role: 'user', content: 'hi' }]), 'Salut !');
+});
+
+test('chat: drops reasoning before a lone closing </think>', async () => {
+  const { fetchImpl } = replyWith({ content: 'reasoning here</think>Salut !' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.equal(await llm.chat([{ role: 'user', content: 'hi' }]), 'Salut !');
+});
+
+test('chat: a fetch that never resolves rejects with LlmError after timeoutMs', async () => {
+  const llm = createLlmClient({ ...BASE, timeoutMs: 50, fetchImpl: () => new Promise(() => {}) });
+  await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
+});
+
+test('chat: a 500 response rejects with LlmError', async () => {
+  const llm = createLlmClient({ ...BASE, fetchImpl: async () => jsonResponse({ error: 'boom' }, 500) });
+  await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
+});
+
+test('chat: a network failure rejects with LlmError', async () => {
+  const llm = createLlmClient({ ...BASE, fetchImpl: async () => { throw new TypeError('fetch failed'); } });
+  await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
+});
+
+test('chat: a response without content rejects with LlmError', async () => {
+  const llm = createLlmClient({ ...BASE, fetchImpl: async () => jsonResponse({ choices: [] }) });
+  await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
+});
+
+test('health: GET /models with bearer key, true on 2xx', async () => {
+  const requests = [];
+  const fetchImpl = async (url, init) => { requests.push({ url, init }); return jsonResponse({ data: [] }); };
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.equal(await llm.health(), true);
+  assert.equal(requests[0].url, 'http://llm.test/v1/models');
+  assert.equal(requests[0].init.headers.authorization, 'Bearer k');
+});
+
+test('health: false on non-2xx, network error or timeout', async () => {
+  const statuses = createLlmClient({ ...BASE, fetchImpl: async () => jsonResponse({}, 401) });
+  assert.equal(await statuses.health(), false);
+  const down = createLlmClient({ ...BASE, fetchImpl: async () => { throw new TypeError('fetch failed'); } });
+  assert.equal(await down.health(), false);
+  const hung = createLlmClient({ ...BASE, timeoutMs: 50, fetchImpl: () => new Promise(() => {}) });
+  assert.equal(await hung.health(), false);
+});
+
+test('health: caches the result for 60 s', async () => {
+  let calls = 0;
+  let now = 1_000_000;
+  const fetchImpl = async () => { calls++; return jsonResponse({ data: [] }); };
+  const llm = createLlmClient({ ...BASE, fetchImpl, now: () => now });
+  await llm.health();
+  now += 59_999;
+  await llm.health();
+  assert.equal(calls, 1);
+  now += 1;
+  await llm.health();
+  assert.equal(calls, 2);
+});
+
+test('live: real endpoint returns parseable JSON', { skip: process.env.LLM_LIVE !== '1' }, async () => {
+  await import('dotenv/config');
+  const { loadConfig } = await import('../server/config.js');
+  const llm = createLlmClient(loadConfig().llm);
+  assert.equal(await llm.health(), true);
+  const reply = await llm.chatJson(
+    [{ role: 'user', content: 'Reply ONLY with JSON {"ok":true,"word":"<the French word for cat>"}' }],
+    ['ok', 'word'],
+    { temperature: 0.2 },
+  );
+  assert.equal(reply.ok, true);
+  assert.equal(typeof reply.word, 'string');
+});

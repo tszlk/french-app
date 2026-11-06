@@ -1,0 +1,179 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { gradeAnswer } from '../server/grade.js';
+import { LlmError } from '../server/llm.js';
+import { fakeLlm } from './helpers/fake-llm.js';
+
+const chat = { fr: 'chat', alt_fr: [], en: ['cat'], prompt: null, kind: 'word', pos: 'noun', gender: 'm' };
+const maison = { fr: 'maison', alt_fr: [], en: ['house', 'home'], prompt: null, kind: 'word', pos: 'noun', gender: 'f' };
+const manger = { fr: 'manger', alt_fr: [], en: ['to eat'], prompt: null, kind: 'word', pos: 'verb', gender: null };
+const sentence = {
+  fr: 'je voudrais un café', alt_fr: ["j'aimerais un café"], en: ["I'd like a coffee"],
+  prompt: null, kind: 'phrase', pos: 'expr', gender: null,
+};
+const llmCorrect = { correct: true, error_span: '', error_type: 'other', hint: '' };
+const llmWrong = { correct: false, error_span: 'une', error_type: 'gender', hint: 'Café is masculine.' };
+const thrower = () => { throw new LlmError('LLM down'); };
+
+test('empty answer on attempt 1 is a non-final wrong and never touches the LLM', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: '', attempt: 1, llm });
+  assert.equal(r.verdict, 'wrong');
+  assert.equal(r.final, false);
+  assert.equal(r.expected, null);
+  assert.equal(llm.calls, 0);
+  assert.equal(llm.healthCalls, 0);
+});
+
+test('1-word item wrong on attempt 2 is final Again with the expected answer', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const r = await gradeAnswer({ item: chat, direction: 'prod', answer: 'chien', attempt: 2, llm });
+  assert.equal(r.verdict, 'wrong');
+  assert.equal(r.final, true);
+  assert.equal(r.rating, 'again');
+  assert.equal(r.expected, 'chat');
+  assert.equal(r.gradedBy, 'rule');
+  assert.equal(llm.calls, 0);
+});
+
+test('sentence item the LLM accepts is correct, graded by llm', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je veux un café', attempt: 1, llm });
+  assert.equal(r.verdict, 'correct');
+  assert.equal(r.gradedBy, 'llm');
+  assert.equal(r.final, true);
+  assert.equal(r.rating, 'good');
+  assert.equal(r.expected, 'je voudrais un café');
+  assert.equal(llm.calls, 1);
+});
+
+test('LLM grading request carries the prompt, english, expected and learner answer', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je veux un café', attempt: 1, llm });
+  const [{ method, messages, requiredKeys, opts }] = llm.log;
+  assert.equal(method, 'chatJson');
+  assert.equal(messages[0].role, 'system');
+  assert.match(messages[0].content, /You grade a beginner's French/);
+  assert.match(messages[0].content, /gender,agreement,conjugation,word_order,vocab,spelling,accent,other/);
+  const user = JSON.parse(messages[1].content);
+  assert.equal(user.english, "I'd like a coffee");
+  assert.equal(user.expected, 'je voudrais un café');
+  assert.equal(user.learner_answer, 'je veux un café');
+  assert.ok(requiredKeys.includes('correct'));
+  assert.equal(opts.temperature, 0.2);
+});
+
+test('sentence item the LLM rejects on attempt 1 gives the LLM hint and error, not final', async () => {
+  const llm = fakeLlm({ reply: llmWrong });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je voudrais une café', attempt: 1, llm });
+  assert.equal(r.verdict, 'wrong');
+  assert.equal(r.final, false);
+  assert.equal(r.gradedBy, 'llm');
+  assert.equal(r.hint, 'Café is masculine.');
+  assert.equal(r.errorType, 'gender');
+  assert.equal(r.errorSpan, 'une');
+  assert.equal(r.expected, null);
+});
+
+test('sentence item the LLM rejects on attempt 2 is final Again', async () => {
+  const llm = fakeLlm({ reply: llmWrong });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je voudrais une café', attempt: 2, llm });
+  assert.equal(r.final, true);
+  assert.equal(r.rating, 'again');
+  assert.equal(r.expected, 'je voudrais un café');
+  assert.equal(r.errorType, 'gender');
+});
+
+test('an unknown LLM error_type is logged as other', async () => {
+  const llm = fakeLlm({ reply: { ...llmWrong, error_type: 'tense' } });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je voulais un café', attempt: 1, llm });
+  assert.equal(r.errorType, 'other');
+});
+
+test('sentence item with an LLM that throws falls back to self-grading', async () => {
+  const llm = fakeLlm({ reply: thrower });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je veux un café', attempt: 1, llm });
+  assert.equal(r.verdict, 'self');
+  assert.equal(r.final, true);
+  assert.equal(r.rating, null);
+  assert.equal(r.gradedBy, 'self');
+  assert.equal(r.expected, 'je voudrais un café');
+});
+
+test('an LLM reply without a boolean correct falls back to self-grading', async () => {
+  const llm = fakeLlm({ reply: { ...llmCorrect, correct: 'yes' } });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je veux un café', attempt: 1, llm });
+  assert.equal(r.verdict, 'self');
+});
+
+test('sentence item with an unhealthy LLM falls back to self-grading without calling it', async () => {
+  const llm = fakeLlm({ healthy: false, reply: llmCorrect });
+  const r = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je veux un café', attempt: 1, llm });
+  assert.equal(r.verdict, 'self');
+  assert.equal(r.final, true);
+  assert.equal(llm.calls, 0);
+});
+
+test('wrong noun on attempt 1 hints its gender', async () => {
+  const llm = fakeLlm();
+  const f = await gradeAnswer({ item: maison, direction: 'prod', answer: 'chambre', attempt: 1, llm });
+  assert.equal(f.final, false);
+  assert.equal(f.hint, "Hint: it's a feminine noun — la …");
+  const m = await gradeAnswer({ item: chat, direction: 'prod', answer: 'chien', attempt: 1, llm });
+  assert.equal(m.hint, "Hint: it's a masculine noun — le …");
+});
+
+test('wrong non-noun on attempt 1 hints the first two letters', async () => {
+  const r = await gradeAnswer({ item: manger, direction: 'prod', answer: 'boire', attempt: 1, llm: fakeLlm() });
+  assert.equal(r.final, false);
+  assert.equal(r.hint, 'Hint: starts with "ma"');
+});
+
+test('recognition checks English glosses and hints in English', async () => {
+  const llm = fakeLlm();
+  const ok = await gradeAnswer({ item: maison, direction: 'recog', answer: 'the home', attempt: 1, llm });
+  assert.equal(ok.verdict, 'correct');
+  assert.equal(ok.expected, 'house');
+  const miss = await gradeAnswer({ item: maison, direction: 'recog', answer: 'room', attempt: 1, llm });
+  assert.equal(miss.hint, 'Hint: starts with "ho"');
+});
+
+test('correct and accent answers are final Good, graded by rule', async () => {
+  const llm = fakeLlm();
+  const exact = await gradeAnswer({ item: sentence, direction: 'prod', answer: "J'aimerais un café.", attempt: 1, llm });
+  assert.deepEqual(
+    { verdict: exact.verdict, final: exact.final, rating: exact.rating, gradedBy: exact.gradedBy },
+    { verdict: 'correct', final: true, rating: 'good', gradedBy: 'rule' },
+  );
+  const accent = await gradeAnswer({ item: sentence, direction: 'prod', answer: 'je voudrais un cafe', attempt: 2, llm });
+  assert.equal(accent.verdict, 'accent');
+  assert.equal(accent.final, true);
+  assert.equal(accent.rating, 'good');
+  assert.equal(accent.errorType, 'accent');
+  assert.ok(accent.diff);
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
+test('typo is not final and asks to check spelling', async () => {
+  const r = await gradeAnswer({ item: maison, direction: 'prod', answer: 'maisn', attempt: 1, llm: fakeLlm() });
+  assert.equal(r.verdict, 'typo');
+  assert.equal(r.final, false);
+  assert.equal(r.rating, null);
+  assert.equal(r.hint, 'Almost — check your spelling.');
+  assert.equal(r.expected, null);
+});
+
+test('recognition of an item without glosses ends wrong instead of crashing', async () => {
+  const bare = { ...manger, en: [] };
+  const r1 = await gradeAnswer({ item: bare, direction: 'recog', answer: 'eat', attempt: 1, llm: fakeLlm() });
+  assert.deepEqual({ final: r1.final, hint: r1.hint }, { final: false, hint: null });
+  const r2 = await gradeAnswer({ item: bare, direction: 'recog', answer: 'eat', attempt: 2, llm: fakeLlm() });
+  assert.deepEqual({ final: r2.final, rating: r2.rating, expected: r2.expected }, { final: true, rating: 'again', expected: null });
+});
+
+test('drill accepts alt_fr answers', async () => {
+  const drill = { fr: 'est', alt_fr: ["c'est"], en: ['He is in Paris.'], prompt: 'Il ___ à Paris. (être)', kind: 'grammar_drill', pos: null, gender: null };
+  const r = await gradeAnswer({ item: drill, direction: 'drill', answer: "c'est", attempt: 1, llm: fakeLlm() });
+  assert.equal(r.verdict, 'correct');
+  assert.equal(r.expected, 'est');
+});
