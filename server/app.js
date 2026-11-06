@@ -1,0 +1,30 @@
+import { fileURLToPath } from 'node:url';
+import express from 'express';
+import { healthRoutes } from './routes/health.js';
+import { sessionRoutes } from './routes/session.js';
+import { settingsRoutes } from './routes/settings.js';
+
+const PUBLIC_DIR = fileURLToPath(new URL('../public/', import.meta.url));
+
+export function createApp({ pool, llm, config, logError = console.error }) {
+  const deps = { pool, llm, config };
+  const app = express();
+  app.use(express.json());
+
+  app.use('/api', sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps));
+  app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
+  app.use(express.static(PUBLIC_DIR));
+
+  // Client errors (bad JSON, unknown card) carry `expose` and a 4xx status.
+  app.use((err, req, res, next) => {
+    if (res.headersSent) return next(err);
+    if (err.expose && err.status >= 400 && err.status < 500) {
+      const error = err.type === 'entity.parse.failed' ? 'invalid JSON body' : err.message;
+      return res.status(err.status).json({ error });
+    }
+    logError(err);
+    res.status(500).json({ error: 'internal error' });
+  });
+
+  return app;
+}

@@ -1,0 +1,367 @@
+import { gradeAnswer } from './grade.js';
+import { LEVELS } from './seed.js';
+import { getSettings } from './settings.js';
+import { fromRow, newCardState, review, toRow } from './srs.js';
+import { localDay } from './time.js';
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+const REVIEW_CAP = 150;
+const PAIR_TRIALS = 8;
+const PAIR_SETS = 4;
+const SHADOW_COUNT = 3;
+const INTRODUCE_LOCK = 4_242_001;
+const CARD_FIELDS = ['due', 'stability', 'difficulty', 'scheduled_days', 'learning_steps', 'reps', 'lapses', 'state', 'last_review'];
+
+export class NotFoundError extends Error {
+  constructor(message) {
+    super(message);
+    this.name = 'NotFoundError';
+    this.status = 404;
+    this.expose = true;
+  }
+}
+
+function builtLevels(settings) {
+  const top = LEVELS.indexOf(settings.built_up_to);
+  return LEVELS.slice(0, top === -1 ? LEVELS.length : top + 1);
+}
+
+function epochDay(day) {
+  const [y, m, d] = day.split('-').map(Number);
+  return Date.UTC(y, m - 1, d) / DAY_MS;
+}
+
+function pick(list) {
+  return list[Math.floor(Math.random() * list.length)];
+}
+
+async function withTransaction(pool, fn) {
+  const client = await pool.connect();
+  try {
+    await client.query('begin');
+    const result = await fn(client);
+    await client.query('commit');
+    return result;
+  } catch (err) {
+    await client.query('rollback').catch(() => {});
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+
+async function insertCard(client, itemId, direction, state, introducedAt) {
+  const row = toRow(state);
+  const placeholders = CARD_FIELDS.map((_, i) => `$${i + 4}`).join(', ');
+  await client.query(
+    `insert into cards (item_id, direction, introduced_at, ${CARD_FIELDS.join(', ')})
+     values ($1, $2, $3, ${placeholders})
+     on conflict (item_id, direction) do nothing`,
+    [itemId, direction, introducedAt, ...CARD_FIELDS.map((f) => row[f])],
+  );
+}
+
+// ---------- introducing new items ----------
+
+export async function introduceItems(pool, now, tz) {
+  const today = localDay(now, tz);
+  return withTransaction(pool, async (client) => {
+    // Serializes concurrent session requests so the daily quota holds.
+    await client.query('select pg_advisory_xact_lock($1)', [INTRODUCE_LOCK]);
+    const settings = await getSettings(client);
+    const { rows: [{ n: introducedToday }] } = await client.query(
+      `select count(*)::int as n from cards
+        where direction in ('recog', 'drill') and (introduced_at at time zone $1)::date = $2::date`,
+      [tz, today],
+    );
+    const quota = settings.new_per_day - introducedToday;
+    if (quota <= 0) return [];
+
+    const { rows: items } = await client.query(
+      `select i.* from items i
+        where cardinality(i.en) > 0 and i.kind <> 'grammar_drill'
+          and not exists (select 1 from cards c where c.item_id = i.id)
+        order by not (i.cefr_level = any($1::text[])), i.cefr_level, i.unit, i.freq_rank nulls last, i.id
+        limit $2`,
+      [builtLevels(settings), quota],
+    );
+    for (const item of items) {
+      await insertCard(client, item.id, 'recog', newCardState(now), now);
+      await insertCard(client, item.id, 'prod', newCardState(now, { delayDays: 1 }), now);
+    }
+
+    const units = items.filter((i) => i.unit !== null);
+    const { rows: drills } = await client.query(
+      `select d.id from items d join lessons l on l.slug = d.lesson_slug
+        where d.kind = 'grammar_drill'
+          and (l.cefr_level, l.unit) in (select * from unnest($1::text[], $2::int[]))
+          and not exists (select 1 from cards c where c.item_id = d.id)
+        order by l.sort_order, d.id`,
+      [units.map((i) => i.cefr_level), units.map((i) => i.unit)],
+    );
+    for (const drill of drills) {
+      await insertCard(client, drill.id, 'drill', newCardState(now), now);
+    }
+    return items;
+  });
+}
+
+// ---------- DTOs ----------
+
+function prompt(row) {
+  if (row.direction === 'recog') return row.fr;
+  if (row.direction === 'drill') return row.prompt;
+  const cue = row.pos === 'noun' && row.gender ? `noun, ${row.gender}` : row.pos;
+  return cue ? `${row.en[0]} (${cue})` : row.en[0];
+}
+
+function cardDto(row) {
+  return {
+    cardId: row.card_id,
+    itemId: row.item_id,
+    direction: row.direction,
+    kind: row.kind,
+    prompt: prompt(row),
+    answerLang: row.direction === 'recog' ? 'en' : 'fr',
+    audioUrl: row.audio_url,
+    exampleFr: row.example_fr,
+    exampleEn: row.example_en,
+    gender: row.gender,
+    pos: row.pos,
+    lessonSlug: row.lesson_slug,
+  };
+}
+
+function itemDto(row) {
+  return {
+    itemId: row.id,
+    cardId: row.card_id ?? null,
+    fr: row.fr,
+    en: row.en,
+    kind: row.kind,
+    pos: row.pos,
+    gender: row.gender,
+    exampleFr: row.example_fr,
+    exampleEn: row.example_en,
+    audioUrl: row.audio_url,
+    level: row.cefr_level,
+    unit: row.unit,
+  };
+}
+
+// ---------- session parts ----------
+
+// Items introduced today whose recog card is still untested, with that card's id.
+async function newItemRows(pool, tz, today, levels) {
+  const { rows } = await pool.query(
+    `select i.*, c.id as card_id from items i
+       join cards c on c.item_id = i.id and c.direction = 'recog'
+      where c.reps = 0 and (c.introduced_at at time zone $1)::date = $2::date
+      order by not (i.cefr_level = any($3::text[])), i.cefr_level, i.unit, i.freq_rank nulls last, i.id`,
+    [tz, today, levels],
+  );
+  return rows;
+}
+
+async function dueReviews(pool, now, tz, excludeCardIds) {
+  const { rows } = await pool.query(
+    `select c.id as card_id, c.item_id, c.direction, i.* from cards c join items i on i.id = c.item_id
+      where c.due <= $1 and not (c.id = any($2::int[]))
+      order by (c.due at time zone $3)::date, random()
+      limit $4`,
+    [now, excludeCardIds, tz, REVIEW_CAP],
+  );
+  return rows.map(cardDto);
+}
+
+async function lessonFor(pool, rows) {
+  const units = rows.filter((r) => r.unit !== null);
+  if (units.length === 0) return null;
+  const { rows: [lesson] } = await pool.query(
+    `select slug, title, cefr_level, unit, body_md from lessons
+      where seen_at is null and (cefr_level, unit) in (select * from unnest($1::text[], $2::int[]))
+      order by cefr_level, unit, sort_order, slug
+      limit 1`,
+    [units.map((r) => r.cefr_level), units.map((r) => r.unit)],
+  );
+  return lesson
+    ? { slug: lesson.slug, title: lesson.title, level: lesson.cefr_level, unit: lesson.unit, bodyMd: lesson.body_md }
+    : null;
+}
+
+async function pairTrials(pool, levels) {
+  const { rows: sets } = await pool.query(
+    `select p.id, p.contrast, p.words, p.groups,
+            avg(case when l.correct then 1.0 else 0.0 end)::float8 as accuracy
+       from minimal_pairs p left join pair_log l on l.pair_id = p.id
+      where p.cefr_level = any($1::text[])
+      group by p.id
+      order by count(l.id) > 0, accuracy, random()
+      limit $2`,
+    [levels, PAIR_SETS],
+  );
+  if (sets.length === 0) return [];
+  return Array.from({ length: PAIR_TRIALS }, (_, k) => {
+    const set = sets[k % sets.length];
+    const options = set.groups?.length ? pick(set.groups).map((i) => set.words[i]) : set.words;
+    return {
+      pairId: set.id,
+      contrast: set.contrast,
+      options: options.map((w) => ({ fr: w.fr, en: w.en })),
+      played: pick(options).fr,
+    };
+  });
+}
+
+async function unreadReading(pool, levels) {
+  const { rows: [started] } = await pool.query(
+    `select 1 from cards c join items i on i.id = c.item_id
+      where i.cefr_level = 'A2' and i.kind <> 'grammar_drill' limit 1`,
+  );
+  if (!started) return null;
+  const { rows: [reading] } = await pool.query(
+    `select id, cefr_level, title, body_fr, body_en from readings
+      where read_at is null and cefr_level = any($1::text[])
+      order by cefr_level, id
+      limit 1`,
+    [levels],
+  );
+  return reading
+    ? { id: reading.id, level: reading.cefr_level, title: reading.title, bodyFr: reading.body_fr, bodyEn: reading.body_en }
+    : null;
+}
+
+async function shadowItems(pool) {
+  const { rows } = await pool.query(
+    `select i.* from items i
+      where i.example_fr is not null and i.kind <> 'grammar_drill'
+        and exists (select 1 from cards c where c.item_id = i.id and c.reps > 0)
+      order by random()
+      limit $1`,
+    [SHADOW_COUNT],
+  );
+  return rows.map(itemDto);
+}
+
+async function dueTodayCount(pool, tz, today, excludeCardIds) {
+  const { rows: [{ n }] } = await pool.query(
+    `select count(*)::int as n from cards
+      where (due at time zone $1)::date <= $2::date and not (id = any($3::int[]))`,
+    [tz, today, excludeCardIds],
+  );
+  return n;
+}
+
+// Consecutive local days with a review, ending today or, if today has none yet, yesterday.
+async function streak(pool, now, tz, today) {
+  const { rows } = await pool.query(
+    `select distinct (ts at time zone $1)::date::text as day from review_log where ts <= $2`,
+    [tz, now],
+  );
+  const days = new Set(rows.map((r) => epochDay(r.day)));
+  let day = epochDay(today);
+  if (!days.has(day)) day--;
+  let count = 0;
+  while (days.has(day)) {
+    count++;
+    day--;
+  }
+  return count;
+}
+
+export async function buildSession(pool, llm, now, config) {
+  const { tz } = config;
+  await introduceItems(pool, now, tz);
+  const settings = await getSettings(pool);
+  const levels = builtLevels(settings);
+  const today = localDay(now, tz);
+
+  const newRows = await newItemRows(pool, tz, today, levels);
+  const newCardIds = newRows.map((r) => r.card_id);
+  const reading = epochDay(today) % 2 === 1 ? await unreadReading(pool, levels) : null;
+  const activity = reading ? 'reading' : 'shadow';
+
+  const [reviews, lesson, pairs, shadow, dueToday, streakDays, llmOnline] = await Promise.all([
+    dueReviews(pool, now, tz, newCardIds),
+    lessonFor(pool, newRows),
+    pairTrials(pool, levels),
+    activity === 'shadow' ? shadowItems(pool) : [],
+    dueTodayCount(pool, tz, today, newCardIds),
+    streak(pool, now, tz, today),
+    llm.health(),
+  ]);
+
+  return {
+    reviews,
+    newItems: newRows.map(itemDto),
+    lesson,
+    pairs,
+    activity,
+    shadow,
+    reading,
+    phase: { kind: 'none', message: null },
+    stats: { dueToday, streak: streakDays, llmOnline },
+  };
+}
+
+// ---------- answers ----------
+
+async function loadCard(db, cardId, { lock = false } = {}) {
+  const { rows: [card] } = await db.query(
+    `select c.*, i.fr, i.alt_fr, i.en, i.prompt, i.kind, i.pos, i.gender
+       from cards c join items i on i.id = c.item_id
+      where c.id = $1 ${lock ? 'for update of c' : ''}`,
+    [cardId],
+  );
+  if (!card) throw new NotFoundError(`card ${cardId} not found`);
+  return card;
+}
+
+async function applyReview(client, cardId, rating, now) {
+  const card = await loadCard(client, cardId, { lock: true });
+  const { retention } = await getSettings(client);
+  const row = toRow(review(fromRow(card), rating, now, retention).state);
+  await client.query(
+    `update cards set ${CARD_FIELDS.map((f, i) => `${f} = $${i + 2}`).join(', ')} where id = $1`,
+    [cardId, ...CARD_FIELDS.map((f) => row[f])],
+  );
+  return row.due;
+}
+
+// rating is null for attempts that do not schedule the card (non-final, or awaiting a self rating).
+async function logReview(client, { cardId, ts, rating, answer, correct, errorType, hintUsed, msTaken, gradedBy }) {
+  await client.query(
+    `insert into review_log (card_id, ts, rating, answer_given, correct, error_type, hint_used, ms_taken, graded_by)
+     values ($1, $2, $3, $4, $5, $6, $7, $8, $9)`,
+    [cardId, ts, rating, answer, correct, errorType, hintUsed, msTaken, gradedBy],
+  );
+}
+
+const CORRECT = { correct: true, accent: true, typo: false, wrong: false, self: null };
+
+export async function recordAnswer(pool, { cardId, answer, attempt, msTaken = null }, llm, now) {
+  const card = await loadCard(pool, cardId);
+  // Graded outside the transaction: an LLM call can take up to 30 s.
+  const result = await gradeAnswer({ item: card, direction: card.direction, answer, attempt, llm });
+  const rating = result.final ? result.rating : null;
+  const nextDue = await withTransaction(pool, async (client) => {
+    const due = rating ? await applyReview(client, cardId, rating, now) : card.due;
+    await logReview(client, {
+      cardId, ts: now, rating, answer, correct: CORRECT[result.verdict], errorType: result.errorType,
+      hintUsed: attempt > 1, msTaken, gradedBy: result.gradedBy,
+    });
+    return due;
+  });
+  return { ...result, nextDue };
+}
+
+export async function recordSelfRating(pool, { cardId, rating, answer = null, msTaken = null }, now) {
+  return withTransaction(pool, async (client) => {
+    const nextDue = await applyReview(client, cardId, rating, now);
+    await logReview(client, {
+      cardId, ts: now, rating, answer, correct: rating !== 'again', errorType: null,
+      hintUsed: false, msTaken, gradedBy: 'self',
+    });
+    return { rating, nextDue };
+  });
+}

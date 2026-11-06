@@ -1,0 +1,434 @@
+import { test, describe, before, after, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { fileURLToPath } from 'node:url';
+import { getTestPool } from './helpers/db.js';
+import { fakeLlm } from './helpers/fake-llm.js';
+import { LlmError } from '../server/llm.js';
+import { applySeed, loadSeed } from '../server/seed.js';
+import { localDay } from '../server/time.js';
+import {
+  introduceItems, buildSession, recordAnswer, recordSelfRating, NotFoundError,
+} from '../server/session.js';
+
+const SEED = fileURLToPath(new URL('./fixtures/seed/', import.meta.url));
+const TZ = 'Asia/Hong_Kong';
+const CONFIG = { tz: TZ };
+const DAY_MS = 24 * 60 * 60 * 1000;
+const NOV_6 = new Date('2026-11-06T01:00:00Z'); // 09:00 HKT, 6 Nov
+const NOV_7_0030_HKT = new Date('2026-11-06T16:30:00Z'); // 00:30 HKT, 7 Nov
+const CARD_FIELDS = 'due, stability, difficulty, scheduled_days, learning_steps, reps, lapses, state, last_review';
+
+let pool;
+
+before(async () => {
+  pool = await getTestPool();
+  await applySeed(pool, await loadSeed(SEED));
+});
+
+after(async () => {
+  await pool.end();
+});
+
+beforeEach(async () => {
+  await pool.query('truncate cards, review_log, pair_log restart identity cascade');
+  await pool.query('update lessons set seen_at = null');
+  await pool.query('update readings set read_at = null');
+  await pool.query(`delete from items where cefr_level = 'A2'`);
+});
+
+async function count(sql, params = []) {
+  return (await pool.query(sql, params)).rows[0].n;
+}
+
+async function cardOf(fr, direction, pos = null) {
+  const { rows: [card] } = await pool.query(
+    `select c.id, ${CARD_FIELDS} from cards c join items i on i.id = c.item_id
+      where i.fr = $1 and c.direction = $2 and ($3::text is null or i.pos = $3)`,
+    [fr, direction, pos],
+  );
+  return card;
+}
+
+async function cardState(id) {
+  return (await pool.query(`select ${CARD_FIELDS} from cards where id = $1`, [id])).rows[0];
+}
+
+async function logsOf(cardId) {
+  return (await pool.query('select * from review_log where card_id = $1 order by id', [cardId])).rows;
+}
+
+// Local days alternate parity, so one of two consecutive days is odd.
+function epochDay(date) {
+  const [y, m, d] = localDay(date, TZ).split('-').map(Number);
+  return Date.UTC(y, m - 1, d) / DAY_MS;
+}
+
+describe('introduceItems', () => {
+  test('introduces new_per_day items with recog, prod and the unit lesson drill cards', async () => {
+    const items = await introduceItems(pool, NOV_6, TZ);
+    assert.equal(items.length, 12);
+    assert.ok(items.every((i) => i.cefr_level === 'A1' && i.unit === 1 && i.kind !== 'grammar_drill'));
+    assert.equal(items[0].fr, 'bonjour', 'freq_rank first, nulls last');
+
+    assert.equal(await count(`select count(*)::int as n from cards where direction = 'recog'`), 12);
+    assert.equal(await count(`select count(*)::int as n from cards where direction = 'prod'`), 12);
+    assert.equal(await count(
+      `select count(*)::int as n from cards c join items i on i.id = c.item_id
+        where c.direction = 'drill' and i.lesson_slug = 'a1-01-etre'`,
+    ), 10);
+    assert.equal(await count('select count(*)::int as n from cards'), 34);
+  });
+
+  test('a second call the same local day introduces nothing', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    assert.deepEqual(await introduceItems(pool, new Date(NOV_6.getTime() + 6 * 60 * 60 * 1000), TZ), []);
+    assert.equal(await count('select count(*)::int as n from cards'), 34);
+  });
+
+  test('00:30 HKT is the next local day, so new items come in', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    const next = await introduceItems(pool, NOV_7_0030_HKT, TZ);
+    assert.equal(next.length, 12);
+    assert.ok(next.every((i) => i.unit === 2 || i.unit === 3));
+    assert.equal(await count(`select count(*)::int as n from cards where direction = 'drill'`), 10, 'no duplicate drill cards');
+  });
+
+  test('prod cards are due 24 h after introduction, recog and drill cards now', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    const { rows } = await pool.query('select direction, due, introduced_at from cards');
+    for (const card of rows) {
+      assert.equal(card.introduced_at.getTime(), NOV_6.getTime());
+      const delay = card.direction === 'prod' ? DAY_MS : 0;
+      assert.equal(card.due.getTime(), NOV_6.getTime() + delay, card.direction);
+    }
+  });
+
+  test('items without English glosses are never introduced', async () => {
+    await pool.query(`update items set en = '{}' where fr = 'bonjour'`);
+    try {
+      const items = await introduceItems(pool, NOV_6, TZ);
+      assert.ok(!items.some((i) => i.fr === 'bonjour'));
+      assert.equal(items.length, 12);
+    } finally {
+      await pool.query(`update items set en = '{hello,"good morning"}' where fr = 'bonjour'`);
+    }
+  });
+
+  test('respects the new_per_day setting', async () => {
+    await pool.query(`update settings set value = '5' where key = 'new_per_day'`);
+    try {
+      assert.equal((await introduceItems(pool, NOV_6, TZ)).length, 5);
+    } finally {
+      await pool.query(`update settings set value = '12' where key = 'new_per_day'`);
+    }
+  });
+
+  test('concurrent calls never exceed new_per_day or duplicate cards', async () => {
+    const results = await Promise.all([introduceItems(pool, NOV_6, TZ), introduceItems(pool, NOV_6, TZ)]);
+    assert.deepEqual(results.map((r) => r.length).sort(), [0, 12]);
+    assert.equal(await count('select count(*)::int as n from cards'), 34);
+  });
+});
+
+describe('recordAnswer', () => {
+  beforeEach(async () => {
+    await introduceItems(pool, NOV_6, TZ);
+  });
+
+  test('a correct answer reviews the card (reps 1) and logs one row', async () => {
+    const card = await cardOf('bonjour', 'recog');
+    const r = await recordAnswer(pool, { cardId: card.id, answer: 'Hello!', attempt: 1, msTaken: 4200 }, fakeLlm(), NOV_6);
+    assert.equal(r.verdict, 'correct');
+    assert.equal(r.final, true);
+    assert.ok(r.nextDue instanceof Date && r.nextDue > NOV_6);
+
+    const after = await cardState(card.id);
+    assert.equal(after.reps, 1);
+    assert.equal(after.due.getTime(), r.nextDue.getTime());
+    assert.equal(after.last_review.getTime(), NOV_6.getTime());
+
+    const logs = await logsOf(card.id);
+    assert.equal(logs.length, 1);
+    assert.deepEqual(
+      { ...logs[0], id: undefined, card_id: undefined },
+      {
+        id: undefined, card_id: undefined, ts: NOV_6, rating: 'good', answer_given: 'Hello!', correct: true,
+        error_type: null, hint_used: false, ms_taken: 4200, graded_by: 'rule',
+      },
+    );
+  });
+
+  test('a typo on attempt 1 logs a row but leaves the card unchanged', async () => {
+    const card = await cardOf('bonjour', 'recog');
+    const before = await cardState(card.id);
+    const r = await recordAnswer(pool, { cardId: card.id, answer: 'helo', attempt: 1, msTaken: 3000 }, fakeLlm(), NOV_6);
+    assert.equal(r.verdict, 'typo');
+    assert.equal(r.final, false);
+    assert.equal(r.nextDue.getTime(), before.due.getTime());
+    assert.deepEqual(await cardState(card.id), before);
+
+    const logs = await logsOf(card.id);
+    assert.equal(logs.length, 1);
+    assert.deepEqual(
+      { rating: logs[0].rating, correct: logs[0].correct, error_type: logs[0].error_type, hint_used: logs[0].hint_used },
+      { rating: null, correct: false, error_type: 'spelling', hint_used: false },
+    );
+  });
+
+  test('a typo on attempt 2 reviews the card as Hard with hint_used', async () => {
+    const card = await cardOf('bonjour', 'recog');
+    await recordAnswer(pool, { cardId: card.id, answer: 'helo', attempt: 1, msTaken: 3000 }, fakeLlm(), NOV_6);
+    const r = await recordAnswer(pool, { cardId: card.id, answer: 'helo', attempt: 2, msTaken: 2000 }, fakeLlm(), NOV_6);
+    assert.equal(r.final, true);
+    assert.equal(r.rating, 'hard');
+
+    const after = await cardState(card.id);
+    assert.equal(after.reps, 1);
+    const logs = await logsOf(card.id);
+    assert.deepEqual(logs.map((l) => [l.rating, l.hint_used]), [[null, false], ['hard', true]]);
+  });
+
+  test('an empty answer is a wrong attempt that never reaches the LLM', async () => {
+    const card = await cardOf("s'il vous plaît", 'prod');
+    const before = await cardState(card.id);
+    const llm = fakeLlm({ reply: { correct: true } });
+    const r = await recordAnswer(pool, { cardId: card.id, answer: '   ', attempt: 1, msTaken: 900 }, llm, NOV_6);
+    assert.deepEqual({ verdict: r.verdict, final: r.final }, { verdict: 'wrong', final: false });
+    assert.equal(llm.calls + llm.healthCalls, 0);
+    assert.deepEqual(await cardState(card.id), before);
+    assert.equal((await logsOf(card.id)).length, 1);
+
+    const second = await recordAnswer(pool, { cardId: card.id, answer: '', attempt: 2, msTaken: 900 }, llm, NOV_6);
+    assert.deepEqual({ final: second.final, rating: second.rating }, { final: true, rating: 'again' });
+    assert.equal((await cardState(card.id)).reps, 1);
+  });
+
+  test("verdict 'self' leaves the card unchanged until recordSelfRating", async () => {
+    const card = await cardOf("s'il vous plaît", 'prod');
+    const before = await cardState(card.id);
+    const r = await recordAnswer(
+      pool, { cardId: card.id, answer: 'merci beaucoup', attempt: 1, msTaken: 5000 }, fakeLlm({ healthy: false }), NOV_6,
+    );
+    assert.deepEqual({ verdict: r.verdict, final: r.final, rating: r.rating }, { verdict: 'self', final: true, rating: null });
+    assert.equal(r.expected, "s'il vous plaît");
+    assert.deepEqual(await cardState(card.id), before);
+
+    const rated = await recordSelfRating(pool, { cardId: card.id, rating: 'good', answer: 'merci beaucoup', msTaken: 1500 }, NOV_6);
+    const after = await cardState(card.id);
+    assert.equal(after.reps, 1);
+    assert.equal(rated.nextDue.getTime(), after.due.getTime());
+
+    const logs = await logsOf(card.id);
+    assert.deepEqual(
+      logs.map((l) => [l.graded_by, l.rating, l.correct, l.ms_taken]),
+      [['self', null, null, 5000], ['self', 'good', true, 1500]],
+    );
+  });
+
+  test('an LLM that fails mid-session falls back to self-grading', async () => {
+    const card = await cardOf("s'il vous plaît", 'prod');
+    const llm = fakeLlm({ reply: () => { throw new LlmError('HTTP 500'); } });
+    const r = await recordAnswer(pool, { cardId: card.id, answer: 'merci beaucoup', attempt: 1, msTaken: 5000 }, llm, NOV_6);
+    assert.equal(r.verdict, 'self');
+    assert.equal((await cardState(card.id)).reps, 0);
+  });
+
+  test('drill cards are graded against the drill answer', async () => {
+    const { rows: [card] } = await pool.query(
+      `select c.id from cards c join items i on i.id = c.item_id where i.prompt = 'Nous ___ amis. (être)'`,
+    );
+    const r = await recordAnswer(pool, { cardId: card.id, answer: 'sommes', attempt: 1, msTaken: 2000 }, fakeLlm(), NOV_6);
+    assert.equal(r.verdict, 'correct');
+    assert.equal((await cardState(card.id)).reps, 1);
+  });
+
+  test('an unknown card is a NotFoundError', async () => {
+    await assert.rejects(
+      recordAnswer(pool, { cardId: 999999, answer: 'x', attempt: 1, msTaken: 1 }, fakeLlm(), NOV_6),
+      NotFoundError,
+    );
+    await assert.rejects(recordSelfRating(pool, { cardId: 999999, rating: 'good' }, NOV_6), NotFoundError);
+  });
+});
+
+describe('buildSession', () => {
+  test('returns the session shape with today\'s new items, lesson and drill reviews', async () => {
+    const llm = fakeLlm({ healthy: false });
+    const s = await buildSession(pool, llm, NOV_6, CONFIG);
+    assert.deepEqual(
+      Object.keys(s).sort(),
+      ['activity', 'lesson', 'newItems', 'pairs', 'phase', 'reading', 'reviews', 'shadow', 'stats'],
+    );
+    assert.deepEqual(s.phase, { kind: 'none', message: null });
+    assert.equal(s.stats.llmOnline, false);
+
+    assert.equal(s.newItems.length, 12);
+    assert.equal(s.newItems[0].fr, 'bonjour');
+    const bonjour = await cardOf('bonjour', 'recog');
+    assert.equal(s.newItems[0].cardId, bonjour.id);
+    assert.deepEqual(Object.keys(s.newItems[0]).sort(), [
+      'audioUrl', 'cardId', 'en', 'exampleEn', 'exampleFr', 'fr', 'gender', 'itemId', 'kind', 'level', 'pos', 'unit',
+    ]);
+
+    assert.equal(s.lesson.slug, 'a1-01-etre');
+    assert.equal(s.lesson.title, 'Être — to be (present tense)');
+    assert.match(s.lesson.bodyMd, /^# /);
+
+    // New recog cards are taught in the new block; prod cards are due tomorrow; drills are due now.
+    assert.equal(s.reviews.length, 10);
+    assert.ok(s.reviews.every((c) => c.direction === 'drill' && c.kind === 'grammar_drill'));
+    const drill = s.reviews.find((c) => c.prompt === 'Je ___ étudiant. (être)');
+    assert.deepEqual({ ...drill, cardId: undefined, itemId: undefined }, {
+      cardId: undefined, itemId: undefined, direction: 'drill', kind: 'grammar_drill', prompt: 'Je ___ étudiant. (être)',
+      answerLang: 'fr', audioUrl: null, exampleFr: null, exampleEn: null, gender: null, pos: 'drill', lessonSlug: 'a1-01-etre',
+    });
+    assert.equal(s.stats.dueToday, 10);
+    assert.equal(s.stats.streak, 0);
+  });
+
+  test('reloading the same day keeps the same new block and creates no cards', async () => {
+    const llm = fakeLlm();
+    const first = await buildSession(pool, llm, NOV_6, CONFIG);
+    const cards = await count('select count(*)::int as n from cards');
+    const again = await buildSession(pool, llm, new Date(NOV_6.getTime() + 60 * 60 * 1000), CONFIG);
+    assert.deepEqual(again.newItems.map((i) => i.itemId), first.newItems.map((i) => i.itemId));
+    assert.equal(await count('select count(*)::int as n from cards'), cards);
+
+    const bonjour = again.newItems.find((i) => i.fr === 'bonjour');
+    await recordAnswer(pool, { cardId: bonjour.cardId, answer: 'hello', attempt: 1, msTaken: 1000 }, llm, NOV_6);
+    const later = await buildSession(pool, llm, new Date(NOV_6.getTime() + 2 * 60 * 60 * 1000), CONFIG);
+    assert.equal(later.newItems.length, 11);
+    assert.ok(!later.newItems.some((i) => i.fr === 'bonjour'));
+  });
+
+  test('the lesson is dropped once seen', async () => {
+    await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+    await pool.query(`update lessons set seen_at = now() where slug = 'a1-01-etre'`);
+    assert.equal((await buildSession(pool, fakeLlm(), NOV_6, CONFIG)).lesson, null);
+  });
+
+  test('reviews: due cards ordered by local day, prod prompts carry a pos cue', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    const nextDay = new Date(NOV_6.getTime() + DAY_MS);
+    const s = await buildSession(pool, fakeLlm(), nextDay, CONFIG);
+    const prod = s.reviews.filter((c) => c.direction === 'prod');
+    assert.equal(prod.length, 12);
+    const recog = s.reviews.filter((c) => c.direction === 'recog');
+    assert.equal(recog.length, 12, "yesterday's untested recog cards are now reviews");
+
+    const madame = prod.find((c) => c.exampleFr === 'Bonsoir, madame Martin.');
+    assert.equal(madame.prompt, 'madam (noun, f)');
+    assert.equal(madame.answerLang, 'fr');
+    assert.equal(madame.gender, 'f');
+    const etre = prod.find((c) => c.exampleFr === "Je suis content d'être ici.");
+    assert.equal(etre.prompt, 'to be (verb)');
+    const recogEtre = recog.find((c) => c.itemId === etre.itemId);
+    assert.deepEqual([recogEtre.prompt, recogEtre.answerLang], ['être', 'en']);
+
+    const days = s.reviews.map((c) => c.direction === 'drill' || c.direction === 'recog' ? 0 : 1);
+    assert.deepEqual(days, [...days].sort(), 'cards due yesterday come before cards due today');
+  });
+
+  test('reviews are capped at 150', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    const { rows } = await pool.query(
+      `insert into items (kind, fr, en, prompt, cefr_level, source)
+       select 'grammar_drill', 'x' || g, '{x}', 'cap ' || g || ' ___', 'A1', 'curated' from generate_series(1, 200) g
+       returning id`,
+    );
+    try {
+      await pool.query(
+        `insert into cards (item_id, direction, due, introduced_at) select unnest($1::int[]), 'drill', $2, $2`,
+        [rows.map((r) => r.id), NOV_6],
+      );
+      const s = await buildSession(pool, fakeLlm(), new Date(NOV_6.getTime() + 60_000), CONFIG);
+      assert.equal(s.reviews.length, 150);
+    } finally {
+      await pool.query(`delete from items where prompt like 'cap % ___'`);
+    }
+  });
+
+  test('pairs: 8 trials whose played word is one of the options', async () => {
+    const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+    assert.equal(s.pairs.length, 8);
+    const words = ['tu', 'tout', 'rue', 'roue'];
+    for (const trial of s.pairs) {
+      assert.equal(trial.contrast, 'u/ou');
+      assert.ok(Number.isInteger(trial.pairId));
+      assert.ok([['tu', 'tout'], ['rue', 'roue']].some((g) => g.join() === trial.options.map((o) => o.fr).join()));
+      assert.ok(trial.options.some((o) => o.fr === trial.played));
+      assert.ok(words.includes(trial.played));
+    }
+  });
+
+  test('pairs come from the lowest-accuracy sets, unseen sets first', async () => {
+    const { rows: [weak] } = await pool.query(
+      `insert into minimal_pairs (contrast, cefr_level, words) values ('weak', 'A1', '[{"fr":"a","en":"a"},{"fr":"b","en":"b"}]') returning id`,
+    );
+    const { rows: [unseen] } = await pool.query(
+      `insert into minimal_pairs (contrast, cefr_level, words) values ('unseen', 'A1', '[{"fr":"c","en":"c"},{"fr":"d","en":"d"}]') returning id`,
+    );
+    const { rows: [strong] } = await pool.query(`select id from minimal_pairs where contrast = 'u/ou'`);
+    try {
+      await pool.query(
+        `insert into pair_log (pair_id, played, chosen, correct)
+         values ($1, 'a', 'b', false), ($1, 'a', 'a', true), ($2, 'tu', 'tu', true), ($2, 'rue', 'rue', true)`,
+        [weak.id, strong.id],
+      );
+      const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+      assert.equal(s.pairs.length, 8);
+      assert.deepEqual(s.pairs.slice(0, 3).map((t) => t.contrast), ['unseen', 'weak', 'u/ou']);
+    } finally {
+      await pool.query(`delete from minimal_pairs where contrast in ('weak', 'unseen')`);
+    }
+  });
+
+  test('activity: shadow from reviewed items, reading only on odd days once A2 has started', async () => {
+    const days = [NOV_6, new Date(NOV_6.getTime() + DAY_MS)];
+    const odd = days.find((d) => epochDay(d) % 2 === 1);
+    const even = days.find((d) => epochDay(d) % 2 === 0);
+
+    const first = await buildSession(pool, fakeLlm(), odd, CONFIG);
+    assert.equal(first.activity, 'shadow', 'no A2 item introduced yet');
+    assert.equal(first.reading, null);
+    assert.deepEqual(first.shadow, [], 'nothing reviewed yet');
+
+    for (const fr of ['bonjour', 'merci', 'oui', 'non']) {
+      const card = await cardOf(fr, 'recog');
+      await pool.query('update cards set reps = 1 where id = $1', [card.id]);
+    }
+    const shadowDay = await buildSession(pool, fakeLlm(), odd, CONFIG);
+    assert.equal(shadowDay.shadow.length, 3);
+    assert.ok(shadowDay.shadow.every((i) => ['bonjour', 'merci', 'oui', 'non'].includes(i.fr) && i.exampleFr));
+
+    const { rows: [a2] } = await pool.query(
+      `insert into items (kind, fr, en, cefr_level, unit, pos, source) values ('word', 'marché', '{market}', 'A2', 1, 'noun', 'curated') returning id`,
+    );
+    await pool.query(`insert into cards (item_id, direction) values ($1, 'recog')`, [a2.id]);
+
+    const readingDay = await buildSession(pool, fakeLlm(), odd, CONFIG);
+    assert.equal(readingDay.activity, 'reading');
+    assert.equal(readingDay.reading.level, 'A2');
+    assert.ok(readingDay.reading.id && readingDay.reading.title && readingDay.reading.bodyFr);
+
+    assert.equal((await buildSession(pool, fakeLlm(), even, CONFIG)).activity, 'shadow');
+
+    await pool.query('update readings set read_at = now()');
+    assert.equal((await buildSession(pool, fakeLlm(), odd, CONFIG)).activity, 'shadow', 'no unread reading left');
+  });
+
+  test('streak counts consecutive local days with reviews, ending today or yesterday', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    const card = await cardOf('merci', 'recog');
+    const at = (iso) => pool.query(
+      `insert into review_log (card_id, ts, graded_by) values ($1, $2, 'rule')`, [card.id, new Date(iso)],
+    );
+    await at('2026-11-04T03:00:00Z'); // 4 Nov HKT
+    await at('2026-11-04T16:30:00Z'); // 00:30 HKT 5 Nov
+    await at('2026-11-06T00:30:00Z'); // 6 Nov, before NOV_6
+    const llm = fakeLlm();
+    assert.equal((await buildSession(pool, llm, NOV_6, CONFIG)).stats.streak, 3);
+    assert.equal((await buildSession(pool, llm, NOV_7_0030_HKT, CONFIG)).stats.streak, 3, 'today not studied yet');
+    assert.equal((await buildSession(pool, llm, new Date('2026-11-08T03:00:00Z'), CONFIG)).stats.streak, 0);
+  });
+});
