@@ -3,22 +3,33 @@ import { glossWord, MAX_TEXT } from '../chat.js';
 import { currentLevel } from '../levels.js';
 
 const MAX_INT = 2 ** 31 - 1;
-const WORD = /[\p{L}\p{M}\p{N}]+(?:'[\p{L}\p{M}\p{N}]+)*/gu;
-// l'école → l' + école; aujourd'hui stays whole.
-const ELISION = /^(jusqu|lorsqu|puisqu|quoiqu|qu|[cdjlmnst])'(.+)$/u;
+const WORD = /[\p{L}\p{M}\p{N}]+(?:['’ʼ][\p{L}\p{M}\p{N}]+)*/gu;
+// L'école → L' + école; aujourd'hui stays whole.
+const ELISION = /^(jusqu|lorsqu|puisqu|quoiqu|qu|[cdjlmnst])['’ʼ](.+)$/iu;
 
 // Drill items hold a drill's answer in fr, not a word to gloss.
 const VOCAB = `i.kind <> 'grammar_drill'`;
 
-const toApostrophe = (text) => text.replace(/[’ʼ]/g, "'");
+// The form a word is matched on: lowercase, with a plain apostrophe.
+export const wordKey = (text) => text.toLowerCase().replace(/[’ʼ]/g, "'");
 
 function splitElision(word) {
   const m = word.match(ELISION);
-  return m ? [`${m[1]}'`, ...splitElision(m[2])] : [word];
+  return m ? [word.slice(0, m[1].length + 1), ...splitElision(m[2])] : [word];
 }
 
-export function tokenize(text) {
-  return (toApostrophe(text.toLowerCase()).match(WORD) ?? []).flatMap(splitElision);
+// The whole text, in order, as surface runs: words (elisions split off) and the
+// spaces/punctuation between them, so joining every run's text gives the text back.
+export function segment(text) {
+  const runs = [];
+  let at = 0;
+  for (const m of text.matchAll(WORD)) {
+    if (m.index > at) runs.push({ text: text.slice(at, m.index), isWord: false });
+    for (const word of splitElision(m[0])) runs.push({ text: word, isWord: true });
+    at = m.index + m[0].length;
+  }
+  if (at < text.length) runs.push({ text: text.slice(at), isWord: false });
+  return runs;
 }
 
 function parseId(param) {
@@ -39,20 +50,21 @@ function glossError(en) {
   return null;
 }
 
-// Each token with the item it matches; known when that item has a card.
+// Every run of the text; a word run carries the item it matches, known when that item has a card.
 async function readingWords(pool, text) {
-  const tokens = tokenize(text);
+  const runs = segment(text);
+  const keys = [...new Set(runs.filter((r) => r.isWord).map((r) => wordKey(r.text)))];
   const { rows } = await pool.query(
     `select lower(i.fr) as fr, i.id, exists (select 1 from cards c where c.item_id = i.id) as known
        from items i where lower(i.fr) = any($1::text[]) and ${VOCAB}
       order by known desc, i.id`,
-    [[...new Set(tokens)]],
+    [keys],
   );
   const match = new Map();
   for (const row of rows) if (!match.has(row.fr)) match.set(row.fr, row);
-  return tokens.map((text) => {
-    const item = match.get(text);
-    return { text, known: item?.known ?? false, itemId: item?.id ?? null };
+  return runs.map(({ text, isWord }) => {
+    const item = isWord ? match.get(wordKey(text)) : undefined;
+    return { text, isWord, known: item?.known ?? false, itemId: item?.id ?? null };
   });
 }
 
@@ -89,7 +101,7 @@ export function readingRoutes({ pool, llm }) {
     if (typeof raw !== 'string' || raw.trim() === '' || raw.trim().length > MAX_TEXT) {
       return res.status(400).json({ error: `text must be a non-empty string of at most ${MAX_TEXT} characters` });
     }
-    const text = toApostrophe(raw.trim().toLowerCase());
+    const text = wordKey(raw.trim());
     const { rows: [reading] } = await pool.query('select cefr_level from readings where id = $1', [req.id]);
     if (!reading) return res.status(404).json({ error: 'reading not found' });
 

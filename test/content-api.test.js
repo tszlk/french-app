@@ -8,7 +8,7 @@ import { getTestPool } from './helpers/db.js';
 import { fakeLlm } from './helpers/fake-llm.js';
 import { applySeed, loadSeed } from '../server/seed.js';
 import { createApp } from '../server/app.js';
-import { tokenize } from '../server/routes/reading.js';
+import { segment, wordKey } from '../server/routes/reading.js';
 
 const SEED = fileURLToPath(new URL('./fixtures/seed/', import.meta.url));
 
@@ -114,32 +114,41 @@ describe('POST /api/pairs/log', () => {
 });
 
 describe('readings', () => {
-  test('tokenize lowercases, splits on punctuation and keeps elisions apart', () => {
-    assert.deepEqual(
-      tokenize("Bonjour ! L'école, c'est aujourd'hui… Qu’il vienne."),
-      ['bonjour', "l'", 'école', "c'", 'est', "aujourd'hui", "qu'", 'il', 'vienne'],
-    );
+  test('segment covers the text with surface runs and keeps elisions apart', () => {
+    const text = "Bonjour ! L'école, c'est aujourd'hui… Qu’il vienne.";
+    const runs = segment(text);
+    assert.equal(runs.map((r) => r.text).join(''), text);
+    assert.deepEqual(runs.filter((r) => r.isWord).map((r) => r.text),
+      ['Bonjour', "L'", 'école', "c'", 'est', "aujourd'hui", 'Qu’', 'il', 'vienne']);
+    assert.deepEqual(runs.filter((r) => !r.isWord).map((r) => r.text), [' ! ', ', ', ' ', '… ', ' ', '.']);
+    assert.equal(wordKey('Qu’'), "qu'");
   });
 
-  test('marks bonjour known once it has cards', async () => {
-    const id = await insertReading('Salut', 'Bonjour, madame Martin !');
+  test('marks Bonjour known once it has cards, keeping the surface text', async () => {
+    const bodyFr = 'Bonjour, madame Martin !';
+    const id = await insertReading('Salut', bodyFr);
     const before = await call('GET', `/api/readings/${id}`);
     assert.equal(before.status, 200);
     assert.equal(before.body.title, 'Salut');
-    assert.equal(before.body.bodyFr, 'Bonjour, madame Martin !');
-    const bonjour = before.body.words.find((w) => w.text === 'bonjour');
+    assert.equal(before.body.bodyFr, bodyFr);
+    assert.equal(before.body.words.map((w) => w.text).join(''), bodyFr);
+    const bonjour = before.body.words.find((w) => w.text === 'Bonjour');
     assert.equal(bonjour.known, false);
 
     const { rows: [item] } = await pool.query(`select id from items where fr = 'bonjour'`);
     await pool.query(`insert into cards (item_id, direction) values ($1, 'recog')`, [item.id]);
 
     const { body } = await call('GET', `/api/readings/${id}`);
+    assert.equal(body.words.map((w) => w.text).join(''), bodyFr);
     assert.deepEqual(body.words, [
-      { text: 'bonjour', known: true, itemId: item.id },
-      { text: 'madame', known: false, itemId: body.words[1].itemId },
-      { text: 'martin', known: false, itemId: null },
+      { text: 'Bonjour', isWord: true, known: true, itemId: item.id },
+      { text: ', ', isWord: false, known: false, itemId: null },
+      { text: 'madame', isWord: true, known: false, itemId: body.words[2].itemId },
+      { text: ' ', isWord: false, known: false, itemId: null },
+      { text: 'Martin', isWord: true, known: false, itemId: null },
+      { text: ' !', isWord: false, known: false, itemId: null },
     ]);
-    assert.equal(typeof body.words[1].itemId, 'number');
+    assert.equal(typeof body.words[2].itemId, 'number');
   });
 
   test('grammar drill answers are not reading words', async () => {
@@ -150,7 +159,7 @@ describe('readings', () => {
     await pool.query(`insert into cards (item_id, direction) values ($1, 'drill')`, [drill.id]);
     const id = await insertReading('Il dort', 'Il dort.');
     const { body } = await call('GET', `/api/readings/${id}`);
-    assert.deepEqual(body.words.find((w) => w.text === 'dort'), { text: 'dort', known: false, itemId: null });
+    assert.deepEqual(body.words.find((w) => w.text === 'dort'), { text: 'dort', isWord: true, known: false, itemId: null });
 
     const added = await call('POST', `/api/readings/${id}/add-word`, { text: 'dort' });
     assert.equal(added.status, 201);

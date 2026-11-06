@@ -95,11 +95,23 @@ describe('roleplayTurn', () => {
     assert.equal(second.sessionId, first.sessionId);
     assert.deepEqual(second.correction, { has_error: false, corrected: null, error_type: null, explanation_en: null });
     const sent = llm.log[1].messages.slice(1);
-    assert.deepEqual(sent.map((m) => [m.role, m.content]), [
-      ['user', 'Bonjour !'],
-      ['assistant', 'Voilà.'],
-      ['user', 'Un café, s’il vous plaît.'],
-    ]);
+    assert.deepEqual(sent.map((m) => m.role), ['user', 'assistant', 'user']);
+    assert.equal(sent[0].content, 'Bonjour !');
+    assert.equal(sent[2].content, 'Un café, s’il vous plaît.');
+    assert.deepEqual(JSON.parse(sent[1].content), {
+      reply_fr: 'Voilà.', reply_en: 'Here you go.',
+      correction: { has_error: false, corrected: null, error_type: null, explanation_en: null },
+    });
+  });
+
+  test('history replays an assistant turn as the JSON it returned, with its correction', async () => {
+    const llm = fakeLlm({ reply: GENDER_REPLY });
+    const first = await roleplayTurn(pool, llm, { sessionId: null, scenarioId: 'cafe', userText: 'Le table.' });
+    await roleplayTurn(pool, llm, { sessionId: first.sessionId, scenarioId: 'cafe', userText: 'Merci.' });
+    const assistant = llm.log[1].messages.find((m) => m.role === 'assistant');
+    assert.deepEqual(JSON.parse(assistant.content), {
+      reply_fr: GENDER_REPLY.reply_fr, reply_en: GENDER_REPLY.reply_en, correction: GENDER_REPLY.correction,
+    });
   });
 
   test('an unknown error type becomes other', async () => {

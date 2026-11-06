@@ -1,3 +1,4 @@
+import { SEED_DIR } from './config.js';
 import { ERROR_TYPES } from './grade.js';
 import { BadRequestError, currentLevel } from './levels.js';
 import { LlmError } from './llm.js';
@@ -66,14 +67,29 @@ async function chatHistory(pool, sessionId, scenarioId) {
   if (!session) throw new NotFoundError(`chat session ${sessionId} not found`);
   if (session.scenario_id !== scenarioId) throw new BadRequestError(`chat session ${sessionId} is not scenario ${scenarioId}`);
   const { rows } = await pool.query(
-    'select role, content from chat_messages where session_id = $1 order by id desc limit $2',
+    'select role, content, content_en, correction from chat_messages where session_id = $1 order by id desc limit $2',
     [sessionId, HISTORY_LIMIT],
   );
-  return rows.reverse();
+  return toLlmHistory(rows.reverse());
+}
+
+// User turns go back as their text. Assistant turns go back as the JSON they returned,
+// rebuilt with the correction stored on the user turn before them, so the model keeps
+// answering in JSON rather than mimicking plain-French history.
+function toLlmHistory(rows) {
+  return rows.map((row, i) => {
+    if (row.role === 'user') return { role: 'user', content: row.content };
+    const before = rows[i - 1];
+    const correction = before?.role === 'user' && before.correction ? before.correction : { has_error: false };
+    return {
+      role: 'assistant',
+      content: JSON.stringify({ reply_fr: row.content, reply_en: row.content_en, correction }),
+    };
+  });
 }
 
 // Nothing is stored unless the LLM answers.
-export async function roleplayTurn(pool, llm, { sessionId = null, scenarioId, userText }, { seedDir }) {
+export async function roleplayTurn(pool, llm, { sessionId = null, scenarioId, userText }, { seedDir = SEED_DIR } = {}) {
   const scenario = await findScenario(seedDir, scenarioId);
   const history = sessionId === null ? [] : await chatHistory(pool, sessionId, scenarioId);
   const level = await currentLevel(pool);
