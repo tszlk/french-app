@@ -50,7 +50,7 @@
       "example_fr": "Tout le monde est là ?", "example_en": "Is everyone here?" },
     { "fr": "quelqu'un", "en": ["someone", "somebody", "anyone", "anybody"], "kind": "word", "pos": "pron", "gender": null,
       "example_fr": "Il y a quelqu'un ?", "example_en": "Is anybody there?" },
-    { "fr": "copain", "alt_fr": ["copine"], "en": ["friend (informal)", "mate", "pal", "buddy", "boyfriend"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "copain", "alt_fr": ["copine"], "en": ["friend (informal)", "friend", "mate", "pal", "buddy", "boyfriend"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "C'est mon copain Marc.", "example_en": "This is my mate Marc." },
     { "fr": "voisin", "alt_fr": ["voisine"], "en": ["neighbour", "neighbor"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Notre voisin est très sympa.", "example_en": "Our neighbour is really nice." },

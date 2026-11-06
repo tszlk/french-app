@@ -31,7 +31,7 @@
       "example_fr": "Il y avait cent invités à la fête.", "example_en": "There were a hundred guests at the party." },
     { "fr": "invitation", "en": ["invitation"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "Merci pour ton invitation, je viendrai avec plaisir.", "example_en": "Thanks for your invitation, I'll be glad to come." },
-    { "fr": "offrir", "en": ["to give (as a present)", "to offer", "to buy (for someone)"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "offrir", "en": ["to give (as a present)", "to give", "to offer", "to buy (for someone)"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Qu'est-ce que tu lui as offert pour Noël ?", "example_en": "What did you give him for Christmas?" },
     { "fr": "souhaiter", "en": ["to wish"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je vous souhaite un joyeux Noël.", "example_en": "I wish you a merry Christmas." },

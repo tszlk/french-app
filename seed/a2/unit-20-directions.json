@@ -18,7 +18,7 @@
       "example_fr": "Continuez tout droit pendant cinq minutes.", "example_en": "Keep going straight ahead for five minutes." },
     { "fr": "montrer", "en": ["to show"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Montre-moi sur le plan.", "example_en": "Show me on the map." },
-    { "fr": "indiquer", "en": ["to show (the way)", "to point out", "to indicate", "to tell"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "indiquer", "en": ["to show (the way)", "to show", "to point out", "to indicate", "to tell"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Pouvez-vous m'indiquer la sortie ?", "example_en": "Can you show me the way out?" },
     { "fr": "se perdre", "en": ["to get lost"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je me perds toujours dans ce quartier.", "example_en": "I always get lost in this neighbourhood." },

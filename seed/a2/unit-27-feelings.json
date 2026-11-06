@@ -6,9 +6,9 @@
   "items": [
     { "fr": "plaire", "en": ["to please", "to be liked by", "to appeal to"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Ce film me plaît beaucoup.", "example_en": "I really like this film." },
-    { "fr": "manquer", "en": ["to miss (someone)", "to be missed by", "to be missing", "to lack"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "manquer", "en": ["to miss (someone)", "to miss", "to be missed by", "to be missing", "to lack"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Tu me manques beaucoup.", "example_en": "I miss you a lot." },
-    { "fr": "faire plaisir à", "en": ["to make (someone) happy", "to please"], "kind": "phrase", "pos": "expr", "gender": null,
+    { "fr": "faire plaisir à", "en": ["to make (someone) happy", "to make someone happy", "to please"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "Ton message m'a fait très plaisir.", "example_en": "Your message made me very happy." },
     { "fr": "sentiment", "en": ["feeling", "emotion"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Il ne parle pas de ses sentiments.", "example_en": "He doesn't talk about his feelings." },

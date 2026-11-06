@@ -4,7 +4,7 @@
   "title": "Body & health",
   "lesson": null,
   "items": [
-    { "fr": "avoir mal à", "en": ["to have a pain (in)", "to have an ache", "to hurt"], "kind": "phrase", "pos": "expr", "gender": null,
+    { "fr": "avoir mal à", "en": ["to have a pain (in)", "to have a pain", "to have an ache", "to hurt"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "J'ai mal au ventre.", "example_en": "I have a stomach ache." },
     { "fr": "tête", "en": ["head"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "J'ai mal à la tête.", "example_en": "I have a headache." },

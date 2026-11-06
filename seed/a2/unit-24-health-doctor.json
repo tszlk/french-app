@@ -50,7 +50,7 @@
       "example_fr": "L'infirmier arrive dans cinq minutes.", "example_en": "The nurse will be here in five minutes." },
     { "fr": "patient", "alt_fr": ["patiente"], "en": ["patient"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Il y a trois patients avant vous.", "example_en": "There are three patients before you." },
-    { "fr": "cabinet", "en": ["surgery (doctor's)", "doctor's office", "practice"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "cabinet", "en": ["surgery (doctor's)", "surgery", "doctor's office", "practice"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Le cabinet du médecin est au premier étage.", "example_en": "The doctor's surgery is on the first floor." },
     { "fr": "urgences", "en": ["A&E", "emergency room", "ER", "casualty"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "On l'a emmené aux urgences.", "example_en": "They took him to A&E." },

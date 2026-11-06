@@ -48,7 +48,7 @@
       "example_fr": "Pas de bonbons avant le dîner !", "example_en": "No sweets before dinner!" },
     { "fr": "goûter", "en": ["afternoon snack", "snack", "tea (snack)"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Au goûter, je mangeais du pain et du chocolat.", "example_en": "For my afternoon snack, I used to eat bread and chocolate." },
-    { "fr": "récréation", "alt_fr": ["récré"], "en": ["break (at school)", "playtime", "recess"], "kind": "word", "pos": "noun", "gender": "f",
+    { "fr": "récréation", "alt_fr": ["récré"], "en": ["break (at school)", "break", "playtime", "recess"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "À la récréation, on jouait au foot.", "example_en": "At break time, we played football." },
     { "fr": "cartable", "en": ["schoolbag", "satchel"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Mon cartable était très lourd.", "example_en": "My schoolbag was very heavy." },

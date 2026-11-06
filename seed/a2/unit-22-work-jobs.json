@@ -74,7 +74,7 @@
       "example_fr": "Mes grands-parents étaient agriculteurs.", "example_en": "My grandparents were farmers." },
     { "fr": "commerçant", "alt_fr": ["commerçante"], "en": ["shopkeeper", "storekeeper", "trader"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Les commerçants du quartier sont sympas.", "example_en": "The local shopkeepers are nice." },
-    { "fr": "ouvrier", "alt_fr": ["ouvrière"], "en": ["worker (manual)", "labourer", "laborer", "factory worker"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "ouvrier", "alt_fr": ["ouvrière"], "en": ["worker (manual)", "worker", "labourer", "laborer", "factory worker"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Les ouvriers arrivent à l'usine à six heures.", "example_en": "The workers arrive at the factory at six." },
     { "fr": "facteur", "alt_fr": ["factrice"], "en": ["postman", "postwoman", "mail carrier", "mailman"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Le facteur est passé ce matin.", "example_en": "The postman came by this morning." },

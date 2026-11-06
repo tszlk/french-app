@@ -30,7 +30,7 @@
       "example_fr": "Ce sont mes parents.", "example_en": "These are my parents." },
     { "fr": "voici", "en": ["here is", "here are", "this is"], "kind": "word", "pos": "prep", "gender": null,
       "example_fr": "Voici Marie, une amie.", "example_en": "Here is Marie, a friend." },
-    { "fr": "voilà", "en": ["there's (pointing)", "there is", "there are", "here is", "there you go"], "kind": "word", "pos": "prep", "gender": null,
+    { "fr": "voilà", "en": ["there's (pointing)", "there's", "there is", "there are", "here is", "there you go"], "kind": "word", "pos": "prep", "gender": null,
       "example_fr": "Voilà le professeur !", "example_en": "There's the teacher!" },
     { "fr": "de", "en": ["from", "of"], "kind": "word", "pos": "prep", "gender": null,
       "example_fr": "Je suis de Lyon.", "example_en": "I'm from Lyon." },

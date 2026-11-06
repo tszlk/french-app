@@ -68,7 +68,7 @@
       "example_fr": "Nous avons décidé de partir tôt.", "example_en": "We decided to leave early." },
     { "fr": "recevoir", "en": ["to receive", "to get"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "J'ai reçu ta lettre hier.", "example_en": "I got your letter yesterday." },
-    { "fr": "retrouver", "en": ["to find (again)", "to meet (up with)", "to get back"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "retrouver", "en": ["to find (again)", "to find", "to meet (up with)", "to get back"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "J'ai retrouvé mes clés sous le lit.", "example_en": "I found my keys under the bed." },
     { "fr": "tomber", "en": ["to fall", "to fall over", "to fall down"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Il est tombé dans l'escalier.", "example_en": "He fell down the stairs." },

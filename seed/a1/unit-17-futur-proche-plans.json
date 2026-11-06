@@ -10,7 +10,7 @@
       "example_fr": "Il faut réserver avant vendredi.", "example_en": "You have to book before Friday." },
     { "fr": "partir", "en": ["to leave", "to go away", "to depart"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Le train part à huit heures.", "example_en": "The train leaves at eight o'clock." },
-    { "fr": "passer", "en": ["to spend (time)", "to pass", "to drop by", "to go past"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "passer", "en": ["to spend (time)", "to spend", "to pass", "to drop by", "to go past"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je vais passer une semaine à Nice.", "example_en": "I'm going to spend a week in Nice." },
     { "fr": "quelque chose", "en": ["something", "anything"], "kind": "phrase", "pos": "pron", "gender": null,
       "example_fr": "Tu veux faire quelque chose ce soir ?", "example_en": "Do you want to do something tonight?" },
