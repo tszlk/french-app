@@ -32,8 +32,10 @@ These common -ir verbs follow a different pattern. They drop the consonant befor
 | | partir | sortir | dormir |
 |---|---|---|---|
 | je | pars | sors | dors |
+| tu | pars | sors | dors |
 | il / elle | part | sort | dort |
 | nous | partons | sortons | dormons |
+| vous | partez | sortez | dormez |
 | ils / elles | partent | sortent | dorment |
 
 ## Sound tip

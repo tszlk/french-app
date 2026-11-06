@@ -5,7 +5,7 @@
   { "prompt": "Il est dix heures moins ___. (9:50)", "answer": ["dix"], "en": "It's ten to ten." },
   { "prompt": "Il est ___ heure. (1:00)", "answer": ["une"], "en": "It's one o'clock." },
   { "prompt": "Il est ___. (12:00, midday)", "answer": ["midi", "douze heures"], "en": "It's noon." },
-  { "prompt": "Il est ___. (12:00, midnight)", "answer": ["minuit"], "en": "It's midnight." },
+  { "prompt": "Il est ___. (12:00, midnight)", "answer": ["minuit", "zéro heure"], "en": "It's midnight." },
   { "prompt": "Le train part à dix-huit heures ___. (18:30)", "answer": ["trente"], "en": "The train leaves at 18:30." },
   { "prompt": "Il est huit heures ___ soir. (in the)", "answer": ["du"], "en": "It's eight in the evening." },
   { "prompt": "___ heure part le train ? (at what)", "answer": ["à quelle"], "en": "What time does the train leave?" },

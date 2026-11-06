@@ -10,7 +10,7 @@
       "example_fr": "J'ai mal à la tête.", "example_en": "I have a headache." },
     { "fr": "main", "en": ["hand"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "Lave-toi les mains !", "example_en": "Wash your hands!" },
-    { "fr": "œil", "alt_fr": ["yeux"], "en": ["eye", "eyes"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "œil", "en": ["eye", "eyes"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "J'ai quelque chose dans l'œil.", "example_en": "I've got something in my eye." },
     { "fr": "corps", "en": ["body"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Le yoga, c'est bon pour le corps.", "example_en": "Yoga is good for the body." },

@@ -36,4 +36,4 @@ Before a feminine noun starting with a vowel or silent *h*, use **mon, ton, son*
 
 ## Sound tip
 
-Liaison links the possessive to a vowel: *mon‿amie* ("mo-na-mee"), *mes‿amis* ("may-za-mee"), *leurs‿enfants* ("leur-zan-fan"). Without liaison, *leur* and *leurs* sound exactly the same.
+Liaison links the possessive to a vowel: *mon‿amie* ("mon-na-mee": the nasal stays), *mes‿amis* ("may-za-mee"), *leurs‿enfants* ("leur-zan-fan"). Without liaison, *leur* and *leurs* sound exactly the same.

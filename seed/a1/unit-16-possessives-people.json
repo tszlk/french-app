@@ -65,7 +65,7 @@
     { "fr": "connaître", "en": ["to know (a person or place)", "to know", "to be familiar with"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Tu connais mon frère ?", "example_en": "Do you know my brother?" },
     { "fr": "rencontrer", "en": ["to meet"], "kind": "word", "pos": "verb", "gender": null,
-      "example_fr": "Je rencontre mes amis au café.", "example_en": "I meet my friends at the café." },
+      "example_fr": "J'ai rencontré ma femme à Paris.", "example_en": "I met my wife in Paris." },
     { "fr": "présenter", "en": ["to introduce", "to present"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je te présente ma femme.", "example_en": "Let me introduce my wife." },
     { "fr": "même", "en": ["same"], "kind": "word", "pos": "adj", "gender": null,

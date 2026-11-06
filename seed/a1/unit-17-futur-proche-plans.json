@@ -18,7 +18,7 @@
       "example_fr": "Ce soir, je vais dîner chez Paul.", "example_en": "Tonight, I'm going to have dinner at Paul's." },
     { "fr": "demain matin", "en": ["tomorrow morning"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "Je vais partir demain matin.", "example_en": "I'm going to leave tomorrow morning." },
-    { "fr": "ce week-end", "en": ["this weekend"], "kind": "phrase", "pos": "expr", "gender": null,
+    { "fr": "ce week-end", "alt_fr": ["ce weekend"], "en": ["this weekend"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "Ce week-end, je vais voir mes parents.", "example_en": "This weekend, I'm going to see my parents." },
     { "fr": "prochain", "alt_fr": ["prochaine"], "en": ["next (coming)", "next"], "kind": "word", "pos": "adj", "gender": null,
       "example_fr": "La semaine prochaine, je vais à Rome.", "example_en": "Next week, I'm going to Rome." },

@@ -4,7 +4,7 @@
   { "prompt": "Mes chaussures sont ___. (noir)", "answer": ["noires"], "en": "My shoes are black." },
   { "prompt": "Il a les yeux ___. (bleu)", "answer": ["bleus"], "en": "He has blue eyes." },
   { "prompt": "Ma sœur est ___. (petit)", "answer": ["petite"], "en": "My sister is small." },
-  { "prompt": "Ces pantalons sont trop ___. (long)", "answer": ["longs"], "en": "These trousers are too long." },
+  { "prompt": "Ses cheveux sont ___. (long)", "answer": ["longs"], "en": "His hair is long." },
   { "prompt": "Elle a une jupe ___. (long)", "answer": ["longue"], "en": "She has a long skirt." },
   { "prompt": "Cette veste est très ___. (cher)", "answer": ["chère"], "en": "This jacket is very expensive." },
   { "prompt": "Ma tante est très ___. (gentil)", "answer": ["gentille"], "en": "My aunt is very kind." },

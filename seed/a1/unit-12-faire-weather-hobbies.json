@@ -44,7 +44,7 @@
       "example_fr": "J'adore Paris au printemps.", "example_en": "I love Paris in the spring." },
     { "fr": "automne", "en": ["autumn", "fall"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "En automne, il pleut souvent.", "example_en": "In autumn, it often rains." },
-    { "fr": "week-end", "en": ["weekend"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "week-end", "alt_fr": ["weekend"], "en": ["weekend"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Le week-end, je dors beaucoup.", "example_en": "At the weekend, I sleep a lot." },
     { "fr": "sport", "en": ["sport", "sports"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Tu aimes le sport ?", "example_en": "Do you like sport?" },

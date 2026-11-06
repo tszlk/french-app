@@ -14,5 +14,5 @@
   { "prompt": "On ___ au restaurant ce soir. (futur proche: manger)", "answer": ["va manger"], "en": "We're going to eat at the restaurant tonight." },
   { "prompt": "Je ___ travailler demain. (futur proche, negative)", "answer": ["ne vais pas"], "en": "I'm not going to work tomorrow." },
   { "prompt": "Ils ___ venir à la fête. (futur proche, negative)", "answer": ["ne vont pas"], "en": "They're not going to come to the party." },
-  { "prompt": "Elle va arriver ___ trois jours. (in)", "answer": ["dans"], "en": "She's going to arrive in three days." }
+  { "prompt": "Elle va arriver ___ trois jours. (in … from now)", "answer": ["dans"], "en": "She's going to arrive in three days." }
 ]

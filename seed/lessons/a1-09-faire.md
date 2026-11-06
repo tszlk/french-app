@@ -33,7 +33,7 @@ Rain and snow have their own verbs: *il pleut* (it's raining), *il neige* (it's 
 
 ## Activities: faire du, de la, de l'
 
-*Faire* + partitive article + activity: *faire **du** sport, **du** vélo, **du** piano, **de la** danse, **de la** guitare.* After a negative, it becomes *de*: *Je ne fais pas **de** sport.*
+*Faire* + partitive article + activity: *faire **du** sport, **du** vélo, **du** piano, **de la** danse, **de la** guitare, **de l'**athlétisme, **de l'**escalade* (climbing). After a negative, it becomes *de*: *Je ne fais pas **de** sport.*
 
 Fixed expressions: *faire la cuisine* (to cook), *faire les courses* (to do the shopping), *faire une promenade* (to go for a walk).
 

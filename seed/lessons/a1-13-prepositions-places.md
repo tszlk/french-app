@@ -13,8 +13,8 @@ French uses the same word for *to* and *in*: *Je vais à Paris* (to), *J'habite 
 | place | preposition | example |
 |---|---|---|
 | city | **à** | à Paris, à Londres, à Rome |
-| feminine country (most end in -e) | **en** | en France, en Espagne, en Italie |
-| masculine country | **au** | au Canada, au Japon, au Portugal |
+| feminine country (most end in -e), or masculine country starting with a vowel | **en** | en France, en Espagne, en Italie, en Iran |
+| masculine country starting with a consonant | **au** | au Canada, au Japon, au Portugal |
 | plural country | **aux** | aux États-Unis, aux Pays-Bas |
 
 Watch out: *le Mexique* is masculine, so *au Mexique*.
@@ -34,7 +34,7 @@ Watch out: *le Mexique* is masculine, so *au Mexique*.
 
 ## Coming from: de
 
-*De* joins with *le* and *les* in the same way: *Je viens **de** Paris, **de** France, **d'**Italie, **du** Canada, **des** États-Unis.* Feminine countries take *de / d'* with no article.
+*De* joins with *le* and *les* in the same way: *Je viens **de** Paris, **de** France, **d'**Italie, **du** Canada, **des** États-Unis.* Countries that take *en* take *de / d'* with no article (*de France, d'Iran*).
 
 ## Sound tip
 

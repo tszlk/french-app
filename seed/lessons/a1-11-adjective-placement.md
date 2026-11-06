@@ -12,7 +12,7 @@ In French, most adjectives come **after** the noun, the opposite of English:
 - *une chambre **claire*** — a bright bedroom
 - *un canapé **confortable*** — a comfortable sofa
 
-Colours, nationalities and longer adjectives always go after: *un tapis **rouge**, une voiture **française**, un livre **intéressant***.
+Colours and nationalities always go after, and longer adjectives usually do: *un tapis **rouge**, une voiture **française**, un livre **intéressant***.
 
 ## A few short ones go before (BAGS)
 
