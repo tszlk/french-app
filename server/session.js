@@ -13,6 +13,10 @@ const SHADOW_COUNT = 3;
 const FORECAST_DAYS = 7;
 const INTRODUCE_LOCK = 4_242_001;
 const CARD_FIELDS = ['due', 'stability', 'difficulty', 'scheduled_days', 'learning_steps', 'reps', 'lapses', 'state', 'last_review'];
+// Order of new items (alias i; $1 = built levels): words the learner added first, then the built
+// levels unit by unit, most frequent first.
+const NEW_ORDER = `(i.source = 'user') desc, not (i.cefr_level = any($1::text[])), i.cefr_level, i.unit,
+  i.freq_rank nulls last, i.id`;
 
 export class NotFoundError extends Error {
   constructor(message) {
@@ -78,12 +82,17 @@ export async function introduceItems(pool, now, tz) {
     );
     const quota = settings.new_per_day - introducedToday;
     if (quota <= 0) return [];
+    // Words introduced but never tested stay in the new block; a full block takes no more.
+    const { rows: [{ n: pending }] } = await client.query(
+      `select count(*)::int as n from cards where direction = 'recog' and reps = 0`,
+    );
+    if (pending >= settings.new_per_day) return [];
 
     const { rows: items } = await client.query(
       `select i.* from items i
         where cardinality(i.en) > 0 and i.kind <> 'grammar_drill'
           and not exists (select 1 from cards c where c.item_id = i.id)
-        order by not (i.cefr_level = any($1::text[])), i.cefr_level, i.unit, i.freq_rank nulls last, i.id
+        order by ${NEW_ORDER}
         limit $2`,
       [builtLevels(settings), quota],
     );
@@ -155,42 +164,46 @@ function itemDto(row) {
 
 // ---------- session parts ----------
 
-// Items introduced today whose recog card is still untested, with that card's id.
-async function newItemRows(pool, tz, today, levels) {
+// Pending new words: every item whose recog card is still untested, whatever day it was
+// introduced, with that card's id.
+async function newItemRows(pool, levels) {
   const { rows } = await pool.query(
     `select i.*, c.id as card_id from items i
        join cards c on c.item_id = i.id and c.direction = 'recog'
-      where c.reps = 0 and (c.introduced_at at time zone $1)::date = $2::date
-      order by not (i.cefr_level = any($3::text[])), i.cefr_level, i.unit, i.freq_rank nulls last, i.id`,
-    [tz, today, levels],
+      where c.reps = 0
+      order by c.introduced_at, ${NEW_ORDER}`,
+    [levels],
   );
   return rows;
 }
 
-async function dueReviews(pool, now, tz, excludeCardIds) {
+// Cards kept out of the reviews and the forecast (alias c for cards, i for items): the recog
+// and prod cards of pending words ($a), and the drills of lessons not yet shown ($b).
+const HELD_BACK = (a, b) => `not (c.direction <> 'drill' and c.item_id = any($${a}::int[]))
+  and not (c.direction = 'drill' and coalesce(i.lesson_slug = any($${b}::text[]), false))`;
+
+async function dueReviews(pool, now, tz, held) {
   const { rows } = await pool.query(
     `select c.id as card_id, c.item_id, c.direction, i.* from cards c join items i on i.id = c.item_id
-      where c.due <= $1 and not (c.id = any($2::int[]))
-      order by (c.due at time zone $3)::date, random()
-      limit $4`,
-    [now, excludeCardIds, tz, REVIEW_CAP],
+      where c.due <= $1 and ${HELD_BACK(2, 3)}
+      order by (c.due at time zone $4)::date, random()
+      limit $5`,
+    [now, held.itemIds, held.lessonSlugs, tz, REVIEW_CAP],
   );
   return rows.map(cardDto);
 }
 
-async function lessonFor(pool, rows) {
+// Unseen lessons of the pending words' units, in teaching order. The session shows the first.
+async function unseenLessons(pool, rows) {
   const units = rows.filter((r) => r.unit !== null);
-  if (units.length === 0) return null;
-  const { rows: [lesson] } = await pool.query(
+  if (units.length === 0) return [];
+  const { rows: lessons } = await pool.query(
     `select slug, title, cefr_level, unit, body_md from lessons
       where seen_at is null and (cefr_level, unit) in (select * from unnest($1::text[], $2::int[]))
-      order by cefr_level, unit, sort_order, slug
-      limit 1`,
+      order by cefr_level, unit, sort_order, slug`,
     [units.map((r) => r.cefr_level), units.map((r) => r.unit)],
   );
-  return lesson
-    ? { slug: lesson.slug, title: lesson.title, level: lesson.cefr_level, unit: lesson.unit, bodyMd: lesson.body_md }
-    : null;
+  return lessons.map((l) => ({ slug: l.slug, title: l.title, level: l.cefr_level, unit: l.unit, bodyMd: l.body_md }));
 }
 
 async function pairTrials(pool, levels) {
@@ -248,13 +261,14 @@ async function shadowItems(pool) {
 }
 
 // Cards due on each of the next FORECAST_DAYS local days, starting today; today also
-// takes everything overdue. Today's new-block recog cards are left out, as in the reviews.
-async function dueForecast(pool, tz, today, excludeCardIds) {
+// takes everything overdue. Cards held back from the reviews are left out here too.
+async function dueForecast(pool, tz, today, held) {
   const { rows } = await pool.query(
-    `select greatest((due at time zone $1)::date, $2::date)::text as day, count(*)::int as n from cards
-      where (due at time zone $1)::date < $2::date + $3::int and not (id = any($4::int[]))
+    `select greatest((c.due at time zone $1)::date, $2::date)::text as day, count(*)::int as n
+       from cards c join items i on i.id = c.item_id
+      where (c.due at time zone $1)::date < $2::date + $3::int and ${HELD_BACK(4, 5)}
       group by 1`,
-    [tz, today, FORECAST_DAYS, excludeCardIds],
+    [tz, today, FORECAST_DAYS, held.itemIds, held.lessonSlugs],
   );
   const counts = new Map(rows.map((r) => [r.day, r.n]));
   return Array.from({ length: FORECAST_DAYS }, (_, i) => {
@@ -287,17 +301,18 @@ export async function buildSession(pool, llm, now, config) {
   const levels = builtLevels(settings);
   const today = localDay(now, tz);
 
-  const newRows = await newItemRows(pool, tz, today, levels);
-  const newCardIds = newRows.map((r) => r.card_id);
+  const newRows = await newItemRows(pool, levels);
+  // The session's lesson comes before its reviews, so only the other unseen lessons hold their drills back.
+  const [lesson = null, ...laterLessons] = await unseenLessons(pool, newRows);
+  const held = { itemIds: newRows.map((r) => r.id), lessonSlugs: laterLessons.map((l) => l.slug) };
   const reading = epochDay(today) % 2 === 1 ? await unreadReading(pool, levels) : null;
   const activity = reading ? 'reading' : 'shadow';
 
-  const [reviews, lesson, pairs, shadow, forecast, streakDays, llmOnline, { phase }] = await Promise.all([
-    dueReviews(pool, now, tz, newCardIds),
-    lessonFor(pool, newRows),
+  const [reviews, pairs, shadow, forecast, streakDays, llmOnline, { phase }] = await Promise.all([
+    dueReviews(pool, now, tz, held),
     pairTrials(pool, levels),
     activity === 'shadow' ? shadowItems(pool) : [],
-    dueForecast(pool, tz, today, newCardIds),
+    dueForecast(pool, tz, today, held),
     streak(pool, now, tz, today),
     llm.health(),
     levelsAndPhase(pool, now),

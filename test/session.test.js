@@ -87,6 +87,7 @@ describe('introduceItems', () => {
 
   test('00:30 HKT is the next local day, so new items come in', async () => {
     await introduceItems(pool, NOV_6, TZ);
+    await pool.query(`update cards set reps = 1 where direction = 'recog'`);
     const next = await introduceItems(pool, NOV_7_0030_HKT, TZ);
     assert.equal(next.length, 12);
     assert.ok(next.every((i) => i.unit === 2 || i.unit === 3));
@@ -120,6 +121,27 @@ describe('introduceItems', () => {
       assert.equal((await introduceItems(pool, NOV_6, TZ)).length, 5);
     } finally {
       await pool.query(`update settings set value = '12' where key = 'new_per_day'`);
+    }
+  });
+
+  test('no new items come in while new_per_day untested recog cards are pending', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    assert.deepEqual(await introduceItems(pool, NOV_7_0030_HKT, TZ), [], '12 pending from yesterday');
+    await pool.query(`update cards set reps = 1 where id = (select min(id) from cards where direction = 'recog')`);
+    assert.equal((await introduceItems(pool, NOV_7_0030_HKT, TZ)).length, 12, '11 pending is under the limit');
+  });
+
+  test("words added from a reading come first, whatever their level", async () => {
+    const { rows: [mine] } = await pool.query(
+      `insert into items (kind, fr, en, cefr_level, source) values ('word', 'grenouille', '{frog}', 'B1', 'user') returning id`,
+    );
+    try {
+      const items = await introduceItems(pool, NOV_6, TZ);
+      assert.equal(items.length, 12);
+      assert.equal(items[0].id, mine.id);
+      assert.equal(items[1].fr, 'bonjour');
+    } finally {
+      await pool.query('delete from items where id = $1', [mine.id]);
     }
   });
 
@@ -311,13 +333,14 @@ describe('buildSession', () => {
 
   test('reviews: due cards ordered by local day, prod prompts carry a pos cue', async () => {
     await introduceItems(pool, NOV_6, TZ);
+    await pool.query(`update cards set reps = 1 where direction = 'recog'`); // tested yesterday, still due
     await pool.query(`update items set example_audio_url = '/madame.mp3' where example_fr = 'Bonsoir, madame Martin.'`);
     const nextDay = new Date(NOV_6.getTime() + DAY_MS);
     const s = await buildSession(pool, fakeLlm(), nextDay, CONFIG);
     const prod = s.reviews.filter((c) => c.direction === 'prod');
     assert.equal(prod.length, 12);
     const recog = s.reviews.filter((c) => c.direction === 'recog');
-    assert.equal(recog.length, 12, "yesterday's untested recog cards are now reviews");
+    assert.equal(recog.length, 12, "yesterday's tested recog cards");
 
     const madame = prod.find((c) => c.exampleFr === 'Bonsoir, madame Martin.');
     assert.equal(madame.prompt, 'madam (noun, f)');
@@ -332,6 +355,47 @@ describe('buildSession', () => {
 
     const days = s.reviews.map((c) => c.direction === 'drill' || c.direction === 'recog' ? 0 : 1);
     assert.deepEqual(days, [...days].sort(), 'cards due yesterday come before cards due today');
+  });
+
+  test("yesterday's untested recog cards are still new words; their prod cards wait", async () => {
+    const first = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+    const s = await buildSession(pool, fakeLlm(), new Date(NOV_6.getTime() + DAY_MS), CONFIG);
+    assert.deepEqual(s.newItems.map((i) => i.itemId), first.newItems.map((i) => i.itemId));
+    assert.equal(await count(`select count(*)::int as n from cards where direction = 'recog'`), 12, 'nothing new introduced');
+    assert.equal(s.lesson.slug, 'a1-01-etre');
+    assert.ok(s.reviews.every((c) => c.direction === 'drill'), 'no recog or prod card of a pending word');
+    assert.equal(s.reviews.length, 10, "the lesson's drills, after the lesson");
+    assert.equal(s.stats.dueToday, 10);
+    assert.ok(s.stats.forecast.every((d, i) => d.due === (i === 0 ? 10 : 0)), JSON.stringify(s.stats.forecast));
+  });
+
+  test("drills of an unseen lesson of a pending word's unit wait until that lesson is shown", async () => {
+    await pool.query(
+      `insert into lessons (slug, cefr_level, unit, sort_order, title, body_md) values ('a1-02-test', 'A1', 2, 0, 'Test', '# Test')`,
+    );
+    await pool.query(
+      `insert into items (kind, fr, en, prompt, lesson_slug, cefr_level, unit, pos, source)
+       values ('grammar_drill', 'ai', '{I have}', 'J''___ faim.', 'a1-02-test', 'A1', 2, 'drill', 'curated')`,
+    );
+    await pool.query(`update settings set value = '20' where key = 'new_per_day'`);
+    try {
+      const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+      assert.ok(s.newItems.some((i) => i.unit === 2));
+      assert.equal(s.lesson.slug, 'a1-01-etre');
+      assert.equal(s.reviews.length, 10);
+      assert.ok(!s.reviews.some((c) => c.lessonSlug === 'a1-02-test'));
+      assert.equal(s.stats.dueToday, 10);
+
+      await pool.query(`update lessons set seen_at = now() where slug = 'a1-01-etre'`);
+      const next = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+      assert.equal(next.lesson.slug, 'a1-02-test');
+      assert.equal(next.reviews.filter((c) => c.lessonSlug === 'a1-02-test').length, 1);
+      assert.equal(next.stats.dueToday, 11);
+    } finally {
+      await pool.query(`update settings set value = '12' where key = 'new_per_day'`);
+      await pool.query(`delete from items where lesson_slug = 'a1-02-test'`);
+      await pool.query(`delete from lessons where slug = 'a1-02-test'`);
+    }
   });
 
   test('reviews are capped at 150', async () => {
@@ -464,11 +528,15 @@ describe('buildSession', () => {
     assert.equal(s.stats.dueToday, s.stats.forecast[0].due);
   });
 
-  test("forecast: today's bucket leaves out the recog cards of today's new block, like dueToday", async () => {
+  test("forecast leaves out the new block's recog cards and their prod cards, like the reviews", async () => {
     const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
     assert.equal(s.stats.forecast.length, 7);
     assert.equal(s.stats.forecast[0].due, 10, 'the 10 drills; the 12 new recog cards are taught, not reviewed');
-    assert.equal(s.stats.forecast[1].due, 12, "tomorrow's prod cards");
+    assert.equal(s.stats.forecast[1].due, 0, 'prod cards wait until their recog card is tested');
     assert.equal(s.stats.dueToday, 10);
+
+    await pool.query(`update cards set reps = 1 where direction = 'recog'`);
+    const tested = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+    assert.equal(tested.stats.forecast[1].due, 12, "tomorrow's prod cards once their recog cards are tested");
   });
 });
