@@ -1,0 +1,18 @@
+[
+  { "prompt": "Les devoirs ? Je les ai ___. (finir)", "answer": ["finis"], "en": "The homework? I've finished it." },
+  { "prompt": "La leçon ? Tu l'as ___ ? (comprendre)", "answer": ["comprise"], "en": "The lesson? Did you understand it?" },
+  { "prompt": "Ma note ? Je l'ai ___ ce matin. (recevoir)", "answer": ["reçue"], "en": "My mark? I got it this morning." },
+  { "prompt": "Les filles sont ___ à la bibliothèque. (aller)", "answer": ["allées"], "en": "The girls went to the library." },
+  { "prompt": "Elle a ___ son examen de maths. (réussir)", "answer": ["réussi"], "en": "She passed her maths exam." },
+  { "prompt": "Les exercices ? Le prof les a ___. (expliquer)", "answer": ["expliqués"], "en": "The exercises? The teacher explained them." },
+  { "prompt": "Anne et Léa sont ___ en retard au cours. (arriver)", "answer": ["arrivées"], "en": "Anne and Léa arrived late for class." },
+  { "prompt": "Ces mots ? Tu les as ___ ? (oublier)", "answer": ["oubliés"], "en": "Those words? Have you forgotten them?" },
+  { "prompt": "Elle s'est ___ dans l'exercice. (se tromper)", "answer": ["trompée"], "en": "She made a mistake in the exercise." },
+  { "prompt": "Ils se sont ___ à l'université. (s'inscrire)", "answer": ["inscrits"], "en": "They enrolled at the university." },
+  { "prompt": "Ma sœur est ___ au lycée en septembre. (entrer)", "answer": ["entrée"], "en": "My sister started high school in September." },
+  { "prompt": "Mes notes ? Je ne les ai pas ___. (voir)", "answer": ["vues"], "en": "My marks? I haven't seen them." },
+  { "prompt": "Les élèves ont ___ leurs livres. (oublier)", "answer": ["oublié"], "en": "The pupils forgot their books." },
+  { "prompt": "Cette langue ? Elle l'a ___ en deux ans. (apprendre)", "answer": ["apprise"], "en": "That language? She learnt it in two years." },
+  { "prompt": "La rentrée s'est bien ___. (se passer)", "answer": ["passée"], "en": "The start of the school year went well." },
+  { "prompt": "Ces lettres ? Je les ai ___ hier. (écrire)", "answer": ["écrites"], "en": "Those letters? I wrote them yesterday." }
+]

@@ -1,0 +1,18 @@
+[
+  { "prompt": "Hier, je ___ au bureau à pied. (aller; je = Marc)", "answer": ["suis allé"], "en": "Yesterday I walked to the office." },
+  { "prompt": "Elle ___ à la retraite l'année dernière. (partir)", "answer": ["est partie"], "en": "She retired last year." },
+  { "prompt": "Nous ___ tard au travail. (arriver; nous = Paul et Luc)", "answer": ["sommes arrivés"], "en": "We arrived late at work." },
+  { "prompt": "Ils ___ au bureau jusqu'à huit heures. (rester)", "answer": ["sont restés"], "en": "They stayed at the office until eight o'clock." },
+  { "prompt": "Marie ___ infirmière en 2020. (devenir)", "answer": ["est devenue"], "en": "Marie became a nurse in 2020." },
+  { "prompt": "Tu ___ à quelle heure, Paul ? (rentrer)", "answer": ["es rentré"], "en": "What time did you get home, Paul?" },
+  { "prompt": "Anne et Léa ___ déjeuner ensemble. (sortir)", "answer": ["sont sorties"], "en": "Anne and Léa went out for lunch together." },
+  { "prompt": "Le patron ___ dans mon bureau. (entrer)", "answer": ["est entré"], "en": "The boss came into my office." },
+  { "prompt": "Vous ___ par l'escalier, madame ? (monter)", "answer": ["êtes montée"], "en": "Did you go up by the stairs, madam?" },
+  { "prompt": "La secrétaire ___ dans l'escalier. (tomber)", "answer": ["est tombée"], "en": "The secretary fell on the stairs." },
+  { "prompt": "Nous ___ de vacances hier. (revenir; nous = Claire et Sophie)", "answer": ["sommes revenues"], "en": "We came back from holiday yesterday." },
+  { "prompt": "Je ___ à Lyon en 1990. (naître; je = Julie)", "answer": ["suis née"], "en": "I was born in Lyon in 1990." },
+  { "prompt": "Il ___ du bus devant l'usine. (descendre)", "answer": ["est descendu"], "en": "He got off the bus outside the factory." },
+  { "prompt": "Mes collègues ___ me voir à l'hôpital. (venir; collègues = Marc et Julie)", "answer": ["sont venus"], "en": "My colleagues came to see me at the hospital." },
+  { "prompt": "Je ___ au travail hier. (aller, negative; je = Thomas)", "answer": ["ne suis pas allé"], "en": "I didn't go to work yesterday." },
+  { "prompt": "Elles ___ chez le patron ce matin. (passer)", "answer": ["sont passées"], "en": "They dropped by the boss's place this morning." }
+]

@@ -1,0 +1,19 @@
+[
+  { "prompt": "Demain, il ___ toute la journée. (pleuvoir)", "answer": ["pleuvra"], "en": "Tomorrow it will rain all day." },
+  { "prompt": "Il ___ beau ce week-end sur la côte. (faire)", "answer": ["fera"], "en": "The weather will be nice on the coast this weekend." },
+  { "prompt": "Nous ___ à la montagne en juillet. (aller)", "answer": ["irons"], "en": "We'll go to the mountains in July." },
+  { "prompt": "Tu ___ la mer depuis l'hôtel. (voir)", "answer": ["verras"], "en": "You'll see the sea from the hotel." },
+  { "prompt": "Les enfants ___ dans le jardin. (jouer)", "answer": ["joueront"], "en": "The children will play in the garden." },
+  { "prompt": "Le ciel ___ nuageux demain matin. (être)", "answer": ["sera"], "en": "The sky will be cloudy tomorrow morning." },
+  { "prompt": "Vous ___ le temps de vous promener. (avoir)", "answer": ["aurez"], "en": "You'll have time to go for a walk." },
+  { "prompt": "Je ___ une promenade en forêt. (faire)", "answer": ["ferai"], "en": "I'll go for a walk in the forest." },
+  { "prompt": "On ___ partir tôt à cause de l'orage. (devoir)", "answer": ["devra"], "en": "We'll have to leave early because of the storm." },
+  { "prompt": "Elles ___ au lac samedi. (venir)", "answer": ["viendront"], "en": "They'll come to the lake on Saturday." },
+  { "prompt": "Il ___ prendre un manteau. (falloir)", "answer": ["faudra"], "en": "You'll need to take a coat." },
+  { "prompt": "Nous ___ les étoiles cette nuit. (regarder)", "answer": ["regarderons"], "en": "We'll look at the stars tonight." },
+  { "prompt": "Je t'___ ce soir. (appeler)", "answer": ["appellerai"], "en": "I'll call you this evening." },
+  { "prompt": "Tu ___ venir avec nous à la plage ? (pouvoir)", "answer": ["pourras"], "en": "Will you be able to come to the beach with us?" },
+  { "prompt": "Il y ___ du vent sur la côte. (avoir)", "answer": ["aura"], "en": "It will be windy on the coast." },
+  { "prompt": "Je ___ le train de midi. (prendre)", "answer": ["prendrai"], "en": "I'll take the midday train." },
+  { "prompt": "Ils ___ des fleurs au marché. (acheter)", "answer": ["achèteront"], "en": "They'll buy some flowers at the market." }
+]

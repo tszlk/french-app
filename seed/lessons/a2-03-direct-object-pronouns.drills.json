@@ -1,0 +1,18 @@
+[
+  { "prompt": "Le menu ? Je ___ regarde. (the menu)", "answer": ["le"], "en": "The menu? I'm looking at it." },
+  { "prompt": "La soupe ? Je ___ prends. (the soup)", "answer": ["la"], "en": "The soup? I'll have it." },
+  { "prompt": "Les frites ? Nous ___ adorons. (the chips)", "answer": ["les"], "en": "Chips? We love them." },
+  { "prompt": "L'addition ? Le serveur ___ apporte. (the bill)", "answer": ["l'"], "en": "The bill? The waiter is bringing it." },
+  { "prompt": "Le serveur ___ regarde. (us)", "answer": ["nous"], "en": "The waiter is looking at us." },
+  { "prompt": "Je ___ invite au restaurant ce soir. (you, informal)", "answer": ["t'"], "en": "I'm taking you out to the restaurant tonight." },
+  { "prompt": "Tu ___ entends ? (me)", "answer": ["m'"], "en": "Can you hear me?" },
+  { "prompt": "Le dessert ? Je ne ___ veux pas. (the dessert)", "answer": ["le"], "en": "The dessert? I don't want it." },
+  { "prompt": "Le plat du jour ? Je vais ___ goûter. (the dish of the day)", "answer": ["le"], "en": "The dish of the day? I'm going to try it." },
+  { "prompt": "La tarte ? On va ___ partager. (the tart)", "answer": ["la"], "en": "The tart? We're going to share it." },
+  { "prompt": "Le vin ? Je ___ ai choisi. (the wine)", "answer": ["l'"], "en": "The wine? I chose it." },
+  { "prompt": "Vos amis ? Je ___ attends ici. (your friends)", "answer": ["les"], "en": "Your friends? I'm waiting for them here." },
+  { "prompt": "Le poivre ? Prends-___ ! (the pepper)", "answer": ["le"], "en": "The pepper? Take it!" },
+  { "prompt": "Je ___ appelle demain, monsieur. (you, formal)", "answer": ["vous"], "en": "I'll call you tomorrow, sir." },
+  { "prompt": "Le café ? Nous ne ___ buvons pas. (the coffee)", "answer": ["le"], "en": "Coffee? We don't drink it." },
+  { "prompt": "Ces restaurants ? Je ne ___ connais pas. (these restaurants)", "answer": ["les"], "en": "These restaurants? I don't know them." }
+]
