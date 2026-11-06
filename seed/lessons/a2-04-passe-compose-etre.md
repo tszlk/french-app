@@ -37,6 +37,10 @@ Like an adjective: add **-e** for feminine, **-s** for plural.
 - A mixed group takes the masculine plural: *Paul et Léa sont partis.*
 - *Vous* for one woman: *Vous êtes **montée**, madame ?*
 
+## With a direct object → avoir
+
+*Monter, descendre, sortir, passer, rentrer* take **avoir** when they have a direct object: *J'**ai monté** les valises.* — I took the suitcases up. *Elle **a sorti** le chien.* — She took the dog out. *J'**ai passé** une semaine à Nice.*
+
 ## Negative
 
 *Je **ne suis pas** allé au bureau.* — I didn't go to the office.

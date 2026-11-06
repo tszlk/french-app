@@ -6,7 +6,7 @@
   "items": [
     { "fr": "depuis", "en": ["since", "for (still going on)", "for"], "kind": "word", "pos": "prep", "gender": null,
       "example_fr": "J'habite ici depuis 2019.", "example_en": "I've lived here since 2019." },
-    { "fr": "il y a", "en": ["ago"], "kind": "phrase", "pos": "prep", "gender": null,
+    { "fr": "il y a deux ans", "en": ["two years ago"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "Je suis arrivé en France il y a deux ans.", "example_en": "I came to France two years ago." },
     { "fr": "déjà", "en": ["already", "ever", "before"], "kind": "word", "pos": "adv", "gender": null,
       "example_fr": "Tu as déjà mangé des escargots ?", "example_en": "Have you ever eaten snails?" },

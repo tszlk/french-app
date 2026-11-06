@@ -29,7 +29,7 @@
     { "fr": "orage", "en": ["thunderstorm", "storm"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Il y aura des orages ce soir.", "example_en": "There will be thunderstorms tonight." },
     { "fr": "tempête", "en": ["storm", "gale"], "kind": "word", "pos": "noun", "gender": "f",
-      "example_fr": "La tempête a cassé des arbres.", "example_en": "The storm broke some trees." },
+      "example_fr": "La tempête a fait tomber des arbres.", "example_en": "The storm brought down some trees." },
     { "fr": "brouillard", "en": ["fog", "mist"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Il y a du brouillard ce matin.", "example_en": "It's foggy this morning." },
     { "fr": "degré", "en": ["degree"], "kind": "word", "pos": "noun", "gender": "m",
@@ -77,6 +77,6 @@
     { "fr": "étoile", "en": ["star"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "Ce soir, on verra les étoiles.", "example_en": "Tonight we'll see the stars." },
     { "fr": "lune", "en": ["moon"], "kind": "word", "pos": "noun", "gender": "f",
-      "example_fr": "La lune est pleine ce soir.", "example_en": "The moon is full tonight." }
+      "example_fr": "C'est la pleine lune ce soir.", "example_en": "It's a full moon tonight." }
   ]
 }

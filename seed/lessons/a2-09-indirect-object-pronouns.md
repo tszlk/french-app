@@ -34,4 +34,4 @@ Same as direct pronouns — **before the conjugated verb**:
 
 ## Sound tip
 
-*Lui* is one quick syllable, "lwee" — don't say "loo-ee". *Leur* rhymes with *sœur*.
+*Lui* is one syllable with the sound [ɥi]: the *u* of *tu* (lips rounded, tongue forward) gliding quickly into *i* — not "loo-ee" and not "lwee". *Leur* rhymes with *sœur*.

@@ -23,6 +23,8 @@ Question: ***Depuis combien de temps** tu habites ici ?* — How long have you b
 
 Same idea: ***Ça fait** deux ans **que** j'habite ici.* — I've been living here for two years.
 
+With a **negative**, *depuis* + passé composé is normal: *Je **ne l'ai pas vu depuis** longtemps.* — I haven't seen him for a long time.
+
 ## Il y a + a past tense
 
 *Il y a* + a length of time = "ago": *Je l'ai rencontré **il y a** dix ans.*
@@ -33,4 +35,4 @@ Same idea: ***Ça fait** deux ans **que** j'habite ici.* — I've been living he
 
 ## Sound tip
 
-*Depuis* is two syllables, "duh-pwee" — the *ui* glides quickly, as in *huit* and *lui*.
+*Depuis* is two syllables. The *ui* is the sound [ɥi]: start with the *u* of *tu* (lips rounded, tongue forward) and glide it quickly into *i* — not "pwee". Same sound in *huit*, *lui*, *nuit*.

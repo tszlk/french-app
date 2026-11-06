@@ -27,7 +27,7 @@ A reflexive verb has an extra pronoun that refers back to the subject: *se lever
 ## Passé composé: always with être
 
 The participle agrees with the subject: *Elle s'est couché**e** tôt.* — She went to bed early.
-But when a body part follows, there's no agreement: *Elle s'est **cassé** la jambe.* — She broke her leg.
+Except when a direct object follows the verb (a body part, *mal*, etc.) — then there's no agreement: *Elle s'est **fait** mal.* — She hurt herself. *Elle s'est **cassé** la jambe.* — She broke her leg.
 
 ## Imperative
 
