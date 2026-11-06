@@ -16,7 +16,7 @@ title: Être — to be (present tense)
 
 - **tu** is for one friend, child or family member; **vous** is for one person you address politely, or for several people.
 - **on** is very common in speech for "we": *On est à Paris.* — We're in Paris.
-- **ils** is for a group of men or a mixed group; **elles** is only for women.
+- **ils** is for a group of men or a mixed group; **elles** is for groups of women or feminine nouns.
 
 ## When to use it
 

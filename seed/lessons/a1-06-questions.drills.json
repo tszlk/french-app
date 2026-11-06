@@ -12,7 +12,7 @@
   { "prompt": "Tu fais ___ ce soir ? (what)", "answer": ["quoi"], "en": "What are you doing tonight?" },
   { "prompt": "___ allez-vous ? — Très bien, merci. (how)", "answer": ["comment"], "en": "How are you? — Very well, thank you." },
   { "prompt": "Tu n'as pas soif ? — ___, j'ai soif ! (yes)", "answer": ["si"], "en": "Aren't you thirsty? — Yes, I am!" },
-  { "prompt": "Habite-___ à Paris ? (il, inversion)", "answer": ["t-il"], "en": "Does he live in Paris?" },
+  { "prompt": "Habite-___ à Paris ? (il, inversion)", "answer": ["t-il", "-t-il"], "en": "Does he live in Paris?" },
   { "prompt": "___ films tu préfères ? (which)", "answer": ["quels"], "en": "Which films do you prefer?" },
   { "prompt": "___ est-ce que vous travaillez ? (where)", "answer": ["où"], "en": "Where do you work?" }
 ]

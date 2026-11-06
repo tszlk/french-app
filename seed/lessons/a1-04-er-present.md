@@ -6,7 +6,7 @@ title: -er verbs — present tense
 ---
 # -er verbs in the present
 
-Most French verbs end in **-er**, and almost all of them follow one pattern. Take off **-er** to get the stem (*parler* → *parl-*), then add the endings.
+Most French verbs end in **-er**, and almost all of them follow one pattern (the big exception is *aller*). Take off **-er** to get the stem (*parler* → *parl-*), then add the endings.
 
 | singular | plural |
 |---|---|
@@ -29,7 +29,7 @@ Verbs like *se lever* (to get up) add a pronoun that matches the subject:
 
 *je **me** lève, tu **te** lèves, il **se** lève, nous **nous** levons, vous **vous** levez, ils **se** lèvent*
 
-*me/te/se* become *m'/t'/s'* before a vowel: *je m'habille* — I get dressed.
+*me/te/se* become *m'/t'/s'* before a vowel or silent *h*: *je m'habille* — I get dressed.
 
 ## Sound tip
 

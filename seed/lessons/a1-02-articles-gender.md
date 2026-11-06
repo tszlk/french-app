@@ -15,12 +15,13 @@ Every French noun is **masculine** or **feminine**, even objects. There is no ru
 
 - **le** and **la** become **l'** before a vowel or a silent *h*: *l'école* (f), *l'ordinateur* (m), *l'homme* (m). Learn the gender of these nouns carefully, because *l'* hides it.
 - **des** is the plural of *un/une*. English often drops "some", French never drops *des*: *Il y a des stylos.* — There are (some) pens.
-- To make a noun plural, add **-s**. It is silent: *le livre* / *les livres*.
+- To make a noun plural, usually add **-s**. It is silent: *le livre* / *les livres*. Nouns in **-eau** add **-x**: *les tableaux*, *les bureaux*.
 - Use **le/la/les** for things in general: *J'aime la musique.* — I like music.
 
 ## Useful hints
 
-- Nouns ending in **-tion** and **-té** are feminine: *la question*, *la télévision*, *la santé*.
+- Nouns ending in **-tion** and **-sion** are feminine: *la question*, *la télévision*.
+- Most nouns in **-té** are feminine (*la santé*), but *l'été* and *le côté* are masculine.
 - Nouns ending in **-ment** and **-eau** are usually masculine: *le moment*, *le tableau*, *le bureau*. Watch out for *l'eau* (f).
 - People usually follow their sex: *un étudiant*, *une étudiante*.
 

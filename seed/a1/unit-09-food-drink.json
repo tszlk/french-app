@@ -16,6 +16,8 @@
       "example_fr": "Je prends un café, s'il vous plaît.", "example_en": "I'll have a coffee, please." },
     { "fr": "je voudrais", "en": ["I would like", "I'd like"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "Je voudrais un thé, s'il vous plaît.", "example_en": "I'd like a tea, please." },
+    { "fr": "beaucoup", "en": ["a lot", "much", "very much", "many", "lots"], "kind": "word", "pos": "adv", "gender": null,
+      "example_fr": "J'aime beaucoup le fromage.", "example_en": "I like cheese a lot." },
     { "fr": "eau", "en": ["water"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "Je bois beaucoup d'eau.", "example_en": "I drink a lot of water." },
     { "fr": "café", "en": ["coffee", "café"], "kind": "word", "pos": "noun", "gender": "m",

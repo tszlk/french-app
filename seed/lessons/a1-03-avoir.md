@@ -14,7 +14,7 @@ title: Avoir — to have (present tense)
 | tu **as** — you have | vous **avez** — you have |
 | il / elle / on **a** — he / she / one has | ils / elles **ont** — they have |
 
-- *je* becomes **j'** before a vowel: *j'ai*, never "je ai".
+- *je* becomes **j'** before a vowel or silent *h*: *j'ai*, never "je ai".
 
 ## When to use it
 

@@ -31,6 +31,8 @@ After a negative, *un, une, des, du, de la, de l'* become **de** (or **d'** befo
 
 But **not** after *être*: *C'est un stylo.* → *Ce n'est **pas un** stylo.* — It's not a pen.
 
+**le, la, les** do not change: *Je n'aime pas **le** café.* — I don't like coffee.
+
 ## Short answers
 
 *pas du tout* — not at all · *pas encore* — not yet · *moi non plus* — me neither

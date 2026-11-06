@@ -22,7 +22,7 @@
       "example_fr": "Ils ont un fils.", "example_en": "They have a son." },
     { "fr": "fille", "en": ["daughter", "girl"], "kind": "word", "pos": "noun", "gender": "f",
       "example_fr": "Elle a une fille de six ans.", "example_en": "She has a six-year-old daughter." },
-    { "fr": "enfant", "en": ["child", "kid"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "enfant", "en": ["child (m or f)", "child", "kid"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Vous avez des enfants ?", "example_en": "Do you have children?" },
     { "fr": "mari", "en": ["husband"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Mon mari est médecin.", "example_en": "My husband is a doctor." },

@@ -6,7 +6,7 @@ title: Partitive articles — du, de la, des
 ---
 # Some: du, de la, de l', des
 
-Use the **partitive** for an amount you don't count — *some* or *any* in English, or often no word at all.
+Use the **partitive** for an unspecified amount — *some* or *any* in English, or often no word at all.
 
 | | before | example |
 |---|---|---|

@@ -30,7 +30,7 @@
       "example_fr": "Je rentre à six heures du soir.", "example_en": "I get home at six in the evening." },
     { "fr": "commencer", "en": ["to start", "to begin"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Nous commençons à huit heures.", "example_en": "We start at eight o'clock." },
-    { "fr": "chercher", "en": ["to look for", "to search for", "to fetch", "to pick up"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "chercher", "en": ["to look for", "to search for"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je cherche mon téléphone.", "example_en": "I'm looking for my phone." },
     { "fr": "trouver", "en": ["to find"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je ne trouve pas mes clés.", "example_en": "I can't find my keys." },
@@ -38,6 +38,8 @@
       "example_fr": "Elle donne un livre à son frère.", "example_en": "She gives a book to her brother." },
     { "fr": "penser", "en": ["to think"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Je pense à toi.", "example_en": "I'm thinking of you." },
+    { "fr": "pour", "en": ["for", "in order to", "to"], "kind": "word", "pos": "prep", "gender": null,
+      "example_fr": "Je travaille pour une banque.", "example_en": "I work for a bank." },
     { "fr": "préparer", "en": ["to prepare", "to make", "to get ready"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Ma mère prépare le dîner.", "example_en": "My mother is making dinner." },
     { "fr": "marcher", "en": ["to walk", "to work (of a machine)"], "kind": "word", "pos": "verb", "gender": null,
@@ -78,9 +80,9 @@
       "example_fr": "Parfois, je travaille le samedi.", "example_en": "Sometimes I work on Saturdays." },
     { "fr": "tous les jours", "en": ["every day"], "kind": "phrase", "pos": "expr", "gender": null,
       "example_fr": "Je parle français tous les jours.", "example_en": "I speak French every day." },
-    { "fr": "ensuite", "en": ["then", "next", "afterwards"], "kind": "word", "pos": "adv", "gender": null,
+    { "fr": "ensuite", "en": ["next", "afterwards", "then"], "kind": "word", "pos": "adv", "gender": null,
       "example_fr": "Je me lève, ensuite je prends une douche.", "example_en": "I get up, then I have a shower." },
-    { "fr": "puis", "en": ["then", "next"], "kind": "word", "pos": "adv", "gender": null,
+    { "fr": "puis", "en": ["then", "and then"], "kind": "word", "pos": "adv", "gender": null,
       "example_fr": "Je mange, puis je travaille.", "example_en": "I eat, then I work." }
   ]
 }
