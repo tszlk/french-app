@@ -1,6 +1,6 @@
 import { api } from '../api.js';
 import { nextVoiceIndex, speak, stopAudio } from '../audio.js';
-import { childSignal, el, onKeys, toast } from '../lib/dom.js';
+import { childSignal, el, onKeys, setChildren, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
 import { splitSentences } from '../lib/sentences.js';
 import { setFeedbackContext } from './feedback.js';
@@ -126,7 +126,7 @@ export function readingStep(root, reading, { signal }) {
     }
 
     function showItem(gloss, info, note) {
-      gloss.replaceChildren(
+      setChildren(gloss,
         info.item.en.length || !note ? glossLine(info.item) : null,
         note ?? el('p', { class: 'muted small' }, status(info)));
     }

@@ -21,6 +21,11 @@ export function el(tag, attrs = {}, ...children) {
   return node;
 }
 
+// node.replaceChildren, skipping null/undefined/false children as el() does.
+export function setChildren(node, ...children) {
+  node.replaceChildren(...children.flat().filter((child) => child !== null && child !== undefined && child !== false));
+}
+
 export function toast(message, kind = 'info') {
   const host = document.getElementById('toasts');
   if (!host) return;
