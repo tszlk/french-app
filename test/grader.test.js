@@ -48,6 +48,22 @@ test('checkAnswer: oe ligature folded for French', () => {
   assert.equal(checkAnswer('coeur', ['cœur'], { lang: 'fr' }).verdict, 'correct');
 });
 
+test('checkAnswer: one-letter article gender error in a phrase is wrong, not typo', () => {
+  assert.equal(checkAnswer('le maison', ['la maison'], { lang: 'fr' }).verdict, 'wrong');
+});
+
+test('checkAnswer: extra letter on a short article in a phrase is wrong, not typo', () => {
+  assert.equal(checkAnswer('une chat', ['un chat'], { lang: 'fr' }).verdict, 'wrong');
+});
+
+test('checkAnswer: one-letter conjugation error on a short verb is wrong, not typo', () => {
+  assert.equal(checkAnswer("j'as faim", ["j'ai faim"], { lang: 'fr' }).verdict, 'wrong');
+});
+
+test('checkAnswer: one edit inside a 5+ letter word of a phrase is a typo', () => {
+  assert.equal(checkAnswer('la maisom', ['la maison'], { lang: 'fr' }).verdict, 'typo');
+});
+
 test('checkAnswer: correct and empty carry no diff', () => {
   assert.deepEqual(checkAnswer('chat', ['chat'], { lang: 'fr' }), { verdict: 'correct', matched: 'chat', diff: null });
   assert.deepEqual(checkAnswer('', ['chat'], { lang: 'fr' }), { verdict: 'empty', matched: null, diff: null });

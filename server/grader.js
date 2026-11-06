@@ -88,6 +88,20 @@ function charDiff(answer, target) {
   return segments;
 }
 
+// A typo is a single edit inside one target word of 5+ characters; every other
+// word must match, so short words (articles, verb forms) never get leniency.
+function isWordTypo(answer, target) {
+  const answerWords = answer.split(' ');
+  const targetWords = target.split(' ');
+  if (answerWords.length !== targetWords.length) return false;
+  const differing = targetWords
+    .map((word, i) => ({ word, given: answerWords[i] }))
+    .filter(({ word, given }) => word !== given);
+  if (differing.length !== 1) return false;
+  const { word, given } = differing[0];
+  return Array.from(word).length >= TYPO_MIN_LENGTH && levenshtein(given, word) === 1;
+}
+
 export function checkAnswer(answer, accepted, { lang }) {
   const opts = { stripArticles: lang === 'en', lang };
   const given = normalize(answer ?? '', opts);
@@ -108,7 +122,7 @@ export function checkAnswer(answer, accepted, { lang }) {
   const ranked = targets
     .map((t) => ({ ...t, dist: levenshtein(givenBare, t.bare) }))
     .sort((x, y) => x.dist - y.dist);
-  const typo = ranked.find((t) => t.dist <= 1 && Array.from(t.bare).length >= TYPO_MIN_LENGTH);
+  const typo = ranked.find((t) => t.dist === 1 && isWordTypo(givenBare, t.bare));
   if (typo) return { verdict: 'typo', matched: typo.original, diff: charDiff(given, typo.norm) };
 
   const closest = ranked[0];
