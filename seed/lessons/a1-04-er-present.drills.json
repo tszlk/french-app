@@ -1,0 +1,20 @@
+[
+  { "prompt": "Je ___ français. (parler)", "answer": ["parle"], "en": "I speak French." },
+  { "prompt": "Tu ___ à Paris ? (habiter)", "answer": ["habites"], "en": "Do you live in Paris?" },
+  { "prompt": "Il ___ dans un bureau. (travailler)", "answer": ["travaille"], "en": "He works in an office." },
+  { "prompt": "Nous ___ à midi. (manger)", "answer": ["mangeons"], "en": "We eat at noon." },
+  { "prompt": "Vous ___ la télé ? (regarder)", "answer": ["regardez"], "en": "Are you watching TV?" },
+  { "prompt": "Elles ___ de la musique. (écouter)", "answer": ["écoutent"], "en": "They are listening to music." },
+  { "prompt": "J'___ le chocolat. (aimer)", "answer": ["aime"], "en": "I like chocolate." },
+  { "prompt": "On ___ au football ? (jouer)", "answer": ["joue"], "en": "Shall we play football?" },
+  { "prompt": "Nous ___ à huit heures. (commencer)", "answer": ["commençons"], "en": "We start at eight o'clock." },
+  { "prompt": "Tu ___ le thé ou le café ? (préférer)", "answer": ["préfères"], "en": "Do you prefer tea or coffee?" },
+  { "prompt": "Les enfants ___ dans le jardin. (jouer)", "answer": ["jouent"], "en": "The children are playing in the garden." },
+  { "prompt": "Je ___ mon téléphone. (chercher)", "answer": ["cherche"], "en": "I'm looking for my phone." },
+  { "prompt": "Vous ___ anglais ? (parler)", "answer": ["parlez"], "en": "Do you speak English?" },
+  { "prompt": "Ma mère ___ le dîner. (préparer)", "answer": ["prépare"], "en": "My mother is making dinner." },
+  { "prompt": "Nous ___ le français. (étudier)", "answer": ["étudions"], "en": "We are studying French." },
+  { "prompt": "Je me ___ à sept heures. (se lever)", "answer": ["lève"], "en": "I get up at seven o'clock." },
+  { "prompt": "Ils ___ à la maison le dimanche. (rester)", "answer": ["restent"], "en": "They stay at home on Sundays." },
+  { "prompt": "Tu ___ à quelle heure ? (rentrer)", "answer": ["rentres"], "en": "What time do you get home?" }
+]

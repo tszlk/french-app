@@ -1,0 +1,18 @@
+[
+  { "prompt": "J'___ deux frères. (avoir)", "answer": ["ai"], "en": "I have two brothers." },
+  { "prompt": "Tu ___ un stylo ? (avoir)", "answer": ["as"], "en": "Do you have a pen?" },
+  { "prompt": "Il ___ vingt ans. (avoir)", "answer": ["a"], "en": "He is twenty years old." },
+  { "prompt": "Elle ___ une sœur. (avoir)", "answer": ["a"], "en": "She has a sister." },
+  { "prompt": "Nous ___ un chien. (avoir)", "answer": ["avons"], "en": "We have a dog." },
+  { "prompt": "Vous ___ des enfants ? (avoir)", "answer": ["avez"], "en": "Do you have children?" },
+  { "prompt": "Ils ___ une grande famille. (avoir)", "answer": ["ont"], "en": "They have a big family." },
+  { "prompt": "Mes parents ___ un chat. (avoir)", "answer": ["ont"], "en": "My parents have a cat." },
+  { "prompt": "J'___ faim ! (avoir)", "answer": ["ai"], "en": "I'm hungry!" },
+  { "prompt": "Tu ___ soif ? (avoir)", "answer": ["as"], "en": "Are you thirsty?" },
+  { "prompt": "On ___ besoin d'un dictionnaire. (avoir)", "answer": ["a"], "en": "We need a dictionary." },
+  { "prompt": "Les enfants ___ froid. (avoir)", "answer": ["ont"], "en": "The children are cold." },
+  { "prompt": "Vous ___ raison, madame. (avoir)", "answer": ["avez"], "en": "You're right, madam." },
+  { "prompt": "Quel âge ___-tu ? (avoir)", "answer": ["as"], "en": "How old are you?" },
+  { "prompt": "Mon frère et moi, nous ___ peur du chien. (avoir)", "answer": ["avons"], "en": "My brother and I are afraid of the dog." },
+  { "prompt": "Ma grand-mère ___ quatre-vingts ans. (avoir)", "answer": ["a"], "en": "My grandmother is eighty." }
+]

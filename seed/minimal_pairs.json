@@ -19,5 +19,125 @@
       { "fr": "loup", "en": "wolf" }
     ],
     "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "an/on/in",
+    "level": "A1",
+    "words": [
+      { "fr": "vent", "en": "wind" },
+      { "fr": "vont", "en": "(they) go" },
+      { "fr": "vin", "en": "wine" },
+      { "fr": "lent", "en": "slow" },
+      { "fr": "long", "en": "long" },
+      { "fr": "lin", "en": "linen" },
+      { "fr": "sans", "en": "without" },
+      { "fr": "son", "en": "sound; his, her" },
+      { "fr": "saint", "en": "saint" },
+      { "fr": "banc", "en": "bench" },
+      { "fr": "bon", "en": "good" },
+      { "fr": "bain", "en": "bath" },
+      { "fr": "temps", "en": "time; weather" },
+      { "fr": "ton", "en": "your; tone" },
+      { "fr": "teint", "en": "complexion" },
+      { "fr": "paon", "en": "peacock" },
+      { "fr": "pont", "en": "bridge" },
+      { "fr": "pain", "en": "bread" },
+      { "fr": "rang", "en": "row" },
+      { "fr": "rond", "en": "round" },
+      { "fr": "rein", "en": "kidney" }
+    ],
+    "groups": [[0, 1, 2], [3, 4, 5], [6, 7, 8], [9, 10, 11], [12, 13, 14], [15, 16, 17], [18, 19, 20]]
+  },
+  {
+    "contrast": "é/è",
+    "level": "A1",
+    "words": [
+      { "fr": "et", "en": "and" },
+      { "fr": "est", "en": "is" },
+      { "fr": "fée", "en": "fairy" },
+      { "fr": "fait", "en": "does, makes" },
+      { "fr": "pré", "en": "meadow" },
+      { "fr": "prêt", "en": "ready" },
+      { "fr": "été", "en": "summer; been" },
+      { "fr": "était", "en": "was" },
+      { "fr": "parlé", "en": "spoken" },
+      { "fr": "parlait", "en": "was speaking" },
+      { "fr": "allé", "en": "gone" },
+      { "fr": "allait", "en": "was going" },
+      { "fr": "épée", "en": "sword" },
+      { "fr": "épais", "en": "thick" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "le/les",
+    "level": "A1",
+    "words": [
+      { "fr": "le livre", "en": "the book" },
+      { "fr": "les livres", "en": "the books" },
+      { "fr": "le chat", "en": "the cat" },
+      { "fr": "les chats", "en": "the cats" },
+      { "fr": "le garçon", "en": "the boy" },
+      { "fr": "les garçons", "en": "the boys" },
+      { "fr": "le stylo", "en": "the pen" },
+      { "fr": "les stylos", "en": "the pens" },
+      { "fr": "le chien", "en": "the dog" },
+      { "fr": "les chiens", "en": "the dogs" },
+      { "fr": "le sac", "en": "the bag" },
+      { "fr": "les sacs", "en": "the bags" },
+      { "fr": "le cahier", "en": "the notebook" },
+      { "fr": "les cahiers", "en": "the notebooks" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
+  },
+  {
+    "contrast": "de/des/deux",
+    "level": "A1",
+    "words": [
+      { "fr": "de", "en": "of, from" },
+      { "fr": "des", "en": "some (plural)" },
+      { "fr": "deux", "en": "two" },
+      { "fr": "ce", "en": "this" },
+      { "fr": "ces", "en": "these" },
+      { "fr": "ceux", "en": "those" },
+      { "fr": "je", "en": "I" },
+      { "fr": "j'ai", "en": "I have" },
+      { "fr": "jeu", "en": "game" },
+      { "fr": "ne", "en": "not (ne ... pas)" },
+      { "fr": "nez", "en": "nose" },
+      { "fr": "nœud", "en": "knot" },
+      { "fr": "me", "en": "me, myself" },
+      { "fr": "mes", "en": "my (plural)" },
+      { "fr": "te", "en": "you, yourself" },
+      { "fr": "tes", "en": "your (plural, informal)" },
+      { "fr": "fée", "en": "fairy" },
+      { "fr": "feu", "en": "fire" },
+      { "fr": "blé", "en": "wheat" },
+      { "fr": "bleu", "en": "blue" }
+    ],
+    "groups": [[0, 1, 2], [3, 4, 5], [6, 7, 8], [9, 10, 11], [12, 13], [14, 15], [16, 17], [18, 19]]
+  },
+  {
+    "contrast": "silent final consonants",
+    "level": "A1",
+    "words": [
+      { "fr": "petit", "en": "small (m), final t silent" },
+      { "fr": "petite", "en": "small (f), t pronounced" },
+      { "fr": "grand", "en": "big (m), final d silent" },
+      { "fr": "grande", "en": "big (f), d pronounced" },
+      { "fr": "vert", "en": "green (m), final t silent" },
+      { "fr": "verte", "en": "green (f), t pronounced" },
+      { "fr": "gris", "en": "grey (m), final s silent" },
+      { "fr": "grise", "en": "grey (f), s pronounced z" },
+      { "fr": "chaud", "en": "hot (m), final d silent" },
+      { "fr": "chaude", "en": "hot (f), d pronounced" },
+      { "fr": "français", "en": "French (m), final s silent" },
+      { "fr": "française", "en": "French (f), s pronounced z" },
+      { "fr": "mauvais", "en": "bad (m), final s silent" },
+      { "fr": "mauvaise", "en": "bad (f), s pronounced z" },
+      { "fr": "froid", "en": "cold (m), final d silent" },
+      { "fr": "froide", "en": "cold (f), d pronounced" }
+    ],
+    "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13], [14, 15]]
   }
 ]
