@@ -114,13 +114,17 @@ async function readList(file) {
   return list;
 }
 
+export function loadScenarios(dir) {
+  return readList(path.join(dir, 'scenarios.json'));
+}
+
 export async function loadSeed(dir) {
   return {
     units: await loadUnits(dir),
     lessons: await loadLessons(dir),
     pairs: await readList(path.join(dir, 'minimal_pairs.json')),
     readings: await loadReadings(dir),
-    scenarios: await readList(path.join(dir, 'scenarios.json')),
+    scenarios: await loadScenarios(dir),
   };
 }
 

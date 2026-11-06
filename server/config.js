@@ -1,3 +1,7 @@
+import { fileURLToPath } from 'node:url';
+
+export const SEED_DIR = fileURLToPath(new URL('../seed/', import.meta.url));
+
 export const DEFAULTS = {
   port: 3000,
   tz: 'Asia/Hong_Kong',
@@ -17,6 +21,7 @@ export function loadConfig(env = process.env) {
     databaseUrl: env.DATABASE_URL || null,
     testDatabaseUrl: env.TEST_DATABASE_URL || null,
     tz: env.TZ || DEFAULTS.tz,
+    seedDir: SEED_DIR,
     llm: {
       baseUrl: env.LLM_BASE_URL || DEFAULTS.llmBaseUrl,
       model: env.LLM_MODEL || DEFAULTS.llmModel,

@@ -1,7 +1,12 @@
 import { fileURLToPath } from 'node:url';
 import express from 'express';
+import { chatRoutes } from './routes/chat.js';
+import { feedbackRoutes } from './routes/feedback.js';
 import { healthRoutes } from './routes/health.js';
+import { lessonsRoutes } from './routes/lessons.js';
 import { devLevelRoutes, levelsRoutes } from './routes/levels.js';
+import { pairsRoutes } from './routes/pairs.js';
+import { readingRoutes } from './routes/reading.js';
 import { sessionRoutes } from './routes/session.js';
 import { settingsRoutes } from './routes/settings.js';
 
@@ -12,7 +17,11 @@ export function createApp({ pool, llm, config, logError = console.error }) {
   const app = express();
   app.use(express.json());
 
-  app.use('/api', sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps));
+  app.use(
+    '/api',
+    sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps),
+    lessonsRoutes(deps), pairsRoutes(deps), readingRoutes(deps), feedbackRoutes(deps), chatRoutes(deps),
+  );
   if (process.env.NODE_ENV !== 'production') app.use('/api', devLevelRoutes(deps));
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
   app.use(express.static(PUBLIC_DIR));

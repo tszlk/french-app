@@ -36,7 +36,7 @@ function pick(list) {
   return list[Math.floor(Math.random() * list.length)];
 }
 
-async function withTransaction(pool, fn) {
+export async function withTransaction(pool, fn) {
   const client = await pool.connect();
   try {
     await client.query('begin');

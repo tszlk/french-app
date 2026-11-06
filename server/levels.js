@@ -81,6 +81,12 @@ export async function getLevelsState(db) {
   return Object.fromEntries(rows.map((r) => [r.cefr_level, r]));
 }
 
+// The lowest level not yet completed; A1 before any levels_state rows exist.
+export async function currentLevel(db) {
+  const state = await getLevelsState(db);
+  return LEVELS.find((level) => !state[level]?.completed_at) ?? LEVELS.at(-1);
+}
+
 export function phaseStatus(levels, levelsState, settings, now) {
   const builtUpTo = settings.built_up_to;
   const { phase } = settings;

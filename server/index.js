@@ -1,12 +1,9 @@
 import 'dotenv/config';
-import { fileURLToPath } from 'node:url';
 import { createApp } from './app.js';
 import { loadConfig } from './config.js';
 import { createPool, ensureDatabase, maskUrl, migrate } from './db.js';
 import { createLlmClient } from './llm.js';
 import { applySeed, loadSeed, validateSeed } from './seed.js';
-
-const SEED_DIR = fileURLToPath(new URL('../seed/', import.meta.url));
 
 const config = loadConfig();
 if (!config.databaseUrl) {
@@ -41,7 +38,7 @@ function describe(err) {
 async function seedIfEmpty(pool) {
   const { rows: [{ n }] } = await pool.query('select count(*)::int as n from items');
   if (n > 0) return;
-  const seed = await loadSeed(SEED_DIR);
+  const seed = await loadSeed(config.seedDir);
   const errors = validateSeed(seed);
   if (errors.length) {
     console.error(`Seed has ${errors.length} error(s):`);
