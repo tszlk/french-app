@@ -1,0 +1,18 @@
+[
+  { "prompt": "Je ___ au cinéma ce soir. (aller)", "answer": ["vais"], "en": "I'm going to the cinema tonight." },
+  { "prompt": "Tu ___ à la plage demain ? (aller)", "answer": ["vas"], "en": "Are you going to the beach tomorrow?" },
+  { "prompt": "Elle ___ au marché le samedi. (aller)", "answer": ["va"], "en": "She goes to the market on Saturdays." },
+  { "prompt": "Nous ___ chez nos grands-parents. (aller)", "answer": ["allons"], "en": "We're going to our grandparents' house." },
+  { "prompt": "Vous ___ bien, madame ? (aller)", "answer": ["allez"], "en": "Are you well, madam?" },
+  { "prompt": "Ils ___ à l'école à pied. (aller)", "answer": ["vont"], "en": "They walk to school." },
+  { "prompt": "Ce soir, je ___ un film. (futur proche: regarder)", "answer": ["vais regarder"], "en": "Tonight I'm going to watch a film." },
+  { "prompt": "Nous ___ en Italie cet été. (futur proche: voyager)", "answer": ["allons voyager"], "en": "We're going to travel to Italy this summer." },
+  { "prompt": "Demain, il ___ beau. (futur proche: faire)", "answer": ["va faire"], "en": "Tomorrow the weather is going to be nice." },
+  { "prompt": "Tu ___ quoi ce week-end ? (futur proche: faire)", "answer": ["vas faire"], "en": "What are you going to do this weekend?" },
+  { "prompt": "Elles ___ le train de huit heures. (futur proche: prendre)", "answer": ["vont prendre"], "en": "They're going to take the eight o'clock train." },
+  { "prompt": "Vous ___ une table ? (futur proche: réserver)", "answer": ["allez réserver"], "en": "Are you going to book a table?" },
+  { "prompt": "On ___ au restaurant ce soir. (futur proche: manger)", "answer": ["va manger"], "en": "We're going to eat at the restaurant tonight." },
+  { "prompt": "Je ___ travailler demain. (futur proche, negative)", "answer": ["ne vais pas"], "en": "I'm not going to work tomorrow." },
+  { "prompt": "Ils ___ venir à la fête. (futur proche, negative)", "answer": ["ne vont pas"], "en": "They're not going to come to the party." },
+  { "prompt": "Elle va arriver ___ trois jours. (in)", "answer": ["dans"], "en": "She's going to arrive in three days." }
+]

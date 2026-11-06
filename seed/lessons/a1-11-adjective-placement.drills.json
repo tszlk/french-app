@@ -1,0 +1,18 @@
+[
+  { "prompt": "J'habite dans un ___. (appartement + petit)", "answer": ["petit appartement"], "en": "I live in a small flat." },
+  { "prompt": "Nous avons une ___. (maison + grand)", "answer": ["grande maison"], "en": "We have a big house." },
+  { "prompt": "Ils ont un ___. (canapé + confortable)", "answer": ["canapé confortable"], "en": "They have a comfortable sofa." },
+  { "prompt": "Ils ont une ___. (cuisine + moderne)", "answer": ["cuisine moderne"], "en": "They have a modern kitchen." },
+  { "prompt": "Il y a un ___ dans le salon. (tapis + rouge)", "answer": ["tapis rouge"], "en": "There's a red rug in the living room." },
+  { "prompt": "Elle a une ___. (chambre + joli)", "answer": ["jolie chambre"], "en": "She has a pretty bedroom." },
+  { "prompt": "Ils habitent dans un ___. (immeuble + vieux)", "answer": ["vieil immeuble"], "en": "They live in an old building." },
+  { "prompt": "C'est un ___ ! (appartement + beau)", "answer": ["bel appartement"], "en": "It's a beautiful flat!" },
+  { "prompt": "Nous avons un ___. (voisin + nouveau)", "answer": ["nouveau voisin"], "en": "We have a new neighbour." },
+  { "prompt": "Elle a un ___. (ami + nouveau)", "answer": ["nouvel ami"], "en": "She has a new friend." },
+  { "prompt": "Je cherche un ___. (appartement + clair)", "answer": ["appartement clair"], "en": "I'm looking for a bright flat." },
+  { "prompt": "Mes parents ont un ___. (jardin + grand)", "answer": ["grand jardin"], "en": "My parents have a big garden." },
+  { "prompt": "Il y a une ___ sur la table. (lampe + blanc)", "answer": ["lampe blanche"], "en": "There's a white lamp on the table." },
+  { "prompt": "Quelle ___ ! (maison + beau)", "answer": ["belle maison"], "en": "What a beautiful house!" },
+  { "prompt": "Ma grand-mère a un ___. (fauteuil + vieux)", "answer": ["vieux fauteuil"], "en": "My grandmother has an old armchair." },
+  { "prompt": "C'est un ___. (quartier + calme)", "answer": ["quartier calme"], "en": "It's a quiet neighbourhood." }
+]

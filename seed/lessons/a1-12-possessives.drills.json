@@ -1,0 +1,21 @@
+[
+  { "prompt": "C'est ___ frère, Thomas. (my)", "answer": ["mon"], "en": "This is my brother, Thomas." },
+  { "prompt": "Voici ___ sœur. (my)", "answer": ["ma"], "en": "Here's my sister." },
+  { "prompt": "Je te présente ___ parents. (my)", "answer": ["mes"], "en": "Let me introduce my parents." },
+  { "prompt": "C'est ___ amie Julie. (my)", "answer": ["mon"], "en": "This is my friend Julie." },
+  { "prompt": "Où est ___ sac ? (your, tu)", "answer": ["ton"], "en": "Where's your bag?" },
+  { "prompt": "Comment s'appelle ___ copine ? (your, tu)", "answer": ["ta"], "en": "What's your girlfriend's name?" },
+  { "prompt": "Tu as ___ clés ? (your, tu)", "answer": ["tes"], "en": "Have you got your keys?" },
+  { "prompt": "Paul aime ___ maison. (his)", "answer": ["sa"], "en": "Paul likes his house." },
+  { "prompt": "Marie adore ___ chien. (her)", "answer": ["son"], "en": "Marie loves her dog." },
+  { "prompt": "Paul cherche ___ lunettes. (his)", "answer": ["ses"], "en": "Paul is looking for his glasses." },
+  { "prompt": "Elle aime beaucoup ___ école. (her)", "answer": ["son"], "en": "She really likes her school." },
+  { "prompt": "Nous aimons ___ quartier. (our)", "answer": ["notre"], "en": "We like our neighbourhood." },
+  { "prompt": "Ce sont ___ enfants. (our)", "answer": ["nos"], "en": "These are our children." },
+  { "prompt": "Monsieur, c'est ___ valise ? (your, vous)", "answer": ["votre"], "en": "Sir, is this your suitcase?" },
+  { "prompt": "Vous avez ___ billets ? (your, vous)", "answer": ["vos"], "en": "Do you have your tickets?" },
+  { "prompt": "Ils vendent ___ voiture. (their)", "answer": ["leur"], "en": "They're selling their car." },
+  { "prompt": "Les enfants jouent avec ___ amis. (their)", "answer": ["leurs"], "en": "The children are playing with their friends." },
+  { "prompt": "Ce sac est à ___. (me)", "answer": ["moi"], "en": "This bag is mine." },
+  { "prompt": "C'est à qui ? — C'est à ___. (him)", "answer": ["lui"], "en": "Whose is it? — It's his." }
+]

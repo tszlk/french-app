@@ -1,0 +1,20 @@
+[
+  { "prompt": "J'habite ___ Paris. (city)", "answer": ["à"], "en": "I live in Paris." },
+  { "prompt": "Elle travaille ___ Londres. (city)", "answer": ["à"], "en": "She works in London." },
+  { "prompt": "Nous allons ___ France. (country)", "answer": ["en"], "en": "We're going to France." },
+  { "prompt": "Ils habitent ___ Espagne. (country)", "answer": ["en"], "en": "They live in Spain." },
+  { "prompt": "Mon oncle habite ___ Canada. (country)", "answer": ["au"], "en": "My uncle lives in Canada." },
+  { "prompt": "Tu vas ___ Japon cet été ? (country)", "answer": ["au"], "en": "Are you going to Japan this summer?" },
+  { "prompt": "Ma cousine habite ___ États-Unis. (country)", "answer": ["aux"], "en": "My cousin lives in the United States." },
+  { "prompt": "Je vais ___ cinéma ce soir. (à + le)", "answer": ["au"], "en": "I'm going to the cinema tonight." },
+  { "prompt": "Il va ___ gare. (à + la)", "answer": ["à la"], "en": "He's going to the station." },
+  { "prompt": "Les enfants sont ___ école. (à + l')", "answer": ["à l'"], "en": "The children are at school." },
+  { "prompt": "Je vais ___ toilettes. (à + les)", "answer": ["aux"], "en": "I'm going to the toilet." },
+  { "prompt": "On va ___ parc ? (à + le)", "answer": ["au"], "en": "Shall we go to the park?" },
+  { "prompt": "Ma mère est ___ hôpital. (à + l')", "answer": ["à l'"], "en": "My mother is in hospital." },
+  { "prompt": "Nous allons ___ banque. (à + la)", "answer": ["à la"], "en": "We're going to the bank." },
+  { "prompt": "Ce soir, on mange ___ moi. (at my place)", "answer": ["chez"], "en": "Tonight we're eating at my place." },
+  { "prompt": "Je vais ___ le médecin. (to the doctor's)", "answer": ["chez"], "en": "I'm going to the doctor's." },
+  { "prompt": "Je viens ___ Canada. (from)", "answer": ["du"], "en": "I come from Canada." },
+  { "prompt": "Elle vient ___ Italie. (from)", "answer": ["d'"], "en": "She comes from Italy." }
+]

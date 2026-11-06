@@ -52,7 +52,7 @@
       "example_fr": "Est-ce que je peux entrer ?", "example_en": "Can I come in?" },
     { "fr": "vouloir", "en": ["to want", "to wish"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Tu veux un café ?", "example_en": "Do you want a coffee?" },
-    { "fr": "savoir", "en": ["to know", "to know how to"], "kind": "word", "pos": "verb", "gender": null,
+    { "fr": "savoir", "en": ["to know (a fact)", "to know", "to know how to"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Tu sais où est Paul ?", "example_en": "Do you know where Paul is?" },
     { "fr": "dire", "en": ["to say", "to tell"], "kind": "word", "pos": "verb", "gender": null,
       "example_fr": "Qu'est-ce que tu dis ?", "example_en": "What are you saying?" },
