@@ -100,7 +100,10 @@ describe('applySeed', () => {
   test('is idempotent and never touches cards', async () => {
     const first = await applySeed(pool, seed);
     const unitItems = seed.units.flatMap((u) => u.items).length;
-    assert.deepEqual(first, { items: unitItems + 10, lessons: 1, pairs: 1, readings: 1 });
+    assert.deepEqual(first, {
+      items: unitItems + 10, lessons: 1, pairs: 1, readings: 1,
+      removed: { items: 0, lessons: 0, pairs: 0, readings: 0 },
+    });
 
     const count = async () => (await pool.query('select count(*)::int as n from items')).rows[0].n;
     const before = await count();
@@ -150,5 +153,64 @@ describe('applySeed', () => {
     assert.deepEqual(pair.groups, seed.pairs[0].groups);
     const { rows: [reading] } = await pool.query('select cefr_level, source from readings');
     assert.deepEqual(reading, { cefr_level: 'A2', source: 'curated' });
+  });
+
+  test('an edited drill prompt replaces its old row instead of duplicating it', async () => {
+    const edited = structuredClone(seed);
+    const drill = edited.lessons[0].drills.at(-1);
+    const oldPrompt = drill.prompt;
+    drill.prompt = `${oldPrompt} (edited)`;
+    const total = async () => (await pool.query('select count(*)::int as n from items')).rows[0].n;
+    const before = await total();
+    try {
+      const counts = await applySeed(pool, edited);
+      const { rows } = await pool.query(
+        'select prompt from items where lesson_slug = $1 and prompt like $2',
+        [edited.lessons[0].slug, `${oldPrompt}%`],
+      );
+      assert.deepEqual(rows, [{ prompt: drill.prompt }]);
+      assert.equal(await total(), before);
+      assert.deepEqual(counts.removed, { items: 1, lessons: 0, pairs: 0, readings: 0 });
+    } finally {
+      await applySeed(pool, seed);
+    }
+  });
+
+  test('removes curated rows gone from the seed, keeping progress and other sources', async () => {
+    const { rows: [carded] } = await pool.query(
+      `insert into items (kind, fr, en, cefr_level, source) values ('word', 'vieux', '{old}', 'A1', 'curated') returning id`,
+    );
+    await pool.query(`insert into cards (item_id, direction) values ($1, 'recog')`, [carded.id]);
+    await pool.query(
+      `insert into items (kind, fr, en, cefr_level, source) values
+         ('word', 'ancien', '{former}', 'A1', 'curated'), ('word', 'lexical', '{lexical}', 'B1', 'lexique'),
+         ('word', 'mien', '{mine}', 'A2', 'user')`,
+    );
+    await pool.query(`insert into lessons (slug, cefr_level, title, body_md) values ('gone', 'A1', 'Gone', 'x')`);
+    await pool.query(
+      `insert into minimal_pairs (contrast, cefr_level, words) values
+         ('gone', 'A1', '[]'), ('played', 'A1', '[{"fr":"a","en":"a"}]')`,
+    );
+    await pool.query(
+      `insert into pair_log (pair_id, played, chosen, correct) select id, 'a', 'a', true from minimal_pairs where contrast = 'played'`,
+    );
+    await pool.query(
+      `insert into readings (cefr_level, title, body_fr, read_at) values ('A2', 'Gone', 'x', null), ('A2', 'Read', 'x', now())`,
+    );
+    try {
+      const counts = await applySeed(pool, seed);
+      assert.deepEqual(counts.removed, { items: 1, lessons: 1, pairs: 1, readings: 1 });
+      const { rows: items } = await pool.query(`select fr from items where fr in ('vieux', 'ancien', 'lexical', 'mien') order by fr`);
+      assert.deepEqual(items.map((r) => r.fr), ['lexical', 'mien', 'vieux']);
+      assert.equal((await pool.query(`select 1 from lessons where slug = 'gone'`)).rowCount, 0);
+      const { rows: pairs } = await pool.query(`select contrast from minimal_pairs where contrast in ('gone', 'played')`);
+      assert.deepEqual(pairs.map((r) => r.contrast), ['played']);
+      const { rows: readings } = await pool.query(`select title from readings where title in ('Gone', 'Read')`);
+      assert.deepEqual(readings.map((r) => r.title), ['Read']);
+    } finally {
+      await pool.query(`delete from items where fr in ('vieux', 'lexical', 'mien')`);
+      await pool.query(`delete from minimal_pairs where contrast = 'played'`);
+      await pool.query(`delete from readings where title = 'Read'`);
+    }
   });
 });

@@ -313,7 +313,8 @@ const UPSERT_ITEM = `
     freq_rank = excluded.freq_rank,
     gender = excluded.gender,
     example_fr = coalesce(excluded.example_fr, items.example_fr),
-    example_en = coalesce(excluded.example_en, items.example_en)`;
+    example_en = coalesce(excluded.example_en, items.example_en)
+  returning id`;
 
 const UPSERT_LESSON = `
   insert into lessons (slug, cefr_level, unit, sort_order, title, body_md)
@@ -332,29 +333,65 @@ const UPSERT_READING = `
   values ($1, $2, $3, $4)
   on conflict (cefr_level, title) do update set body_fr = excluded.body_fr, body_en = excluded.body_en`;
 
+// Removes curated content the seed no longer has, unless the learner's progress refers to it:
+// items with cards, lessons whose items remain, pair sets with trials and readings already read.
+async function pruneSeed(client, seed, itemIds) {
+  const rowCount = async (sql, params) => (await client.query(sql, params)).rowCount;
+  return {
+    items: await rowCount(
+      `delete from items i
+        where i.source = 'curated' and i.kind in ('word', 'phrase', 'grammar_drill')
+          and not (i.id = any($1::int[]))
+          and not exists (select 1 from cards c where c.item_id = i.id)`,
+      [itemIds],
+    ),
+    lessons: await rowCount(
+      `delete from lessons l
+        where not (l.slug = any($1::text[]))
+          and not exists (select 1 from items i where i.lesson_slug = l.slug)`,
+      [seed.lessons.map((l) => l.slug)],
+    ),
+    pairs: await rowCount(
+      `delete from minimal_pairs p
+        where (p.contrast, p.cefr_level) not in (select * from unnest($1::text[], $2::text[]))
+          and not exists (select 1 from pair_log pl where pl.pair_id = p.id)`,
+      [seed.pairs.map((s) => s.contrast), seed.pairs.map((s) => s.level)],
+    ),
+    readings: await rowCount(
+      `delete from readings r
+        where r.source = 'curated' and r.read_at is null
+          and (r.cefr_level, r.title) not in (select * from unnest($1::text[], $2::text[]))`,
+      [seed.readings.map((r) => r.level), seed.readings.map((r) => r.title)],
+    ),
+  };
+}
+
 export async function applySeed(pool, seed) {
   const counts = { items: 0, lessons: 0, pairs: 0, readings: 0 };
+  const itemIds = [];
   const client = await pool.connect();
   try {
     await client.query('begin');
+    const upsertItem = async (params) => {
+      itemIds.push((await client.query(UPSERT_ITEM, params)).rows[0].id);
+      counts.items++;
+    };
     for (const unit of seed.units) {
       for (const item of unit.items) {
-        await client.query(UPSERT_ITEM, [
+        await upsertItem([
           item.kind, item.fr, item.alt_fr ?? [], item.en, null, null, unit.level, unit.unit,
           item.freq_rank ?? null, item.pos, item.gender ?? null, item.example_fr ?? null, item.example_en ?? null,
         ]);
-        counts.items++;
       }
     }
     for (const lesson of seed.lessons) {
       await client.query(UPSERT_LESSON, [lesson.slug, lesson.level, lesson.unit, lesson.order, lesson.title, lesson.body_md]);
       counts.lessons++;
       for (const drill of lesson.drills) {
-        await client.query(UPSERT_ITEM, [
+        await upsertItem([
           'grammar_drill', drill.answer[0], drill.answer.slice(1), [drill.en], drill.prompt, lesson.slug,
           lesson.level, lesson.unit, null, 'drill', null, null, null,
         ]);
-        counts.items++;
       }
     }
     for (const set of seed.pairs) {
@@ -365,6 +402,7 @@ export async function applySeed(pool, seed) {
       await client.query(UPSERT_READING, [reading.level, reading.title, reading.body_fr, reading.body_en ?? null]);
       counts.readings++;
     }
+    counts.removed = await pruneSeed(client, seed, itemIds);
     await client.query('commit');
   } catch (err) {
     await client.query('rollback').catch(() => {});

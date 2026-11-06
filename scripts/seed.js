@@ -33,9 +33,14 @@ try {
   pool = createPool(config.databaseUrl, config.tz);
   await migrate(pool);
   const counts = await applySeed(pool, seed);
+  const { removed } = counts;
   console.log(
     `Seeded ${counts.items} items, ${counts.lessons} lessons, ${counts.pairs} minimal-pair sets, ` +
       `${counts.readings} readings (${seed.scenarios.length} scenarios read from seed/scenarios.json).`,
+  );
+  console.log(
+    `Removed stale rows no longer in seed/: ${removed.items} items, ${removed.lessons} lessons, ` +
+      `${removed.pairs} minimal-pair sets, ${removed.readings} readings.`,
   );
 } catch (err) {
   console.error(`Seeding failed on ${maskUrl(config.databaseUrl)}: ${err.message || err.code}`);
