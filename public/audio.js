@@ -112,3 +112,13 @@ export async function play(item, { slow = false, voiceIndex } = {}) {
   const how = await playFile(item.audioUrl, slow ? slowRate : 1);
   return how === 'error' ? speak(text, { slow, voiceIndex }) : { voice: 'recording' };
 }
+
+// What to `play` for an item's example sentence: its own native recording when there is one
+// (exampleAudioUrl, never the word's audioUrl), otherwise speech.
+export function exampleSource(item) {
+  return { fr: item.exampleFr, audioUrl: item.exampleAudioUrl ?? null };
+}
+
+export function playExample(item, options) {
+  return play(exampleSource(item), options);
+}

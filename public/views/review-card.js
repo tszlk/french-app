@@ -1,5 +1,5 @@
 import { api, ApiError } from '../api.js';
-import { nextVoiceIndex, play, speak, stopAudio } from '../audio.js';
+import { nextVoiceIndex, play, playExample, stopAudio } from '../audio.js';
 import { diffHtml, hasMistakes } from '../lib/diff.js';
 import { childSignal, el, onKeys, toast } from '../lib/dom.js';
 import { isSpace, shouldHandleKey } from '../lib/keys.js';
@@ -44,7 +44,7 @@ function exampleBlock(card, voiceIndex) {
       card.exampleFr, ' ',
       el('button', {
         type: 'button', class: 'btn-inline', title: 'Play the example',
-        onclick: () => speak(card.exampleFr, { voiceIndex }),
+        onclick: () => playExample(card, { voiceIndex }),
       }, '🔊')),
     card.exampleEn ? el('p', { class: 'example-en' }, card.exampleEn) : null);
 }

@@ -1,7 +1,7 @@
 import { createReadStream, createWriteStream } from 'node:fs';
 import { mkdir, rename, rm, stat } from 'node:fs/promises';
 import path from 'node:path';
-import { PassThrough, Readable } from 'node:stream';
+import { PassThrough, Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { StringDecoder } from 'node:string_decoder';
 import bz2 from 'unbzip2-stream';
@@ -12,8 +12,14 @@ export const EXAMPLE_MAX_WORDS = 12;
 
 // ---------- files ----------
 
-// Downloads url into dir under its own file name, unless that file is already there.
-export async function downloadOnce(url, dir, { fetchImpl = fetch } = {}) {
+export const DOWNLOAD_TIMEOUT_MS = 10 * 60_000;
+export const DOWNLOAD_STALL_MS = 60_000;
+
+// Downloads url into dir under its own file name, unless that file is already there. Fails when
+// the whole download takes longer than timeoutMs or no data arrives for stallMs.
+export async function downloadOnce(url, dir, {
+  fetchImpl = fetch, timeoutMs = DOWNLOAD_TIMEOUT_MS, stallMs = DOWNLOAD_STALL_MS,
+} = {}) {
   const file = path.join(dir, path.basename(new URL(url).pathname));
   try {
     if ((await stat(file)).size > 0) return { file, downloaded: false };
@@ -21,15 +27,37 @@ export async function downloadOnce(url, dir, { fetchImpl = fetch } = {}) {
     if (err.code !== 'ENOENT') throw err;
   }
   await mkdir(dir, { recursive: true });
-  const res = await fetchImpl(url);
-  if (!res.ok || !res.body) throw new Error(`Download of ${url} failed: HTTP ${res.status}`);
+
+  const controller = new AbortController();
+  const { signal } = controller;
+  const total = setTimeout(
+    () => controller.abort(new Error(`Download of ${url} took longer than ${timeoutMs / 1000} s`)), timeoutMs,
+  );
+  let stall;
+  const armStall = () => {
+    clearTimeout(stall);
+    stall = setTimeout(() => controller.abort(new Error(`Download of ${url} stalled for ${stallMs / 1000} s`)), stallMs);
+  };
+  const aborted = new Promise((_, reject) => signal.addEventListener('abort', () => reject(signal.reason), { once: true }));
   const part = `${file}.part`;
   try {
-    await pipeline(Readable.fromWeb(res.body), createWriteStream(part));
+    armStall();
+    const res = await Promise.race([fetchImpl(url, { signal }), aborted]);
+    if (!res.ok || !res.body) throw new Error(`Download of ${url} failed: HTTP ${res.status}`);
+    const watch = new Transform({
+      transform(chunk, _encoding, done) {
+        armStall();
+        done(null, chunk);
+      },
+    });
+    await pipeline(Readable.fromWeb(res.body), watch, createWriteStream(part), { signal });
     await rename(part, file);
   } catch (err) {
     await rm(part, { force: true });
-    throw err;
+    throw signal.aborted ? signal.reason : err;
+  } finally {
+    clearTimeout(total);
+    clearTimeout(stall);
   }
   return { file, downloaded: true };
 }
@@ -201,24 +229,28 @@ function matchGlosses(batch, replies) {
   return matched;
 }
 
-// Glosses lemmas in batches through the LLM. Stops at the first failed batch: what is
-// already glossed is kept and `offline` tells the caller to rerun later.
-export async function glossLemmas(llm, lemmas, { batchSize = GLOSS_BATCH, onProgress } = {}) {
+// Glosses lemmas in batches through the LLM. A failed batch (malformed reply, timeout) is skipped
+// and counted; the run stops early only when checkOnline then finds the LLM offline. Skipped
+// lemmas keep en [] and are retried by the next run.
+export async function glossLemmas(llm, lemmas, {
+  batchSize = GLOSS_BATCH, onProgress, checkOnline = () => llm.health(),
+} = {}) {
   const glosses = new Map();
-  if (lemmas.length === 0) return { glosses, offline: false };
-  if (!(await llm.health())) return { glosses, offline: true };
+  let failedBatches = 0;
+  if (lemmas.length === 0) return { glosses, failedBatches, offline: false };
+  if (!(await checkOnline())) return { glosses, failedBatches, offline: true };
   for (let i = 0; i < lemmas.length; i += batchSize) {
     const batch = lemmas.slice(i, i + batchSize);
-    let reply;
     try {
-      reply = await llm.chatJson(glossMessages(batch), ['glosses'], { temperature: 0.2 });
+      const reply = await llm.chatJson(glossMessages(batch), ['glosses'], { temperature: 0.2 });
+      for (const [key, en] of matchGlosses(batch, reply.glosses)) glosses.set(key, en);
     } catch {
-      return { glosses, offline: true };
+      failedBatches++;
+      if (!(await checkOnline())) return { glosses, failedBatches, offline: true };
     }
-    for (const [key, en] of matchGlosses(batch, reply.glosses)) glosses.set(key, en);
-    onProgress?.(Math.min(i + batchSize, lemmas.length), lemmas.length);
+    onProgress?.(Math.min(i + batchSize, lemmas.length), lemmas.length, failedBatches);
   }
-  return { glosses, offline: false };
+  return { glosses, failedBatches, offline: false };
 }
 
 // ---------- database ----------
@@ -256,7 +288,7 @@ const DELETE_STALE_LEXIQUE = `
      and not exists (select 1 from cards c where c.item_id = i.id)
      and (i.fr, coalesce(i.pos, ''), i.cefr_level) not in (select * from unnest($1::text[], $2::text[], $3::text[]))`;
 
-export async function importLexique(pool, entries, llm, { onProgress } = {}) {
+export async function importLexique(pool, entries, llm, { onProgress, checkOnline } = {}) {
   if (entries.length === 0) throw new Error('The Lexique file has no usable rows');
   const { rows: curated } = await pool.query(`select distinct fr from items where source = 'curated'`);
   const candidates = selectImports(entries, new Set(curated.map((r) => r.fr.toLowerCase())));
@@ -266,7 +298,7 @@ export async function importLexique(pool, entries, llm, { onProgress } = {}) {
   );
   const done = new Set(glossed.map((r) => glossKey(r.fr, r.pos)));
   const toGloss = candidates.filter((c) => !done.has(glossKey(c.lemma, c.pos)));
-  const { glosses, offline } = await glossLemmas(llm, toGloss, { onProgress });
+  const { glosses, failedBatches, offline } = await glossLemmas(llm, toGloss, { onProgress, checkOnline });
 
   const inserted = { B1: 0, B2: 0 };
   let updated = 0;
@@ -293,6 +325,7 @@ export async function importLexique(pool, entries, llm, { onProgress } = {}) {
     removed,
     toGloss: toGloss.length,
     glossed: glosses.size,
+    failedBatches,
     offline,
   };
 }
@@ -422,15 +455,29 @@ const UPDATE_ITEM_MEDIA = `
     example_audio_url = coalesce(example_audio_url, $5)
   where id = $1`;
 
-// Fills only what is missing: an example for items without one, audio_url when the item's fr is
-// a sentence with audio, and example_audio_url when its example is.
+// Sentence identity for audio: case, outer punctuation and spacing aside (« À bientôt ! » is
+// "à bientôt"), so a curated phrase gets the recording of the very same words, and nothing more.
+export const audioKey = (text) => normalizeSentence(text).toLowerCase().replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu, '');
+
+// Recordings by exact (normalised) sentence first, then by audioKey.
+function audioIndex(pairsMap) {
+  const exact = new Map();
+  const loose = new Map();
+  for (const [fr, { audioUrl }] of pairsMap) {
+    if (!audioUrl) continue;
+    const text = normalizeSentence(fr);
+    if (!exact.has(text)) exact.set(text, audioUrl);
+    const key = audioKey(fr);
+    if (key && !loose.has(key)) loose.set(key, audioUrl);
+  }
+  return (sentence) => exact.get(normalizeSentence(sentence)) ?? loose.get(audioKey(sentence)) ?? null;
+}
+
+// Fills only what is missing: an example for items without one, audio_url when the item's whole fr
+// is a sentence with audio, and example_audio_url when its example is.
 export async function attachExamples(pool, pairsMap) {
   const byToken = indexExamples(pairsMap);
-  const audioByText = new Map();
-  for (const [fr, { audioUrl }] of pairsMap) {
-    const key = normalizeSentence(fr);
-    if (audioUrl && !audioByText.has(key)) audioByText.set(key, audioUrl);
-  }
+  const recordingOf = audioIndex(pairsMap);
 
   const { rows: items } = await pool.query(
     `select id, fr, example_fr, audio_url, example_audio_url from items where kind <> 'grammar_drill' order by id`,
@@ -447,11 +494,9 @@ export async function attachExamples(pool, pairsMap) {
         counts.examples++;
       }
     }
-    const exampleAudio = item.example_audio_url === null && exampleFr !== null
-      ? audioByText.get(normalizeSentence(exampleFr)) ?? null
-      : null;
+    const exampleAudio = item.example_audio_url === null && exampleFr !== null ? recordingOf(exampleFr) : null;
     if (exampleAudio) counts.exampleAudio++;
-    const audio = item.audio_url === null ? audioByText.get(normalizeSentence(item.fr)) ?? null : null;
+    const audio = item.audio_url === null ? recordingOf(item.fr) : null;
     if (audio) counts.audio++;
     if (example || exampleAudio || audio) {
       updates.push([item.id, example?.fr ?? null, example?.en ?? null, audio, exampleAudio]);

@@ -1,4 +1,4 @@
-import { hasFrenchVoice, nextVoiceIndex, playRecording, speak, stopAudio } from '../audio.js';
+import { hasFrenchVoice, nextVoiceIndex, playExample, playRecording, stopAudio } from '../audio.js';
 import { childSignal, el, onKeys } from '../lib/dom.js';
 import { isSpace, shouldHandleKey } from '../lib/keys.js';
 import { NO_VOICE } from './dashboard.js';
@@ -55,7 +55,7 @@ export function shadowSentence(root, item, { signal, voiceIndex, position, last 
       el('p', { class: 'shadow-line', lang: 'fr' }, item.exampleFr),
       item.exampleEn ? el('p', { class: 'example-en' }, item.exampleEn) : null,
       el('p', { class: 'muted small' }, 'Listen to the model, then record yourself saying it the same way — rhythm and melody first.'),
-      hasFrenchVoice() ? null : el('p', { class: 'warn small' }, NO_VOICE),
+      hasFrenchVoice() || item.exampleAudioUrl ? null : el('p', { class: 'warn small' }, NO_VOICE),
       el('div', { class: 'card-audio shadow-controls' }, modelBtn, recordBtn, mineBtn),
       status,
       checkBtn
@@ -91,9 +91,9 @@ export function shadowSentence(root, item, { signal, voiceIndex, position, last 
     // The model sentence at normal speed, then slow.
     async function model() {
       const run = ++playing;
-      await speak(item.exampleFr, { voiceIndex });
+      await playExample(item, { voiceIndex });
       if (run !== playing || keys.signal.aborted) return;
-      await speak(item.exampleFr, { slow: true, voiceIndex });
+      await playExample(item, { slow: true, voiceIndex });
     }
 
     // My recording, then the model again.
@@ -102,7 +102,7 @@ export function shadowSentence(root, item, { signal, voiceIndex, position, last 
       const run = ++playing;
       const how = await playRecording(mine);
       if (run !== playing || how === 'stopped' || keys.signal.aborted) return;
-      await speak(item.exampleFr, { voiceIndex });
+      await playExample(item, { voiceIndex });
     }
 
     function silence() {

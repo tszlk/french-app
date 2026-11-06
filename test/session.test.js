@@ -267,7 +267,8 @@ describe('buildSession', () => {
     const bonjour = await cardOf('bonjour', 'recog');
     assert.equal(s.newItems[0].cardId, bonjour.id);
     assert.deepEqual(Object.keys(s.newItems[0]).sort(), [
-      'audioUrl', 'cardId', 'en', 'exampleEn', 'exampleFr', 'fr', 'gender', 'itemId', 'kind', 'level', 'pos', 'unit',
+      'audioUrl', 'cardId', 'en', 'exampleAudioUrl', 'exampleEn', 'exampleFr', 'fr', 'gender', 'itemId', 'kind', 'level',
+      'pos', 'unit',
     ]);
 
     assert.equal(s.lesson.slug, 'a1-01-etre');
@@ -280,7 +281,8 @@ describe('buildSession', () => {
     const drill = s.reviews.find((c) => c.prompt === 'Je ___ étudiant. (être)');
     assert.deepEqual({ ...drill, cardId: undefined, itemId: undefined }, {
       cardId: undefined, itemId: undefined, direction: 'drill', kind: 'grammar_drill', prompt: 'Je ___ étudiant. (être)',
-      answerLang: 'fr', audioUrl: null, exampleFr: null, exampleEn: null, gender: null, pos: 'drill', lessonSlug: 'a1-01-etre',
+      answerLang: 'fr', audioUrl: null, exampleFr: null, exampleEn: null, exampleAudioUrl: null, gender: null, pos: 'drill',
+      lessonSlug: 'a1-01-etre',
     });
     assert.equal(s.stats.dueToday, 10);
     assert.equal(s.stats.streak, 0);
@@ -309,6 +311,7 @@ describe('buildSession', () => {
 
   test('reviews: due cards ordered by local day, prod prompts carry a pos cue', async () => {
     await introduceItems(pool, NOV_6, TZ);
+    await pool.query(`update items set example_audio_url = '/madame.mp3' where example_fr = 'Bonsoir, madame Martin.'`);
     const nextDay = new Date(NOV_6.getTime() + DAY_MS);
     const s = await buildSession(pool, fakeLlm(), nextDay, CONFIG);
     const prod = s.reviews.filter((c) => c.direction === 'prod');
@@ -320,6 +323,8 @@ describe('buildSession', () => {
     assert.equal(madame.prompt, 'madam (noun, f)');
     assert.equal(madame.answerLang, 'fr');
     assert.equal(madame.gender, 'f');
+    assert.equal(madame.exampleAudioUrl, '/madame.mp3');
+    assert.equal(madame.audioUrl, null, 'the example recording is not the word’s audio');
     const etre = prod.find((c) => c.exampleFr === "Je suis content d'être ici.");
     assert.equal(etre.prompt, 'to be (verb)');
     const recogEtre = recog.find((c) => c.itemId === etre.itemId);

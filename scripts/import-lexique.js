@@ -8,6 +8,14 @@ import { createLlmClient } from '../server/llm.js';
 
 const LEXIQUE_URL = 'http://www.lexique.org/databases/Lexique383/Lexique383.tsv';
 const DATA_DIR = fileURLToPath(new URL('../data/', import.meta.url));
+const GLOSS_TIMEOUT_MS = 180_000;
+
+function glossNote({ offline, failedBatches }) {
+  const reasons = [];
+  if (failedBatches) reasons.push(`${failedBatches} batch${failedBatches === 1 ? '' : 'es'} failed`);
+  if (offline) reasons.push('LLM offline');
+  return reasons.length ? ` (${reasons.join(', ')} — rerun \`npm run import\` later)` : '';
+}
 
 const config = loadConfig();
 if (!config.databaseUrl) {
@@ -24,17 +32,19 @@ try {
   await ensureDatabase(config.databaseUrl);
   pool = createPool(config.databaseUrl, config.tz);
   await migrate(pool);
-  const llm = createLlmClient(config.llm);
+  // A 50-lemma batch on the local model can take far longer than a grading call.
+  const llm = createLlmClient({ ...config.llm, timeoutMs: GLOSS_TIMEOUT_MS });
   const r = await importLexique(pool, entries, llm, {
-    onProgress: (done, total) => console.log(`  glossing ${done} / ${total}`),
+    onProgress: (done, total, failed) => console.log(`  glossing ${done} / ${total}${failed ? ` (${failed} batches failed)` : ''}`),
+    // A fresh client probes for real: the importing client marks itself unhealthy after any failed batch.
+    checkOnline: () => createLlmClient(config.llm).health(),
   });
 
   console.log(
     `Lexique: parsed ${r.parsed} lemmas; ${r.candidates} uncurated B1/B2 lemmas; ` +
       `inserted B1 ${r.inserted.B1}, B2 ${r.inserted.B2}; updated ${r.updated}; removed ${r.removed} no longer selected.`,
   );
-  const rerun = r.offline ? ' (LLM offline — rerun `npm run import` later)' : '';
-  console.log(`glossed ${r.glossed} / ${r.toGloss}${rerun}`);
+  console.log(`glossed ${r.glossed} / ${r.toGloss}${glossNote(r)}`);
 } catch (err) {
   console.error(`Lexique import failed${pool ? ` on ${maskUrl(config.databaseUrl)}` : ''}: ${err.message || err.code}`);
   process.exitCode = 1;

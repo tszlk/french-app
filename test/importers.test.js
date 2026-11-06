@@ -1,11 +1,13 @@
 import { test, describe, before, after, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getTestPool } from './helpers/db.js';
 import { fakeLlm } from './helpers/fake-llm.js';
 import {
-  assignLevel, attachExamples, glossLemmas, importLexique, parseAudioIds, parseLexique, parseTatoebaPairs, readLines,
+  assignLevel, attachExamples, downloadOnce, glossLemmas, importLexique, parseAudioIds, parseLexique, parseTatoebaPairs, readLines,
   restoreLigature,
 } from '../server/importers.js';
 
@@ -69,7 +71,7 @@ describe('parseTatoebaPairs', () => {
   let pairs;
   before(async () => {
     const audioIds = parseAudioIds(await fixture('tatoeba-audio.tsv'));
-    assert.deepEqual([...audioIds], ['1', '3', '5']);
+    assert.deepEqual([...audioIds], ['1', '3', '5', '9']);
     pairs = parseTatoebaPairs(
       await fixture('tatoeba-fra.tsv'), await fixture('tatoeba-eng.tsv'), await fixture('tatoeba-links.tsv'), audioIds,
     );
@@ -171,6 +173,15 @@ describe('with the test database', () => {
       assert.deepEqual(counts, { examples: 0, audio: 2, exampleAudio: 1 });
     });
 
+    test('word audio matches ignoring case and outer punctuation, but only the whole sentence', async () => {
+      const bientot = await insertItem({ kind: 'phrase', fr: 'à bientôt', pos: 'expr', gender: null });
+      const part = await insertItem({ fr: 'bientôt', pos: 'adv', gender: null });
+      const counts = await attachExamples(pool, pairs);
+      assert.equal((await row(bientot)).audio_url, 'https://audio.tatoeba.org/sentences/fra/9.mp3');
+      assert.equal((await row(part)).audio_url, null);
+      assert.equal(counts.audio, 1);
+    });
+
     test('a second run changes nothing', async () => {
       await insertItem({ fr: 'chat' });
       await attachExamples(pool, pairs);
@@ -190,7 +201,8 @@ describe('with the test database', () => {
       const result = await importLexique(pool, entries, llm);
       assert.equal(llm.calls, 0);
       assert.deepEqual(result, {
-        parsed: 11, candidates: 9, inserted: { B1: 9, B2: 0 }, updated: 0, removed: 0, toGloss: 9, glossed: 0, offline: true,
+        parsed: 11, candidates: 9, inserted: { B1: 9, B2: 0 }, updated: 0, removed: 0, toGloss: 9, glossed: 0, failedBatches: 0,
+        offline: true,
       });
       const { rows } = await pool.query(
         `select fr, pos, gender, en, cefr_level, freq_rank, kind from items where source = 'lexique' order by freq_rank`,
@@ -216,7 +228,8 @@ describe('with the test database', () => {
       assert.equal(llm.calls, 1);
       assert.equal(llm.log[0].method, 'chatJson');
       assert.deepEqual(second, {
-        parsed: 11, candidates: 10, inserted: { B1: 0, B2: 0 }, updated: 10, removed: 0, toGloss: 10, glossed: 10, offline: false,
+        parsed: 11, candidates: 10, inserted: { B1: 0, B2: 0 }, updated: 10, removed: 0, toGloss: 10, glossed: 10,
+        failedBatches: 0, offline: false,
       });
       const { rows } = await pool.query(`select fr, en from items where source = 'lexique' and fr = 'livre'`);
       assert.deepEqual(rows, [{ fr: 'livre', en: ['livre (en)'] }]);
@@ -232,14 +245,25 @@ describe('with the test database', () => {
       await importLexique(pool, entries, fakeLlm({ healthy: false }));
       await insertItem({ fr: 'livre', cefr_level: 'A2' });
       await insertItem({ fr: 'avec', pos: 'prep', gender: null, cefr_level: 'A2' });
+      const { rows: [card] } = await pool.query(
+        `insert into cards (item_id, direction) select id, 'recog' from items where source = 'lexique' and fr = 'avec'
+         returning id`,
+      );
       await pool.query(
-        `insert into cards (item_id, direction) select id, 'recog' from items where source = 'lexique' and fr = 'avec'`,
+        `insert into review_log (card_id, rating, answer_given, correct, graded_by) values ($1, 'good', 'with', true, 'rule')`,
+        [card.id],
       );
       const result = await importLexique(pool, entries, fakeLlm({ healthy: false }));
       assert.equal(result.removed, 1);
       assert.equal(result.candidates, 8);
-      const { rows } = await pool.query(`select fr from items where source = 'lexique' and fr in ('livre', 'avec')`);
-      assert.deepEqual(rows, [{ fr: 'avec' }]);
+      const { rows } = await pool.query(
+        `select fr, source from items where fr in ('livre', 'avec') order by source, fr`,
+      );
+      assert.deepEqual(rows, [
+        { fr: 'avec', source: 'curated' }, { fr: 'livre', source: 'curated' }, { fr: 'avec', source: 'lexique' },
+      ]);
+      const { rows: log } = await pool.query('select card_id from review_log');
+      assert.deepEqual(log, [{ card_id: card.id }]);
     });
   });
 });
@@ -257,18 +281,76 @@ describe('glossLemmas', () => {
     assert.deepEqual(llm.log[0].requiredKeys, ['glosses']);
   });
 
-  test('stops at the first failed batch and reports the LLM offline', async () => {
+  // Batch 2 of 3 fails; the others gloss every lemma they are given.
+  function failingSecondBatch(failure) {
     let n = 0;
-    const llm = fakeLlm({
+    return fakeLlm({
       reply: (messages) => {
-        if (++n === 2) throw new Error('connection refused');
+        if (++n === 2) return failure();
         const list = JSON.parse(messages.at(-1).content.match(/\[[\s\S]*\]/)[0]);
         return { glosses: list.map(({ lemma }) => ({ lemma, en: ['g'] })) };
       },
     });
-    const { glosses, offline } = await glossLemmas(llm, lemmas);
+  }
+
+  test('skips a batch with a malformed reply and still glosses the batches after it', async () => {
+    const llm = failingSecondBatch(() => 'Sorry, here are the glosses: glosses = [mot50 …');
+    const { glosses, offline, failedBatches } = await glossLemmas(llm, lemmas);
+    assert.equal(llm.calls, 3);
+    assert.equal(failedBatches, 1);
+    assert.equal(offline, false);
+    assert.equal(glosses.size, 70);
+    assert.ok(glosses.has('mot49\tnoun') && !glosses.has('mot50\tnoun') && glosses.has('mot100\tnoun'));
+  });
+
+  test('stops after a failed batch only when the LLM is then found offline', async () => {
+    const llm = failingSecondBatch(() => { throw new Error('connection refused'); });
+    let probes = 0;
+    const { glosses, offline, failedBatches } = await glossLemmas(llm, lemmas, {
+      checkOnline: async () => ++probes === 1,
+    });
+    assert.equal(probes, 2, 'probed before starting and after the failure');
     assert.equal(llm.calls, 2);
+    assert.equal(failedBatches, 1);
     assert.equal(offline, true);
     assert.equal(glosses.size, 50);
+  });
+});
+
+describe('downloadOnce', () => {
+  let dir;
+  before(async () => {
+    dir = await mkdtemp(path.join(os.tmpdir(), 'importers-'));
+  });
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  test('downloads once, then reuses the file', async () => {
+    let fetches = 0;
+    const fetchImpl = async () => { fetches++; return new Response('a\tb\n'); };
+    const first = await downloadOnce('https://example.test/x/data.tsv', dir, { fetchImpl });
+    const second = await downloadOnce('https://example.test/x/data.tsv', dir, { fetchImpl });
+    assert.deepEqual([first.downloaded, second.downloaded, fetches], [true, false, 1]);
+    assert.equal(await readFile(first.file, 'utf8'), 'a\tb\n');
+  });
+
+  test('fails on a stalled download and leaves no file behind', async () => {
+    const fetchImpl = async () => new Response(new ReadableStream({
+      start(controller) { controller.enqueue(new TextEncoder().encode('partial')); },
+    }));
+    await assert.rejects(
+      downloadOnce('https://example.test/x/stalled.tsv', dir, { fetchImpl, stallMs: 50 }),
+      /stalled/,
+    );
+    assert.deepEqual((await readdir(dir)).filter((f) => f.startsWith('stalled')), []);
+  });
+
+  test('fails when the server never answers within the timeout', async () => {
+    const fetchImpl = () => new Promise(() => {});
+    await assert.rejects(
+      downloadOnce('https://example.test/x/silent.tsv', dir, { fetchImpl, timeoutMs: 50 }),
+      /took longer than/,
+    );
   });
 });

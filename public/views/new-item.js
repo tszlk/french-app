@@ -1,4 +1,4 @@
-import { play, speak, stopAudio } from '../audio.js';
+import { play, playExample, stopAudio } from '../audio.js';
 import { childSignal, el, onKeys } from '../lib/dom.js';
 import { isSpace, shouldHandleKey } from '../lib/keys.js';
 import { kbd } from './review-card.js';
@@ -17,6 +17,7 @@ export function recogCardFromItem(item) {
     audioUrl: item.audioUrl,
     exampleFr: item.exampleFr,
     exampleEn: item.exampleEn,
+    exampleAudioUrl: item.exampleAudioUrl,
     gender: item.gender,
     pos: item.pos,
     lessonSlug: null,
@@ -49,7 +50,7 @@ export function newItemIntro(root, item, { signal, voiceIndex, position }) {
       item.exampleFr
         ? el('div', { class: 'example' },
           el('p', { class: 'example-fr', lang: 'fr' }, item.exampleFr, ' ',
-            el('button', { type: 'button', class: 'btn-inline', title: 'Play the example', onclick: () => speak(item.exampleFr, { voiceIndex }) }, '🔊')),
+            el('button', { type: 'button', class: 'btn-inline', title: 'Play the example', onclick: () => playExample(item, { voiceIndex }) }, '🔊')),
           item.exampleEn ? el('p', { class: 'example-en' }, item.exampleEn) : null)
         : null,
       el('div', { class: 'card-actions' }, next)));
