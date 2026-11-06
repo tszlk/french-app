@@ -127,8 +127,14 @@ describe('introduceItems', () => {
   test('no new items come in while new_per_day untested recog cards are pending', async () => {
     await introduceItems(pool, NOV_6, TZ);
     assert.deepEqual(await introduceItems(pool, NOV_7_0030_HKT, TZ), [], '12 pending from yesterday');
+  });
+
+  test('pending words count against the quota, so the new block never exceeds new_per_day', async () => {
+    await introduceItems(pool, NOV_6, TZ);
     await pool.query(`update cards set reps = 1 where id = (select min(id) from cards where direction = 'recog')`);
-    assert.equal((await introduceItems(pool, NOV_7_0030_HKT, TZ)).length, 12, '11 pending is under the limit');
+    assert.equal((await introduceItems(pool, NOV_7_0030_HKT, TZ)).length, 1, '11 pending from yesterday');
+    assert.equal(await count(`select count(*)::int as n from cards where direction = 'recog' and reps = 0`), 12);
+    assert.deepEqual(await introduceItems(pool, new Date(NOV_7_0030_HKT.getTime() + 60_000), TZ), [], 'block full');
   });
 
   test("words added from a reading come first, whatever their level", async () => {

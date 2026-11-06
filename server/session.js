@@ -80,13 +80,12 @@ export async function introduceItems(pool, now, tz) {
         where direction in ('recog', 'drill') and (introduced_at at time zone $1)::date = $2::date`,
       [tz, today],
     );
-    const quota = settings.new_per_day - introducedToday;
-    if (quota <= 0) return [];
-    // Words introduced but never tested stay in the new block; a full block takes no more.
+    // Words introduced but never tested stay in the new block, which never grows past new_per_day.
     const { rows: [{ n: pending }] } = await client.query(
       `select count(*)::int as n from cards where direction = 'recog' and reps = 0`,
     );
-    if (pending >= settings.new_per_day) return [];
+    const quota = Math.min(settings.new_per_day - introducedToday, settings.new_per_day - pending);
+    if (quota <= 0) return [];
 
     const { rows: items } = await client.query(
       `select i.* from items i
