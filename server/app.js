@@ -1,6 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import express from 'express';
 import { healthRoutes } from './routes/health.js';
+import { devLevelRoutes, levelsRoutes } from './routes/levels.js';
 import { sessionRoutes } from './routes/session.js';
 import { settingsRoutes } from './routes/settings.js';
 
@@ -11,7 +12,8 @@ export function createApp({ pool, llm, config, logError = console.error }) {
   const app = express();
   app.use(express.json());
 
-  app.use('/api', sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps));
+  app.use('/api', sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps));
+  if (process.env.NODE_ENV !== 'production') app.use('/api', devLevelRoutes(deps));
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
   app.use(express.static(PUBLIC_DIR));
 

@@ -8,7 +8,7 @@ const LLM_MIN_WORDS = 3;
 
 const SYSTEM_PROMPT = `You grade a beginner's French. Reply ONLY with JSON {"correct":bool,"error_span":string,"error_type":one of [${ERROR_TYPES.join(',')}],"hint":string}. Accept any natural, grammatical answer that means the same as the English. The hint must not reveal the full answer; max 20 words.`;
 
-function acceptedAnswers(item, direction) {
+export function acceptedAnswers(item, direction) {
   return direction === 'recog' ? item.en : [item.fr, ...(item.alt_fr ?? [])];
 }
 

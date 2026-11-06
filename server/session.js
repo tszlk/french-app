@@ -1,4 +1,5 @@
 import { gradeAnswer } from './grade.js';
+import { levelsAndPhase } from './levels.js';
 import { LEVELS } from './seed.js';
 import { getSettings } from './settings.js';
 import { fromRow, newCardState, review, toRow } from './srs.js';
@@ -108,7 +109,7 @@ export async function introduceItems(pool, now, tz) {
 
 // ---------- DTOs ----------
 
-function prompt(row) {
+export function cardPrompt(row) {
   if (row.direction === 'recog') return row.fr;
   if (row.direction === 'drill') return row.prompt;
   const cue = row.pos === 'noun' && row.gender ? `noun, ${row.gender}` : row.pos;
@@ -121,7 +122,7 @@ function cardDto(row) {
     itemId: row.item_id,
     direction: row.direction,
     kind: row.kind,
-    prompt: prompt(row),
+    prompt: cardPrompt(row),
     answerLang: row.direction === 'recog' ? 'en' : 'fr',
     audioUrl: row.audio_url,
     exampleFr: row.example_fr,
@@ -281,7 +282,7 @@ export async function buildSession(pool, llm, now, config) {
   const reading = epochDay(today) % 2 === 1 ? await unreadReading(pool, levels) : null;
   const activity = reading ? 'reading' : 'shadow';
 
-  const [reviews, lesson, pairs, shadow, dueToday, streakDays, llmOnline] = await Promise.all([
+  const [reviews, lesson, pairs, shadow, dueToday, streakDays, llmOnline, { phase }] = await Promise.all([
     dueReviews(pool, now, tz, newCardIds),
     lessonFor(pool, newRows),
     pairTrials(pool, levels),
@@ -289,6 +290,7 @@ export async function buildSession(pool, llm, now, config) {
     dueTodayCount(pool, tz, today, newCardIds),
     streak(pool, now, tz, today),
     llm.health(),
+    levelsAndPhase(pool, now),
   ]);
 
   return {
@@ -299,7 +301,7 @@ export async function buildSession(pool, llm, now, config) {
     activity,
     shadow,
     reading,
-    phase: { kind: 'none', message: null },
+    phase,
     stats: { dueToday, streak: streakDays, llmOnline },
   };
 }

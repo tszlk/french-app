@@ -259,7 +259,7 @@ describe('buildSession', () => {
       Object.keys(s).sort(),
       ['activity', 'lesson', 'newItems', 'pairs', 'phase', 'reading', 'reviews', 'shadow', 'stats'],
     );
-    assert.deepEqual(s.phase, { kind: 'none', message: null });
+    assert.deepEqual(s.phase, { kind: 'none', message: null, builtUpTo: 'A2', nextLevel: 'B1', phase: 1 });
     assert.equal(s.stats.llmOnline, false);
 
     assert.equal(s.newItems.length, 12);
