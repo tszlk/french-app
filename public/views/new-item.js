@@ -1,5 +1,6 @@
 import { play, speak, stopAudio } from '../audio.js';
-import { childSignal, el, isTyping, onKeys } from '../lib/dom.js';
+import { childSignal, el, onKeys } from '../lib/dom.js';
+import { isSpace, shouldHandleKey } from '../lib/keys.js';
 import { kbd } from './review-card.js';
 
 const GENDER = { m: 'masculine', f: 'feminine' };
@@ -56,9 +57,9 @@ export function newItemIntro(root, item, { signal, voiceIndex, position }) {
     listen(false);
 
     onKeys(keys.signal, (e) => {
-      if (isTyping(e)) return;
-      if (e.key === 'Enter' && !e.repeat) { e.preventDefault(); done(); }
-      else if (e.code === 'Space') { e.preventDefault(); listen(e.shiftKey); }
+      if (!shouldHandleKey(e, { owned: [next] })) return;
+      if (e.key === 'Enter') { e.preventDefault(); if (!e.repeat) done(); }
+      else if (isSpace(e)) { e.preventDefault(); listen(e.shiftKey); }
       else if (!e.ctrlKey && (e.key === 's' || e.key === 'S')) { e.preventDefault(); listen(true); }
     });
 

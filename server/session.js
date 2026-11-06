@@ -10,6 +10,7 @@ const REVIEW_CAP = 150;
 const PAIR_TRIALS = 8;
 const PAIR_SETS = 4;
 const SHADOW_COUNT = 3;
+const FORECAST_DAYS = 7;
 const INTRODUCE_LOCK = 4_242_001;
 const CARD_FIELDS = ['due', 'stability', 'difficulty', 'scheduled_days', 'learning_steps', 'reps', 'lapses', 'state', 'last_review'];
 
@@ -244,13 +245,20 @@ async function shadowItems(pool) {
   return rows.map(itemDto);
 }
 
-async function dueTodayCount(pool, tz, today, excludeCardIds) {
-  const { rows: [{ n }] } = await pool.query(
-    `select count(*)::int as n from cards
-      where (due at time zone $1)::date <= $2::date and not (id = any($3::int[]))`,
-    [tz, today, excludeCardIds],
+// Cards due on each of the next FORECAST_DAYS local days, starting today; today also
+// takes everything overdue. Today's new-block recog cards are left out, as in the reviews.
+async function dueForecast(pool, tz, today, excludeCardIds) {
+  const { rows } = await pool.query(
+    `select greatest((due at time zone $1)::date, $2::date)::text as day, count(*)::int as n from cards
+      where (due at time zone $1)::date < $2::date + $3::int and not (id = any($4::int[]))
+      group by 1`,
+    [tz, today, FORECAST_DAYS, excludeCardIds],
   );
-  return n;
+  const counts = new Map(rows.map((r) => [r.day, r.n]));
+  return Array.from({ length: FORECAST_DAYS }, (_, i) => {
+    const day = new Date((epochDay(today) + i) * DAY_MS).toISOString().slice(0, 10);
+    return { day, due: counts.get(day) ?? 0 };
+  });
 }
 
 // Consecutive local days with a review, ending today or, if today has none yet, yesterday.
@@ -282,12 +290,12 @@ export async function buildSession(pool, llm, now, config) {
   const reading = epochDay(today) % 2 === 1 ? await unreadReading(pool, levels) : null;
   const activity = reading ? 'reading' : 'shadow';
 
-  const [reviews, lesson, pairs, shadow, dueToday, streakDays, llmOnline, { phase }] = await Promise.all([
+  const [reviews, lesson, pairs, shadow, forecast, streakDays, llmOnline, { phase }] = await Promise.all([
     dueReviews(pool, now, tz, newCardIds),
     lessonFor(pool, newRows),
     pairTrials(pool, levels),
     activity === 'shadow' ? shadowItems(pool) : [],
-    dueTodayCount(pool, tz, today, newCardIds),
+    dueForecast(pool, tz, today, newCardIds),
     streak(pool, now, tz, today),
     llm.health(),
     levelsAndPhase(pool, now),
@@ -302,7 +310,7 @@ export async function buildSession(pool, llm, now, config) {
     shadow,
     reading,
     phase,
-    stats: { dueToday, streak: streakDays, llmOnline },
+    stats: { dueToday: forecast[0].due, forecast, streak: streakDays, llmOnline },
   };
 }
 

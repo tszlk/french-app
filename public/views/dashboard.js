@@ -1,6 +1,7 @@
 import { api } from '../api.js';
 import { frenchVoices, voicesReady } from '../audio.js';
-import { el, isTyping, onKeys } from '../lib/dom.js';
+import { el, onKeys } from '../lib/dom.js';
+import { shouldHandleKey } from '../lib/keys.js';
 import { renderPhase } from './phase.js';
 import { kbd } from './review-card.js';
 
@@ -29,18 +30,16 @@ function streakLine(days) {
   return `${plural(days, 'day')} in a row.`;
 }
 
-// stats.forecast (when the API provides it) is [{ day: 'YYYY-MM-DD', due }] for the next 7 local days.
+// stats.forecast is [{ day: 'YYYY-MM-DD', due }] for 7 local days from today (overdue counted today).
 function forecastPanel(stats) {
-  const days = Array.isArray(stats.forecast) && stats.forecast.length
-    ? stats.forecast
-    : [{ day: null, due: stats.dueToday }];
+  const days = stats.forecast;
   const max = Math.max(1, ...days.map((d) => d.due));
   const label = (d, i) => {
     if (i === 0) return 'Today';
     return new Intl.DateTimeFormat('fr-FR', { weekday: 'short' }).format(new Date(`${d.day}T12:00:00`));
   };
   return el('section', { class: 'panel' },
-    el('h2', { class: 'section-title' }, days.length > 1 ? 'Due in the next 7 days' : 'Due today'),
+    el('h2', { class: 'section-title' }, 'Due in the next 7 days'),
     el('ol', { class: 'forecast', 'aria-label': 'Cards due per day' }, days.map((d, i) => el('li', {},
       el('span', { class: 'forecast-n' }, String(d.due)),
       el('span', { class: 'forecast-bar', style: `--h:${(d.due / max) * 100}%` }),
@@ -99,7 +98,7 @@ export async function dashboardView(root, { signal }) {
   if (!dialog) start.focus();
 
   onKeys(signal, (e) => {
-    if (e.key === 'Enter' && !isTyping(e) && !e.repeat && document.activeElement === document.body) {
+    if (e.key === 'Enter' && !e.repeat && shouldHandleKey(e)) {
       e.preventDefault();
       location.hash = '#/session';
     }

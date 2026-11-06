@@ -431,4 +431,39 @@ describe('buildSession', () => {
     assert.equal((await buildSession(pool, llm, NOV_7_0030_HKT, CONFIG)).stats.streak, 3, 'today not studied yet');
     assert.equal((await buildSession(pool, llm, new Date('2026-11-08T03:00:00Z'), CONFIG)).stats.streak, 0);
   });
+
+  test('forecast: cards due per local day for 7 days from today, overdue counted today', async () => {
+    await introduceItems(pool, NOV_6, TZ);
+    // Every card reviewed and parked beyond the window, then a few placed by hand.
+    await pool.query(`update cards set reps = 1, due = '2027-01-01T00:00:00Z'`);
+    const ids = (await pool.query('select id from cards order by id limit 5')).rows.map((r) => r.id);
+    const dues = [
+      '2026-11-05T03:00:00Z', // 5 Nov HKT: overdue → today
+      '2026-11-06T10:00:00Z', // 18:00 HKT 6 Nov: later today
+      '2026-11-06T15:59:00Z', // 23:59 HKT 6 Nov: still today
+      '2026-11-06T16:30:00Z', // 00:30 HKT 7 Nov: tomorrow, although still 6 Nov in UTC
+      '2026-11-09T03:00:00Z', // 9 Nov HKT: today + 3
+    ];
+    for (const [i, due] of dues.entries()) await pool.query('update cards set due = $2 where id = $1', [ids[i], due]);
+
+    const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+    assert.deepEqual(s.stats.forecast, [
+      { day: '2026-11-06', due: 3 },
+      { day: '2026-11-07', due: 1 },
+      { day: '2026-11-08', due: 0 },
+      { day: '2026-11-09', due: 1 },
+      { day: '2026-11-10', due: 0 },
+      { day: '2026-11-11', due: 0 },
+      { day: '2026-11-12', due: 0 },
+    ]);
+    assert.equal(s.stats.dueToday, s.stats.forecast[0].due);
+  });
+
+  test("forecast: today's bucket leaves out the recog cards of today's new block, like dueToday", async () => {
+    const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+    assert.equal(s.stats.forecast.length, 7);
+    assert.equal(s.stats.forecast[0].due, 10, 'the 10 drills; the 12 new recog cards are taught, not reviewed');
+    assert.equal(s.stats.forecast[1].due, 12, "tomorrow's prod cards");
+    assert.equal(s.stats.dueToday, 10);
+  });
 });

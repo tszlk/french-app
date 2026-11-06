@@ -1,7 +1,8 @@
 import { api, ApiError } from '../api.js';
 import { nextVoiceIndex, play, speak, stopAudio } from '../audio.js';
 import { diffHtml, hasMistakes } from '../lib/diff.js';
-import { childSignal, el, isTyping, onKeys, toast } from '../lib/dom.js';
+import { childSignal, el, onKeys, toast } from '../lib/dom.js';
+import { isSpace, shouldHandleKey } from '../lib/keys.js';
 
 const ACCENTS = ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'î', 'ï', 'ô', 'ù', 'û', 'œ'];
 
@@ -75,6 +76,7 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     let answerMs = 0;
     let answer = '';
     let result = null;
+    let continueBtn = null;
 
     const prompt = el('h2', { class: 'prompt', lang: card.direction === 'prod' ? 'en' : 'fr' }, promptContent(card));
     const input = el('input', {
@@ -111,19 +113,19 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     if (card.direction === 'recog') listen(false);
 
     onKeys(keys.signal, (e) => {
+      if (!shouldHandleKey(e, { owned: [input, checkBtn, continueBtn] })) return;
       if (e.key === 'Enter') {
         if (e.repeat) return;
         if (mode === 'answer') { e.preventDefault(); submit(); }
         else if (mode === 'done') { e.preventDefault(); finish(); }
         return;
       }
-      if (e.code === 'Space') {
-        if (isTyping(e) && !e.ctrlKey) return;
+      if (isSpace(e)) {
         e.preventDefault();
         listen(e.shiftKey);
         return;
       }
-      if (isTyping(e) || e.ctrlKey) return;
+      if (e.ctrlKey) return;
       if (e.key === 's' || e.key === 'S') { e.preventDefault(); listen(true); }
       else if (mode === 'rate' && (e.key === '1' || e.key === '2')) {
         e.preventDefault();
@@ -218,9 +220,9 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
         : null;
       feedback.replaceChildren(el('div', { class: `verdict ${ok ? 'verdict-ok' : 'verdict-miss'}` }, parts, explain));
       showExample();
-      const next = el('button', { type: 'button', class: 'btn btn-primary', onclick: () => finish() }, 'Continue ', kbd('Enter'));
-      actions.replaceChildren(...[whyBtn, next].filter(Boolean));
-      next.focus();
+      continueBtn = el('button', { type: 'button', class: 'btn btn-primary', onclick: () => finish() }, 'Continue ', kbd('Enter'));
+      actions.replaceChildren(...[whyBtn, continueBtn].filter(Boolean));
+      continueBtn.focus();
       if (card.direction !== 'recog') listen(false);
     }
 

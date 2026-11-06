@@ -29,11 +29,6 @@ export function toast(message, kind = 'info') {
   setTimeout(() => node.remove(), kind === 'error' ? 7000 : 3500);
 }
 
-export function isTyping(event) {
-  const t = event.target;
-  return t instanceof HTMLElement && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName));
-}
-
 // Keyboard shortcuts for the active screen, off while a dialog or the note box is open.
 export function onKeys(signal, handler) {
   document.addEventListener('keydown', (event) => {

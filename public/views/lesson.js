@@ -1,5 +1,6 @@
 import { api } from '../api.js';
-import { childSignal, el, escapeHtml, isTyping, onKeys, toast } from '../lib/dom.js';
+import { childSignal, el, escapeHtml, onKeys, toast } from '../lib/dom.js';
+import { shouldHandleKey } from '../lib/keys.js';
 import { setFeedbackContext } from './feedback.js';
 import { kbd } from './review-card.js';
 
@@ -127,7 +128,10 @@ export function lessonStep(root, lesson, { signal }) {
     root.replaceChildren(lessonSheet(lesson, next));
     next.focus({ preventScroll: true });
     onKeys(keys.signal, (e) => {
-      if (e.key === 'Enter' && !e.repeat && !isTyping(e)) { e.preventDefault(); done(); }
+      if (e.key === 'Enter' && shouldHandleKey(e, { owned: [next] })) {
+        e.preventDefault();
+        if (!e.repeat) done();
+      }
     });
     async function done() {
       if (busy) return;

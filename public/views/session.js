@@ -1,6 +1,7 @@
 import { api } from '../api.js';
 import { nextVoiceIndex, stopAudio } from '../audio.js';
-import { childSignal, el, formatClock, isTyping, onKeys, toast } from '../lib/dom.js';
+import { childSignal, el, formatClock, onKeys, toast } from '../lib/dom.js';
+import { shouldHandleKey } from '../lib/keys.js';
 import { setFeedbackContext } from './feedback.js';
 import { lessonStep } from './lesson.js';
 import { newItemIntro, recogCardFromItem } from './new-item.js';
@@ -148,14 +149,17 @@ export async function sessionView(root, { signal }) {
       if (rating && rating !== 'again') tally.right += 1;
     },
     tally,
-    // Resolves when `button` is clicked or Enter is pressed outside a text field.
+    // Resolves when `button` is clicked or Enter is pressed (unless another control has focus).
     wait: (button) => new Promise((resolve) => {
       const keys = childSignal(signal);
       const done = () => { keys.abort(); resolve(); };
       button.addEventListener('click', done, { once: true });
       button.focus();
       onKeys(keys.signal, (e) => {
-        if (e.key === 'Enter' && !e.repeat && !isTyping(e)) { e.preventDefault(); done(); }
+        if (e.key === 'Enter' && shouldHandleKey(e, { owned: [button] })) {
+          e.preventDefault();
+          if (!e.repeat) done();
+        }
       });
     }),
   };
@@ -185,7 +189,7 @@ export async function sessionView(root, { signal }) {
   stage.replaceChildren(node);
   back.focus();
   onKeys(signal, (e) => {
-    if (e.key === 'Enter' && !e.repeat && document.activeElement !== back) {
+    if (e.key === 'Enter' && !e.repeat && shouldHandleKey(e, { owned: [back] })) {
       e.preventDefault();
       location.hash = '#/';
     }
