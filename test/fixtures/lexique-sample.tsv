@@ -1,0 +1,22 @@
+ortho	phon	lemme	cgram	genre	nombre	freqlemfilms2	freqlemlivres	freqfilms2	freqlivres	infover
+est	E	être	VER			110	100	30	20	ind:pre:3s;
+suis	s4i	être	VER			110	100	25	15	ind:pre:1s;
+être	EtR	être	VER			110	100	10	10	inf;
+est	E	être	AUX			900	900	300	200	ind:pre:3s;
+chat	Sa	chat	NOM	m	s	70	30	60	30	
+chats	Sa	chat	NOM	m	p	70	30	5	5	
+livre	livR	livre	NOM	m	s	41	40	40	40	
+livre	livR	livre	NOM	f	s	2	2	1	1	
+souris	suRi	souris	NOM			9	9	9	9	
+vite	vit	vite	ADV			20	20	15	5	
+avec	avEk	avec	PRE			30	30	20	10	
+mais	mE	mais	CON			25	25	15	10	
+il	il	il	PRO:per	m	s	80	80	50	30	
+celui	s@l4i	celui	PRO:dem	m	s	9	9	6	3	
+le	l@	le	ART:def	m	s	900	900	500	400	
+oh	o	oh	ONO			300	10	290	10	
+Paris	paRi	Paris	NOM PROPRE			200	200	100	100	
+rouge	Ruj	rouge	ADJ		s	12	12	8	4	
+rouges	Ruj	rouge	ADJ		p	12	12	2	2	
+coeur	k9R	coeur	NOM	m	s	14	14	7	7	
+s'	s	s'	PRO:per			99	99	50	49	
