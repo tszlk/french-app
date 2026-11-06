@@ -1,0 +1,372 @@
+import { readdir, readFile } from 'node:fs/promises';
+import path from 'node:path';
+
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+export const ITEM_KINDS = ['word', 'phrase'];
+export const POS = ['noun', 'verb', 'adj', 'adv', 'pron', 'det', 'prep', 'conj', 'interj', 'num', 'expr'];
+export const MIN_DRILLS = 10;
+export const BLANK = '___';
+
+const LEVEL_DIR = /^[abc][12]$/i;
+const UNIT_FILE = /^unit-.+\.json$/;
+
+// ---------- loading ----------
+
+async function readText(file) {
+  return (await readFile(file, 'utf8')).replace(/^\uFEFF/, '');
+}
+
+async function readJson(file, fallback) {
+  let text;
+  try {
+    text = await readText(file);
+  } catch (err) {
+    if (err.code === 'ENOENT' && fallback !== undefined) return fallback;
+    throw err;
+  }
+  try {
+    return JSON.parse(text);
+  } catch (err) {
+    throw new Error(`${file}: invalid JSON: ${err.message}`);
+  }
+}
+
+async function listDir(dir) {
+  try {
+    return (await readdir(dir, { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name));
+  } catch (err) {
+    if (err.code === 'ENOENT') return [];
+    throw err;
+  }
+}
+
+function unquote(value) {
+  const m = value.match(/^(["'])(.*)\1$/);
+  return m ? m[2] : value;
+}
+
+function toInt(value) {
+  if (value === undefined || value === '') return null;
+  return /^-?\d+$/.test(value) ? Number(value) : value;
+}
+
+// Frontmatter is `key: value` lines between two `---` lines at the top of the file.
+export function parseLesson(text) {
+  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
+  if (lines[0]?.trim() !== '---') return { meta: {}, body: text.trim() };
+  const end = lines.findIndex((line, i) => i > 0 && line.trim() === '---');
+  if (end === -1) return { meta: {}, body: text.trim() };
+  const meta = {};
+  for (const line of lines.slice(1, end)) {
+    const colon = line.indexOf(':');
+    if (colon === -1) continue;
+    meta[line.slice(0, colon).trim()] = unquote(line.slice(colon + 1).trim());
+  }
+  return { meta, body: lines.slice(end + 1).join('\n').trim() };
+}
+
+async function loadUnits(dir) {
+  const units = [];
+  for (const levelDir of await listDir(dir)) {
+    if (!levelDir.isDirectory() || !LEVEL_DIR.test(levelDir.name)) continue;
+    for (const entry of await listDir(path.join(dir, levelDir.name))) {
+      if (!entry.isFile() || !UNIT_FILE.test(entry.name)) continue;
+      const unit = await readJson(path.join(dir, levelDir.name, entry.name));
+      units.push({ ...unit, file: `${levelDir.name}/${entry.name}`, dir_level: levelDir.name.toUpperCase() });
+    }
+  }
+  return units;
+}
+
+async function loadLessons(dir) {
+  const lessonsDir = path.join(dir, 'lessons');
+  const lessons = [];
+  for (const entry of await listDir(lessonsDir)) {
+    if (!entry.isFile() || !entry.name.endsWith('.md')) continue;
+    const slug = entry.name.slice(0, -'.md'.length);
+    const { meta, body } = parseLesson(await readText(path.join(lessonsDir, entry.name)));
+    lessons.push({
+      slug,
+      file: `lessons/${entry.name}`,
+      level: meta.level,
+      unit: toInt(meta.unit),
+      order: toInt(meta.order) ?? 0,
+      title: meta.title,
+      body_md: body,
+      drills: await readJson(path.join(lessonsDir, `${slug}.drills.json`), []),
+    });
+  }
+  return lessons;
+}
+
+async function loadReadings(dir) {
+  const readings = [];
+  for (const entry of await listDir(path.join(dir, 'readings'))) {
+    if (!entry.isFile() || !entry.name.endsWith('.json')) continue;
+    readings.push({ ...(await readJson(path.join(dir, 'readings', entry.name))), file: `readings/${entry.name}` });
+  }
+  return readings;
+}
+
+async function readList(file) {
+  const list = await readJson(file, []);
+  if (!Array.isArray(list)) throw new Error(`${file}: must contain a JSON array`);
+  return list;
+}
+
+export async function loadSeed(dir) {
+  return {
+    units: await loadUnits(dir),
+    lessons: await loadLessons(dir),
+    pairs: await readList(path.join(dir, 'minimal_pairs.json')),
+    readings: await loadReadings(dir),
+    scenarios: await readList(path.join(dir, 'scenarios.json')),
+  };
+}
+
+// ---------- validation ----------
+
+const nonEmpty = (s) => typeof s === 'string' && s.trim() !== '';
+const isStringList = (list) => Array.isArray(list) && list.every(nonEmpty);
+const isPositiveInt = (n) => Number.isInteger(n) && n > 0;
+const label = (fr) => JSON.stringify(fr ?? null);
+
+function checkLevel(errors, where, level) {
+  if (!LEVELS.includes(level)) errors.push(`${where}: level must be one of ${LEVELS.join(', ')} (got ${label(level)})`);
+}
+
+function checkItem(errors, where, item) {
+  const at = `${where}: item ${label(item?.fr)}`;
+  if (!nonEmpty(item?.fr)) errors.push(`${at}: fr must be a non-empty string`);
+  if (!isStringList(item?.en) || item.en.length === 0) errors.push(`${at}: en must list at least one gloss`);
+  if (!ITEM_KINDS.includes(item?.kind)) errors.push(`${at}: kind must be one of ${ITEM_KINDS.join(', ')} (got ${label(item?.kind)})`);
+  if (!POS.includes(item?.pos)) errors.push(`${at}: pos must be one of ${POS.join(', ')} (got ${label(item?.pos)})`);
+  if (item?.pos === 'noun' && !['m', 'f'].includes(item.gender)) errors.push(`${at}: a noun needs gender "m" or "f"`);
+  if (item?.alt_fr !== undefined && !isStringList(item.alt_fr)) errors.push(`${at}: alt_fr must be a list of non-empty strings`);
+}
+
+function validateUnits(errors, seed, lessonsBySlug) {
+  const unitsByLevel = new Map();
+  const itemsByLevel = new Map();
+  for (const unit of seed.units) {
+    const where = unit.file ?? `unit ${unit.unit}`;
+    checkLevel(errors, where, unit.level);
+    if (unit.dir_level && unit.level !== unit.dir_level) errors.push(`${where}: level ${label(unit.level)} does not match its folder`);
+    if (!isPositiveInt(unit.unit)) errors.push(`${where}: unit must be a positive integer`);
+    if (!nonEmpty(unit.title)) errors.push(`${where}: title is required`);
+
+    if (unit.lesson !== undefined && unit.lesson !== null) {
+      const lesson = lessonsBySlug.get(unit.lesson);
+      if (!lesson) errors.push(`${where}: lesson ${label(unit.lesson)} does not exist`);
+      else if (lesson.level !== unit.level || lesson.unit !== unit.unit) {
+        errors.push(`${where}: lesson ${label(unit.lesson)} belongs to ${lesson.level} unit ${lesson.unit}, not ${unit.level} unit ${unit.unit}`);
+      }
+    }
+
+    if (!unitsByLevel.has(unit.level)) unitsByLevel.set(unit.level, []);
+    unitsByLevel.get(unit.level).push(unit.unit);
+
+    if (!Array.isArray(unit.items) || unit.items.length === 0) {
+      errors.push(`${where}: items must be a non-empty list`);
+      continue;
+    }
+    if (!itemsByLevel.has(unit.level)) itemsByLevel.set(unit.level, new Map());
+    const seen = itemsByLevel.get(unit.level);
+    for (const item of unit.items) {
+      checkItem(errors, where, item);
+      if (!nonEmpty(item?.fr)) continue;
+      const key = `${item.fr}\u0000${item.pos}`;
+      if (seen.has(key)) {
+        errors.push(`${where}: duplicate item ${label(item.fr)} (${item.pos}) in ${unit.level}, already in ${seen.get(key)}`);
+      } else {
+        seen.set(key, where);
+      }
+    }
+  }
+
+  for (const [level, numbers] of unitsByLevel) {
+    const valid = numbers.filter(isPositiveInt).sort((a, b) => a - b);
+    const repeated = [...new Set(valid.filter((n, i) => valid.indexOf(n) !== i))];
+    for (const n of repeated) errors.push(`${level}: unit ${n} is used more than once`);
+    const distinct = [...new Set(valid)];
+    if (distinct.length && distinct.at(-1) - distinct[0] + 1 !== distinct.length) {
+      errors.push(`${level}: unit numbers must be contiguous (got ${distinct.join(', ')})`);
+    }
+  }
+}
+
+function validateLessons(errors, seed) {
+  const promptsByLevel = new Map();
+  for (const lesson of seed.lessons) {
+    const where = lesson.file ?? `lesson ${lesson.slug}`;
+    checkLevel(errors, where, lesson.level);
+    if (!nonEmpty(lesson.title)) errors.push(`${where}: frontmatter title is required`);
+    if (lesson.unit !== null && !isPositiveInt(lesson.unit)) errors.push(`${where}: frontmatter unit must be a positive integer`);
+    if (!Number.isInteger(lesson.order)) errors.push(`${where}: frontmatter order must be an integer`);
+    if (!nonEmpty(lesson.body_md)) errors.push(`${where}: body is empty`);
+
+    const drills = Array.isArray(lesson.drills) ? lesson.drills : [];
+    if (drills.length < MIN_DRILLS) {
+      errors.push(`${where}: needs at least ${MIN_DRILLS} drills in ${lesson.slug}.drills.json (has ${drills.length})`);
+    }
+    if (!promptsByLevel.has(lesson.level)) promptsByLevel.set(lesson.level, new Map());
+    const seen = promptsByLevel.get(lesson.level);
+    drills.forEach((drill, i) => {
+      const at = `${where}: drill ${i + 1}`;
+      if (!isStringList(drill?.answer) || drill.answer.length === 0) errors.push(`${at}: answer must list at least one answer`);
+      if (!nonEmpty(drill?.en)) errors.push(`${at}: en is required`);
+      if (!nonEmpty(drill?.prompt) || !drill.prompt.includes(BLANK)) {
+        errors.push(`${at}: prompt must contain ${BLANK}`);
+      } else if (seen.has(drill.prompt)) {
+        errors.push(`${at}: duplicate prompt ${label(drill.prompt)} in ${lesson.level}, already in ${seen.get(drill.prompt)}`);
+      } else {
+        seen.set(drill.prompt, where);
+      }
+    });
+  }
+}
+
+function validatePairs(errors, seed) {
+  const seen = new Set();
+  seed.pairs.forEach((set, i) => {
+    const where = `minimal_pairs.json: set ${i + 1} (${set?.contrast})`;
+    if (!nonEmpty(set?.contrast)) errors.push(`${where}: contrast is required`);
+    checkLevel(errors, where, set?.level);
+    const key = `${set?.contrast}\u0000${set?.level}`;
+    if (seen.has(key)) errors.push(`${where}: duplicate contrast ${label(set.contrast)} in ${set.level}`);
+    seen.add(key);
+
+    const words = Array.isArray(set?.words) ? set.words : [];
+    if (words.length < 2) errors.push(`${where}: needs at least 2 words`);
+    words.forEach((w, j) => {
+      if (!nonEmpty(w?.fr) || !nonEmpty(w?.en)) errors.push(`${where}: word ${j} needs fr and en`);
+    });
+    if (set?.groups === undefined || set.groups === null) return;
+    if (!Array.isArray(set.groups)) {
+      errors.push(`${where}: groups must be a list of index lists`);
+      return;
+    }
+    set.groups.forEach((group, g) => {
+      const ok = Array.isArray(group)
+        && group.length >= 2 && group.length <= 3
+        && new Set(group).size === group.length
+        && group.every((n) => Number.isInteger(n) && n >= 0 && n < words.length);
+      if (!ok) errors.push(`${where}: group ${g} must hold 2–3 distinct indexes of words (got ${JSON.stringify(group)})`);
+    });
+  });
+}
+
+function validateReadings(errors, seed) {
+  const seen = new Set();
+  for (const reading of seed.readings) {
+    const where = reading.file ?? `reading ${label(reading.title)}`;
+    checkLevel(errors, where, reading.level);
+    if (!nonEmpty(reading.title)) errors.push(`${where}: title is required`);
+    if (!nonEmpty(reading.body_fr)) errors.push(`${where}: body_fr is required`);
+    const key = `${reading.level}\u0000${reading.title}`;
+    if (seen.has(key)) errors.push(`${where}: duplicate reading title ${label(reading.title)} in ${reading.level}`);
+    seen.add(key);
+  }
+}
+
+function validateScenarios(errors, seed) {
+  const seen = new Set();
+  seed.scenarios.forEach((scenario, i) => {
+    const where = `scenarios.json: scenario ${i + 1} (${scenario?.id})`;
+    for (const field of ['id', 'title', 'setup_en', 'bot_role_fr']) {
+      if (!nonEmpty(scenario?.[field])) errors.push(`${where}: ${field} is required`);
+    }
+    checkLevel(errors, where, scenario?.level);
+    if (seen.has(scenario?.id)) errors.push(`${where}: duplicate scenario id ${label(scenario.id)}`);
+    seen.add(scenario?.id);
+  });
+}
+
+export function validateSeed(seed) {
+  const errors = [];
+  const lessonsBySlug = new Map(seed.lessons.map((l) => [l.slug, l]));
+  validateUnits(errors, seed, lessonsBySlug);
+  validateLessons(errors, seed);
+  validatePairs(errors, seed);
+  validateReadings(errors, seed);
+  validateScenarios(errors, seed);
+  return errors;
+}
+
+// ---------- applying ----------
+
+// Upsert on the natural key (migrations/002). Columns other importers fill
+// (audio_url, and examples the seed leaves out) are kept.
+const UPSERT_ITEM = `
+  insert into items (kind, fr, alt_fr, en, prompt, lesson_slug, cefr_level, unit, freq_rank, pos, gender,
+                     example_fr, example_en, source)
+  values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, 'curated')
+  on conflict (fr, kind, cefr_level, (coalesce(pos, '')), (coalesce(prompt, ''))) do update set
+    alt_fr = excluded.alt_fr,
+    en = excluded.en,
+    lesson_slug = excluded.lesson_slug,
+    unit = excluded.unit,
+    freq_rank = excluded.freq_rank,
+    gender = excluded.gender,
+    example_fr = coalesce(excluded.example_fr, items.example_fr),
+    example_en = coalesce(excluded.example_en, items.example_en)`;
+
+const UPSERT_LESSON = `
+  insert into lessons (slug, cefr_level, unit, sort_order, title, body_md)
+  values ($1, $2, $3, $4, $5, $6)
+  on conflict (slug) do update set
+    cefr_level = excluded.cefr_level, unit = excluded.unit, sort_order = excluded.sort_order,
+    title = excluded.title, body_md = excluded.body_md`;
+
+const UPSERT_PAIR = `
+  insert into minimal_pairs (contrast, cefr_level, words, groups)
+  values ($1, $2, $3, $4)
+  on conflict (contrast, cefr_level) do update set words = excluded.words, groups = excluded.groups`;
+
+const UPSERT_READING = `
+  insert into readings (cefr_level, title, body_fr, body_en)
+  values ($1, $2, $3, $4)
+  on conflict (cefr_level, title) do update set body_fr = excluded.body_fr, body_en = excluded.body_en`;
+
+export async function applySeed(pool, seed) {
+  const counts = { items: 0, lessons: 0, pairs: 0, readings: 0 };
+  const client = await pool.connect();
+  try {
+    await client.query('begin');
+    for (const unit of seed.units) {
+      for (const item of unit.items) {
+        await client.query(UPSERT_ITEM, [
+          item.kind, item.fr, item.alt_fr ?? [], item.en, null, null, unit.level, unit.unit,
+          item.freq_rank ?? null, item.pos, item.gender ?? null, item.example_fr ?? null, item.example_en ?? null,
+        ]);
+        counts.items++;
+      }
+    }
+    for (const lesson of seed.lessons) {
+      await client.query(UPSERT_LESSON, [lesson.slug, lesson.level, lesson.unit, lesson.order, lesson.title, lesson.body_md]);
+      counts.lessons++;
+      for (const drill of lesson.drills) {
+        await client.query(UPSERT_ITEM, [
+          'grammar_drill', drill.answer[0], drill.answer.slice(1), [drill.en], drill.prompt, lesson.slug,
+          lesson.level, lesson.unit, null, 'drill', null, null, null,
+        ]);
+        counts.items++;
+      }
+    }
+    for (const set of seed.pairs) {
+      await client.query(UPSERT_PAIR, [set.contrast, set.level, JSON.stringify(set.words), set.groups ? JSON.stringify(set.groups) : null]);
+      counts.pairs++;
+    }
+    for (const reading of seed.readings) {
+      await client.query(UPSERT_READING, [reading.level, reading.title, reading.body_fr, reading.body_en ?? null]);
+      counts.readings++;
+    }
+    await client.query('commit');
+  } catch (err) {
+    await client.query('rollback').catch(() => {});
+    throw err;
+  } finally {
+    client.release();
+  }
+  return counts;
+}

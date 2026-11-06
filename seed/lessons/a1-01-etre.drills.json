@@ -1,0 +1,16 @@
+[
+  { "prompt": "Je ___ étudiant. (être)", "answer": ["suis"], "en": "I am a student." },
+  { "prompt": "Tu ___ français ? (être)", "answer": ["es"], "en": "Are you French?" },
+  { "prompt": "Il ___ à Paris. (être)", "answer": ["est"], "en": "He is in Paris." },
+  { "prompt": "Elle ___ très gentille. (être)", "answer": ["est"], "en": "She is very kind." },
+  { "prompt": "On ___ à la maison. (être)", "answer": ["est"], "en": "We're at home." },
+  { "prompt": "Nous ___ amis. (être)", "answer": ["sommes"], "en": "We are friends." },
+  { "prompt": "Vous ___ madame Martin ? (être)", "answer": ["êtes"], "en": "Are you Mrs Martin?" },
+  { "prompt": "Ils ___ au café. (être)", "answer": ["sont"], "en": "They are at the café." },
+  { "prompt": "Marie et Léa ___ sœurs. (être)", "answer": ["sont"], "en": "Marie and Léa are sisters." },
+  { "prompt": "Tu ___ en retard ! (être)", "answer": ["es"], "en": "You're late!" },
+  { "prompt": "Paul et moi, nous ___ canadiens. (être)", "answer": ["sommes"], "en": "Paul and I are Canadian." },
+  { "prompt": "Vous ___ de Lyon ? (être)", "answer": ["êtes"], "en": "Are you from Lyon?" },
+  { "prompt": "Je ___ désolé. (être)", "answer": ["suis"], "en": "I'm sorry." },
+  { "prompt": "C'___ mon ami Paul. (être)", "answer": ["est"], "en": "This is my friend Paul." }
+]

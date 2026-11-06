@@ -1,0 +1,27 @@
+{
+  "level": "A1",
+  "unit": 2,
+  "title": "Family",
+  "items": [
+    { "fr": "avoir", "en": ["to have"], "kind": "word", "pos": "verb", "gender": null,
+      "example_fr": "J'ai deux frères.", "example_en": "I have two brothers." },
+    { "fr": "mère", "en": ["mother"], "kind": "word", "pos": "noun", "gender": "f",
+      "example_fr": "Ma mère est professeur.", "example_en": "My mother is a teacher." },
+    { "fr": "père", "en": ["father"], "kind": "word", "pos": "noun", "gender": "m",
+      "example_fr": "Mon père s'appelle Jean.", "example_en": "My father's name is Jean." },
+    { "fr": "frère", "en": ["brother"], "kind": "word", "pos": "noun", "gender": "m",
+      "example_fr": "Mon frère a dix ans.", "example_en": "My brother is ten years old." },
+    { "fr": "sœur", "en": ["sister"], "kind": "word", "pos": "noun", "gender": "f",
+      "example_fr": "J'ai une sœur.", "example_en": "I have a sister." },
+    { "fr": "famille", "en": ["family"], "kind": "word", "pos": "noun", "gender": "f",
+      "example_fr": "Ma famille habite à Lyon.", "example_en": "My family lives in Lyon." },
+    { "fr": "fille", "en": ["daughter", "girl"], "kind": "word", "pos": "noun", "gender": "f",
+      "example_fr": "Leur fille est petite.", "example_en": "Their daughter is little." },
+    { "fr": "aimer", "en": ["to love", "to like"], "kind": "word", "pos": "verb", "gender": null,
+      "example_fr": "J'aime ma famille.", "example_en": "I love my family." },
+    { "fr": "la", "en": ["the"], "kind": "word", "pos": "det", "gender": "f",
+      "example_fr": "La mère de Paul est là.", "example_en": "Paul's mother is here." },
+    { "fr": "la", "en": ["her", "it"], "kind": "word", "pos": "pron", "gender": "f",
+      "example_fr": "Ma sœur ? Je la vois demain.", "example_en": "My sister? I'm seeing her tomorrow." }
+  ]
+}

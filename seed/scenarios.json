@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cafe",
+    "level": "A1",
+    "title": "Ordering at a café",
+    "setup_en": "You are at a café in Paris. Greet the waiter, order a drink and something to eat, then ask for the bill.",
+    "bot_role_fr": "serveur"
+  },
+  {
+    "id": "introductions",
+    "level": "A1",
+    "title": "Introducing yourself",
+    "setup_en": "You meet your new neighbour on the stairs. Say hello, give your name and where you are from, and ask about her.",
+    "bot_role_fr": "voisine"
+  },
+  {
+    "id": "directions",
+    "level": "A1",
+    "title": "Asking for directions",
+    "setup_en": "You are lost in a French town. Stop a passer-by politely, ask the way to the train station, and check that you understood.",
+    "bot_role_fr": "passante"
+  }
+]

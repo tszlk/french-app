@@ -1,0 +1,10 @@
+{
+  "level": "A1",
+  "unit": 1,
+  "title": "Avoir",
+  "lesson": "a1-01-avoir",
+  "items": [
+    { "fr": "avoir", "en": ["to have"], "kind": "word", "pos": "verb", "gender": null,
+      "example_fr": "J'ai un chat.", "example_en": "I have a cat." }
+  ]
+}

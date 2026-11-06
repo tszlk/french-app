@@ -1,0 +1,27 @@
+{
+  "level": "A1",
+  "unit": 3,
+  "title": "At the café",
+  "items": [
+    { "fr": "café", "en": ["coffee", "café"], "kind": "word", "pos": "noun", "gender": "m",
+      "example_fr": "Le café est chaud.", "example_en": "The coffee is hot." },
+    { "fr": "eau", "en": ["water"], "kind": "word", "pos": "noun", "gender": "f",
+      "example_fr": "Je voudrais de l'eau.", "example_en": "I would like some water." },
+    { "fr": "pain", "en": ["bread"], "kind": "word", "pos": "noun", "gender": "m",
+      "example_fr": "Le pain est bon.", "example_en": "The bread is good." },
+    { "fr": "thé", "en": ["tea"], "kind": "word", "pos": "noun", "gender": "m",
+      "example_fr": "Un thé, s'il vous plaît.", "example_en": "A tea, please." },
+    { "fr": "croissant", "en": ["croissant"], "kind": "word", "pos": "noun", "gender": "m",
+      "example_fr": "Je prends un croissant.", "example_en": "I'll have a croissant." },
+    { "fr": "addition", "en": ["bill", "check"], "kind": "word", "pos": "noun", "gender": "f",
+      "example_fr": "L'addition, s'il vous plaît.", "example_en": "The bill, please." },
+    { "fr": "vouloir", "en": ["to want"], "kind": "word", "pos": "verb", "gender": null,
+      "example_fr": "Tu veux un café ?", "example_en": "Do you want a coffee?" },
+    { "fr": "prendre", "en": ["to take", "to have (food or drink)"], "kind": "word", "pos": "verb", "gender": null,
+      "example_fr": "Nous prenons deux thés.", "example_en": "We'll have two teas." },
+    { "fr": "je voudrais", "en": ["I would like"], "kind": "phrase", "pos": "expr", "gender": null,
+      "example_fr": "Je voudrais un croissant.", "example_en": "I would like a croissant." },
+    { "fr": "c'est combien ?", "en": ["how much is it?"], "kind": "phrase", "pos": "expr", "gender": null,
+      "example_fr": "Le croissant, c'est combien ?", "example_en": "How much is the croissant?" }
+  ]
+}

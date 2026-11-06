@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cafe",
+    "level": "A1",
+    "title": "Ordering at a café",
+    "setup_en": "You are at a café in Paris. Greet the waiter, order a drink, then ask for the bill.",
+    "bot_role_fr": "serveur"
+  },
+  {
+    "id": "introductions",
+    "level": "A1",
+    "title": "Introducing yourself",
+    "setup_en": "You meet a new neighbour. Say hello, give your name and ask for theirs.",
+    "bot_role_fr": "voisine"
+  }
+]

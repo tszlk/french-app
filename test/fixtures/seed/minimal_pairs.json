@@ -1,0 +1,13 @@
+[
+  {
+    "contrast": "u/ou",
+    "level": "A1",
+    "words": [
+      { "fr": "tu", "en": "you" },
+      { "fr": "tout", "en": "all" },
+      { "fr": "rue", "en": "street" },
+      { "fr": "roue", "en": "wheel" }
+    ],
+    "groups": [[0, 1], [2, 3]]
+  }
+]
