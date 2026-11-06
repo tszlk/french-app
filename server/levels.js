@@ -1,4 +1,4 @@
-import { acceptedAnswers } from './grade.js';
+import { acceptedAnswers, nounAnswer } from './grade.js';
 import { checkAnswer } from './grader.js';
 import { LEVELS } from './seed.js';
 import { getSettings } from './settings.js';
@@ -147,9 +147,11 @@ export async function gradePlacement(pool, level, answers, now) {
 
   const results = answers.map(({ itemId, direction, answer }) => {
     const lang = direction === 'recog' ? 'en' : 'fr';
-    const expected = acceptedAnswers(items.get(itemId), direction);
-    const { verdict } = checkAnswer(answer, expected, { lang });
-    return { itemId, direction, correct: verdict === 'correct' || verdict === 'accent', expected };
+    const item = items.get(itemId);
+    const expected = acceptedAnswers(item, direction);
+    const noun = nounAnswer(item, direction, answer);
+    const { verdict } = checkAnswer(noun.answer, expected, { lang });
+    return { itemId, direction, correct: !noun.genderClash && (verdict === 'correct' || verdict === 'accent'), expected };
   });
   const score = results.filter((r) => r.correct).length / answers.length;
   const passed = score >= PLACEMENT_PASS;

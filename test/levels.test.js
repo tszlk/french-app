@@ -320,6 +320,21 @@ describe('placement', () => {
     assert.deepEqual(body.results.map((r) => r.correct), [true, false]);
   });
 
+  test('noun answers may carry an article of the right gender', async () => {
+    const { rows: [{ id: chat }] } = await pool.query(
+      `insert into items (kind, fr, en, cefr_level, pos, gender, source)
+       values ('word', 'chat', '{cat}', 'B1', 'noun', 'm', 'curated') returning id`,
+    );
+    const { body } = await call('POST', '/api/placement/B1', {
+      answers: [
+        { itemId: chat, direction: 'prod', answer: 'le chat' },
+        { itemId: chat, direction: 'prod', answer: "l'chat" },
+        { itemId: chat, direction: 'prod', answer: 'la chat' },
+      ],
+    });
+    assert.deepEqual(body.results.map((r) => r.correct), [true, true, false]);
+  });
+
   test('rejects bad levels and bodies', async () => {
     const id = await addItem('B1', 'chat', ['cat']);
     assert.equal((await call('GET', '/api/placement/Z9')).status, 400);

@@ -118,9 +118,53 @@ test('wrong noun on attempt 1 hints its gender', async () => {
   const llm = fakeLlm();
   const f = await gradeAnswer({ item: maison, direction: 'prod', answer: 'chambre', attempt: 1, llm });
   assert.equal(f.final, false);
-  assert.equal(f.hint, "Hint: it's a feminine noun — la …");
+  assert.equal(f.hint, "Hint: it's a feminine noun (la …)");
   const m = await gradeAnswer({ item: chat, direction: 'prod', answer: 'chien', attempt: 1, llm });
-  assert.equal(m.hint, "Hint: it's a masculine noun — le …");
+  assert.equal(m.hint, "Hint: it's a masculine noun (le …)");
+});
+
+test('a noun answer may carry an article that agrees with its gender', async () => {
+  const llm = fakeLlm();
+  for (const answer of ['le chat', 'un chat', 'chat', 'Le chat.', 'les chat', 'des chat']) {
+    const r = await gradeAnswer({ item: chat, direction: 'prod', answer, attempt: 1, llm });
+    assert.deepEqual({ verdict: r.verdict, final: r.final, rating: r.rating }, { verdict: 'correct', final: true, rating: 'good' }, answer);
+  }
+  const ecole = { ...maison, fr: 'école', en: ['school'] };
+  for (const answer of ["l'école", 'l’école', 'une école', 'la école']) {
+    const r = await gradeAnswer({ item: ecole, direction: 'prod', answer, attempt: 1, llm });
+    assert.equal(r.verdict, 'correct', answer);
+  }
+  const accent = await gradeAnswer({ item: ecole, direction: 'prod', answer: "l'ecole", attempt: 1, llm });
+  assert.equal(accent.verdict, 'accent');
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
+test('an article of the wrong gender is a gender error with a gender hint, then the normal second attempt', async () => {
+  const llm = fakeLlm();
+  const first = await gradeAnswer({ item: chat, direction: 'prod', answer: 'la chat', attempt: 1, llm });
+  assert.deepEqual(
+    { verdict: first.verdict, final: first.final, errorType: first.errorType, hint: first.hint, expected: first.expected },
+    { verdict: 'wrong', final: false, errorType: 'gender', hint: 'chat is masculine (le chat)', expected: null },
+  );
+  const second = await gradeAnswer({ item: chat, direction: 'prod', answer: 'la chat', attempt: 2, llm });
+  assert.deepEqual(
+    { verdict: second.verdict, final: second.final, rating: second.rating, errorType: second.errorType, expected: second.expected },
+    { verdict: 'wrong', final: true, rating: 'again', errorType: 'gender', expected: 'chat' },
+  );
+  const f = await gradeAnswer({ item: maison, direction: 'prod', answer: 'un maison', attempt: 1, llm });
+  assert.equal(f.hint, 'maison is feminine (la maison)');
+  const arbre = { ...chat, fr: 'arbre', en: ['tree'] };
+  const vowel = await gradeAnswer({ item: arbre, direction: 'prod', answer: 'une arbre', attempt: 1, llm });
+  assert.equal(vowel.hint, 'arbre is masculine (un arbre)');
+});
+
+test('articles are not stripped from non-nouns or English answers', async () => {
+  const llm = fakeLlm();
+  const verb = await gradeAnswer({ item: manger, direction: 'prod', answer: 'le manger', attempt: 1, llm });
+  assert.equal(verb.verdict, 'wrong');
+  const recog = await gradeAnswer({ item: chat, direction: 'recog', answer: 'la cat', attempt: 1, llm });
+  assert.equal(recog.verdict, 'wrong');
+  assert.equal(recog.errorType, null);
 });
 
 test('wrong non-noun on attempt 1 hints the first two letters', async () => {

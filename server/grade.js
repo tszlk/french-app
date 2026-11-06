@@ -16,9 +16,31 @@ function expectedAnswer(item, direction) {
   return (direction === 'recog' ? item.en[0] : item.fr) ?? null;
 }
 
+const LEADING_ARTICLE = /^\s*(?:(le|la|les|un|une|des)\s+|(l)['’‘ʼ]\s*)(?=\S)/iu;
+const ARTICLE_GENDER = { le: 'm', un: 'm', la: 'f', une: 'f' };
+const hasGender = (item) => item.gender === 'm' || item.gender === 'f';
+
+// A French noun answer may start with le/la/l'/les/un/une/des. Returns the answer without
+// that article, and whether the article's gender contradicts the noun's (l', les, des never do).
+export function nounAnswer(item, direction, answer) {
+  const plain = { answer, genderClash: false };
+  if (direction === 'recog' || item.pos !== 'noun' || typeof answer !== 'string') return plain;
+  const m = answer.match(LEADING_ARTICLE);
+  if (!m) return plain;
+  const gender = ARTICLE_GENDER[(m[1] ?? m[2]).toLowerCase()] ?? null;
+  return { answer: answer.slice(m[0].length), genderClash: gender !== null && hasGender(item) && gender !== item.gender };
+}
+
+function genderHint(item) {
+  const feminine = item.gender === 'f';
+  const elided = /^[aeiouyàâäéèêëîïôöùûüœæh]/iu.test(item.fr);
+  const article = elided ? (feminine ? 'une' : 'un') : (feminine ? 'la' : 'le');
+  return `${item.fr} is ${feminine ? 'feminine' : 'masculine'} (${article} ${item.fr})`;
+}
+
 function ruleHint(item, direction, expected) {
-  if (direction !== 'recog' && item.pos === 'noun' && (item.gender === 'm' || item.gender === 'f')) {
-    return item.gender === 'f' ? "Hint: it's a feminine noun — la …" : "Hint: it's a masculine noun — le …";
+  if (direction !== 'recog' && item.pos === 'noun' && hasGender(item)) {
+    return item.gender === 'f' ? "Hint: it's a feminine noun (la …)" : "Hint: it's a masculine noun (le …)";
   }
   if (!expected) return null;
   return `Hint: starts with "${Array.from(expected).slice(0, 2).join('')}"`;
@@ -52,7 +74,15 @@ async function llmGrade(llm, item, direction, answer, expected) {
 export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
   const lang = direction === 'recog' ? 'en' : 'fr';
   const expected = expectedAnswer(item, direction);
-  const { verdict, diff } = checkAnswer(answer, acceptedAnswers(item, direction), { lang });
+  const noun = nounAnswer(item, direction, answer);
+  if (noun.genderClash) {
+    const wrong = {
+      verdict: 'wrong', final: true, rating: 'again', expected, hint: null,
+      errorType: 'gender', errorSpan: null, diff: null, gradedBy: 'rule',
+    };
+    return attempt === 1 ? { ...wrong, final: false, rating: null, expected: null, hint: genderHint(item) } : wrong;
+  }
+  const { verdict, diff } = checkAnswer(noun.answer, acceptedAnswers(item, direction), { lang });
   const result = {
     verdict, final: true, rating: null, expected, hint: null,
     errorType: null, errorSpan: null, diff, gradedBy: 'rule',
