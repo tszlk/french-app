@@ -7,6 +7,7 @@ import { lessonsRoutes } from './routes/lessons.js';
 import { devLevelRoutes, levelsRoutes } from './routes/levels.js';
 import { pairsRoutes } from './routes/pairs.js';
 import { readingRoutes } from './routes/reading.js';
+import { reportRoutes } from './routes/report.js';
 import { sessionRoutes } from './routes/session.js';
 import { settingsRoutes } from './routes/settings.js';
 
@@ -21,6 +22,7 @@ export function createApp({ pool, llm, config, logError = console.error }) {
     '/api',
     sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps),
     lessonsRoutes(deps), pairsRoutes(deps), readingRoutes(deps), feedbackRoutes(deps), chatRoutes(deps),
+    reportRoutes(deps),
   );
   if (process.env.NODE_ENV !== 'production') app.use('/api', devLevelRoutes(deps));
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
