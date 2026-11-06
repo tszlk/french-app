@@ -1,4 +1,5 @@
 const HEALTH_TTL_MS = 60_000;
+const HEALTH_TIMEOUT_MS = 3000;
 
 export class LlmError extends Error {
   constructor(message, options) {
@@ -50,21 +51,23 @@ export function parseJsonReply(text, requiredKeys = []) {
   return value;
 }
 
-export function createLlmClient({ baseUrl, model, apiKey, timeoutMs, fetchImpl = fetch, now = Date.now }) {
+export function createLlmClient({
+  baseUrl, model, apiKey, timeoutMs, healthTimeoutMs = HEALTH_TIMEOUT_MS, fetchImpl = fetch, now = Date.now,
+}) {
   const root = baseUrl.replace(/\/+$/, '');
   const headers = apiKey ? { authorization: `Bearer ${apiKey}` } : {};
   let healthCache = null;
 
   // Races the whole exchange (headers and body) against the timeout, so a
   // fetch that ignores the abort signal still fails on time.
-  async function request(path, init, readBody) {
+  async function request(path, init, readBody, ms = timeoutMs) {
     const controller = new AbortController();
     let timer;
     const timeout = new Promise((_, reject) => {
       timer = setTimeout(() => {
         controller.abort();
-        reject(new LlmError(`LLM request timed out after ${timeoutMs} ms`));
-      }, timeoutMs);
+        reject(new LlmError(`LLM request timed out after ${ms} ms`));
+      }, ms);
     });
     const exchange = (async () => {
       const res = await fetchImpl(`${root}${path}`, { ...init, signal: controller.signal });
@@ -97,10 +100,20 @@ export function createLlmClient({ baseUrl, model, apiKey, timeoutMs, fetchImpl =
 
   async function checkHealth() {
     try {
-      await request('/models', { method: 'GET', headers }, (res) => res.body?.cancel());
+      await request('/models', { method: 'GET', headers }, (res) => res.body?.cancel(), healthTimeoutMs);
       return true;
     } catch {
       return false;
+    }
+  }
+
+  // A failed call means the next callers should not wait on the LLM either.
+  async function markUnhealthyOnFailure(call) {
+    try {
+      return await call();
+    } catch (err) {
+      if (err instanceof LlmError) healthCache = { at: now(), result: Promise.resolve(false) };
+      throw err;
     }
   }
 
@@ -112,11 +125,13 @@ export function createLlmClient({ baseUrl, model, apiKey, timeoutMs, fetchImpl =
       return healthCache.result;
     },
     chat(messages, opts) {
-      return complete(messages, opts);
+      return markUnhealthyOnFailure(() => complete(messages, opts));
     },
-    async chatJson(messages, requiredKeys = [], opts) {
-      const text = await complete(messages, opts, { chat_template_kwargs: { enable_thinking: false } });
-      return parseJsonReply(text, requiredKeys);
+    chatJson(messages, requiredKeys = [], opts) {
+      return markUnhealthyOnFailure(async () => {
+        const text = await complete(messages, opts, { chat_template_kwargs: { enable_thinking: false } });
+        return parseJsonReply(text, requiredKeys);
+      });
     },
   };
 }

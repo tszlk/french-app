@@ -107,7 +107,7 @@ test('health: false on non-2xx, network error or timeout', async () => {
   assert.equal(await statuses.health(), false);
   const down = createLlmClient({ ...BASE, fetchImpl: async () => { throw new TypeError('fetch failed'); } });
   assert.equal(await down.health(), false);
-  const hung = createLlmClient({ ...BASE, timeoutMs: 50, fetchImpl: () => new Promise(() => {}) });
+  const hung = createLlmClient({ ...BASE, healthTimeoutMs: 50, fetchImpl: () => new Promise(() => {}) });
   assert.equal(await hung.health(), false);
 });
 
@@ -123,6 +123,62 @@ test('health: caches the result for 60 s', async () => {
   now += 1;
   await llm.health();
   assert.equal(calls, 2);
+});
+
+test('health: probe uses its own healthTimeoutMs, not the grading timeout', async () => {
+  const llm = createLlmClient({ ...BASE, timeoutMs: 30_000, healthTimeoutMs: 50, fetchImpl: () => new Promise(() => {}) });
+  const started = Date.now();
+  assert.equal(await llm.health(), false);
+  assert.ok(Date.now() - started < 1000);
+});
+
+test('health: probe timeout defaults to 3000 ms', async (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const llm = createLlmClient({ ...BASE, timeoutMs: 30_000, fetchImpl: () => new Promise(() => {}) });
+  let settled = false;
+  const result = llm.health().then((value) => { settled = true; return value; });
+  t.mock.timers.tick(2999);
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(settled, false);
+  t.mock.timers.tick(1);
+  assert.equal(await result, false);
+});
+
+test('health: a chat failure marks the LLM unhealthy for a fresh 60 s without probing', async () => {
+  let fetches = 0;
+  let failing = false;
+  let now = 1_000_000;
+  const fetchImpl = async () => {
+    fetches++;
+    return failing ? jsonResponse({ error: 'boom' }, 500) : jsonResponse({ data: [] });
+  };
+  const llm = createLlmClient({ ...BASE, fetchImpl, now: () => now });
+  assert.equal(await llm.health(), true);
+  now += 30_000;
+  failing = true;
+  await assert.rejects(llm.chatJson([{ role: 'user', content: 'q' }], ['correct']), LlmError);
+  const fetchesAfterChat = fetches;
+  assert.equal(await llm.health(), false);
+  now += 59_999;
+  assert.equal(await llm.health(), false);
+  assert.equal(fetches, fetchesAfterChat);
+  now += 1;
+  failing = false;
+  assert.equal(await llm.health(), true);
+  assert.equal(fetches, fetchesAfterChat + 1);
+});
+
+test('health: an unparseable chatJson reply also marks the LLM unhealthy', async () => {
+  let fetches = 0;
+  const fetchImpl = async (url) => {
+    fetches++;
+    return url.endsWith('/models') ? jsonResponse({ data: [] }) : jsonResponse({ choices: [{ message: { content: 'sorry' } }] });
+  };
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.equal(await llm.health(), true);
+  await assert.rejects(llm.chatJson([{ role: 'user', content: 'q' }], ['correct']), LlmError);
+  assert.equal(await llm.health(), false);
+  assert.equal(fetches, 2);
 });
 
 test('live: real endpoint returns parseable JSON', { skip: process.env.LLM_LIVE !== '1' }, async () => {

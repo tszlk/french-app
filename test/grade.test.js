@@ -171,6 +171,16 @@ test('recognition of an item without glosses ends wrong instead of crashing', as
   assert.deepEqual({ final: r2.final, rating: r2.rating, expected: r2.expected }, { final: true, rating: 'again', expected: null });
 });
 
+test('typo on attempt 2 is final Hard with the expected answer', async () => {
+  const llm = fakeLlm();
+  const r = await gradeAnswer({ item: maison, direction: 'prod', answer: 'maisn', attempt: 2, llm });
+  assert.deepEqual(
+    { verdict: r.verdict, final: r.final, rating: r.rating, expected: r.expected, gradedBy: r.gradedBy },
+    { verdict: 'typo', final: true, rating: 'hard', expected: 'maison', gradedBy: 'rule' },
+  );
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
 test('drill accepts alt_fr answers', async () => {
   const drill = { fr: 'est', alt_fr: ["c'est"], en: ['He is in Paris.'], prompt: 'Il ___ à Paris. (être)', kind: 'grammar_drill', pos: null, gender: null };
   const r = await gradeAnswer({ item: drill, direction: 'drill', answer: "c'est", attempt: 1, llm: fakeLlm() });

@@ -62,6 +62,7 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
     return { ...result, rating: 'good', errorType: verdict === 'accent' ? 'accent' : null };
   }
   if (verdict === 'typo') {
+    if (attempt >= 2) return { ...result, rating: 'hard', errorType: 'spelling' };
     return { ...result, final: false, expected: null, hint: TYPO_HINT, errorType: 'spelling' };
   }
 
