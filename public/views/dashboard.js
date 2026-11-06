@@ -5,6 +5,8 @@ import { shouldHandleKey } from '../lib/keys.js';
 import { renderPhase } from './phase.js';
 import { kbd } from './review-card.js';
 
+const PLACEMENT_PCT = 0.85;
+
 export const NO_VOICE = 'No French voice installed — Settings → Time & language → Speech → Add voices → French';
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -46,7 +48,16 @@ function forecastPanel(stats) {
       el('span', { class: 'forecast-day' }, label(d, i))))));
 }
 
-function masteryPanel(levels, builtUpTo) {
+// The current level's placement check, offered once 85% of it is mastered.
+function placementOffer(levels, current) {
+  const level = levels.find((l) => l.level === current);
+  if (!level || level.pct < PLACEMENT_PCT) return null;
+  return el('div', { class: 'placement-offer' },
+    el('p', { class: 'muted small' }, `${Math.round(level.pct * 100)}% of ${current} is mastered. Pass the check with 80% to complete it.`),
+    el('a', { class: 'btn btn-quiet', href: `#/placement/${encodeURIComponent(current)}` }, `Take the ${current} placement check`));
+}
+
+function masteryPanel(levels, builtUpTo, current) {
   const built = levels.findIndex((l) => l.level === builtUpTo);
   return el('section', { class: 'panel' },
     el('h2', { class: 'section-title' }, 'Mastery by level'),
@@ -58,11 +69,13 @@ function masteryPanel(levels, builtUpTo) {
         el('span', { class: 'mastery-track', role: 'img', 'aria-label': `${l.level}: ${pct}% mastered` },
           el('span', { class: 'mastery-fill', style: `--w:${pct}%` })),
         el('span', { class: 'mastery-n' }, l.total ? `${pct}% · ${l.mastered}/${l.total}` : (later ? 'not built yet' : 'no items yet')));
-    })));
+    })),
+    placementOffer(levels, current));
 }
 
-function statusPanel(stats) {
+function statusPanel(stats, unglossed) {
   const voices = frenchVoices();
+  const n = unglossed.length;
   return el('section', { class: 'panel status' },
     el('h2', { class: 'section-title' }, 'Setup'),
     el('p', {}, el('span', { class: `dot ${stats.llmOnline ? 'dot-on' : 'dot-off'}` }),
@@ -71,11 +84,15 @@ function statusPanel(stats) {
         : 'Tutor offline: sentence answers you get wrong become self-rated; role-play waits.'),
     voices.length
       ? el('p', {}, el('span', { class: 'dot dot-on' }), `French voice: ${voices[0].name}${voices.length > 1 ? ` (+${voices.length - 1} more)` : ''}`)
-      : el('p', { class: 'warn' }, el('span', { class: 'dot dot-warn' }), NO_VOICE));
+      : el('p', { class: 'warn' }, el('span', { class: 'dot dot-warn' }), NO_VOICE),
+    n ? el('p', {}, el('span', { class: 'dot dot-off' }),
+      `${plural(n, 'saved word')} need${n === 1 ? 's' : ''} a meaning: `, el('a', { href: '#/my-words' }, 'My words')) : null);
 }
 
 export async function dashboardView(root, { signal }) {
-  const [session, { levels, phase }] = await Promise.all([api.get('/session'), api.get('/levels'), voicesReady]);
+  const [session, { levels, phase, current }, unglossed] = await Promise.all([
+    api.get('/session'), api.get('/levels'), api.get('/items/unglossed'), voicesReady,
+  ]);
   if (signal.aborted) return;
 
   const start = el('a', { class: 'btn btn-primary btn-big', href: '#/session' }, 'Start session ', kbd('Enter'));
@@ -90,8 +107,8 @@ export async function dashboardView(root, { signal }) {
       el('div', { class: 'hero-actions' }, start, el('p', { class: 'streak' }, streakLine(session.stats.streak)))),
     el('div', { class: 'panels' },
       forecastPanel(session.stats),
-      masteryPanel(levels, phase.builtUpTo),
-      statusPanel(session.stats))));
+      masteryPanel(levels, phase.builtUpTo, current),
+      statusPanel(session.stats, unglossed))));
 
   const dialog = renderPhase(phase, phaseSlot);
   signal.addEventListener('abort', () => dialog?.open && dialog.close(), { once: true });

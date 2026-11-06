@@ -5,6 +5,8 @@ import { chatView } from './views/chat.js';
 import { dashboardView } from './views/dashboard.js';
 import { feedbackView, mountFeedbackButton, setFeedbackContext } from './views/feedback.js';
 import { lessonListView, lessonView } from './views/lesson.js';
+import { myWordsView } from './views/my-words.js';
+import { placementView } from './views/placement.js';
 import { sessionView } from './views/session.js';
 import { settingsView } from './views/settings.js';
 
@@ -24,6 +26,8 @@ const ROUTES = [
   { pattern: /^\/chat$/, screen: 'chat', nav: '#/chat', view: chatView },
   { pattern: /^\/settings$/, screen: 'settings', nav: '#/settings', view: settingsView },
   { pattern: /^\/feedback$/, screen: 'feedback', nav: '#/feedback', view: feedbackView },
+  { pattern: /^\/placement\/([^/]+)$/, screen: 'placement', nav: '#/', view: placementView },
+  { pattern: /^\/my-words$/, screen: 'my-words', nav: '#/', view: myWordsView },
 ];
 
 let current = null;

@@ -4,7 +4,7 @@ import { diffHtml, hasMistakes } from '../lib/diff.js';
 import { childSignal, el, onKeys, toast } from '../lib/dom.js';
 import { isSpace, shouldHandleKey } from '../lib/keys.js';
 
-const ACCENTS = ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'î', 'ï', 'ô', 'ù', 'û', 'œ'];
+export const ACCENTS = ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'î', 'ï', 'ô', 'ù', 'û', 'œ'];
 
 const EYEBROW = {
   recog: 'French → English',

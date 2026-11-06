@@ -123,6 +123,16 @@ export function readingRoutes({ pool, llm }) {
     res.status(201).json(itemDto(created));
   });
 
+  // Words the learner saved without a meaning; they cannot become cards until they get one.
+  router.get('/items/unglossed', async (req, res) => {
+    const { rows } = await pool.query(
+      `select id, fr, cefr_level, source from items
+        where source = 'user' and cardinality(en) = 0
+        order by id`,
+    );
+    res.json(rows.map((r) => ({ id: r.id, fr: r.fr, cefrLevel: r.cefr_level, source: r.source })));
+  });
+
   router.put('/items/:id', async (req, res) => {
     const en = req.body?.en;
     const error = glossError(en);

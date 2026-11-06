@@ -100,7 +100,7 @@ try {
   const template = await readFile(EXAMPLE_PATH, 'utf8');
   const env = template.replace(/^([A-Z_]+)=.*$/gm, (line, key) => (key in values ? `${key}=${values[key]}` : line));
   await writeFile(ENV_PATH, env, { flag: 'wx' });
-  console.log('Wrote .env. Next: npm run migrate');
+  console.log('Wrote .env. Next: npm start');
 } finally {
   rl.close();
 }

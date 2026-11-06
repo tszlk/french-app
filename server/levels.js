@@ -145,26 +145,30 @@ export async function gradePlacement(pool, level, answers, now) {
   const unknown = ids.find((id) => !items.has(id));
   if (unknown !== undefined) throw new BadRequestError(`item ${unknown} is not a placement item at ${level}`);
 
-  const correct = answers.filter(({ itemId, direction, answer }) => {
+  const results = answers.map(({ itemId, direction, answer }) => {
     const lang = direction === 'recog' ? 'en' : 'fr';
-    const { verdict } = checkAnswer(answer, acceptedAnswers(items.get(itemId), direction), { lang });
-    return verdict === 'correct' || verdict === 'accent';
-  }).length;
-  const score = correct / answers.length;
+    const expected = acceptedAnswers(items.get(itemId), direction);
+    const { verdict } = checkAnswer(answer, expected, { lang });
+    return { itemId, direction, correct: verdict === 'correct' || verdict === 'accent', expected };
+  });
+  const score = results.filter((r) => r.correct).length / answers.length;
   const passed = score >= PLACEMENT_PASS;
 
+  let completed = false;
   if (passed) {
     const levels = await computeMastery(pool, now);
     const { pct } = levels.find((l) => l.level === level);
-    await pool.query(
+    const { rows: [state] } = await pool.query(
       `insert into levels_state (cefr_level, placement_passed_at, completed_at) values ($1, $2, $3)
        on conflict (cefr_level) do update set
          placement_passed_at = excluded.placement_passed_at,
-         completed_at = coalesce(levels_state.completed_at, excluded.completed_at)`,
+         completed_at = coalesce(levels_state.completed_at, excluded.completed_at)
+       returning completed_at`,
       [level, now, pct >= COMPLETE_PCT ? now : null],
     );
+    completed = state.completed_at !== null;
   }
-  return { score, passed };
+  return { score, passed, completed, results };
 }
 
 // ---------- dev only ----------

@@ -239,6 +239,43 @@ describe('readings', () => {
   });
 });
 
+describe('GET /api/items/unglossed', () => {
+  async function addItem(fr, en, source, level = 'A2') {
+    const { rows: [{ id }] } = await pool.query(
+      `insert into items (kind, fr, en, cefr_level, source) values ('word', $1, $2, $3, $4) returning id`,
+      [fr, en, level, source],
+    );
+    return id;
+  }
+
+  test('lists only user items without a meaning', async () => {
+    const bare = await addItem('grenouille', [], 'user');
+    const glossed = await addItem('crapaud', ['toad'], 'user');
+    const imported = await addItem('salamandre', [], 'lexique', 'B1');
+    const curated = await addItem('triton', [], 'curated');
+
+    const { status, body } = await call('GET', '/api/items/unglossed');
+    assert.equal(status, 200);
+    const ids = body.map((i) => i.id);
+    assert.ok(ids.includes(bare));
+    for (const id of [glossed, imported, curated]) assert.ok(!ids.includes(id), `item ${id} should be excluded`);
+    assert.deepEqual(body.find((i) => i.id === bare), { id: bare, fr: 'grenouille', cefrLevel: 'A2', source: 'user' });
+
+    const { rows } = await pool.query(
+      'select id from items where id = any($1::int[]) and (source <> $2 or cardinality(en) > 0)',
+      [ids, 'user'],
+    );
+    assert.deepEqual(rows, []);
+  });
+
+  test('a saved meaning takes the item off the list', async () => {
+    const id = await addItem('libellule', [], 'user');
+    assert.ok((await call('GET', '/api/items/unglossed')).body.some((i) => i.id === id));
+    assert.equal((await call('PUT', `/api/items/${id}`, { en: ['dragonfly'] })).status, 200);
+    assert.ok(!(await call('GET', '/api/items/unglossed')).body.some((i) => i.id === id));
+  });
+});
+
 describe('feedback', () => {
   test('empty text is 400', async () => {
     const { status, body } = await call('POST', '/api/feedback', { screen: '#/session', context: {}, text: '   ' });

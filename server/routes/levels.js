@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { dismissWarning, drawPlacement, forceLevel, gradePlacement, levelsAndPhase } from '../levels.js';
+import { currentLevel, dismissWarning, drawPlacement, forceLevel, gradePlacement, levelsAndPhase } from '../levels.js';
 import { LEVELS } from '../seed.js';
 import { cardPrompt } from '../session.js';
 
@@ -50,7 +50,8 @@ export function levelsRoutes({ pool }) {
   const router = Router();
 
   router.get('/levels', async (req, res) => {
-    res.json(await levelsAndPhase(pool, new Date()));
+    const { levels, phase } = await levelsAndPhase(pool, new Date());
+    res.json({ levels, phase, current: await currentLevel(pool) });
   });
 
   router.post('/phase/dismiss', async (req, res) => {

@@ -133,8 +133,13 @@ export function readingStep(root, reading, { signal }) {
 
     function status({ known, item }) {
       if (known) return 'In your cards.';
-      if (item.en.length === 0) return 'Saved without a meaning, so it cannot become a card yet.';
+      if (item.en.length === 0) return ['Saved without a meaning, so it cannot become a card yet. ', myWordsLink()];
       return 'In the course: it will come up among your new words.';
+    }
+
+    // Opens in a new tab so the session keeps its place.
+    function myWordsLink() {
+      return el('a', { href: '#/my-words', target: '_blank', rel: 'noopener' }, 'Add a meaning in My words');
     }
 
     // A word the course already has: POST add-word answers with that item and creates nothing.
@@ -177,7 +182,7 @@ export function readingStep(root, reading, { signal }) {
       if (!stillOpen(key)) return;
       showItem(gloss, info, el('p', { class: 'muted small' }, item.en.length
         ? 'Added: it will come up among your new words.'
-        : 'Gloss unavailable, added anyway.'));
+        : ['Gloss unavailable, added anyway. ', myWordsLink()]));
     }
 
     async function done() {

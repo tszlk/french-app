@@ -47,6 +47,10 @@ Imported words need an English meaning before they can become cards, and the Qwe
 
 Press **Start session** (or Enter) on the *Today* screen. The session runs these steps in order and skips any with nothing to do. If a unit brings a new grammar point, you first get a **short lesson** (one or two screens). Next come **new words** in a small themed block (12 a day by default): you see each word, hear it, see an example, and are tested at once. Then come your **reviews** for the day, scheduled by the FSRS algorithm. Reviews mix French→English recognition, English→French typing and grammar fill-the-gap drills. You always answer *before* you see the solution. A first miss gives you a hint and one more try; a second miss shows the answer. Then you do about 3 minutes of **ear training**: you hear a word and pick it from look-alikes such as *vent / vont / vin*. The session ends with either **shadowing** (listen, record yourself, compare) or, once you have started A2, a **graded reading** where you can tap any word. These alternate from day to day. A timer tracks the session length (25 min by default). When time is up, the app finishes the current card and moves on to ear training. A **Role-play** page (separate from the session) lets you chat in French with the tutor when the LLM is online.
 
+### My words
+
+In a reading, **Add to my cards** saves a word that the course doesn't have. The tutor writes its English meaning. If the tutor is offline, the word is saved without a meaning, and it can't become a card until it has one. The word popup then links to **My words** (`#/my-words`, opens in a new tab so your session keeps its place). *Today* also links there while any saved word needs a meaning. My words lists every such word with a box for its meanings: type one or more, separated by commas (e.g. `frog, toad`), and press Enter or **Save**. The word then joins your new words.
+
 ### Why it works
 
 Each mechanic follows the research summarised in the [design spec](docs/superpowers/specs/2026-11-06-french-app-design.md):
@@ -87,12 +91,12 @@ The defaults match the `qwen-gb10` provider in your OpenCode config (`~/.config/
 
 **When the LLM is offline:** the app checks it every 60 s and shows **Tutor offline** in the top bar.
 
-- Everything still works except role-play.
 - If a sentence answer can't be checked automatically, the app shows you the answer and you rate yourself: **Again** (1) or **Good** (2).
 - The **Why?** button is hidden.
 - The **Role-play** page is disabled and explains why.
-- Imported words wait for their meanings.
+- Imported words wait for their meanings, and so do words you add from a reading (give them one in [My words](#my-words)).
 - The report has no written summary, but all the numbers are still there.
+- Everything else still works.
 
 ## 5. Audio
 
@@ -109,7 +113,7 @@ Shadowing records your voice with the microphone. The browser asks for permissio
 | Today | `Enter` | start the session |
 | Any card | `Enter` | check your answer / continue |
 | Any card | `Space` (`Ctrl+Space` while typing) | play the audio |
-| Any card | `Shift+Space` or `S` | play slowly (`S` works when you are not typing) |
+| Any card | `Shift+Space` (`Ctrl+Shift+Space` while typing) or `S` when not typing | play slowly |
 | Self-rating | `1` / `2` | Again / Good |
 | New word, lesson | `Enter` | next |
 | Ear training | `1`–`9` | choose a word |
@@ -120,6 +124,9 @@ Shadowing records your voice with the microphone. The browser asks for permissio
 | Shadowing | `Enter` | next sentence |
 | Reading | `Esc` | close the word popup |
 | Reading | `Enter` | "I've read it" |
+| Placement check | `Enter` | start / next question / back to Today |
+| Placement check | `Space` (`Ctrl+Space` while typing) | play the French word (French → English questions only) |
+| My words | `Enter` | save the meanings you typed |
 | Note box 💬 | `Ctrl+Enter` / `Esc` | save / close |
 
 The French accent buttons under the answer box (é è ê à ç …) insert that letter where your cursor is.
@@ -135,7 +142,7 @@ The *Today* screen shows a **mastery bar** for each CEFR level. A word counts as
 - at least **85%** of it is mastered;
 - you pass a **placement check**: 30 random questions from that level, with at least **80%** correct.
 
-In Phase 1 there is no screen for the placement check yet. It is available through the API (`GET /api/placement/A2` for the questions, `POST /api/placement/A2` with your answers), and the next phase's UI will build on it.
+Once 85% of your current level (the lowest one not yet complete) is mastered, the mastery panel on *Today* shows a **Take the A1 placement check** button (with your level's code). The check asks one question at a time. French → English questions show a French word to translate. English → French questions show an English word with a hint such as *(noun, f)*. Each question says which language to type, and accents don't count against you. There are no answers or scores until the end. Then you see your score, whether you passed the 80% mark, and the correct answers to every question. Passing completes the level. If you fail, keep reviewing and take it again later: each attempt draws a new set of questions.
 
 When the last built level (A2) reaches **70%**, a banner says: *"You're 70% through the last level built (A2). Time to build Phase 2 soon."* When A2 is **complete**, a window says: *"You've finished all built content (A2). Build Phase 2 (B1) next."* It has a **Generate learner report** button and comes back on each visit until the next phase is installed. Your reviews, including imported B1–B2 words, keep going in the meantime.
 
@@ -180,6 +187,15 @@ npm test
 ```
 
 This runs the automated tests against a separate database, `french_app_test`, set by `TEST_DATABASE_URL` in `.env`. That database is wiped and rebuilt on every run; your real progress in `french_app` is never touched. One extra test talks to the real LLM and only runs when you ask for it: `$env:LLM_LIVE=1; npm test`.
+
+### Not yet verified
+
+Two parts of the app were only checked with fakes or offline, never end to end on real hardware:
+
+- **The online LLM features:** judging sentence answers, **Why?**, role-play, meanings for imported and reading words, and the report summary. The tests use a fake LLM, and the app was run with the tutor offline.
+- **The microphone and real voices:** shadowing's recording and *Check what I said*, and the sound of real French voices. These were checked with stand-ins, not a real microphone or speaker.
+
+If one of them misbehaves, leave a 💬 note on that screen.
 
 ## 12. Troubleshooting
 

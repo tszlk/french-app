@@ -210,6 +210,12 @@ describe('GET /api/levels', () => {
     assert.equal(body.levels.length, 6);
     assert.equal(body.phase.kind, 'none');
   });
+
+  test('names the current level: the lowest one not completed', async () => {
+    assert.equal((await call('GET', '/api/levels')).body.current, 'A1');
+    await call('POST', '/api/dev/force-level', { level: 'A1', pct: 0.9, completed: true });
+    assert.equal((await call('GET', '/api/levels')).body.current, 'A2');
+  });
 });
 
 describe('placement', () => {
@@ -254,11 +260,15 @@ describe('placement', () => {
     await addLevel('B1', 30);
     const fail = await takePlacement('B1', 23);
     assert.equal(fail.status, 200);
-    assert.deepEqual(fail.body, { score: 23 / 30, passed: false });
+    assert.equal(fail.body.score, 23 / 30);
+    assert.equal(fail.body.passed, false);
+    assert.equal(fail.body.completed, false);
     assert.equal((await stateOf('B1'))?.placement_passed_at ?? null, null);
 
     const pass = await takePlacement('B1', 24);
-    assert.deepEqual(pass.body, { score: 0.8, passed: true });
+    assert.equal(pass.body.score, 0.8);
+    assert.equal(pass.body.passed, true);
+    assert.equal(pass.body.completed, false, 'pct is below 0.85');
     const state = await stateOf('B1');
     assert.ok(state.placement_passed_at instanceof Date);
     assert.equal(state.completed_at, null, 'pct is below 0.85');
@@ -266,8 +276,35 @@ describe('placement', () => {
 
   test('a pass at 85% mastery completes the level', async () => {
     await addLevel('B1', 30, { mastered: true });
-    assert.equal((await takePlacement('B1', 30)).body.passed, true);
+    const { body } = await takePlacement('B1', 30);
+    assert.equal(body.passed, true);
+    assert.equal(body.completed, true);
     assert.ok((await stateOf('B1')).completed_at instanceof Date);
+  });
+
+  test('a pass on a forced 90% level completes it', async () => {
+    await addLevel('A1', 3);
+    await call('POST', '/api/dev/force-level', { level: 'A1', pct: 0.9 });
+    const { body } = await takePlacement('A1', 3);
+    assert.equal(body.completed, true);
+    assert.ok((await stateOf('A1')).completed_at instanceof Date);
+    assert.equal((await call('GET', '/api/levels')).body.current, 'A2');
+  });
+
+  test('POST returns each answer with its accepted answers, in answer order', async () => {
+    const chat = await addItem('B1', 'chat', ['cat', 'tomcat']);
+    const chien = await addItem('B1', 'chien', ['dog'], { altFr: ['toutou'] });
+    const { status, body } = await call('POST', '/api/placement/B1', {
+      answers: [
+        { itemId: chien, direction: 'prod', answer: 'chat' },
+        { itemId: chat, direction: 'recog', answer: 'Cat' },
+      ],
+    });
+    assert.equal(status, 200);
+    assert.deepEqual(body.results, [
+      { itemId: chien, direction: 'prod', correct: false, expected: ['chien', 'toutou'] },
+      { itemId: chat, direction: 'recog', correct: true, expected: ['cat', 'tomcat'] },
+    ]);
   });
 
   test('accent slips count as correct; typos do not', async () => {
@@ -279,7 +316,8 @@ describe('placement', () => {
         { itemId: fenetre, direction: 'prod', answer: 'fenetres' },
       ],
     });
-    assert.deepEqual(body, { score: 0.5, passed: false });
+    assert.equal(body.score, 0.5);
+    assert.deepEqual(body.results.map((r) => r.correct), [true, false]);
   });
 
   test('rejects bad levels and bodies', async () => {
