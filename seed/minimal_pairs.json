@@ -162,23 +162,23 @@
     "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
   },
   {
-    "contrast": "eu/œu",
+    "contrast": "eu/o",
     "level": "A2",
     "words": [
-      { "fr": "jeûne", "en": "fast (going without food)" },
-      { "fr": "jeune", "en": "young" },
-      { "fr": "œufs", "en": "eggs" },
-      { "fr": "œuf", "en": "egg" },
-      { "fr": "bœufs", "en": "oxen" },
-      { "fr": "bœuf", "en": "beef, ox" },
-      { "fr": "nœud", "en": "knot" },
-      { "fr": "neuf", "en": "nine; new" },
+      { "fr": "deux", "en": "two" },
+      { "fr": "dos", "en": "back (of the body)" },
+      { "fr": "feu", "en": "fire" },
+      { "fr": "faux", "en": "false, wrong" },
       { "fr": "peu", "en": "little, not much" },
-      { "fr": "peur", "en": "fear" },
-      { "fr": "il pleut", "en": "it's raining" },
-      { "fr": "il pleure", "en": "he's crying" },
-      { "fr": "queue", "en": "tail; queue, line" },
-      { "fr": "cœur", "en": "heart" }
+      { "fr": "pot", "en": "pot, jar" },
+      { "fr": "jeûne", "en": "fast (going without food)" },
+      { "fr": "jaune", "en": "yellow" },
+      { "fr": "cœur", "en": "heart" },
+      { "fr": "corps", "en": "body" },
+      { "fr": "heure", "en": "hour" },
+      { "fr": "or", "en": "gold" },
+      { "fr": "sœur", "en": "sister" },
+      { "fr": "sort", "en": "fate; goes out" }
     ],
     "groups": [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13]]
   },

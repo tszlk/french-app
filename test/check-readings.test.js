@@ -4,6 +4,8 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { knownWords, checkReading, checkReadings, MIN_COVERAGE } from '../scripts/check-readings.js';
+import { SEED_DIR } from '../server/config.js';
+import { loadSeed } from '../server/seed.js';
 
 const SCRIPT = fileURLToPath(new URL('../scripts/check-readings.js', import.meta.url));
 const FIXTURE = fileURLToPath(new URL('./fixtures/seed/', import.meta.url));
@@ -62,4 +64,11 @@ test('the script prints each reading and exits 1 when one is under the threshold
   assert.equal(err.code, 1);
   assert.match(err.stdout, /a2-01-le-marche\.json/);
   assert.match(err.stdout, /unknown: .*marché/);
+});
+
+test('every real seed reading reaches the coverage threshold', async () => {
+  const results = checkReadings(await loadSeed(SEED_DIR));
+  assert.ok(results.length >= 20);
+  const low = results.filter((r) => !r.ok).map((r) => `${r.file} ${r.coverage.toFixed(3)}: ${r.unknown.join(', ')}`);
+  assert.deepEqual(low, []);
 });
