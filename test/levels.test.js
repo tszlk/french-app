@@ -74,7 +74,7 @@ let base;
 
 before(async () => {
   pool = await getTestPool();
-  const app = createApp({ pool, llm: fakeLlm({ healthy: false }), config: { tz: 'Asia/Hong_Kong' } });
+  const app = createApp({ pool, llm: fakeLlm({ healthy: false }), config: { tz: 'Asia/Hong_Kong' }, devRoutes: true });
   server = app.listen(0);
   await new Promise((resolve) => server.once('listening', resolve));
   base = `http://127.0.0.1:${server.address().port}`;
@@ -359,21 +359,27 @@ describe('POST /api/dev/force-level', () => {
     }
   });
 
-  test('is not mounted in production', async () => {
-    const previous = process.env.NODE_ENV;
-    process.env.NODE_ENV = 'production';
-    try {
-      const app = createApp({ pool, llm: fakeLlm({ healthy: false }), config: { tz: 'Asia/Hong_Kong' } });
-      const prod = app.listen(0);
-      await new Promise((resolve) => prod.once('listening', resolve));
-      const res = await fetch(`http://127.0.0.1:${prod.address().port}/api/dev/force-level`, {
-        method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ level: 'A2', pct: 0.7 }),
-      });
-      await new Promise((resolve) => prod.close(resolve));
-      assert.equal(res.status, 404);
-    } finally {
-      if (previous === undefined) delete process.env.NODE_ENV;
-      else process.env.NODE_ENV = previous;
-    }
+  test('is mounted only when DEV_ROUTES=1', async () => {
+    const statusWith = async (env) => {
+      const previous = process.env.DEV_ROUTES;
+      if (env === undefined) delete process.env.DEV_ROUTES;
+      else process.env.DEV_ROUTES = env;
+      try {
+        const app = createApp({ pool, llm: fakeLlm({ healthy: false }), config: { tz: 'Asia/Hong_Kong' } });
+        const other = app.listen(0);
+        await new Promise((resolve) => other.once('listening', resolve));
+        const res = await fetch(`http://127.0.0.1:${other.address().port}/api/dev/force-level`, {
+          method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}',
+        });
+        await new Promise((resolve) => other.close(resolve));
+        return res.status;
+      } finally {
+        if (previous === undefined) delete process.env.DEV_ROUTES;
+        else process.env.DEV_ROUTES = previous;
+      }
+    };
+    assert.equal(await statusWith(undefined), 404);
+    assert.equal(await statusWith('0'), 404);
+    assert.equal(await statusWith('1'), 400, 'mounted: the empty body is rejected');
   });
 });

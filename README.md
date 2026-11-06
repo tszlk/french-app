@@ -24,7 +24,7 @@ npm run setup      # once: creates .env (asks for your Postgres password; skips 
 npm start          # every time you study
 ```
 
-Then open **<http://localhost:3000>**. Leave the terminal window open while you study. Press `Ctrl+C` in it to stop the app.
+Then open **<http://localhost:3000>**. Leave the terminal window open while you study. Press `Ctrl+C` in it to stop the app. The app only accepts connections from this computer (it listens on `127.0.0.1`; `HOST` in `.env` changes that).
 
 On the first `npm start`, the app creates the `french_app` database, sets up its tables and loads the A1–A2 content. Later starts just reuse it, and your progress is kept.
 
@@ -188,6 +188,8 @@ npm test
 
 This runs the automated tests against a separate database, `french_app_test`, set by `TEST_DATABASE_URL` in `.env`. That database is wiped and rebuilt on every run; your real progress in `french_app` is never touched. One extra test talks to the real LLM and only runs when you ask for it: `$env:LLM_LIVE=1; npm test`.
 
+For manual testing of the level banners there is a dev-only route, `POST /api/dev/force-level` (body `{"level":"A2","pct":0.7}`, add `"completed":true` to complete the level, or `"clear":true` to undo). It changes your real progress, so it is off by default. To turn it on for one run, start the app with `$env:DEV_ROUTES=1; npm start`.
+
 ### Not yet verified
 
 Two parts of the app were only checked with fakes or offline, never end to end on real hardware:
@@ -205,7 +207,7 @@ If one of them misbehaves, leave a 💬 note on that screen.
 - `ECONNREFUSED`: Postgres isn't listening at that host and port. Check the `localhost:5432` part.
 - You can also delete `.env` and run `npm run setup` again.
 
-**`Cannot listen on port 3000`**: another copy of the app is probably already running. Close it, or set `PORT=3001` in `.env`.
+**`Cannot listen on 127.0.0.1:3000`**: another copy of the app is probably already running. Close it, or set `PORT=3001` in `.env`.
 
 **No sound, or "No French voice installed"**: install a French voice (see [Audio](#5-audio)), restart the browser, and check that the app's *Settings* page lists it. Use Chrome or Edge. Words with a native recording still play without a voice.
 

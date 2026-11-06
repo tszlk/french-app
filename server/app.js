@@ -13,7 +13,8 @@ import { settingsRoutes } from './routes/settings.js';
 
 const PUBLIC_DIR = fileURLToPath(new URL('../public/', import.meta.url));
 
-export function createApp({ pool, llm, config, logError = console.error }) {
+// devRoutes mounts /api/dev/* (manual testing only); off unless DEV_ROUTES=1.
+export function createApp({ pool, llm, config, logError = console.error, devRoutes = process.env.DEV_ROUTES === '1' }) {
   const deps = { pool, llm, config };
   const app = express();
   app.use(express.json());
@@ -24,7 +25,7 @@ export function createApp({ pool, llm, config, logError = console.error }) {
     lessonsRoutes(deps), pairsRoutes(deps), readingRoutes(deps), feedbackRoutes(deps), chatRoutes(deps),
     reportRoutes(deps),
   );
-  if (process.env.NODE_ENV !== 'production') app.use('/api', devLevelRoutes(deps));
+  if (devRoutes) app.use('/api', devLevelRoutes(deps));
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
   app.use(express.static(PUBLIC_DIR));
 

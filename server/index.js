@@ -65,9 +65,9 @@ try {
 
 const llm = createLlmClient(config.llm);
 const app = createApp({ pool, llm, config, logError });
-const server = app.listen(config.port, (err) => {
+const server = app.listen(config.port, config.host, (err) => {
   if (err) {
-    console.error(`Cannot listen on port ${config.port}: ${describe(err)}`);
+    console.error(`Cannot listen on ${config.host}:${config.port}: ${describe(err)}`);
     process.exit(1);
   }
   console.log(`French app running on http://localhost:${config.port}`);
