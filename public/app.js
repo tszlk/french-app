@@ -1,6 +1,7 @@
 import { api } from './api.js';
 import { configureAudio } from './audio.js';
 import { el } from './lib/dom.js';
+import { chatView } from './views/chat.js';
 import { dashboardView } from './views/dashboard.js';
 import { feedbackView, mountFeedbackButton, setFeedbackContext } from './views/feedback.js';
 import { lessonListView, lessonView } from './views/lesson.js';
@@ -8,15 +9,6 @@ import { sessionView } from './views/session.js';
 import { settingsView } from './views/settings.js';
 
 const HEALTH_POLL_MS = 60_000;
-
-// views/chat.js arrives with Task 11; until then the route shows a placeholder.
-async function chatView(root, ctx) {
-  const mod = await import('./views/chat.js').catch(() => null);
-  if (mod?.chatView) return mod.chatView(root, ctx);
-  root.replaceChildren(el('section', { class: 'page page-narrow' },
-    el('h1', { class: 'page-title' }, 'Role-play'),
-    el('p', { class: 'muted' }, 'Café, directions and introductions with the tutor arrive in the next build.')));
-}
 
 function notFoundView(root) {
   root.replaceChildren(el('section', { class: 'page page-narrow' },

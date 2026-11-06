@@ -44,18 +44,54 @@ export function nextVoiceIndex() {
   return rotation++;
 }
 
+function voiceAt(voiceIndex) {
+  const voices = frenchVoices();
+  return voices.length ? voices[voiceIndex % voices.length] : null;
+}
+
+// The name of the voice `speak` uses for this index (null when no French voice is installed).
+export function voiceName(voiceIndex) {
+  return voiceAt(voiceIndex)?.name ?? null;
+}
+
 export function stopAudio() {
   synth?.cancel();
-  recording?.pause();
+  const stopped = recording;
   recording = null;
+  if (stopped) {
+    stopped.audio.pause();
+    stopped.settle('stopped');
+  }
+}
+
+// Plays an audio file; resolves with 'ended', 'error' or 'stopped' (by stopAudio or other audio).
+function playFile(url, rate) {
+  stopAudio();
+  const audio = new Audio(url);
+  audio.playbackRate = rate;
+  return new Promise((resolve) => {
+    const entry = { audio, settle: resolve };
+    recording = entry;
+    const finish = (how) => {
+      if (recording === entry) recording = null;
+      resolve(how);
+    };
+    audio.onended = () => finish('ended');
+    audio.onerror = () => finish('error');
+    audio.play().catch(() => finish('error'));
+  });
+}
+
+// A learner's own recording (an object URL).
+export function playRecording(url) {
+  return playFile(url, 1);
 }
 
 // Resolves with the voice name once speech ends (null when no voice could speak).
 export function speak(text, { slow = false, voiceIndex } = {}) {
   stopAudio();
   if (!synth || !text) return Promise.resolve({ voice: null });
-  const voices = frenchVoices();
-  const voice = voices.length ? voices[(voiceIndex ?? nextVoiceIndex()) % voices.length] : null;
+  const voice = voiceAt(voiceIndex ?? nextVoiceIndex());
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = voice?.lang ?? 'fr-FR';
   if (voice) utterance.voice = voice;
@@ -69,22 +105,10 @@ export function speak(text, { slow = false, voiceIndex } = {}) {
 }
 
 // `item` has `fr` (or a French `prompt`) and maybe `audioUrl`, a native recording that wins over speech.
-export function play(item, { slow = false, voiceIndex } = {}) {
+// Resolves once playback ends or is stopped.
+export async function play(item, { slow = false, voiceIndex } = {}) {
   const text = item.fr ?? item.prompt;
   if (!item.audioUrl) return speak(text, { slow, voiceIndex });
-  stopAudio();
-  const audio = new Audio(item.audioUrl);
-  audio.playbackRate = slow ? slowRate : 1;
-  recording = audio;
-  return new Promise((resolve) => {
-    let fellBack = false;
-    const fallBack = () => {
-      if (fellBack) return;
-      fellBack = true;
-      resolve(speak(text, { slow, voiceIndex }));
-    };
-    audio.onended = () => resolve({ voice: 'recording' });
-    audio.onerror = fallBack;
-    audio.play().catch(fallBack);
-  });
+  const how = await playFile(item.audioUrl, slow ? slowRate : 1);
+  return how === 'error' ? speak(text, { slow, voiceIndex }) : { voice: 'recording' };
 }

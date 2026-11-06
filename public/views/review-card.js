@@ -115,7 +115,8 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     onKeys(keys.signal, (e) => {
       if (!shouldHandleKey(e, { owned: [input, checkBtn, continueBtn] })) return;
       if (e.key === 'Enter') {
-        if (e.repeat) return;
+        // A held Enter must not fall through to the Continue button focused after submitting.
+        if (e.repeat) { e.preventDefault(); return; }
         if (mode === 'answer') { e.preventDefault(); submit(); }
         else if (mode === 'done') { e.preventDefault(); finish(); }
         return;

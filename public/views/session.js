@@ -1,11 +1,14 @@
 import { api } from '../api.js';
 import { nextVoiceIndex, stopAudio } from '../audio.js';
-import { childSignal, el, formatClock, onKeys, toast } from '../lib/dom.js';
+import { el, formatClock, onKeys, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
 import { setFeedbackContext } from './feedback.js';
 import { lessonStep } from './lesson.js';
 import { newItemIntro, recogCardFromItem } from './new-item.js';
+import { runPairs } from './pairs.js';
+import { runReading } from './reading.js';
 import { kbd, reviewCard } from './review-card.js';
+import { runShadow } from './shadow.js';
 
 // The session runs these steps in order, skipping those with nothing to do.
 // Once time is up, `timed` steps start no new card, so the session moves on to ear training.
@@ -24,21 +27,15 @@ const STEPS = [
 //   stage    the element to render into
 //   signal   aborts when the learner leaves the session
 //   timeUp() true once the session time is used up
-//   llmOnline, progress(text), record({ verdict, rating }), wait(button) → Promise
-// TODO(Task 11): register 'pairs' (views/pairs.js), 'shadow' (views/shadow.js) and
-// 'reading' (views/reading.js) here in place of the placeholders.
+//   llmOnline, progress(text), record({ verdict, rating }), tally
 const runners = {
   lesson: runLesson,
   new: runNewItems,
   reviews: runReviews,
-  pairs: placeholder('Ear training', (s) => `${s.pairs.length} minimal-pair trials are ready.`),
-  shadow: placeholder('Shadowing', (s) => `${s.shadow.length} sentences to shadow are ready.`),
-  reading: placeholder('Reading', (s) => `Today’s reading, “${s.reading.title}”, is ready.`),
+  pairs: runPairs,
+  shadow: runShadow,
+  reading: runReading,
 };
-
-export function registerStep(kind, run) {
-  runners[kind] = run;
-}
 
 // ---------- built-in steps ----------
 
@@ -70,19 +67,6 @@ async function runReviews(ctx) {
     setFeedbackContext({ screen: 'review', cardId: card.cardId, itemId: card.itemId, direction: card.direction });
     ctx.record(await reviewCard(ctx.stage, card, { signal: ctx.signal, llmOnline: ctx.llmOnline }));
   }
-}
-
-function placeholder(title, describe) {
-  return async (ctx) => {
-    setFeedbackContext({ screen: title.toLowerCase().replace(/\s+/g, '-') });
-    const skip = el('button', { type: 'button', class: 'btn btn-primary' }, 'Skip for now ', kbd('Enter'));
-    ctx.stage.replaceChildren(el('article', { class: 'sheet card placeholder' },
-      el('header', { class: 'card-head' }, el('span', { class: 'eyebrow' }, title), el('span', { class: 'tag' }, 'coming next')),
-      el('p', { class: 'placeholder-lead' }, describe(ctx.session)),
-      el('p', { class: 'muted' }, 'This exercise arrives in the next build. Skip it for today.'),
-      el('div', { class: 'card-actions' }, skip)));
-    await ctx.wait(skip);
-  };
 }
 
 // ---------- the runner ----------
@@ -149,19 +133,6 @@ export async function sessionView(root, { signal }) {
       if (rating && rating !== 'again') tally.right += 1;
     },
     tally,
-    // Resolves when `button` is clicked or Enter is pressed (unless another control has focus).
-    wait: (button) => new Promise((resolve) => {
-      const keys = childSignal(signal);
-      const done = () => { keys.abort(); resolve(); };
-      button.addEventListener('click', done, { once: true });
-      button.focus();
-      onKeys(keys.signal, (e) => {
-        if (e.key === 'Enter' && shouldHandleKey(e, { owned: [button] })) {
-          e.preventDefault();
-          if (!e.repeat) done();
-        }
-      });
-    }),
   };
 
   let warnedTimeUp = false;
