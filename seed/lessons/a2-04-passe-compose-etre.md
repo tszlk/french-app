@@ -39,7 +39,7 @@ Like an adjective: add **-e** for feminine, **-s** for plural.
 
 ## With a direct object → avoir
 
-*Monter, descendre, sortir, passer, rentrer* take **avoir** when they have a direct object: *J'**ai monté** les valises.* — I took the suitcases up. *Elle **a sorti** le chien.* — She took the dog out. *J'**ai passé** une semaine à Nice.*
+*Monter, descendre, sortir, passer, rentrer* take **avoir** when they have a direct object: *J'**ai monté** les valises.* — I took the suitcases up. *Elle **a sorti** le chien.* — She took the dog out. *J'**ai passé** une semaine à Nice.* — I spent a week in Nice.
 
 ## Negative
 

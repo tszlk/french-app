@@ -1,0 +1,19 @@
+[
+  { "prompt": "Ce pull est ___ cher que la veste. (more)", "answer": ["plus"], "en": "This jumper is more expensive than the jacket." },
+  { "prompt": "Le marché est ___ cher que le supermarché. (less)", "answer": ["moins"], "en": "The market is less expensive than the supermarket." },
+  { "prompt": "Ce magasin est ___ grand que l'autre. (as … as)", "answer": ["aussi"], "en": "This shop is as big as the other one." },
+  { "prompt": "Ce pain est ___ que l'autre. (bon → better)", "answer": ["meilleur"], "en": "This bread is better than the other one." },
+  { "prompt": "Ces chaussures sont ___ que les autres. (bon → better)", "answer": ["meilleures"], "en": "These shoes are better than the others." },
+  { "prompt": "Elle chante ___ que moi. (bien → better)", "answer": ["mieux"], "en": "She sings better than me." },
+  { "prompt": "C'est le magasin le ___ cher de la ville. (most)", "answer": ["plus"], "en": "It's the most expensive shop in town." },
+  { "prompt": "C'est la ___ pâtisserie du quartier. (bon → best)", "answer": ["meilleure"], "en": "It's the best cake shop in the neighbourhood." },
+  { "prompt": "Ici, il y a ___ choix qu'au marché. (more)", "answer": ["plus de", "davantage de"], "en": "There's more choice here than at the market." },
+  { "prompt": "J'ai acheté ___ pommes que toi. (fewer)", "answer": ["moins de"], "en": "I bought fewer apples than you." },
+  { "prompt": "Ce produit est ___ que l'autre. (mauvais → worse)", "answer": ["pire", "plus mauvais"], "en": "This product is worse than the other one." },
+  { "prompt": "C'est la vendeuse la ___ gentille du magasin. (most)", "answer": ["plus"], "en": "She's the nicest shop assistant in the shop." },
+  { "prompt": "Paul travaille ___ que Marc. (more)", "answer": ["plus", "davantage"], "en": "Paul works more than Marc." },
+  { "prompt": "Le marché n'est pas ___ cher que le supermarché. (as … as)", "answer": ["aussi", "si"], "en": "The market isn't as expensive as the supermarket." },
+  { "prompt": "C'est l'article le ___ cher du rayon. (least)", "answer": ["moins"], "en": "It's the least expensive item in the department." },
+  { "prompt": "Elle parle français ___ que son frère. (bien → as well as)", "answer": ["aussi bien"], "en": "She speaks French as well as her brother." },
+  { "prompt": "C'est le ___ restaurant de la ville. (bon → best)", "answer": ["meilleur"], "en": "It's the best restaurant in town." }
+]

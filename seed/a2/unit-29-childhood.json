@@ -54,7 +54,7 @@
       "example_fr": "Mon cartable était très lourd.", "example_en": "My schoolbag was very heavy." },
     { "fr": "maître", "alt_fr": ["maîtresse"], "en": ["primary school teacher", "schoolteacher", "teacher"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "La maîtresse était très gentille.", "example_en": "The teacher was very kind." },
-    { "fr": "camarade", "alt_fr": ["camarade de classe"], "en": ["classmate", "schoolfriend", "friend", "mate"], "kind": "word", "pos": "noun", "gender": "m",
+    { "fr": "camarade", "alt_fr": ["camarade de classe"], "en": ["classmate (m or f)", "classmate", "schoolfriend", "friend", "mate"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "Je vois encore mes camarades de classe.", "example_en": "I still see my classmates." },
     { "fr": "meilleur ami", "alt_fr": ["meilleure amie"], "en": ["best friend"], "kind": "phrase", "pos": "noun", "gender": "m",
       "example_fr": "Paul était mon meilleur ami.", "example_en": "Paul was my best friend." },

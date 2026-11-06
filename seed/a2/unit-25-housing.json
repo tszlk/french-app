@@ -4,7 +4,7 @@
   "title": "Housing",
   "lesson": "a2-07-pronoun-y",
   "items": [
-    { "fr": "y", "en": ["there (pronoun, replaces à + place)", "there", "it (after à)", "about it"], "kind": "word", "pos": "pron", "gender": null,
+    { "fr": "y", "en": ["there (pronoun, replaces a place: à/dans/chez… + place)", "there", "it (after à)", "about it"], "kind": "word", "pos": "pron", "gender": null,
       "example_fr": "Lyon ? J'y habite depuis deux ans.", "example_en": "Lyon? I've lived there for two years." },
     { "fr": "logement", "en": ["accommodation", "housing", "home", "place to live"], "kind": "word", "pos": "noun", "gender": "m",
       "example_fr": "C'est difficile de trouver un logement à Paris.", "example_en": "It's hard to find accommodation in Paris." },

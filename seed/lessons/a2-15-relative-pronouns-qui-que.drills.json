@@ -1,0 +1,18 @@
+[
+  { "prompt": "C'est l'homme ___ habite à côté. (qui or que?)", "answer": ["qui"], "en": "That's the man who lives next door." },
+  { "prompt": "C'est la femme ___ j'aime. (qui or que?)", "answer": ["que"], "en": "She's the woman (that) I love." },
+  { "prompt": "Le garçon ___ tu as rencontré est sympa. (qui or que?)", "answer": ["que"], "en": "The boy (that) you met is nice." },
+  { "prompt": "J'ai une amie ___ vit à Lyon. (qui or que?)", "answer": ["qui"], "en": "I have a friend who lives in Lyon." },
+  { "prompt": "C'est un film ___ parle d'amour. (qui or que?)", "answer": ["qui"], "en": "It's a film that's about love." },
+  { "prompt": "La lettre ___ il m'a écrite est très belle. (qui or que?)", "answer": ["qu'"], "en": "The letter (that) he wrote me is very beautiful." },
+  { "prompt": "C'est le cadeau ___ elle m'a offert. (qui or que?)", "answer": ["qu'"], "en": "It's the present (that) she gave me." },
+  { "prompt": "Mon frère, ___ est marié, a deux enfants. (qui or que?)", "answer": ["qui"], "en": "My brother, who is married, has two children." },
+  { "prompt": "Les amis ___ nous voyons le samedi sont des collègues. (qui or que?)", "answer": ["que"], "en": "The friends (that) we see on Saturdays are colleagues." },
+  { "prompt": "C'est la personne ___ m'a aidé. (qui or que?)", "answer": ["qui"], "en": "That's the person who helped me." },
+  { "prompt": "Les voisins ___ vous connaissez ont déménagé. (qui or que?)", "answer": ["que"], "en": "The neighbours (that) you know have moved." },
+  { "prompt": "Le couple ___ habite en face s'est séparé. (qui or que?)", "answer": ["qui"], "en": "The couple who live opposite have split up." },
+  { "prompt": "Le livre ___ Paul m'a prêté est passionnant. (qui or que?)", "answer": ["que"], "en": "The book (that) Paul lent me is fascinating." },
+  { "prompt": "J'ai un cousin ___ s'appelle Hugo. (qui or que?)", "answer": ["qui"], "en": "I have a cousin who's called Hugo." },
+  { "prompt": "La robe ___ elle porte est très jolie. (qui or que?)", "answer": ["qu'"], "en": "The dress (that) she's wearing is very pretty." },
+  { "prompt": "Ma sœur a un petit ami ___ ne me plaît pas. (qui or que?)", "answer": ["qui"], "en": "My sister has a boyfriend I don't like (literally: who doesn't please me)." }
+]

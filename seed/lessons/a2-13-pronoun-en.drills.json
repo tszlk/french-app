@@ -1,0 +1,18 @@
+[
+  { "prompt": "Tu fais du sport ? Oui, ___ fais tous les jours. (I … some)", "answer": ["j'en"], "en": "Do you do any sport? Yes, I do some every day." },
+  { "prompt": "Vous avez des billets pour le match ? Non, nous ___ avons pas. (any)", "answer": ["n'en"], "en": "Have you got tickets for the match? No, we haven't got any." },
+  { "prompt": "Il boit de l'eau pendant le match ? Oui, il ___ boit beaucoup. (some)", "answer": ["en"], "en": "Does he drink water during the match? Yes, he drinks a lot (of it)." },
+  { "prompt": "Il y a combien de joueurs dans une équipe de foot ? Il y ___ a onze. (of them)", "answer": ["en"], "en": "How many players are there in a football team? There are eleven." },
+  { "prompt": "Tu veux du gâteau ? Oui, ___ veux bien un morceau. (I … some)", "answer": ["j'en"], "en": "Do you want some cake? Yes, I'd like a piece." },
+  { "prompt": "Elle a gagné des médailles ? Oui, elle ___ a gagné trois. (of them)", "answer": ["en"], "en": "Has she won any medals? Yes, she's won three." },
+  { "prompt": "Tu reviens de la piscine ? Oui, ___ reviens. (I … from there)", "answer": ["j'en"], "en": "Are you coming back from the pool? Yes, I've just come from there." },
+  { "prompt": "Vous parlez du match d'hier ? Oui, nous ___ parlons. (about it)", "answer": ["en"], "en": "Are you talking about yesterday's match? Yes, we're talking about it." },
+  { "prompt": "Tu as combien de raquettes ? ___ ai deux. (I … of them)", "answer": ["j'en"], "en": "How many rackets have you got? I've got two." },
+  { "prompt": "Il fait encore de la natation ? Non, il ___ fait plus. (any more)", "answer": ["n'en"], "en": "Does he still go swimming? No, he doesn't any more." },
+  { "prompt": "Tu as besoin d'un casque ? Oui, ___ ai besoin. (I … of it)", "answer": ["j'en"], "en": "Do you need a helmet? Yes, I need one." },
+  { "prompt": "Elle mange des pâtes avant la course ? Oui, elle va ___ manger. (some)", "answer": ["en"], "en": "Does she eat pasta before the race? Yes, she's going to eat some." },
+  { "prompt": "Tu veux des bonbons ? Prends-___ deux ! (of them)", "answer": ["en"], "en": "Do you want some sweets? Take two!" },
+  { "prompt": "Vous avez fait du ski cet hiver ? Oui, nous ___ avons fait. (some)", "answer": ["en"], "en": "Did you go skiing this winter? Yes, we did." },
+  { "prompt": "Tu as un vélo ? Oui, ___ ai un. (I … one)", "answer": ["j'en"], "en": "Have you got a bike? Yes, I've got one." },
+  { "prompt": "Tu as assez d'eau pour la randonnée ? Oui, ___ ai assez. (I … enough of it)", "answer": ["j'en"], "en": "Have you got enough water for the hike? Yes, I've got enough." }
+]
