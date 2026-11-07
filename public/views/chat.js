@@ -32,21 +32,29 @@ async function llmOnline() {
   }
 }
 
-function correctionBlock(correction) {
+function listenButton(text, voiceIndex, label = 'Listen') {
+  return el('button', { type: 'button', class: 'btn-inline', title: label, 'aria-label': label, onclick: () => speak(text, { voiceIndex }) }, '🔊');
+}
+
+function correctionBlock(correction, voiceIndex) {
   if (!correction?.has_error) return null;
   return el('div', { class: 'msg-correction' },
     el('p', {},
       el('span', { class: 'label' }, 'Better'),
       correction.corrected ? el('strong', { lang: 'fr' }, correction.corrected) : el('span', { class: 'muted' }, '—'),
+      correction.corrected ? listenButton(correction.corrected, voiceIndex, 'Listen to the correction') : null,
       correction.error_type ? el('span', { class: 'badge' }, correction.error_type.replace('_', ' ')) : null),
     correction.explanation_en ? el('p', { class: 'msg-explain' }, correction.explanation_en) : null);
 }
 
-function userMessage(text, correction) {
-  const node = el('li', { class: 'msg msg-user' }, el('p', { class: 'msg-text', lang: 'fr' }, text));
+// The learner's lines (and their corrections) are read in their own voice, not the tutor's.
+function userMessage(text, correction, voiceIndex) {
+  const node = el('li', { class: 'msg msg-user' },
+    el('p', { class: 'msg-text', lang: 'fr' }, text),
+    el('div', { class: 'msg-tools' }, listenButton(text, voiceIndex, 'Listen to your message')));
   const setCorrection = (c) => {
     node.querySelector('.msg-correction')?.remove();
-    const block = correctionBlock(c);
+    const block = correctionBlock(c, voiceIndex);
     if (block) node.append(block);
   };
   setCorrection(correction);
@@ -68,7 +76,7 @@ function botMessage(fr, en, voiceIndex) {
   return el('li', { class: 'msg msg-bot' },
     el('p', { class: 'msg-text', lang: 'fr' }, fr),
     el('div', { class: 'msg-tools' },
-      el('button', { type: 'button', class: 'btn-inline', title: 'Listen', 'aria-label': 'Listen', onclick: () => speak(fr, { voiceIndex }) }, '🔊'),
+      listenButton(fr, voiceIndex),
       toggle),
     english);
 }
@@ -79,6 +87,7 @@ export async function chatView(root, { signal }) {
   signal.addEventListener('abort', () => stopAudio(), { once: true });
 
   const voiceIndex = nextVoiceIndex();
+  const userVoiceIndex = nextVoiceIndex();
   let isOnline = online;
   let scenario = null;
   let sessionId = null;
@@ -169,7 +178,7 @@ export async function chatView(root, { signal }) {
     open(s);
     if (messages.length) log.replaceChildren();
     for (const m of messages) {
-      log.append(m.role === 'user' ? userMessage(m.content, m.correction).node : botMessage(m.content, m.contentEn, voiceIndex));
+      log.append(m.role === 'user' ? userMessage(m.content, m.correction, userVoiceIndex).node : botMessage(m.content, m.contentEn, voiceIndex));
     }
     log.lastElementChild?.scrollIntoView({ block: 'nearest' });
     if (isOnline) input.focus();
@@ -201,7 +210,7 @@ export async function chatView(root, { signal }) {
     if (!text || busy || !isOnline || !scenario) return;
     busy = true;
     stopAudio();
-    const mine = userMessage(text, null);
+    const mine = userMessage(text, null, userVoiceIndex);
     const typing = el('li', { class: 'msg msg-bot msg-typing muted' }, 'The tutor is typing…');
     log.querySelector('.msg-hint')?.remove();
     log.append(mine.node, typing);

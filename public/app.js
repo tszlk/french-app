@@ -1,6 +1,7 @@
 import { api } from './api.js';
 import { configureAudio } from './audio.js';
 import { el } from './lib/dom.js';
+import { installSelectSpeak } from './lib/select-speak.js';
 import { chatView } from './views/chat.js';
 import { dashboardView } from './views/dashboard.js';
 import { feedbackView, mountFeedbackButton, setFeedbackContext } from './views/feedback.js';
@@ -88,6 +89,7 @@ document.querySelector('.skip-link').addEventListener('click', (e) => {
 
 api.get('/settings').then((s) => configureAudio({ slowRate: s.slow_rate }), () => {});
 mountFeedbackButton(document.getElementById('note-host'));
+installSelectSpeak();
 window.addEventListener('hashchange', render);
 render();
 pollHealth();
