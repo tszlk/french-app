@@ -24,6 +24,7 @@ function expectedAnswer(item, direction) {
 const LEADING_ARTICLE = /^\s*(?:(le|la|les|un|une|des)\s+|(l)['’‘ʼ]\s*)(?=\S)/iu;
 const ARTICLE_GENDER = { le: 'm', un: 'm', la: 'f', une: 'f' };
 const hasGender = (item) => item.gender === 'm' || item.gender === 'f';
+const NOUN_RIGHT = new Set(['correct', 'accent', 'typo']);
 
 // A French noun answer may start with le/la/l'/les/un/une/des. Returns the answer without
 // that article, and whether the article's gender contradicts the noun's (l', les, des never do).
@@ -80,14 +81,15 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
   const lang = direction === 'recog' ? 'en' : 'fr';
   const expected = expectedAnswer(item, direction);
   const noun = nounAnswer(item, direction, answer);
-  if (noun.genderClash) {
+  const { verdict, diff } = checkAnswer(noun.answer, acceptedAnswers(item, direction), { lang });
+  // The article's gender only matters when the noun itself was (nearly) right.
+  if (noun.genderClash && NOUN_RIGHT.has(verdict)) {
     const wrong = {
       verdict: 'wrong', final: true, rating: 'again', expected, hint: null,
       errorType: 'gender', errorSpan: null, diff: null, gradedBy: 'rule',
     };
     return attempt === 1 ? { ...wrong, final: false, rating: null, expected: null, hint: genderHint(item) } : wrong;
   }
-  const { verdict, diff } = checkAnswer(noun.answer, acceptedAnswers(item, direction), { lang });
   const result = {
     verdict, final: true, rating: null, expected, hint: null,
     errorType: null, errorSpan: null, diff, gradedBy: 'rule',

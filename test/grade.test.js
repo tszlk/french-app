@@ -172,6 +172,29 @@ test('an article of the wrong gender is a gender error with a gender hint, then 
   assert.equal(vowel.hint, 'arbre is masculine (un arbre)');
 });
 
+test('a wrong-gender article on a wrong noun is a plain wrong answer, not a gender error', async () => {
+  const llm = fakeLlm();
+  const first = await gradeAnswer({ item: chat, direction: 'prod', answer: 'la chien', attempt: 1, llm });
+  assert.deepEqual(
+    { verdict: first.verdict, final: first.final, errorType: first.errorType, hint: first.hint },
+    { verdict: 'wrong', final: false, errorType: null, hint: "Hint: it's a masculine noun (le …)" },
+  );
+  const second = await gradeAnswer({ item: chat, direction: 'prod', answer: 'la chien', attempt: 2, llm });
+  assert.deepEqual(
+    { verdict: second.verdict, final: second.final, rating: second.rating, errorType: second.errorType },
+    { verdict: 'wrong', final: true, rating: 'again', errorType: null },
+  );
+});
+
+test('a wrong-gender article on a misspelt or unaccented noun is still a gender error', async () => {
+  const llm = fakeLlm();
+  const typo = await gradeAnswer({ item: maison, direction: 'prod', answer: 'le maisn', attempt: 1, llm });
+  assert.deepEqual({ verdict: typo.verdict, errorType: typo.errorType }, { verdict: 'wrong', errorType: 'gender' });
+  const ecole = { ...maison, fr: 'école', en: ['school'] };
+  const accent = await gradeAnswer({ item: ecole, direction: 'prod', answer: 'un ecole', attempt: 1, llm });
+  assert.deepEqual({ verdict: accent.verdict, errorType: accent.errorType }, { verdict: 'wrong', errorType: 'gender' });
+});
+
 test('articles are not stripped from non-nouns or English answers', async () => {
   const llm = fakeLlm();
   const verb = await gradeAnswer({ item: manger, direction: 'prod', answer: 'le manger', attempt: 1, llm });
