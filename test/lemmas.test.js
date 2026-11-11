@@ -33,6 +33,13 @@ test('lemmaOf handles elisions, capitals and curly apostrophes', () => {
   assert.equal(lz.lemmaOf('inconnu'), 'inconnu');
 });
 
+test('lemmaOf finds Lexique’s œ spelling of a word written with oe', () => {
+  assert.equal(lz.lemmaOf('coeur'), 'cœur');
+  assert.equal(lz.lemmaOf('Soeur'), 'sœur');
+  assert.equal(lz.lemmaOf('coefficient'), 'coefficient');
+  assert.deepEqual(textLemmas('Ma soeur a bon coeur.', lz), ['ma', 'sœur', 'a', 'bon', 'cœur']);
+});
+
 test('freqOf is the lemma frequency, 0 when Lexique lacks it', () => {
   assert.equal(lz.freqOf('manger'), 50);
   assert.equal(lz.freqOf('inconnu'), 0);
@@ -45,6 +52,12 @@ test('textLemmas marks names mid-sentence and numbers with empty strings', () =>
 
 test('textLemmas treats STOP_LIST words as names, even at a sentence start', () => {
   assert.deepEqual(textLemmas('Paris mange. Il dit.', lz), ['', 'manger', 'il', 'dire']);
+});
+
+test('textLemmas treats a STOP_LIST word as a name only when it is capitalised', () => {
+  const marry = makeLemmatizer({ forms: new Map([['marie', 'marier']]), freq: new Map() });
+  assert.deepEqual(textLemmas('Il se marie.', marry), ['il', 'se', 'marier']);
+  assert.deepEqual(textLemmas('Marie se marie.', marry), ['', 'se', 'marier']);
 });
 
 test('textLemmas reads guillemets and narrow spaces', () => {

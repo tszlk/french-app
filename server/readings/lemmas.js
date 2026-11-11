@@ -59,7 +59,7 @@ export function makeLemmatizer({ forms, freq }) {
   return {
     lemmaOf(token) {
       const key = wordKey(token);
-      return ELISIONS[key] ?? forms.get(key) ?? key;
+      return ELISIONS[key] ?? forms.get(key) ?? forms.get(restoreLigature(key)) ?? restoreLigature(key);
     },
     freqOf: (lemma) => freq.get(lemma) ?? 0,
   };
@@ -114,7 +114,8 @@ export function resetLemmatizer() {
 }
 
 // The base word of every word run of segment(text), in order; '' for names and numbers. A name is in
-// `names` or STOP_LIST, or is capitalised and not the first word of its sentence.
+// `names`, or is capitalised and either in STOP_LIST (marie the verb is not Marie) or not the first
+// word of its sentence.
 export function textLemmas(text, lz, { names = [] } = {}) {
   const nameSet = new Set(names.map(wordKey));
   const lemmas = [];
@@ -123,8 +124,8 @@ export function textLemmas(text, lz, { names = [] } = {}) {
     for (const run of sentence.runs) {
       if (!run.isWord) continue;
       const key = wordKey(run.text);
-      const isName = nameSet.has(key) || STOP_LIST.has(key)
-        || (!first && isCapitalised(run.text) && !Object.hasOwn(ELISIONS, key));
+      const isName = nameSet.has(key) || (isCapitalised(run.text)
+        && (STOP_LIST.has(key) || (!first && !Object.hasOwn(ELISIONS, key))));
       lemmas.push(isName || isNumber(run.text) ? '' : lz.lemmaOf(run.text));
       first = false;
     }

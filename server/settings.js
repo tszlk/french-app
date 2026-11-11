@@ -1,3 +1,4 @@
+import { BANDS } from '../public/lib/bands.js';
 import { LEVELS } from './seed.js';
 
 // Mirrors the rows migrations/001_init.sql inserts (reading_band has no row until it is set);
@@ -12,8 +13,7 @@ export const DEFAULT_SETTINGS = {
   reading_band: 'stretch',
 };
 
-// The reading library's bands, easiest first.
-const BAND_IDS = ['easy', 'comfortable', 'stretch', 'hard', 'deep'];
+const BAND_IDS = BANDS.map((band) => band.id);
 
 const isNumberIn = (min, max) => (v) => typeof v === 'number' && v >= min && v <= max;
 const isIntIn = (min, max) => (v) => Number.isInteger(v) && v >= min && v <= max;
