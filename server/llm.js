@@ -93,7 +93,8 @@ function endpointClient({ baseUrl, model, apiKey, timeoutMs, healthTimeoutMs, fe
     }
   }
 
-  async function complete(messages, { temperature, maxTokens } = {}, extraBody = {}) {
+  // `opts.timeoutMs` replaces the client's timeout for this call only.
+  async function complete(messages, { temperature, maxTokens, timeoutMs: ms } = {}, extraBody = {}) {
     const body = { model, messages, ...extraBody };
     if (temperature !== undefined) body.temperature = temperature;
     if (maxTokens !== undefined) body.max_tokens = maxTokens;
@@ -101,7 +102,7 @@ function endpointClient({ baseUrl, model, apiKey, timeoutMs, healthTimeoutMs, fe
       method: 'POST',
       headers: { ...headers, 'content-type': 'application/json' },
       body: JSON.stringify(body),
-    }, (res) => res.json());
+    }, (res) => res.json(), ms ?? timeoutMs);
     const content = data?.choices?.[0]?.message?.content;
     if (typeof content !== 'string') throw new LlmError('LLM reply has no message content');
     return stripThinking(content);

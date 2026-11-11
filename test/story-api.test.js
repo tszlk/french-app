@@ -130,13 +130,14 @@ const adapt = (id, body) => call('POST', `/api/readings/${id}/adapt`, body);
 const reading = async (id) => (await pool.query('select * from readings where id = $1', [id])).rows[0];
 const readingCount = async () => (await pool.query('select count(*)::int as n from readings')).rows[0].n;
 
+let originals = 0;
 async function addOriginal(body = storyBody(60, repeat(40, 'chien', 'jardin', 'dort', 'maison'))) {
   const { rows: [r] } = await pool.query(
     `insert into readings (source, source_id, cefr_level, title, body_fr, credits, licence, licence_url, source_url)
-     values ('storybooks', 'orig', 'A2', 'Le grand jardin', $1, 'Anne Dupont', 'CC BY 4.0',
+     values ('storybooks', $2, 'A2', 'Le grand jardin', $1, 'Anne Dupont', 'CC BY 4.0',
              'https://creativecommons.org/licenses/by/4.0/', 'https://storybookscanada.ca/stories/fr/1')
      returning id`,
-    [body],
+    [body, `orig-${++originals}`],
   );
   return r.id;
 }
@@ -334,6 +335,79 @@ test('the story call asks for rotation', async () => {
   tutor = fakeLlm({ reply: STRETCH() });
   await adapt(original, { band: 'stretch' });
   assert.equal(tutor.log[0].opts.rotate, true);
+});
+
+test('story, adapt and questions send the generation timeout', async () => {
+  tutor = fakeLlm({ reply: STRETCH() });
+  const { body: { id } } = await story({ band: 'stretch' });
+  assert.equal(tutor.log[0].opts.timeoutMs, 180000, 'the default without config.llm');
+
+  const original = await addOriginal();
+  tutor = fakeLlm({ reply: STRETCH() });
+  await adapt(original, { band: 'stretch' });
+  assert.equal(tutor.log[0].opts.timeoutMs, 180000);
+
+  tutor = fakeLlm({ reply: { questions: [] } });
+  await call('GET', `/api/readings/${id}/questions?band=easy`);
+  assert.equal(tutor.log[0].opts.timeoutMs, 180000);
+
+  // From config.llm.generationTimeoutMs when it is set.
+  const app = createApp({ pool, llm, config: { tz: 'Asia/Hong_Kong', seedDir: SEED, llm: { generationTimeoutMs: 5000 } } });
+  const other = app.listen(0);
+  await new Promise((resolve) => other.once('listening', resolve));
+  try {
+    tutor = fakeLlm({ reply: STRETCH() });
+    const res = await fetch(`http://127.0.0.1:${other.address().port}/api/library/story`, {
+      method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ band: 'stretch' }),
+    });
+    assert.equal(res.status, 201);
+    assert.equal(tutor.log[0].opts.timeoutMs, 5000);
+  } finally {
+    await new Promise((resolve) => other.close(resolve));
+  }
+});
+
+test('a long original is adapted from its opening, cut at a paragraph or sentence end at or before word 400', async () => {
+  const userMessage = () => tutor.log[0].messages[1].content;
+  const SENTENCE = 'Le chat mange la pomme.';
+  const sentences = (n, text = SENTENCE) => Array(n).fill(text).join(' ');
+
+  // The last paragraph end at or before word 400 (here, after word 300).
+  const opening = `${sentences(20)}\n\n${sentences(40)}`;
+  const byParagraph = await addOriginal(`${opening}\n\n${sentences(40, 'Oiseau oiseau oiseau oiseau oiseau.')}`);
+  tutor = fakeLlm({ reply: STRETCH() });
+  const res = await adapt(byParagraph, { band: 'stretch' });
+  assert.equal(res.status, 201);
+  assert.equal(res.body.title, 'Le grand jardin (début)');
+  assert.equal((await reading(res.body.id)).title, 'Le grand jardin (début)');
+  assert.match(userMessage(), /Title: Le grand jardin \(début\)/);
+  assert.ok(userMessage().endsWith(`\n${opening}`), 'the opening paragraphs only');
+  assert.doesNotMatch(userMessage(), /Oiseau/);
+  assert.deepEqual(await adapt(byParagraph, { band: 'stretch' }), { status: 200, body: res.body });
+
+  // One paragraph: the last sentence end at or before word 400 (word 399).
+  const numbered = Array.from({ length: 65 }, (_, i) => `Le chat mange la pomme numéro ${i + 1}.`);
+  const bySentence = await addOriginal(numbered.join(' '));
+  tutor = fakeLlm({ reply: STRETCH() });
+  assert.equal((await adapt(bySentence, { band: 'stretch' })).body.title, 'Le grand jardin (début)');
+  assert.ok(userMessage().endsWith(`\n${numbered.slice(0, 57).join(' ')}`));
+
+  // A first sentence over 400 words: cut at word 400.
+  const words = repeat(450, 'le', 'chat', 'mange', 'la', 'pomme');
+  words[0] = 'Le';
+  words[399] = 'jardin';
+  words[400] = 'oiseau';
+  const byWord = await addOriginal(`${words.join(' ')}.`);
+  tutor = fakeLlm({ reply: STRETCH() });
+  assert.equal((await adapt(byWord, { band: 'stretch' })).body.title, 'Le grand jardin (début)');
+  assert.ok(userMessage().endsWith(`\n${words.slice(0, 400).join(' ')}`));
+  assert.doesNotMatch(userMessage(), /oiseau/);
+
+  // 400 words or fewer go whole, with the original title.
+  const whole = await addOriginal(`${sentences(40)}\n\n${sentences(40)}`);
+  tutor = fakeLlm({ reply: STRETCH() });
+  assert.equal((await adapt(whole, { band: 'stretch' })).body.title, 'Le grand jardin');
+  assert.ok(userMessage().endsWith(`\nTitle: Le grand jardin\n\n${sentences(40)}\n\n${sentences(40)}`));
 });
 
 test('story rejects a bad band or topic', async () => {

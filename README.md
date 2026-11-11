@@ -89,6 +89,7 @@ It never decides your schedule, and exact answer checks don't use it.
 | `LLM_FALLBACK_MODEL` | `Qwen3.6-27B-NVFP4` | the model name on the fallback server |
 | `LLM_FALLBACK_API_KEY` | *(empty)* | key for the fallback server, if it needs one |
 | `LLM_TIMEOUT_MS` | `30000` | how long to wait for one answer |
+| `LLM_GENERATION_TIMEOUT_MS` | `180000` | how long to wait for a tutor story, adapted version or set of questions |
 
 The app checks both servers and uses the first one that answers; Settings shows which model is in use. If the model in use fails a call, the next call goes to the other server. The defaults match the `iconsystems` and `qwen-gb10` providers in your OpenCode config (`~/.config/opencode/opencode.jsonc`); `npm run setup` also picks up the key OpenCode keeps for `iconsystems`. To change them, edit `.env` in a text editor (e.g. `notepad .env`), then restart `npm start`. Wrap a value that contains `#` or spaces in single quotes (`LLM_API_KEY='sk-a#b'`): unquoted, everything from ` #` on is dropped. Never share or commit `.env`: it holds your Postgres password and API key.
 

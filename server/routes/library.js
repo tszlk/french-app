@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { Router } from 'express';
 import { LlmOfflineError, MAX_TEXT } from '../chat.js';
+import { DEFAULTS } from '../config.js';
 import { segment, wordKey } from '../known-words.js';
 import { currentLevel, nextLevel } from '../levels.js';
 import {
@@ -43,6 +44,8 @@ const MAX_GLOSSES = 3;
 const MAX_TOPIC = 80;
 const TOPIC_ERROR = `topic must be a string of at most ${MAX_TOPIC} characters`;
 const MAX_REPLACED = 15;
+const MAX_ADAPTED_WORDS = 400;
+const OPENING_SUFFIX = ' (début)';
 
 const isBand = (band) => typeof band === 'string' && bandIndex(band) !== -1;
 
@@ -334,6 +337,55 @@ function tutorTextDto(id, title, band, cov) {
   return { id, title, band, landedBand: bandOf(cov.pct), pct: cov.pct };
 }
 
+const wordCount = (text) => segment(text).filter((run) => run.isWord).length;
+const BLANK_LINE = /\n[^\S\n]*\n/;
+
+// The end (offset in `text`) of the last paragraph that ends at or before word `max`; null if none.
+function paragraphEnd(text, max) {
+  let at = 0;
+  let words = 0;
+  let end = null;
+  for (const run of segment(text)) {
+    if (run.isWord && ++words > max) break;
+    const blank = run.isWord || words === 0 ? null : BLANK_LINE.exec(run.text);
+    if (blank) end = at + blank.index;
+    at += run.text.length;
+  }
+  return end;
+}
+
+// The end of the last sentence that ends at or before word `max`; null if the first is longer.
+function sentenceEnd(text, max) {
+  let words = 0;
+  let end = null;
+  for (const sentence of sentencesOf(text)) {
+    words += wordCount(sentence.text);
+    if (words > max) break;
+    end = sentence.start + sentence.text.length;
+  }
+  return end;
+}
+
+// The end of word `max`.
+function wordEnd(text, max) {
+  let at = 0;
+  let words = 0;
+  for (const run of segment(text)) {
+    at += run.text.length;
+    if (run.isWord && ++words === max) break;
+  }
+  return at;
+}
+
+// What an adaptation covers: the whole text up to MAX_ADAPTED_WORDS words, else its opening, cut at
+// the last paragraph end, else sentence end, at or before that word, else at that word.
+function adaptedOpening(text) {
+  if (wordCount(text) <= MAX_ADAPTED_WORDS) return { bodyFr: text, cut: false };
+  const end = paragraphEnd(text, MAX_ADAPTED_WORDS) ?? sentenceEnd(text, MAX_ADAPTED_WORDS)
+    ?? wordEnd(text, MAX_ADAPTED_WORDS);
+  return { bodyFr: text.slice(0, end).trimEnd(), cut: true };
+}
+
 // The tutor's text; null once a 503 is sent because it is offline.
 async function orOffline(res, write) {
   try {
@@ -345,8 +397,9 @@ async function orOffline(res, write) {
   }
 }
 
-export function libraryRoutes({ pool, llm }) {
+export function libraryRoutes({ pool, llm, config }) {
   const router = Router();
+  const timeoutMs = config?.llm?.generationTimeoutMs ?? DEFAULTS.llmGenerationTimeoutMs;
   router.param('id', idParam);
 
   const findReading = async (id) => (await pool.query(
@@ -457,7 +510,7 @@ export function libraryRoutes({ pool, llm }) {
     if (rows.length === 0) {
       const lz = await loadLemmatizer(pool);
       const questions = await unlessOffline(() => generateQuestions(llm, {
-        title: reading.title, sentences: readingSentences(reading), lz,
+        title: reading.title, sentences: readingSentences(reading), lz, timeoutMs,
       }));
       if (questions === null) return res.json({ questions: [], offline: true });
       await saveQuestions(pool, req.id, questions);
@@ -535,7 +588,7 @@ export function libraryRoutes({ pool, llm }) {
     const genre = await nextGenre(pool);
     const attempt = await orOffline(res, () => writeInBand((feedback) => writeStory(llm, {
       band, topic: topic?.trim() || null, known: context.knownList, targets: context.targets, genre, lz: context.lz,
-      feedback,
+      timeoutMs, feedback,
     }), context));
     if (!attempt) return;
     const id = await saveTutorText(pool, attempt, {
@@ -561,8 +614,11 @@ export function libraryRoutes({ pool, llm }) {
     const saved = await findAdaptation(pool);
     if (saved) return res.json(savedDto(saved));
 
+    // A long original is adapted from its opening, and the title says so.
+    const { bodyFr, cut } = adaptedOpening(original.body_fr);
+    const title = cut ? `${original.title}${OPENING_SUFFIX}` : original.title;
     const attempt = await orOffline(res, () => writeInBand((feedback) => adaptText(llm, {
-      band, title: original.title, bodyFr: original.body_fr, known: context.knownList, lz: context.lz, feedback,
+      band, title, bodyFr, known: context.knownList, lz: context.lz, timeoutMs, feedback,
     }), context));
     if (!attempt) return;
     // The original is locked, so a concurrent request for the same band saves one adaptation.
@@ -571,12 +627,12 @@ export function libraryRoutes({ pool, llm }) {
       if (rowCount === 0) return null;
       const existing = await findAdaptation(client);
       if (existing) return { status: 200, body: savedDto(existing) };
-      const id = await saveTutorText(client, { ...attempt, title: original.title }, {
+      const id = await saveTutorText(client, { ...attempt, title }, {
         credits: original.credits ? `${original.credits} · adapté par le tuteur` : 'Adapté par le tuteur',
         licence: original.licence, licenceUrl: original.licence_url, sourceUrl: original.source_url,
         adaptedFrom: req.id, targetBand: band, genre: null,
       });
-      return { status: 201, body: tutorTextDto(id, original.title, band, attempt.cov) };
+      return { status: 201, body: tutorTextDto(id, title, band, attempt.cov) };
     });
     if (!result) return res.status(404).json({ error: 'reading not found' });
     res.status(result.status).json(result.body);

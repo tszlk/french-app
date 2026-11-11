@@ -151,6 +151,7 @@ test('questions are generated once, saved, and served in the band\'s language mi
   assert.equal(tutor.calls, 1);
   const [{ messages, opts }] = tutor.log;
   assert.equal(opts.temperature, 0.3);
+  assert.equal(opts.timeoutMs, 180000, 'the generation timeout, by default without config.llm');
   assert.equal(messages[0].role, 'system');
   assert.match(messages[0].content, /write 4 multiple-choice questions/);
   assert.match(messages[0].content, /"evidence_sentence"/);

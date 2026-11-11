@@ -78,6 +78,33 @@ test('chat: a fetch that never resolves rejects with LlmError after timeoutMs', 
   await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
 });
 
+test('opts.timeoutMs overrides the client timeout for one call, and is not sent to the server', async () => {
+  // Answers chats after 100 ms; health probes at once.
+  const slow = (requests) => async (url, init) => {
+    if (url.endsWith('/models')) return jsonResponse({ data: [] });
+    requests.push(JSON.parse(init.body));
+    await new Promise((resolve) => setTimeout(resolve, 100));
+    return jsonResponse({ choices: [{ message: { content: '{"ok":true}' } }] });
+  };
+  const q = [{ role: 'user', content: 'q' }];
+
+  const requests = [];
+  const single = createLlmClient({ ...BASE, timeoutMs: 30, fetchImpl: slow(requests) });
+  await assert.rejects(single.chatJson(q, ['ok']), /timed out after 30 ms/);
+  assert.deepEqual(await single.chatJson(q, ['ok'], { timeoutMs: 1000, temperature: 0.8 }), { ok: true });
+  assert.equal(await single.chat(q, { timeoutMs: 1000 }), '{"ok":true}');
+  assert.ok(requests.every((body) => !Object.hasOwn(body, 'timeoutMs')), 'not in the request body');
+
+  const patient = createLlmClient({ ...BASE, timeoutMs: 1000, fetchImpl: slow([]) });
+  await assert.rejects(patient.chat(q, { timeoutMs: 30 }), /timed out after 30 ms/);
+
+  const endpoints = [{ baseUrl: 'http://a/v1', model: 'model-a' }, { baseUrl: 'http://b/v1', model: 'model-b' }];
+  const two = createLlmClient({ endpoints, timeoutMs: 30, fetchImpl: slow([]) });
+  assert.deepEqual(await two.chatJson(q, ['ok'], { timeoutMs: 1000, rotate: true }), { ok: true });
+  assert.deepEqual(await two.chatJson(q, ['ok'], { timeoutMs: 1000, rotate: true }), { ok: true });
+  assert.deepEqual(await two.chatJson(q, ['ok'], { timeoutMs: 1000 }), { ok: true });
+});
+
 test('chat: a 500 response rejects with LlmError', async () => {
   const llm = createLlmClient({ ...BASE, fetchImpl: async () => jsonResponse({ error: 'boom' }, 500) });
   await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);

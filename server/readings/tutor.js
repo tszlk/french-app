@@ -97,12 +97,13 @@ export async function translateSentence(llm, { sentence }) {
 
 // 3–5 comprehension questions on a reading, both languages each: validateQuestions' shape.
 // `sentences` is readingSentences(reading); `lz` checks each question against its evidence sentence.
-export function generateQuestions(llm, { title, sentences, lz }) {
+// `timeoutMs` (here and for stories and adaptations) is the generation timeout, for long replies.
+export function generateQuestions(llm, { title, sentences, lz, timeoutMs }) {
   const numbered = sentences.map((s, i) => `${i}. ${s.text}`).join('\n');
   return askValid(llm, [
     { role: 'system', content: QUESTIONS_PROMPT },
     { role: 'user', content: `Title: ${title}\n\n${numbered}` },
-  ], (reply) => validateQuestions(reply, sentences, lz), { temperature: 0.3 });
+  ], (reply) => validateQuestions(reply, sentences, lz), { temperature: 0.3, timeoutMs });
 }
 
 // The learner's next course words (words without cards, in the order they would be introduced),
@@ -140,7 +141,7 @@ function levelLines(band, known) {
 const withFeedback = (lines, feedback) => (feedback ? [...lines, '', `Your last attempt missed the target. ${feedback}`] : lines);
 
 // A new story: validateStory's shape. `known` is the learner's known base words, `targets` targetWords().
-export function writeStory(llm, { band, topic, known, targets, genre, lz, feedback }) {
+export function writeStory(llm, { band, topic, known, targets, genre, lz, timeoutMs, feedback }) {
   const narrator = NARRATORS[Math.floor(Math.random() * NARRATORS.length)];
   const lines = [
     ...levelLines(band, known),
@@ -153,14 +154,14 @@ export function writeStory(llm, { band, topic, known, targets, genre, lz, feedba
   return askValid(llm, [
     { role: 'system', content: STORY_PROMPT },
     { role: 'user', content: withFeedback(lines, feedback).join('\n') },
-  ], (reply) => validateStory(reply, lz), { temperature: 0.8, rotate: true });
+  ], (reply) => validateStory(reply, lz), { temperature: 0.8, rotate: true, timeoutMs });
 }
 
 // An elaborated version of a text for `band`: validateStory's shape.
-export function adaptText(llm, { band, title, bodyFr, known, lz, feedback }) {
+export function adaptText(llm, { band, title, bodyFr, known, lz, timeoutMs, feedback }) {
   const lines = [...levelLines(band, known), '', `Title: ${title}`, '', bodyFr];
   return askValid(llm, [
     { role: 'system', content: ADAPT_PROMPT },
     { role: 'user', content: withFeedback(lines, feedback).join('\n') },
-  ], (reply) => validateStory(reply, lz), { temperature: 0.5, rotate: true });
+  ], (reply) => validateStory(reply, lz), { temperature: 0.5, rotate: true, timeoutMs });
 }

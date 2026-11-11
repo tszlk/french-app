@@ -16,6 +16,12 @@ test('the LLM defaults to Qwen 3.8, with the Qwen 3.6 server as a fallback', () 
   assert.equal(llm.timeoutMs, 30000);
 });
 
+test('story, adaptation and question calls get their own generation timeout, 180 s by default', () => {
+  assert.equal(loadConfig({}).llm.generationTimeoutMs, 180000);
+  assert.equal(loadConfig({ LLM_GENERATION_TIMEOUT_MS: '240000' }).llm.generationTimeoutMs, 240000);
+  assert.equal(loadConfig({ LLM_GENERATION_TIMEOUT_MS: 'soon' }).llm.generationTimeoutMs, 180000);
+});
+
 test('each LLM endpoint takes its URL, model and key from .env', () => {
   const { llm } = loadConfig({
     LLM_BASE_URL: 'http://a/v1', LLM_MODEL: 'ma', LLM_API_KEY: 'ka',

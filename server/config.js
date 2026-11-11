@@ -13,6 +13,8 @@ export const DEFAULTS = {
   llmFallbackBaseUrl: 'http://192.168.1.174:8000/v1',
   llmFallbackModel: 'Qwen3.6-27B-NVFP4',
   llmTimeoutMs: 30000,
+  // Tutor stories, adaptations and comprehension questions: long replies.
+  llmGenerationTimeoutMs: 180000,
 };
 
 function toInt(value, fallback) {
@@ -49,6 +51,7 @@ export function loadConfig(env = process.env) {
     llm: {
       endpoints: llmEndpoints(env),
       timeoutMs: toInt(env.LLM_TIMEOUT_MS, DEFAULTS.llmTimeoutMs),
+      generationTimeoutMs: toInt(env.LLM_GENERATION_TIMEOUT_MS, DEFAULTS.llmGenerationTimeoutMs),
     },
   };
 }

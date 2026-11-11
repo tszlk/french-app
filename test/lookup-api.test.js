@@ -94,6 +94,7 @@ test('a look-up is answered by the tutor, saved, and a repeat tap does not call 
     { role: 'user', content: JSON.stringify({ sentence: 'Le chat mange la pomme.', selection: 'mange' }) },
   ]);
   assert.equal(opts.temperature, 0.2);
+  assert.equal(opts.timeoutMs, undefined, 'a look-up keeps the client timeout');
   assert.deepEqual(
     [row.sentence_index, row.sentence_fr, row.text, row.meaning_en, row.dictionary_en],
     [1, 'Le chat mange la pomme.', 'mange', 'is eating', ['to eat', 'to have a meal']],
@@ -252,6 +253,7 @@ test('sentence English: from sentences_en when present, else the tutor, then cac
   assert.equal(tutor.calls, 1);
   assert.equal(tutor.log[0].messages.at(-1).content, 'Il rêve.');
   assert.equal(tutor.log[0].opts.temperature, 0.2);
+  assert.equal(tutor.log[0].opts.timeoutMs, undefined, 'a translation keeps the client timeout');
   const { rows: [r] } = await pool.query('select sentences_en from readings where id = $1', [id]);
   assert.deepEqual(r.sentences_en, { 0: 'The cat is sleeping.', 1: 'He is dreaming.' });
 
