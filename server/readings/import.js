@@ -268,7 +268,7 @@ export function storybooksSource(ctx) {
           sourceUrl: SBC_LISTING,
           credits: story.credits,
           ...CC_BY,
-          sourceLevel: level ? `Storybooks Canada ${level}` : null,
+          sourceLevel: level ? `Storybooks ${level}` : null,
           audioUrl: await storybookAudio(http, number, log),
           cefrLevel: cefrLevel('storybooks', level),
         });
@@ -333,7 +333,7 @@ export function storyweaverSource(ctx) {
 
       const books = [];
       for (let page = 1; books.length < limit; page++) {
-        const reply = await json(`/api/v1/books-search?languages[]=French&sort=Ratings&per_page=24&page=${page}`);
+        const reply = await json(`/api/v1/books-search?languages[]=French&sort=Most%20Read&per_page=24&page=${page}`);
         const data = Array.isArray(reply.data) ? reply.data : [];
         books.push(...data);
         const pages = reply.metadata?.totalPages ?? reply.metadata?.total_pages;

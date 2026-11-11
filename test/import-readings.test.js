@@ -146,7 +146,8 @@ test('backfillCuratedLemmas fills lemmas for seeded readings', async () => {
 
 test('cefrLevel maps each source’s levels', () => {
   assert.deepEqual([null, 1, 2, 3, 4, 5].map((l) => cefrLevel('storybooks', l)), ['A1', 'A1', 'A1', 'A2', 'A2', 'A2']);
-  assert.deepEqual(['1', '2', '3', '4'].map((l) => cefrLevel('storyweaver', l)), ['A1', 'A1', 'A2', 'B1']);
+  // The live search reply gives level as a string, and also has level 5.
+  assert.deepEqual(['1', '2', '3', '4', '5'].map((l) => cefrLevel('storyweaver', l)), ['A1', 'A1', 'A2', 'B1', 'B1']);
   assert.equal(cefrLevel('vikidia'), 'B1');
   assert.equal(cefrLevel('wikisource'), 'B2');
 });
@@ -216,7 +217,7 @@ test('storybooks pairs French and English files by number, with level and audio'
   assert.ok(tall.bodyFr.startsWith('Sa houe était trop courte.'));
   assert.ok(tall.bodyEn.startsWith('His hoe was too short.'));
   assert.equal(tall.sentencesEn, undefined);
-  assert.equal(tall.sourceLevel, 'Storybooks Canada 2');
+  assert.equal(tall.sourceLevel, 'Storybooks 2');
   assert.equal(tall.cefrLevel, 'A1');
   assert.equal(tall.audioUrl, 'https://gitlab.com/global-asp/gsn-audio/-/raw/master/fr/0001/fr-0001_tall.mp3');
   assert.equal(tall.sourceUrl, 'https://storybookscanada.ca/stories/fr/');
@@ -277,7 +278,7 @@ function storyweaver({ loginEmail = 'moi@example.com' } = {}) {
     [`${sw}/api/v1/users/sign_in`, () => new Response(JSON.stringify({ ok: true, data: { email: loginEmail } }), {
       headers: [['content-type', 'application/json'], ['set-cookie', '_session=abc; path=/; HttpOnly'], ['set-cookie', 'remember=no; path=/']],
     })],
-    [/books-search\?languages\[\]=French&sort=Ratings&per_page=24&page=(\d+)$/, (url) => {
+    [/books-search\?languages\[\]=French&sort=Most%20Read&per_page=24&page=(\d+)$/, (url) => {
       const page = Number(url.match(/page=(\d+)$/)[1]);
       return { data: books.slice((page - 1) * 24, page * 24), metadata: { page, perPage: 24, totalPages: 2 } };
     }],
