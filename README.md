@@ -82,12 +82,15 @@ It never decides your schedule, and exact answer checks don't use it.
 
 | Key | Default | Meaning |
 |---|---|---|
-| `LLM_BASE_URL` | `http://192.168.1.174:8000/v1` | an OpenAI-compatible server |
-| `LLM_MODEL` | `Qwen3.6-27B-NVFP4` | the model name on that server |
+| `LLM_BASE_URL` | `https://vllm.iconsystems.com.hk/v1` | the first OpenAI-compatible server to try (Qwen 3.8) |
+| `LLM_MODEL` | `qwen38-27b` | the model name on that server |
 | `LLM_API_KEY` | *(empty)* | key for that server, if it needs one |
+| `LLM_FALLBACK_BASE_URL` | `http://192.168.1.174:8000/v1` | the server used when the first does not answer (Qwen 3.6); empty for none |
+| `LLM_FALLBACK_MODEL` | `Qwen3.6-27B-NVFP4` | the model name on the fallback server |
+| `LLM_FALLBACK_API_KEY` | *(empty)* | key for the fallback server, if it needs one |
 | `LLM_TIMEOUT_MS` | `30000` | how long to wait for one answer |
 
-The defaults match the `qwen-gb10` provider in your OpenCode config (`~/.config/opencode/opencode.jsonc`). To change them, edit `.env` in a text editor (e.g. `notepad .env`), then restart `npm start`. Never share or commit `.env`: it holds your Postgres password and API key.
+The app checks both servers and uses the first one that answers; Settings shows which model is in use. If the model in use fails a call, the next call goes to the other server. The defaults match the `iconsystems` and `qwen-gb10` providers in your OpenCode config (`~/.config/opencode/opencode.jsonc`); `npm run setup` also picks up the key OpenCode keeps for `iconsystems`. To change them, edit `.env` in a text editor (e.g. `notepad .env`), then restart `npm start`. Wrap a value that contains `#` or spaces in single quotes (`LLM_API_KEY='sk-a#b'`): unquoted, everything from ` #` on is dropped. Never share or commit `.env`: it holds your Postgres password and API key.
 
 **When the LLM is offline:** the app checks it every 60 s and shows **Tutor offline** in the top bar.
 
@@ -212,8 +215,8 @@ If one of them misbehaves, leave a 💬 note on that screen.
 **No sound, or "No French voice installed"**: install a French voice (see [Audio](#5-audio)), restart the browser, and check that the app's *Settings* page lists it. Use Chrome or Edge. Words with a native recording still play without a voice.
 
 **"Tutor offline"**:
-- Check that the Qwen server is running and that `LLM_BASE_URL` in `.env` is right. From PowerShell, `Invoke-RestMethod http://192.168.1.174:8000/v1/models` (use your own URL) should list the model.
-- If the server needs a key, set `LLM_API_KEY`.
+- The tutor is offline only when neither server answers. Check that `LLM_BASE_URL` and `LLM_FALLBACK_BASE_URL` in `.env` are right. From PowerShell, `Invoke-RestMethod https://vllm.iconsystems.com.hk/v1/models -Headers @{ Authorization = "Bearer <key>" }` (use your own URL and key) should list the model.
+- A `401 Unauthorized` means the server needs a key: set `LLM_API_KEY` (or `LLM_FALLBACK_API_KEY`).
 - After changing `.env`, restart `npm start`.
 - The app keeps working offline (see [above](#4-the-llm-tutor-qwen)).
 

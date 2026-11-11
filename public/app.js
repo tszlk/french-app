@@ -68,12 +68,12 @@ async function render() {
 async function pollHealth() {
   const pill = document.getElementById('llm-status');
   try {
-    const { llm } = await api.get('/health');
+    const { llm, llmModel } = await api.get('/health');
     pill.dataset.state = llm ? 'on' : 'off';
     pill.textContent = llm ? 'Tutor online' : 'Tutor offline';
     pill.title = llm
-      ? 'The local tutor model is reachable.'
-      : 'The tutor model is unreachable: sentence answers become self-rated and role-play waits.';
+      ? `The tutor model${llmModel ? ` (${llmModel})` : ''} is reachable.`
+      : 'No tutor model is reachable: sentence answers become self-rated and role-play waits.';
   } catch {
     pill.dataset.state = 'error';
     pill.textContent = 'Server offline';

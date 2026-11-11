@@ -8,7 +8,7 @@ export function healthRoutes({ pool, llm }) {
       pool.query('select 1').then(() => true, () => false),
       llm.health(),
     ]);
-    res.status(db ? 200 : 503).json({ db, llm: llmOnline });
+    res.status(db ? 200 : 503).json({ db, llm: llmOnline, llmModel: llmOnline ? llm.activeModel() : null });
   });
 
   return router;

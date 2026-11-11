@@ -171,10 +171,10 @@ describe('/api/settings', () => {
 });
 
 describe('GET /api/health', () => {
-  test('reports the database up and the LLM down', async () => {
+  test('reports the database up and the LLM down, with no model in use', async () => {
     const { status, body } = await call('GET', '/api/health');
     assert.equal(status, 200);
-    assert.deepEqual(body, { db: true, llm: false });
+    assert.deepEqual(body, { db: true, llm: false, llmModel: null });
   });
 });
 

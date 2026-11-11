@@ -51,12 +51,13 @@ export function parseJsonReply(text, requiredKeys = []) {
   return value;
 }
 
-export function createLlmClient({
-  baseUrl, model, apiKey, timeoutMs, healthTimeoutMs = HEALTH_TIMEOUT_MS, fetchImpl = fetch, now = Date.now,
-}) {
+// One OpenAI-compatible server, with its own health cache.
+function endpointClient({ baseUrl, model, apiKey, timeoutMs, healthTimeoutMs, fetchImpl, now }) {
   const root = baseUrl.replace(/\/+$/, '');
   const headers = apiKey ? { authorization: `Bearer ${apiKey}` } : {};
   let healthCache = null;
+  // The last settled health (true/false), null before any.
+  let last = null;
 
   // Races the whole exchange (headers and body) against the timeout, so a
   // fetch that ignores the abort signal still fails on time.
@@ -112,7 +113,10 @@ export function createLlmClient({
     try {
       return await call();
     } catch (err) {
-      if (err instanceof LlmError) healthCache = { at: now(), result: Promise.resolve(false), value: false };
+      if (err instanceof LlmError) {
+        healthCache = { at: now(), result: Promise.resolve(false), value: false };
+        last = false;
+      }
       throw err;
     }
   }
@@ -122,18 +126,22 @@ export function createLlmClient({
   function healthEntry() {
     if (!healthCache || now() - healthCache.at >= HEALTH_TTL_MS) {
       const entry = { at: now(), value: null };
-      entry.result = checkHealth().then((ok) => { entry.value = ok; return ok; });
+      entry.result = checkHealth().then((ok) => {
+        entry.value = ok;
+        if (healthCache === entry) last = ok;
+        return ok;
+      });
       healthCache = entry;
     }
     return healthCache;
   }
 
   return {
+    model,
+    lastHealth: () => last,
     health() {
       return healthEntry().result;
     },
-    // Without waiting: the last known health (true/false), or null before any probe has
-    // settled. Starts a probe when the cache is cold or stale.
     cachedHealth() {
       const previous = healthCache?.value ?? null;
       return healthEntry().value ?? previous;
@@ -146,6 +154,54 @@ export function createLlmClient({
         const text = await complete(messages, opts, { chat_template_kwargs: { enable_thinking: false } });
         return parseJsonReply(text, requiredKeys);
       });
+    },
+  };
+}
+
+// `endpoints` lists the servers to try, in order of preference ({ baseUrl, model, apiKey });
+// a single server can be given as baseUrl, model and apiKey instead. Each call goes to the
+// first server that answers its health probe; one that fails a call is skipped until it
+// answers a probe again (60 s later).
+export function createLlmClient({
+  endpoints, baseUrl, model, apiKey, timeoutMs, healthTimeoutMs = HEALTH_TIMEOUT_MS, fetchImpl = fetch, now = Date.now,
+}) {
+  const servers = (endpoints ?? [{ baseUrl, model, apiKey }])
+    .map((e) => endpointClient({ ...e, timeoutMs, healthTimeoutMs, fetchImpl, now }));
+
+  // Probes run side by side; the first server in the list that answers wins.
+  async function firstReachable() {
+    const probes = servers.map((s) => s.health());
+    for (const [i, probe] of probes.entries()) if (await probe) return servers[i];
+    return null;
+  }
+
+  // With one server there is nothing to choose, so a call never waits for a probe.
+  // When none answers, the first one is tried anyway and the call fails as it would.
+  async function server() {
+    if (servers.length === 1) return servers[0];
+    return (await firstReachable()) ?? servers[0];
+  }
+
+  return {
+    async health() {
+      return (await firstReachable()) !== null;
+    },
+    // Without waiting: true when any server is known to answer, false when none does,
+    // null before that is known. Starts probes where the cache is cold or stale.
+    cachedHealth() {
+      const values = servers.map((s) => s.cachedHealth());
+      if (values.includes(true)) return true;
+      return values.every((v) => v === false) ? false : null;
+    },
+    // The model calls go to now: the first server whose last probe or call succeeded.
+    activeModel() {
+      return servers.find((s) => s.lastHealth() === true)?.model ?? null;
+    },
+    async chat(messages, opts) {
+      return (await server()).chat(messages, opts);
+    },
+    async chatJson(messages, requiredKeys = [], opts) {
+      return (await server()).chatJson(messages, requiredKeys, opts);
     },
   };
 }

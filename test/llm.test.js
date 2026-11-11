@@ -208,6 +208,77 @@ test('health: an unparseable chatJson reply also marks the LLM unhealthy', async
   assert.equal(fetches, 2);
 });
 
+// Two servers, A then B; `up` says which answer. Records every request's URL, key and body.
+function twoServers(up) {
+  const requests = [];
+  const fetchImpl = async (url, init) => {
+    const server = url.startsWith('http://a') ? 'a' : 'b';
+    requests.push({ server, url, auth: init.headers?.authorization, body: init.body ? JSON.parse(init.body) : null });
+    if (!up[server]) throw new TypeError('fetch failed');
+    return url.endsWith('/models') ? jsonResponse({ data: [] }) : jsonResponse({ choices: [{ message: { content: `from ${server}` } }] });
+  };
+  return { fetchImpl, requests };
+}
+const ENDPOINTS = {
+  endpoints: [
+    { baseUrl: 'http://a/v1', model: 'model-a', apiKey: 'ka' },
+    { baseUrl: 'http://b/v1', model: 'model-b', apiKey: 'kb' },
+  ],
+  timeoutMs: 1000,
+};
+
+test('endpoints: the first reachable one answers, with its own model and key', async () => {
+  const { fetchImpl, requests } = twoServers({ a: false, b: true });
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  assert.equal(await llm.health(), true);
+  assert.equal(await llm.chat([{ role: 'user', content: 'q' }]), 'from b');
+  const chat = requests.find((r) => r.url.endsWith('/chat/completions'));
+  assert.deepEqual([chat.url, chat.auth, chat.body.model], ['http://b/v1/chat/completions', 'Bearer kb', 'model-b']);
+  assert.equal(llm.activeModel(), 'model-b');
+});
+
+test('endpoints: when both are reachable the first one in the list is used', async () => {
+  const { fetchImpl } = twoServers({ a: true, b: true });
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  assert.equal(await llm.chat([{ role: 'user', content: 'q' }]), 'from a');
+  assert.equal(llm.activeModel(), 'model-a');
+});
+
+test('endpoints: a failed call moves the next call to the other endpoint at once', async () => {
+  const up = { a: true, b: true };
+  const { fetchImpl } = twoServers(up);
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  assert.equal(await llm.health(), true);
+  up.a = false;
+  await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
+  assert.equal(await llm.health(), true, 'b still answers');
+  assert.equal(await llm.chat([{ role: 'user', content: 'q' }]), 'from b');
+});
+
+test('endpoints: offline only when none answers', async () => {
+  const { fetchImpl } = twoServers({ a: false, b: false });
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  assert.equal(await llm.health(), false);
+  assert.equal(llm.cachedHealth(), false);
+  assert.equal(llm.activeModel(), null);
+  await assert.rejects(llm.chat([{ role: 'user', content: 'q' }]), LlmError);
+});
+
+test('endpoints: cachedHealth is true as soon as any endpoint is known to answer', async () => {
+  const { fetchImpl } = twoServers({ a: false, b: true });
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  await llm.health();
+  assert.equal(llm.cachedHealth(), true);
+});
+
+test('activeModel: the single endpoint\'s model once it answers', async () => {
+  const { fetchImpl } = replyWith({ content: 'x' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.equal(llm.activeModel(), null);
+  await llm.health();
+  assert.equal(llm.activeModel(), 'test-model');
+});
+
 test('live: real endpoint returns parseable JSON', { skip: process.env.LLM_LIVE !== '1' }, async () => {
   await import('dotenv/config');
   const { loadConfig } = await import('../server/config.js');

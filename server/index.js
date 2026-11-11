@@ -20,7 +20,7 @@ function secretsOf(url) {
   }
 }
 
-const secrets = [...secretsOf(config.databaseUrl), config.llm.apiKey].filter(Boolean);
+const secrets = [...secretsOf(config.databaseUrl), ...config.llm.endpoints.map((e) => e.apiKey)].filter(Boolean);
 
 // Error text can quote a connection string; never let a secret reach the console.
 function scrub(text) {

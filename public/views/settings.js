@@ -49,10 +49,12 @@ export async function settingsView(root, { signal }) {
 
   // The LLM probe can take a few seconds; the rest of the page does not wait for it.
   const tutor = el('p', { class: 'muted' }, 'Checking the tutor…');
-  api.get('/health').catch(() => ({ llm: false })).then(({ llm }) => {
+  api.get('/health').catch(() => ({ llm: false })).then(({ llm, llmModel }) => {
     tutor.className = '';
     tutor.replaceChildren(el('span', { class: `dot ${llm ? 'dot-on' : 'dot-off'}` }),
-      llm ? 'The local tutor model is reachable.' : 'The local tutor model is not reachable. Check LLM_BASE_URL in .env and that the model server is running.');
+      llm
+        ? `The tutor model is reachable${llmModel ? `: ${llmModel}` : ''}.`
+        : 'No tutor model is reachable. Check LLM_BASE_URL and LLM_FALLBACK_BASE_URL in .env and that a model server is running.');
   });
 
   const inputs = Object.fromEntries(FIELDS.map((f) => [f.key, el('input', {

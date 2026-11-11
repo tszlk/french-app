@@ -17,6 +17,9 @@ export function fakeLlm({ healthy = true, reply } = {}) {
     cachedHealth() {
       return healthy;
     },
+    activeModel() {
+      return healthy ? 'fake-model' : null;
+    },
     async chat(messages, opts = {}) {
       fake.calls++;
       fake.log.push({ method: 'chat', messages, opts });
