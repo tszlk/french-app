@@ -212,6 +212,34 @@ test('an unusable look-up reply is retried once, then 502 and nothing is saved',
   assert.deepEqual((await lookups(id)).map((r) => r.text), ['mange']);
 });
 
+test('a look-up reply that is not JSON is unusable, not offline: retried once, then 502', async () => {
+  const id = await addReading('Le chat mange la pomme.');
+  let n = 0;
+  tutor = fakeLlm({ reply: () => (n++ === 0 ? 'Sorry, I cannot help.' : MANGE) });
+  const retried = await lookup(id, 0, 'mange');
+  assert.deepEqual([retried.status, retried.body.meaningEn, retried.body.offline, tutor.calls], [200, 'is eating', false, 2]);
+
+  tutor = fakeLlm({ reply: 'Sorry, I cannot help.' });
+  const failed = await lookup(id, 0, 'pomme');
+  assert.deepEqual([failed.status, failed.body, tutor.calls], [502, UNUSABLE, 2]);
+  assert.deepEqual((await lookups(id)).map((r) => r.text), ['mange'], 'nothing saved');
+});
+
+test('a sentence-en reply that is not JSON is unusable, not offline: retried once, then 502', async () => {
+  const id = await addReading('Le chat dort. Il rêve.');
+  const english = (sentenceIndex) => call('POST', `/api/readings/${id}/sentence-en`, { sentenceIndex });
+  let n = 0;
+  tutor = fakeLlm({ reply: () => (n++ === 0 ? '{"en": ' : { en: 'The cat is sleeping.' }) });
+  assert.deepEqual(await english(0), { status: 200, body: { sentenceIndex: 0, en: 'The cat is sleeping.', offline: false } });
+  assert.equal(tutor.calls, 2);
+
+  tutor = fakeLlm({ reply: 'He dreams.' });
+  assert.deepEqual(await english(1), { status: 502, body: UNUSABLE });
+  assert.equal(tutor.calls, 2);
+  const { rows: [r] } = await pool.query('select sentences_en from readings where id = $1', [id]);
+  assert.deepEqual(r.sentences_en, { 0: 'The cat is sleeping.' }, 'nothing saved for the failed sentence');
+});
+
 test('sentence English: from sentences_en when present, else the tutor, then cached', async () => {
   const id = await addReading('Le chat dort. Il rêve. Puis il mange.', { 0: 'The cat is sleeping.' });
   const english = (sentenceIndex) => call('POST', `/api/readings/${id}/sentence-en`, { sentenceIndex });

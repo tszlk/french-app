@@ -1,5 +1,5 @@
 import { LlmOfflineError } from '../chat.js';
-import { LlmError } from '../llm.js';
+import { LlmError, LlmReplyError } from '../llm.js';
 import { TutorReplyError, validateLookup } from './validate.js';
 
 const LOOKUP_PROMPT = 'You explain French to an English-speaking learner. Given a sentence and a word or phrase from it, '
@@ -15,24 +15,34 @@ function nonEmpty(value) {
   return typeof value === 'string' && value.trim() ? value.trim() : null;
 }
 
-// As askJson in server/chat.js: any LLM failure (down, timeout, unparseable reply) reads as offline.
+// As askJson in server/chat.js, except that a reply that is not the JSON asked for (no JSON object,
+// invalid JSON, missing keys) is passed on as an LlmReplyError, an invalid reply. Any other LLM
+// failure (down, timeout) reads as offline.
 export async function askTutorJson(llm, messages, keys, opts) {
   if (!(await llm.health())) throw new LlmOfflineError();
   try {
     return await llm.chatJson(messages, keys, opts);
   } catch (err) {
-    if (err instanceof LlmError) throw new LlmOfflineError({ cause: err });
+    if (err instanceof LlmError && !(err instanceof LlmReplyError)) throw new LlmOfflineError({ cause: err });
     throw err;
   }
 }
 
-// The reply as `validate` accepts it; a rejected reply is asked for once more, then a TutorReplyError.
+// The reply as `validate` accepts it; a rejected or unparseable reply is asked for once more, then a
+// TutorReplyError.
 async function askValid(llm, messages, validate, opts) {
+  let unparseable = null;
   for (let attempt = 0; attempt < 2; attempt++) {
-    const value = validate(await askTutorJson(llm, messages, [], opts));
-    if (value) return value;
+    try {
+      const value = validate(await askTutorJson(llm, messages, [], opts));
+      if (value) return value;
+      unparseable = null;
+    } catch (err) {
+      if (!(err instanceof LlmReplyError)) throw err;
+      unparseable = err;
+    }
   }
-  throw new TutorReplyError();
+  throw new TutorReplyError(unparseable ? { cause: unparseable } : undefined);
 }
 
 // The meaning of `text` in `sentence`: validateLookup's shape.

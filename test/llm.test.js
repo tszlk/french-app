@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createLlmClient, LlmError } from '../server/llm.js';
+import { createLlmClient, LlmError, LlmReplyError } from '../server/llm.js';
 
 const BASE = { baseUrl: 'http://llm.test/v1', model: 'test-model', apiKey: 'k', timeoutMs: 1000 };
 
@@ -195,17 +195,39 @@ test('health: a chat failure marks the LLM unhealthy for a fresh 60 s without pr
   assert.equal(fetches, fetchesAfterChat + 1);
 });
 
-test('health: an unparseable chatJson reply also marks the LLM unhealthy', async () => {
+test('health: an unparseable chatJson reply is an LlmReplyError and leaves the LLM healthy', async () => {
   let fetches = 0;
+  let content;
   const fetchImpl = async (url) => {
     fetches++;
-    return url.endsWith('/models') ? jsonResponse({ data: [] }) : jsonResponse({ choices: [{ message: { content: 'sorry' } }] });
+    return url.endsWith('/models') ? jsonResponse({ data: [] }) : jsonResponse({ choices: [{ message: { content } }] });
   };
   const llm = createLlmClient({ ...BASE, fetchImpl });
   assert.equal(await llm.health(), true);
-  await assert.rejects(llm.chatJson([{ role: 'user', content: 'q' }], ['correct']), LlmError);
+  // No JSON object, invalid JSON, a missing key.
+  for (content of ['sorry', '{correct: true}', '{"hint":""}']) {
+    await assert.rejects(llm.chatJson([{ role: 'user', content: 'q' }], ['correct']), LlmReplyError, content);
+  }
+  assert.equal(await llm.health(), true);
+  assert.equal(llm.cachedHealth(), true);
+  assert.equal(fetches, 4, 'no new probe');
+});
+
+test('health: a timed-out call still marks the LLM unhealthy', async () => {
+  let fetches = 0;
+  const fetchImpl = (url) => {
+    fetches++;
+    return url.endsWith('/models') ? Promise.resolve(jsonResponse({ data: [] })) : new Promise(() => {});
+  };
+  const llm = createLlmClient({ ...BASE, timeoutMs: 50, fetchImpl });
+  assert.equal(await llm.health(), true);
+  await assert.rejects(
+    llm.chatJson([{ role: 'user', content: 'q' }], ['correct']),
+    (err) => err instanceof LlmError && !(err instanceof LlmReplyError),
+  );
   assert.equal(await llm.health(), false);
-  assert.equal(fetches, 2);
+  assert.equal(llm.cachedHealth(), false);
+  assert.equal(fetches, 2, 'no new probe');
 });
 
 // Two servers, A then B; `up` says which answer. Records every request's URL, key and body.

@@ -8,6 +8,14 @@ export class LlmError extends Error {
   }
 }
 
+// The server answered, but not with the JSON asked for.
+export class LlmReplyError extends LlmError {
+  constructor(message, options) {
+    super(message, options);
+    this.name = 'LlmReplyError';
+  }
+}
+
 // Reasoning models put their thinking in <think>…</think>; some chat templates
 // open the block in the prompt, so the reply only contains the closing tag.
 function stripThinking(text) {
@@ -39,15 +47,15 @@ function firstJsonObject(text) {
 
 export function parseJsonReply(text, requiredKeys = []) {
   const block = firstJsonObject(stripThinking(text));
-  if (!block) throw new LlmError('LLM reply contains no JSON object');
+  if (!block) throw new LlmReplyError('LLM reply contains no JSON object');
   let value;
   try {
     value = JSON.parse(block);
   } catch (err) {
-    throw new LlmError('LLM reply is not valid JSON', { cause: err });
+    throw new LlmReplyError('LLM reply is not valid JSON', { cause: err });
   }
   const missing = requiredKeys.filter((key) => !Object.hasOwn(value, key));
-  if (missing.length) throw new LlmError(`LLM reply is missing keys: ${missing.join(', ')}`);
+  if (missing.length) throw new LlmReplyError(`LLM reply is missing keys: ${missing.join(', ')}`);
   return value;
 }
 
@@ -108,12 +116,13 @@ function endpointClient({ baseUrl, model, apiKey, timeoutMs, healthTimeoutMs, fe
     }
   }
 
-  // A failed call means the next callers should not wait on the LLM either.
+  // A failed call means the next callers should not wait on the LLM either. A reply that is not the
+  // JSON asked for still came from a working server.
   async function markUnhealthyOnFailure(call) {
     try {
       return await call();
     } catch (err) {
-      if (err instanceof LlmError) {
+      if (err instanceof LlmError && !(err instanceof LlmReplyError)) {
         healthCache = { at: now(), result: Promise.resolve(false), value: false };
         last = false;
       }
