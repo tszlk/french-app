@@ -146,18 +146,19 @@ test('source filter groups sources', async () => {
   }
   ids.classicAdapted = await addReading(body, { source: 'llm', adaptedFrom: ids.wikisource, targetBand: 'stretch' });
   ids.storyAdapted = await addReading(body, { source: 'llm', adaptedFrom: ids.storybooks, targetBand: 'stretch' });
+  ids.articleAdapted = await addReading(body, { source: 'llm', adaptedFrom: ids.vikidia, targetBand: 'stretch' });
 
   const list = async (source) => (await call('GET', `/api/library?band=deep&source=${source}`)).body.readings
     .map((r) => r.id).sort((a, b) => a - b);
-  assert.deepEqual(await list('stories'), [ids.storybooks, ids.storyweaver, ids.curated]);
-  assert.deepEqual(await list('articles'), [ids.vikidia]);
+  assert.deepEqual(await list('stories'), [ids.storybooks, ids.storyweaver, ids.curated, ids.storyAdapted]);
+  assert.deepEqual(await list('articles'), [ids.vikidia, ids.articleAdapted]);
   assert.deepEqual(await list('classics'), [ids.wikisource, ids.classicAdapted]);
-  assert.deepEqual(await list('tutor'), [ids.llm]);
+  assert.deepEqual(await list('tutor'), [ids.llm], 'adaptations go with their original, not the tutor');
   assert.deepEqual(await list('all'), Object.values(ids).sort((a, b) => a - b));
-  assert.equal((await call('GET', '/api/library?band=deep')).body.readings.length, 8, 'source defaults to all');
+  assert.equal((await call('GET', '/api/library?band=deep')).body.readings.length, 9, 'source defaults to all');
 
   const { body: filtered } = await call('GET', '/api/library?band=easy&source=articles');
-  assert.deepEqual(filtered.nearest, { band: 'deep', count: 1 }, 'nearest counts only the filtered sources');
+  assert.deepEqual(filtered.nearest, { band: 'deep', count: 2 }, 'nearest counts only the filtered sources');
 });
 
 test('unknown band or source is a 400', async () => {

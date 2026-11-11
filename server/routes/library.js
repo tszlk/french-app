@@ -5,12 +5,15 @@ import { getSettings } from '../settings.js';
 
 const WORDS_PER_MINUTE = 100;
 
-// Which readings each source filter shows. An adaptation counts as a classic when its original is one.
+// An adaptation is grouped with its original's source.
+const groupSource = (r) => (r.adapted_from !== null ? r.original_source : r.source);
+
+// Which readings each source filter shows.
 const SOURCE_GROUPS = {
   all: () => true,
-  stories: (r) => ['storybooks', 'storyweaver', 'curated'].includes(r.source),
-  articles: (r) => r.source === 'vikidia',
-  classics: (r) => r.source === 'wikisource' || (r.adapted_from !== null && r.original_source === 'wikisource'),
+  stories: (r) => ['storybooks', 'storyweaver', 'curated'].includes(groupSource(r)),
+  articles: (r) => groupSource(r) === 'vikidia',
+  classics: (r) => groupSource(r) === 'wikisource',
   tutor: (r) => r.source === 'llm' && r.adapted_from === null,
 };
 
