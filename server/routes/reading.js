@@ -3,6 +3,8 @@ import { glossWord, MAX_TEXT } from '../chat.js';
 import { SEED_DIR } from '../config.js';
 import { loadKnownWords, segment, wordKey } from '../known-words.js';
 import { currentLevel } from '../levels.js';
+import { bandOf, coverage, loadKnown } from '../readings/coverage.js';
+import { loadLemmatizer, textLemmas } from '../readings/lemmas.js';
 
 export { segment, wordKey };
 
@@ -29,10 +31,9 @@ function glossError(en) {
   return null;
 }
 
-// Every run of the text. A word run that is an item carries it, known when it has a card;
-// any other word is known when the seed text uses it (a form such as "suis" of être).
-async function readingWords(pool, text, seedDir) {
-  const known = await loadKnownWords(seedDir);
+// Every run of the text. A word run that is an item carries its id (a carded item first);
+// isKnown(word, item, n) says whether the n-th word run is known.
+async function readingWords(pool, text, isKnown) {
   const runs = segment(text);
   const keys = [...new Set(runs.filter((r) => r.isWord).map((r) => wordKey(r.text)))];
   const { rows } = await pool.query(
@@ -43,12 +44,31 @@ async function readingWords(pool, text, seedDir) {
   );
   const match = new Map();
   for (const row of rows) if (!match.has(row.fr)) match.set(row.fr, row);
+  let n = 0;
   return runs.map(({ text, isWord }) => {
     if (!isWord) return { text, isWord, known: false, itemId: null };
     const item = match.get(wordKey(text));
-    if (item) return { text, isWord, known: item.known, itemId: item.id };
-    return { text, isWord, known: known.has(wordKey(text)), itemId: null };
+    return { text, isWord, known: isKnown(text, item, n++), itemId: item?.id ?? null };
   });
+}
+
+// Curated readings: an item is known when it has a card; any other word when the seed text uses it
+// (a form such as "suis" of être).
+async function seedKnown(seedDir) {
+  const known = await loadKnownWords(seedDir);
+  return (word, item) => (item ? item.known : known.has(wordKey(word)));
+}
+
+// Any other reading (spec §5.1): a word is known when its base word or the form itself is, or when it
+// is a name or a number (lemma '').
+function cardKnown(lemmas, known) {
+  return (word, item, n) => lemmas[n] === '' || known.has(lemmas[n]) || known.has(wordKey(word));
+}
+
+// The stored lemmas, one per word run; recomputed when missing or out of step with the text.
+function lemmasOf(row, lz) {
+  const words = segment(row.body_fr).filter((r) => r.isWord).length;
+  return row.lemmas?.length === words ? row.lemmas : textLemmas(row.body_fr, lz);
 }
 
 export function readingRoutes({ pool, llm, config }) {
@@ -65,9 +85,17 @@ export function readingRoutes({ pool, llm, config }) {
   router.get('/readings/:id', async (req, res) => {
     const { rows: [r] } = await pool.query('select * from readings where id = $1', [req.id]);
     if (!r) return res.status(404).json({ error: 'reading not found' });
+    const lz = await loadLemmatizer(pool);
+    const known = await loadKnown(pool, lz);
+    const lemmas = lemmasOf(r, lz);
+    const { pct } = coverage(lemmas, known);
+    const isKnown = r.source === 'curated' ? await seedKnown(seedDir) : cardKnown(lemmas, known);
     res.json({
       id: r.id, level: r.cefr_level, title: r.title, bodyFr: r.body_fr, bodyEn: r.body_en, readAt: r.read_at,
-      words: await readingWords(pool, r.body_fr, seedDir),
+      source: r.source, credits: r.credits, licence: r.licence, licenceUrl: r.licence_url, sourceUrl: r.source_url,
+      audioUrl: r.audio_url, adaptedFrom: r.adapted_from, targetBand: r.target_band, pct, band: bandOf(pct),
+      sentencesEn: r.sentences_en,
+      words: await readingWords(pool, r.body_fr, isKnown),
     });
   });
 

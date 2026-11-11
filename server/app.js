@@ -5,6 +5,7 @@ import { feedbackRoutes } from './routes/feedback.js';
 import { healthRoutes } from './routes/health.js';
 import { lessonsRoutes } from './routes/lessons.js';
 import { devLevelRoutes, levelsRoutes } from './routes/levels.js';
+import { libraryRoutes } from './routes/library.js';
 import { pairsRoutes } from './routes/pairs.js';
 import { readingRoutes } from './routes/reading.js';
 import { reportRoutes } from './routes/report.js';
@@ -22,8 +23,8 @@ export function createApp({ pool, llm, config, logError = console.error, devRout
   app.use(
     '/api',
     sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps),
-    lessonsRoutes(deps), pairsRoutes(deps), readingRoutes(deps), feedbackRoutes(deps), chatRoutes(deps),
-    reportRoutes(deps),
+    lessonsRoutes(deps), pairsRoutes(deps), readingRoutes(deps), libraryRoutes(deps), feedbackRoutes(deps),
+    chatRoutes(deps), reportRoutes(deps),
   );
   if (devRoutes) app.use('/api', devLevelRoutes(deps));
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
