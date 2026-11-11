@@ -1,14 +1,19 @@
 import { Router } from 'express';
 import { LlmOfflineError, MAX_TEXT } from '../chat.js';
 import { segment, wordKey } from '../known-words.js';
-import { BANDS, bandIndex, bandOf, coverage, loadKnown, usefulness } from '../readings/coverage.js';
+import {
+  BANDS, bandIndex, bandOf, coverage, loadKnown, questionLangs, usefulness,
+} from '../readings/coverage.js';
 import { loadLemmatizer, sentencesOf } from '../readings/lemmas.js';
-import { lookupMeaning, translateSentence } from '../readings/tutor.js';
+import { generateQuestions, lookupMeaning, translateSentence } from '../readings/tutor.js';
+import { withTransaction } from '../session.js';
 import { getSettings } from '../settings.js';
 import { findCourseItem, idParam } from './reading.js';
 
 const WORDS_PER_MINUTE = 100;
 const MAX_SELECTION_WORDS = 25;
+const MAX_INT = 2 ** 31 - 1;
+const SCORE_FIELDS = ['correctEn', 'totalEn', 'correctFr', 'totalFr'];
 
 // An adaptation is grouped with its original's source.
 const groupSource = (r) => (r.adapted_from !== null ? r.original_source : r.source);
@@ -26,6 +31,10 @@ const BAND_ERROR = `band must be one of ${BANDS.map((b) => b.id).join(', ')}`;
 const SOURCE_ERROR = `source must be one of ${Object.keys(SOURCE_GROUPS).join(', ')}`;
 const INDEX_ERROR = 'sentenceIndex must be a non-negative integer';
 const TEXT_ERROR = `text must be a non-empty string of at most ${MAX_TEXT} characters`;
+const SCORE_ERROR = `${SCORE_FIELDS.join(', ')} must be non-negative integers`;
+const CORRECT_ERROR = 'correctEn and correctFr must not exceed totalEn and totalFr';
+
+const isBand = (band) => typeof band === 'string' && bandIndex(band) !== -1;
 
 // The reading's sentences as the reader groups them (index = sentence index), with where each starts.
 export function readingSentences(row) {
@@ -72,6 +81,7 @@ async function unlessOffline(ask) {
 }
 
 const isSentenceIndex = (value) => Number.isInteger(value) && value >= 0;
+const isCount = (value) => Number.isInteger(value) && value >= 0 && value <= MAX_INT;
 
 const LOOKUP_UPSERT = `
   insert into reading_lookups (reading_id, sentence_index, sentence_fr, text, lemma, meaning_en, note_en, pos, gender,
@@ -80,6 +90,46 @@ const LOOKUP_UPSERT = `
   on conflict (reading_id, sentence_index, text) do update set sentence_fr = excluded.sentence_fr`;
 const LOOKUP_MEANING = `, lemma = excluded.lemma, meaning_en = excluded.meaning_en, note_en = excluded.note_en,
   pos = excluded.pos, gender = excluded.gender, dictionary_en = excluded.dictionary_en`;
+
+const QUESTION_INSERT = `
+  insert into reading_questions (reading_id, position, question_en, options_en, question_fr, options_fr, answer,
+                                 evidence_sentence)
+  values ($1, $2, $3, $4, $5, $6, $7, $8)
+  on conflict (reading_id, position) do nothing`;
+
+const ATTEMPT_INSERT = `
+  with reading as (
+    update readings set read_at = coalesce(read_at, now()) where id = $1 returning id, read_at
+  )
+  insert into reading_attempts (reading_id, band, correct_en, total_en, correct_fr, total_fr)
+  select id, $2, $3, $4, $5, $6 from reading
+  returning id, (select read_at from reading) as read_at`;
+
+// Concurrent first requests may each generate a set; the first to lock the reading saves its set and
+// the others keep it, so a reading never mixes questions from two replies.
+async function saveQuestions(pool, readingId, questions) {
+  await withTransaction(pool, async (client) => {
+    const { rowCount } = await client.query('select 1 from readings where id = $1 for update', [readingId]);
+    if (rowCount === 0) return;
+    const { rows: [{ saved }] } = await client.query(
+      'select exists (select 1 from reading_questions where reading_id = $1) as saved', [readingId],
+    );
+    if (saved) return;
+    for (const [position, q] of questions.entries()) {
+      await client.query(QUESTION_INSERT, [
+        readingId, position, q.questionEn, q.optionsEn, q.questionFr, q.optionsFr, q.answer, q.evidenceSentence,
+      ]);
+    }
+  });
+}
+
+// A saved question in `lang`; a French one carries its English too.
+function questionDto(row, lang) {
+  const text = lang === 'fr'
+    ? { question: row.question_fr, options: row.options_fr, questionEn: row.question_en, optionsEn: row.options_en }
+    : { question: row.question_en, options: row.options_en };
+  return { id: row.id, position: row.position, lang, ...text, answer: row.answer, evidenceSentence: row.evidence_sentence };
+}
 
 function libraryRow(r, cov, band) {
   const words = r.word_count ?? r.lemmas.length;
@@ -106,13 +156,17 @@ export function libraryRoutes({ pool, llm }) {
   router.param('id', idParam);
 
   const findReading = async (id) => (await pool.query(
-    'select id, body_fr, sentences_en from readings where id = $1', [id],
+    'select id, title, body_fr, sentences_en from readings where id = $1', [id],
   )).rows[0];
+  const savedQuestions = async (id) => (await pool.query(
+    'select * from reading_questions where reading_id = $1 order by position', [id],
+  )).rows;
+  const bandOrSaved = async (query) => query.band ?? (await getSettings(pool)).reading_band;
 
   router.get('/library', async (req, res) => {
-    const band = req.query.band ?? (await getSettings(pool)).reading_band;
+    const band = await bandOrSaved(req.query);
     const source = req.query.source ?? 'all';
-    if (typeof band !== 'string' || bandIndex(band) === -1) return res.status(400).json({ error: BAND_ERROR });
+    if (!isBand(band)) return res.status(400).json({ error: BAND_ERROR });
     if (typeof source !== 'string' || !Object.hasOwn(SOURCE_GROUPS, source)) {
       return res.status(400).json({ error: SOURCE_ERROR });
     }
@@ -196,6 +250,41 @@ export function libraryRoutes({ pool, llm }) {
       [req.id, key, en],
     );
     res.json({ sentenceIndex, en, offline: false });
+  });
+
+  // Generated on the first request and saved in both languages; each band asks its own mix.
+  router.get('/readings/:id/questions', async (req, res) => {
+    const band = await bandOrSaved(req.query);
+    if (!isBand(band)) return res.status(400).json({ error: BAND_ERROR });
+    const reading = await findReading(req.id);
+    if (!reading) return res.status(404).json({ error: 'reading not found' });
+
+    let rows = await savedQuestions(req.id);
+    if (rows.length === 0) {
+      const lz = await loadLemmatizer(pool);
+      const questions = await unlessOffline(() => generateQuestions(llm, {
+        title: reading.title, sentences: readingSentences(reading), lz,
+      }));
+      if (questions === null) return res.json({ questions: [], offline: true });
+      await saveQuestions(pool, req.id, questions);
+      rows = await savedQuestions(req.id);
+    }
+    const langs = questionLangs(band, rows.length);
+    res.json({ questions: rows.map((row, i) => questionDto(row, langs[i])) });
+  });
+
+  router.post('/readings/:id/attempt', async (req, res) => {
+    const score = req.body ?? {};
+    if (!isBand(score.band)) return res.status(400).json({ error: BAND_ERROR });
+    if (!SCORE_FIELDS.every((field) => isCount(score[field]))) return res.status(400).json({ error: SCORE_ERROR });
+    if (score.correctEn > score.totalEn || score.correctFr > score.totalFr) {
+      return res.status(400).json({ error: CORRECT_ERROR });
+    }
+    const { rows: [attempt] } = await pool.query(ATTEMPT_INSERT, [
+      req.id, score.band, score.correctEn, score.totalEn, score.correctFr, score.totalFr,
+    ]);
+    if (!attempt) return res.status(404).json({ error: 'reading not found' });
+    res.json({ id: attempt.id, readAt: attempt.read_at });
   });
 
   return router;

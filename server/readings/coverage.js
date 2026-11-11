@@ -4,6 +4,21 @@ export { BANDS, bandIndex, bandOf } from '../../public/lib/bands.js';
 
 const USEFUL_COUNT = 3;
 
+// How many of a band's n questions are asked in French.
+const FRENCH_QUESTIONS = {
+  easy: () => 0,
+  comfortable: () => 0,
+  stretch: (n) => Math.min(1, n),
+  hard: (n) => Math.ceil(n / 2),
+  deep: (n) => n,
+};
+
+// The language of each of n questions at `band`: English first, French in the last positions.
+export function questionLangs(band, n) {
+  const french = FRENCH_QUESTIONS[band](n);
+  return Array.from({ length: n }, (_, i) => (i < n - french ? 'en' : 'fr'));
+}
+
 const cache = new WeakMap();
 
 async function buildKnown(pool, lz) {
