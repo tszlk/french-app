@@ -70,6 +70,7 @@ export function htmlToText(html) {
     .replace(BLOCK, '\n\n')
     .replace(/<[!?/]?[a-zA-Z](?:"[^"]*"|'[^']*'|[^'">])*>/g, '');
   return decodeEntities(s)
+    .replace(/[\uFEFF\u200B-\u200D\u2060]/g, '')
     .split('\n')
     .map((p) => p.replace(/[ \t]+/g, ' ').trim())
     .filter(Boolean)

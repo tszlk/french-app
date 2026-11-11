@@ -56,12 +56,21 @@ export function parseLexiqueForms(tsvText) {
 }
 
 export function makeLemmatizer({ forms, freq }) {
+  const top = new Map();
   return {
     lemmaOf(token) {
       const key = wordKey(token);
       return ELISIONS[key] ?? forms.get(key) ?? forms.get(restoreLigature(key)) ?? restoreLigature(key);
     },
     freqOf: (lemma) => freq.get(lemma) ?? 0,
+    // The n most frequent lemmas (ties in alphabetical order).
+    topLemmas(n) {
+      if (!top.has(n)) {
+        const ranked = [...freq].sort(([a, fa], [b, fb]) => fb - fa || (a < b ? -1 : a > b ? 1 : 0));
+        top.set(n, new Set(ranked.slice(0, n).map(([lemma]) => lemma)));
+      }
+      return top.get(n);
+    },
   };
 }
 

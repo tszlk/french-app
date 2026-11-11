@@ -18,8 +18,14 @@ function sentenceEnd(text) {
 export function splitSentences(runs) {
   const groups = [];
   let current = [];
+  // nextWords[i]: the text of the first word run after run i.
+  const nextWords = new Array(runs.length);
+  for (let i = runs.length - 1, next; i >= 0; i--) {
+    nextWords[i] = next;
+    if (runs[i].isWord) next = runs[i].text;
+  }
   runs.forEach((run, i) => {
-    const nextWord = runs.slice(i + 1).find((r) => r.isWord)?.text;
+    const nextWord = nextWords[i];
     if (run.isWord || !TERMINATOR.test(run.text) || startsLowercase(nextWord)) {
       current.push(run);
       return;

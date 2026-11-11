@@ -45,6 +45,12 @@ test('freqOf is the lemma frequency, 0 when Lexique lacks it', () => {
   assert.equal(lz.freqOf('inconnu'), 0);
 });
 
+test('topLemmas is the n most frequent lemmas', () => {
+  assert.deepEqual([...lz.topLemmas(3)].sort(), ['dire', 'il', 'être']);
+  assert.equal(lz.topLemmas(3), lz.topLemmas(3), 'kept per n');
+  assert.equal(lz.topLemmas(100).size, 8);
+});
+
 test('textLemmas marks names mid-sentence and numbers with empty strings', () => {
   assert.deepEqual(textLemmas('Hier, Kofi mange 3 pommes.', lz), ['hier', '', 'manger', '', 'pomme']);
   assert.deepEqual(textLemmas('Kofi mange.', lz, { names: ['Kofi'] }), ['', 'manger']);

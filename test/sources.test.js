@@ -38,6 +38,11 @@ test('htmlToText: block tags break paragraphs, source line breaks do not, remove
     'Titre\n\nUne phrase sur deux lignes.\n\nAprès le saut «\u00a0oui\u00a0»…\n\nun\n\ndeux & trois');
 });
 
+test('htmlToText strips byte-order marks and zero-width characters everywhere', () => {
+  assert.equal(htmlToText('<p>\uFEFFLe\u200b cha\u200dt\u2060 dort\u200c.\uFEFF</p><p>\u200b</p><p>Il &#xFEFF;pleut&#8203;.</p>'),
+    'Le chat dort.\n\nIl pleut.');
+});
+
 test('parseStorybook: title, pages as paragraphs, credits without the licence block', () => {
   const s = parseStorybook(read('storybooks-fr.md'));
   assert.equal(s.title, 'Un homme très grand');
@@ -141,4 +146,14 @@ test('wikisourceText drops page numbers, headers and notes', () => {
     + '<h2><span class="mw-headline" id="Notes">Notes</span></h2>'
     + '<div class="mw-references-wrap"><ol class="references"><li id="cite_note-1">Une note.</li></ol></div>';
   assert.equal(wikisourceText(notes), 'Il était une fois un roi.');
+});
+
+test('wikisourceText drops paragraphs written in capitals only (running titles, section numbers)', () => {
+  const text = wikisourceText(read('wikisource-perrault.html'));
+  assert.ok(text.startsWith('Il était une fois une petite fille de village, la plus éveillée qu’on eût su voir'), text.slice(0, 120));
+  assert.ok(text.endsWith('ce méchant Loup se jeta sur le petit Chaperon rouge, et la mangea.'));
+  for (const junk of ['LES CONTES DE PERRAULT', 'CONTE.', 'Casterman']) assert.ok(!text.includes(junk), junk);
+
+  assert.equal(wikisourceText('<p>I</p><p>— Deux dindes truffées, Garrigou ?</p><p>II.</p><p>POUR M. LE DUC</p><p>Un homme.</p>'),
+    '— Deux dindes truffées, Garrigou ?\n\nUn homme.');
 });
