@@ -13,10 +13,10 @@ const SHADOW_COUNT = 3;
 const FORECAST_DAYS = 7;
 const INTRODUCE_LOCK = 4_242_001;
 const CARD_FIELDS = ['due', 'stability', 'difficulty', 'scheduled_days', 'learning_steps', 'reps', 'lapses', 'state', 'last_review'];
-// Order of new items (alias i; $1 = built levels): words the learner added first, then the built
-// levels unit by unit, most frequent first.
-const NEW_ORDER = `(i.source = 'user') desc, not (i.cefr_level = any($1::text[])), i.cefr_level, i.unit,
-  i.freq_rank nulls last, i.id`;
+// Order of new items (alias i; $1 = built levels): words queued from a reading recap first, then words
+// the learner added, then the built levels unit by unit, most frequent first.
+export const NEW_ORDER = `(i.queued_at is not null) desc, i.queued_at, (i.source = 'user') desc,
+  not (i.cefr_level = any($1::text[])), i.cefr_level, i.unit, i.freq_rank nulls last, i.id`;
 
 export class NotFoundError extends Error {
   constructor(message) {

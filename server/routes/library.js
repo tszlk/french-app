@@ -33,6 +33,8 @@ const INDEX_ERROR = 'sentenceIndex must be a non-negative integer';
 const TEXT_ERROR = `text must be a non-empty string of at most ${MAX_TEXT} characters`;
 const SCORE_ERROR = `${SCORE_FIELDS.join(', ')} must be non-negative integers`;
 const CORRECT_ERROR = 'correctEn and correctFr must not exceed totalEn and totalFr';
+const RECAP_RESULTS = ['knew', 'didnt'];
+const MAX_GLOSSES = 3;
 
 const isBand = (band) => typeof band === 'string' && bandIndex(band) !== -1;
 
@@ -82,6 +84,120 @@ async function unlessOffline(ask) {
 
 const isSentenceIndex = (value) => Number.isInteger(value) && value >= 0;
 const isCount = (value) => Number.isInteger(value) && value >= 0 && value <= MAX_INT;
+const isId = (value) => isCount(value) && value > 0;
+
+// One word, possibly with an inner apostrophe or hyphen (aujourd'hui, porte-monnaie).
+const SINGLE_WORD = /^[\p{L}\p{M}\p{N}]+(?:['’ʼ-][\p{L}\p{M}\p{N}]+)*$/u;
+
+// The fr a look-up adds: the tutor's base word when it is a single word, else the form met.
+function recapTarget(row) {
+  const lemma = row.lemma?.trim();
+  return wordKey(lemma && SINGLE_WORD.test(lemma) ? lemma : row.text);
+}
+
+// The in-context meaning, then the dictionary ones, without repeats; none without a meaning.
+function recapGlosses(row) {
+  if (!row.meaning_en?.trim()) return [];
+  const glosses = new Map();
+  for (const gloss of [row.meaning_en, ...row.dictionary_en].map((g) => g.trim())) {
+    if (gloss && !glosses.has(gloss.toLowerCase())) glosses.set(gloss.toLowerCase(), gloss);
+  }
+  return [...glosses.values()].slice(0, MAX_GLOSSES);
+}
+
+// The saved English of the sentences a look-up's sentence_fr covers, when every one of them has it.
+function lookupSentenceEn(reading, row) {
+  const parts = [];
+  for (let i = row.sentence_index; i < reading.sentences.length && i - row.sentence_index < MAX_SELECTION_WORDS; i++) {
+    const en = reading.sentences_en?.[String(i)];
+    if (typeof en !== 'string' || !en.trim()) return null;
+    parts.push(en);
+    const fr = reading.sentences.slice(row.sentence_index, i + 1).map((s) => s.text).join(' ');
+    if (fr === row.sentence_fr) return parts.join(' ');
+  }
+  return null;
+}
+
+// The targets (lower-case fr) that are a non-drill item with cards.
+async function cardedTargets(db, targets) {
+  const { rows } = await db.query(
+    `select distinct lower(i.fr) as fr from items i
+      where lower(i.fr) = any($1::text[]) and i.kind <> 'grammar_drill'
+        and exists (select 1 from cards c where c.item_id = i.id)`,
+    [targets],
+  );
+  return new Set(rows.map((r) => r.fr));
+}
+
+function recapDto(row, alreadyCarded) {
+  const added = row.added_item_id !== null;
+  return {
+    id: row.id, text: row.text, sentenceFr: row.sentence_fr, meaningEn: row.meaning_en, noteEn: row.note_en,
+    lemma: row.lemma, recapResult: row.recap_result, added, alreadyCarded,
+    preselected: row.recap_result !== 'knew' && !added && !alreadyCarded,
+  };
+}
+
+const ITEM_INSERT = `
+  insert into items (kind, fr, en, cefr_level, source, example_fr, example_en, tags, queued_at)
+  values ($1, $2, $3, $4, 'user', $5, $6, $7, now())
+  on conflict do nothing
+  returning *`;
+
+// An example English is only filled beside the example it translates.
+const ITEM_QUEUE = `
+  update items set queued_at = coalesce(queued_at, now()), example_fr = coalesce(example_fr, $2),
+                   example_en = case when example_fr is null then coalesce(example_en, $3) else example_en end
+   where id = $1`;
+
+// An existing item: reported when it has cards, else moved to the front of the new words.
+async function queueItem(client, item, reading, row) {
+  const { rows: [{ carded }] } = await client.query(
+    'select exists (select 1 from cards where item_id = $1) as carded', [item.id],
+  );
+  if (carded) return { item, result: 'alreadyCarded' };
+  await client.query(ITEM_QUEUE, [item.id, row.sentence_fr, lookupSentenceEn(reading, row)]);
+  return { item, result: 'queued' };
+}
+
+async function addLookupItem(client, reading, row) {
+  const fr = recapTarget(row);
+  const existing = await findCourseItem(client, fr);
+  if (existing) return queueItem(client, existing, reading, row);
+  const en = recapGlosses(row);
+  const tags = fr === wordKey(row.text) ? ['reading'] : ['reading', `met as ${row.text}`];
+  const { rows: [created] } = await client.query(ITEM_INSERT, [
+    /\s/.test(fr) ? 'phrase' : 'word', fr, en, reading.cefr_level, row.sentence_fr, lookupSentenceEn(reading, row), tags,
+  ]);
+  if (created) return { item: created, result: 'added', withoutMeaning: en.length === 0 };
+  // Another recap inserted it since the look-up above.
+  return queueItem(client, await findCourseItem(client, fr), reading, row);
+}
+
+// Adds or queues the look-ups `ids` of `reading`; null when one is not this reading's. The rows are
+// locked, so a second request for the same look-ups waits and then skips the ones this one added.
+async function addLookups(client, reading, ids) {
+  const { rows } = await client.query(
+    'select * from reading_lookups where reading_id = $1 and id = any($2::int[]) order by id for update',
+    [reading.id, ids],
+  );
+  if (rows.length !== ids.length) return null;
+  const counts = { added: 0, queued: 0, withoutMeaning: 0, alreadyCarded: 0 };
+  const counted = new Set();
+  for (const row of rows) {
+    if (row.added_item_id !== null) continue;
+    const { item, result, withoutMeaning } = await addLookupItem(client, reading, row);
+    if (result !== 'alreadyCarded') {
+      await client.query('update reading_lookups set added_item_id = $2 where id = $1', [row.id, item.id]);
+    }
+    // Two look-ups of one word (irai, allons) count once.
+    if (counted.has(item.id)) continue;
+    counted.add(item.id);
+    counts[result]++;
+    if (withoutMeaning) counts.withoutMeaning++;
+  }
+  return counts;
+}
 
 const LOOKUP_UPSERT = `
   insert into reading_lookups (reading_id, sentence_index, sentence_fr, text, lemma, meaning_en, note_en, pos, gender,
@@ -156,7 +272,7 @@ export function libraryRoutes({ pool, llm }) {
   router.param('id', idParam);
 
   const findReading = async (id) => (await pool.query(
-    'select id, title, body_fr, sentences_en from readings where id = $1', [id],
+    'select id, title, cefr_level, body_fr, sentences_en from readings where id = $1', [id],
   )).rows[0];
   const savedQuestions = async (id) => (await pool.query(
     'select * from reading_questions where reading_id = $1 order by position', [id],
@@ -285,6 +401,42 @@ export function libraryRoutes({ pool, llm }) {
     ]);
     if (!attempt) return res.status(404).json({ error: 'reading not found' });
     res.json({ id: attempt.id, readAt: attempt.read_at });
+  });
+
+  router.get('/readings/:id/recap', async (req, res) => {
+    if (!(await findReading(req.id))) return res.status(404).json({ error: 'reading not found' });
+    const { rows } = await pool.query(
+      'select * from reading_lookups where reading_id = $1 order by sentence_index, id', [req.id],
+    );
+    const carded = await cardedTargets(pool, rows.map(recapTarget));
+    res.json({ lookups: rows.map((row) => recapDto(row, carded.has(recapTarget(row)))) });
+  });
+
+  router.post('/readings/:id/recap/result', async (req, res) => {
+    const { lookupId, result } = req.body ?? {};
+    if (!isId(lookupId)) return res.status(400).json({ error: 'lookupId must be a positive integer' });
+    if (!RECAP_RESULTS.includes(result)) {
+      return res.status(400).json({ error: `result must be one of ${RECAP_RESULTS.join(', ')}` });
+    }
+    const { rowCount } = await pool.query(
+      'update reading_lookups set recap_result = $3 where id = $1 and reading_id = $2', [lookupId, req.id, result],
+    );
+    if (rowCount === 0) return res.status(404).json({ error: 'look-up not found' });
+    res.json({ ok: true });
+  });
+
+  // Cards are made later by the session's introduceItems, so new_per_day holds.
+  router.post('/readings/:id/recap/add', async (req, res) => {
+    const ids = req.body?.lookupIds;
+    if (!Array.isArray(ids) || !ids.every(isId)) {
+      return res.status(400).json({ error: 'lookupIds must be an array of positive integers' });
+    }
+    const reading = await findReading(req.id);
+    if (!reading) return res.status(404).json({ error: 'reading not found' });
+    reading.sentences = readingSentences(reading);
+    const counts = await withTransaction(pool, (client) => addLookups(client, reading, [...new Set(ids)]));
+    if (!counts) return res.status(400).json({ error: 'lookupIds must be look-ups of this reading' });
+    res.json({ ...counts, newPerDay: (await getSettings(pool)).new_per_day });
   });
 
   return router;
