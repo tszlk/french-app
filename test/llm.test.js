@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { createLlmClient, LlmError, LlmReplyError } from '../server/llm.js';
 
 const BASE = { baseUrl: 'http://llm.test/v1', model: 'test-model', apiKey: 'k', timeoutMs: 1000 };
@@ -379,4 +381,47 @@ test('live: real endpoint returns parseable JSON', { skip: process.env.LLM_LIVE 
   );
   assert.equal(reply.ok, true);
   assert.equal(typeof reply.word, 'string');
+});
+
+// Neither touches the database: the client comes from .env, the base words from data/Lexique383.tsv.
+async function liveTutor() {
+  await import('dotenv/config');
+  const { loadConfig } = await import('../server/config.js');
+  const { llm: config } = loadConfig();
+  return { llm: createLlmClient(config), generationTimeoutMs: config.generationTimeoutMs };
+}
+
+test('live: a real look-up returns a validated meaning', { skip: process.env.LLM_LIVE !== '1' }, async () => {
+  const { lookupMeaning } = await import('../server/readings/tutor.js');
+  const { llm } = await liveTutor();
+  const meaning = await lookupMeaning(llm, { sentence: 'Il lui fait goûter son huile.', text: 'fait goûter' });
+  assert.equal(typeof meaning.meaningEn, 'string');
+  assert.ok(meaning.meaningEn.length > 0 && meaning.meaningEn.length <= 200, meaning.meaningEn);
+  assert.ok(Array.isArray(meaning.dictionaryEn) && meaning.dictionaryEn.length <= 2);
+});
+
+test('live: a real Stretch story passes validateStory', { skip: process.env.LLM_LIVE !== '1' }, async (t) => {
+  const lexique = new URL('../data/Lexique383.tsv', import.meta.url);
+  if (!existsSync(lexique)) return t.skip('data/Lexique383.tsv is missing: run npm run import:readings');
+  const { GENRES, writeStory } = await import('../server/readings/tutor.js');
+  const { validateStory } = await import('../server/readings/validate.js');
+  const { makeLemmatizer, parseLexiqueForms } = await import('../server/readings/lemmas.js');
+  const lz = makeLemmatizer(parseLexiqueForms(await readFile(lexique, 'utf8')));
+  const { llm, generationTimeoutMs } = await liveTutor();
+
+  const story = await writeStory(llm, {
+    band: 'stretch',
+    topic: null,
+    known: [...lz.topLemmas(1000)],
+    targets: [
+      { fr: 'jardin', en: 'garden' }, { fr: 'voisin', en: 'neighbour' }, { fr: 'pluie', en: 'rain' },
+      { fr: 'cuisine', en: 'kitchen' }, { fr: 'clé', en: 'key' }, { fr: 'chercher', en: 'to look for' },
+    ],
+    genre: GENRES[0],
+    lz,
+    timeoutMs: generationTimeoutMs,
+  });
+  assert.ok(story.title && story.bodyFr);
+  const reply = { title: story.title, body_fr: story.bodyFr, sentences_en: story.sentencesEn };
+  assert.deepEqual(validateStory(reply, lz), story);
 });
