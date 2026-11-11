@@ -18,6 +18,24 @@ function parseId(param) {
   return Number.isInteger(id) && id > 0 && id <= MAX_INT ? id : null;
 }
 
+// router.param('id', idParam): req.id is the route's positive integer id, else a 400.
+export function idParam(req, res, next, param) {
+  const id = parseId(param);
+  if (id === null) return res.status(400).json({ error: 'id must be a positive integer' });
+  req.id = id;
+  next();
+}
+
+// The course item whose fr is `key` (a wordKey), a carded one first.
+export async function findCourseItem(pool, key) {
+  const { rows: [item] } = await pool.query(
+    `select i.* from items i where lower(i.fr) = $1 and ${VOCAB}
+      order by exists (select 1 from cards c where c.item_id = i.id) desc, i.id limit 1`,
+    [key],
+  );
+  return item;
+}
+
 function itemDto(row) {
   return {
     itemId: row.id, fr: row.fr, en: row.en, kind: row.kind, pos: row.pos, gender: row.gender,
@@ -75,12 +93,7 @@ export function readingRoutes({ pool, llm, config }) {
   const router = Router();
   const seedDir = config?.seedDir ?? SEED_DIR;
 
-  router.param('id', (req, res, next, param) => {
-    const id = parseId(param);
-    if (id === null) return res.status(400).json({ error: 'id must be a positive integer' });
-    req.id = id;
-    next();
-  });
+  router.param('id', idParam);
 
   router.get('/readings/:id', async (req, res) => {
     const { rows: [r] } = await pool.query('select * from readings where id = $1', [req.id]);
@@ -117,11 +130,7 @@ export function readingRoutes({ pool, llm, config }) {
     const { rows: [reading] } = await pool.query('select cefr_level from readings where id = $1', [req.id]);
     if (!reading) return res.status(404).json({ error: 'reading not found' });
 
-    const findItem = async () => (await pool.query(
-      `select i.* from items i where lower(i.fr) = $1 and ${VOCAB}
-        order by exists (select 1 from cards c where c.item_id = i.id) desc, i.id limit 1`,
-      [text],
-    )).rows[0];
+    const findItem = () => findCourseItem(pool, text);
     const existing = await findItem();
     if (existing) return res.json(itemDto(existing));
 

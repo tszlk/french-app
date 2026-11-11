@@ -188,6 +188,41 @@ describe('GET /api/health', () => {
   });
 });
 
+describe('error handler', () => {
+  // POSTs to a route whose database query throws `err`.
+  async function failWith(err) {
+    const logged = [];
+    const pool = { query: async () => { throw err; } };
+    const app = createApp({ pool, llm: fakeLlm(), config: { tz: 'Asia/Hong_Kong' }, logError: (e) => logged.push(e) });
+    const s = app.listen(0);
+    await new Promise((resolve) => s.once('listening', resolve));
+    try {
+      const res = await fetch(`http://127.0.0.1:${s.address().port}/api/readings/1/read`, { method: 'POST' });
+      return { status: res.status, body: await res.json(), logged };
+    } finally {
+      await new Promise((resolve) => s.close(resolve));
+    }
+  }
+  const error = (message, props) => Object.assign(new Error(message), props);
+
+  test('an exposed 502 or 503 keeps its status and message', async () => {
+    for (const status of [502, 503]) {
+      const res = await failWith(error('The tutor sent back something unusable. Try again.', { status, expose: true }));
+      assert.equal(res.status, status);
+      assert.deepEqual(res.body, { error: 'The tutor sent back something unusable. Try again.' });
+    }
+  });
+
+  test('every other server error is a 500 internal error, and is logged', async () => {
+    for (const props of [{ status: 503 }, { status: 500, expose: true }, { status: 504, expose: true }, {}]) {
+      const res = await failWith(error('secret detail', props));
+      assert.equal(res.status, 500, JSON.stringify(props));
+      assert.deepEqual(res.body, { error: 'internal error' });
+      assert.equal(res.logged.length, 1);
+    }
+  });
+});
+
 test('an unknown API route is a JSON 404', async () => {
   const { status, type, body } = await call('GET', '/api/nope');
   assert.equal(status, 404);

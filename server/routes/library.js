@@ -1,9 +1,14 @@
 import { Router } from 'express';
+import { LlmOfflineError, MAX_TEXT } from '../chat.js';
+import { segment, wordKey } from '../known-words.js';
 import { BANDS, bandIndex, bandOf, coverage, loadKnown, usefulness } from '../readings/coverage.js';
 import { loadLemmatizer, sentencesOf } from '../readings/lemmas.js';
+import { lookupMeaning, translateSentence } from '../readings/tutor.js';
 import { getSettings } from '../settings.js';
+import { findCourseItem, idParam } from './reading.js';
 
 const WORDS_PER_MINUTE = 100;
+const MAX_SELECTION_WORDS = 25;
 
 // An adaptation is grouped with its original's source.
 const groupSource = (r) => (r.adapted_from !== null ? r.original_source : r.source);
@@ -19,11 +24,62 @@ const SOURCE_GROUPS = {
 
 const BAND_ERROR = `band must be one of ${BANDS.map((b) => b.id).join(', ')}`;
 const SOURCE_ERROR = `source must be one of ${Object.keys(SOURCE_GROUPS).join(', ')}`;
+const INDEX_ERROR = 'sentenceIndex must be a non-negative integer';
+const TEXT_ERROR = `text must be a non-empty string of at most ${MAX_TEXT} characters`;
 
 // The reading's sentences as the reader groups them (index = sentence index), with where each starts.
 export function readingSentences(row) {
   return sentencesOf(row.body_fr);
 }
+
+const oneSpace = (text) => text.replace(/[\s\u00a0\u202f]+/g, ' ');
+// The form a selection is matched on: case, apostrophes and kinds of space don't matter.
+const matchKey = (text) => oneSpace(wordKey(text));
+
+// The sentences `text` spans, joined with a space, when it starts in sentence `index`; else null.
+// A selection of at most MAX_SELECTION_WORDS words spans at most that many sentences.
+function selectedSentences(sentences, index, text) {
+  const wanted = matchKey(text);
+  const firstLength = matchKey(sentences[index].text).length;
+  for (let end = index + 1; end <= sentences.length && end - index <= MAX_SELECTION_WORDS; end++) {
+    const joined = sentences.slice(index, end).map((s) => s.text).join(' ');
+    const at = matchKey(joined).indexOf(wanted);
+    if (at !== -1) return at < firstLength ? joined : null;
+  }
+  return null;
+}
+
+async function courseMeanings(pool, text) {
+  const item = await findCourseItem(pool, wordKey(text));
+  return item?.en?.length ? item.en : null;
+}
+
+function lookupDto(row, meanings) {
+  return {
+    id: row.id, text: row.text, lemma: row.lemma, meaningEn: row.meaning_en, noteEn: row.note_en, pos: row.pos,
+    gender: row.gender, dictionary: row.dictionary_en, courseMeanings: meanings, offline: row.meaning_en === null,
+  };
+}
+
+// The tutor's answer, or null when it is offline.
+async function unlessOffline(ask) {
+  try {
+    return await ask();
+  } catch (err) {
+    if (err instanceof LlmOfflineError) return null;
+    throw err;
+  }
+}
+
+const isSentenceIndex = (value) => Number.isInteger(value) && value >= 0;
+
+const LOOKUP_UPSERT = `
+  insert into reading_lookups (reading_id, sentence_index, sentence_fr, text, lemma, meaning_en, note_en, pos, gender,
+                               dictionary_en)
+  values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
+  on conflict (reading_id, sentence_index, text) do update set sentence_fr = excluded.sentence_fr`;
+const LOOKUP_MEANING = `, lemma = excluded.lemma, meaning_en = excluded.meaning_en, note_en = excluded.note_en,
+  pos = excluded.pos, gender = excluded.gender, dictionary_en = excluded.dictionary_en`;
 
 function libraryRow(r, cov, band) {
   const words = r.word_count ?? r.lemmas.length;
@@ -45,8 +101,13 @@ function nearestBand(counts, band) {
   return best && { band: best.band, count: best.count };
 }
 
-export function libraryRoutes({ pool }) {
+export function libraryRoutes({ pool, llm }) {
   const router = Router();
+  router.param('id', idParam);
+
+  const findReading = async (id) => (await pool.query(
+    'select id, body_fr, sentences_en from readings where id = $1', [id],
+  )).rows[0];
 
   router.get('/library', async (req, res) => {
     const band = req.query.band ?? (await getSettings(pool)).reading_band;
@@ -78,6 +139,63 @@ export function libraryRoutes({ pool }) {
       || a.row.words - b.row.words || a.row.id - b.row.id);
 
     res.json({ band, readings: listed.map((x) => x.row), nearest: listed.length ? null : nearestBand(counts, band) });
+  });
+
+  // Saved even when the tutor is offline; its meaning is filled on a later tap.
+  router.post('/readings/:id/lookup', async (req, res) => {
+    const { sentenceIndex, text: raw } = req.body ?? {};
+    if (!isSentenceIndex(sentenceIndex)) return res.status(400).json({ error: INDEX_ERROR });
+    if (typeof raw !== 'string' || raw.trim() === '' || raw.length > MAX_TEXT) {
+      return res.status(400).json({ error: TEXT_ERROR });
+    }
+    const text = oneSpace(raw).trim();
+    const words = segment(text).filter((run) => run.isWord).length;
+    if (words === 0) return res.status(400).json({ error: 'text must contain a word' });
+    if (words > MAX_SELECTION_WORDS) {
+      return res.status(400).json({ error: `text must be at most ${MAX_SELECTION_WORDS} words` });
+    }
+
+    const reading = await findReading(req.id);
+    if (!reading) return res.status(404).json({ error: 'reading not found' });
+    const sentences = readingSentences(reading);
+    if (sentenceIndex >= sentences.length) return res.status(400).json({ error: 'sentenceIndex is out of range' });
+    const sentenceFr = selectedSentences(sentences, sentenceIndex, text);
+    if (sentenceFr === null) return res.status(400).json({ error: 'text is not in the sentence' });
+
+    const meanings = await courseMeanings(pool, text);
+    const { rows: [saved] } = await pool.query(
+      'select * from reading_lookups where reading_id = $1 and sentence_index = $2 and text = $3',
+      [req.id, sentenceIndex, text],
+    );
+    if (saved?.meaning_en) return res.json(lookupDto(saved, meanings));
+
+    const meaning = await unlessOffline(() => lookupMeaning(llm, { sentence: sentenceFr, text }));
+    const { rows: [row] } = await pool.query(`${LOOKUP_UPSERT}${meaning ? LOOKUP_MEANING : ''} returning *`, [
+      req.id, sentenceIndex, sentenceFr, text, meaning?.lemma ?? null, meaning?.meaningEn ?? null,
+      meaning?.noteEn ?? null, meaning?.pos ?? null, meaning?.gender ?? null, meaning?.dictionaryEn ?? [],
+    ]);
+    res.json(lookupDto(row, meanings));
+  });
+
+  router.post('/readings/:id/sentence-en', async (req, res) => {
+    const sentenceIndex = req.body?.sentenceIndex;
+    if (!isSentenceIndex(sentenceIndex)) return res.status(400).json({ error: INDEX_ERROR });
+    const reading = await findReading(req.id);
+    if (!reading) return res.status(404).json({ error: 'reading not found' });
+    const sentences = readingSentences(reading);
+    if (sentenceIndex >= sentences.length) return res.status(400).json({ error: 'sentenceIndex is out of range' });
+
+    const key = String(sentenceIndex);
+    const saved = reading.sentences_en?.[key];
+    if (typeof saved === 'string' && saved.trim()) return res.json({ sentenceIndex, en: saved, offline: false });
+
+    const en = await unlessOffline(() => translateSentence(llm, { sentence: sentences[sentenceIndex].text }));
+    if (en === null) return res.json({ sentenceIndex, en: null, offline: true });
+    await pool.query(
+      'update readings set sentences_en = sentences_en || jsonb_build_object($2::text, $3::text) where id = $1',
+      [req.id, key, en],
+    );
+    res.json({ sentenceIndex, en, offline: false });
   });
 
   return router;

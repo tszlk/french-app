@@ -30,12 +30,16 @@ export function createApp({ pool, llm, config, logError = console.error, devRout
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));
   app.use(express.static(PUBLIC_DIR));
 
-  // Client errors (bad JSON, unknown card) carry `expose` and a 4xx status.
+  // Client errors (bad JSON, unknown card) carry `expose` and a 4xx status; so do tutor errors
+  // meant for the learner, with 502 or 503.
   app.use((err, req, res, next) => {
     if (res.headersSent) return next(err);
     if (err.expose && err.status >= 400 && err.status < 500) {
       const error = err.type === 'entity.parse.failed' ? 'invalid JSON body' : err.message;
       return res.status(err.status).json({ error });
+    }
+    if (err.expose === true && (err.status === 502 || err.status === 503)) {
+      return res.status(err.status).json({ error: err.message });
     }
     logError(err);
     res.status(500).json({ error: 'internal error' });
