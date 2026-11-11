@@ -1,6 +1,28 @@
 import { LlmOfflineError } from '../chat.js';
 import { LlmError, LlmReplyError } from '../llm.js';
-import { TutorReplyError, validateLookup, validateQuestions } from './validate.js';
+import { builtLevels, NEW_ORDER } from '../session.js';
+import { getSettings } from '../settings.js';
+import { BANDS } from './coverage.js';
+import { TutorReplyError, validateLookup, validateQuestions, validateStory } from './validate.js';
+
+export const GENRES = ['dialogue', 'diary entry', 'fable', 'mystery', 'news item', 'letter', 'recipe story', 'travel story'];
+const TARGET_COUNT = { easy: 5, comfortable: 5, stretch: 6, hard: 7, deep: 8 };
+const NARRATORS = [
+  'a curious eight-year-old', 'a retired baker', 'a village cat', 'a nervous student', 'a lighthouse keeper',
+  'a grandmother who loves gossip', 'a night-bus driver', 'a young detective',
+];
+
+const STORY_JSON = 'Reply ONLY with JSON {"title": a short French title, "body_fr": the text in French, '
+  + '"sentences_en": [one English translation per French sentence, in order]}.';
+
+const STORY_PROMPT = 'You write short stories in natural French for an English-speaking learner. '
+  + 'Write mostly with the learner\'s known words and their forms, and bring in the target words so they are learnt '
+  + `from context. ${STORY_JSON}`;
+
+const ADAPT_PROMPT = 'You adapt French texts for an English-speaking learner. Elaborate, do not simplify: restate '
+  + 'hard ideas in easier words, explain unfamiliar words in passing, and split long sentences. Keep every event and '
+  + 'as much of the original wording as the level allows. Do not summarise and do not leave anything out. '
+  + STORY_JSON;
 
 const LOOKUP_PROMPT = 'You explain French to an English-speaking learner. Given a sentence and a word or phrase from it, '
   + 'reply ONLY with JSON {"meaning_en": the meaning of the selection in this sentence (a short English translation), '
@@ -81,4 +103,64 @@ export function generateQuestions(llm, { title, sentences, lz }) {
     { role: 'system', content: QUESTIONS_PROMPT },
     { role: 'user', content: `Title: ${title}\n\n${numbered}` },
   ], (reply) => validateQuestions(reply, sentences, lz), { temperature: 0.3 });
+}
+
+// The learner's next course words (words without cards, in the order they would be introduced),
+// as many as `band` asks a story to teach.
+export async function targetWords(pool, band) {
+  const levels = builtLevels(await getSettings(pool));
+  const { rows } = await pool.query(
+    `select i.fr, i.en from items i
+      where i.kind = 'word' and cardinality(i.en) > 0
+        and not exists (select 1 from cards c where c.item_id = i.id)
+      order by ${NEW_ORDER}
+      limit $2`,
+    [levels, TARGET_COUNT[band]],
+  );
+  return rows.map((r) => ({ fr: r.fr, en: r.en[0] }));
+}
+
+// The genre after the newest tutor story's, so two stories in a row never share one.
+export async function nextGenre(pool) {
+  const { rows: [last] } = await pool.query(
+    `select genre from readings where source = 'llm' and genre is not null order by id desc limit 1`,
+  );
+  return GENRES[(GENRES.indexOf(last?.genre) + 1) % GENRES.length];
+}
+
+function levelLines(band, known) {
+  const { range } = BANDS.find((b) => b.id === band);
+  return [
+    `Known words: ${known.length ? known.join(', ') : '(none yet)'}`,
+    `Coverage target: ${range} of the words in the text should be known words or forms of them `
+      + '(names and numbers count as known).',
+  ];
+}
+
+const withFeedback = (lines, feedback) => (feedback ? [...lines, '', `Your last attempt missed the target. ${feedback}`] : lines);
+
+// A new story: validateStory's shape. `known` is the learner's known base words, `targets` targetWords().
+export function writeStory(llm, { band, topic, known, targets, genre, lz, feedback }) {
+  const narrator = NARRATORS[Math.floor(Math.random() * NARRATORS.length)];
+  const lines = [
+    ...levelLines(band, known),
+    `Target words (use each at least 3 times): ${targets.map((t) => `${t.fr} (${t.en})`).join(', ')}`,
+    'Length: 150–400 words.',
+    `Genre: ${genre}`,
+    `Narrator: ${narrator}`,
+    `Topic: ${topic ?? 'any everyday topic you like'}`,
+  ];
+  return askValid(llm, [
+    { role: 'system', content: STORY_PROMPT },
+    { role: 'user', content: withFeedback(lines, feedback).join('\n') },
+  ], (reply) => validateStory(reply, lz), { temperature: 0.8, rotate: true });
+}
+
+// An elaborated version of a text for `band`: validateStory's shape.
+export function adaptText(llm, { band, title, bodyFr, known, lz, feedback }) {
+  const lines = [...levelLines(band, known), '', `Title: ${title}`, '', bodyFr];
+  return askValid(llm, [
+    { role: 'system', content: ADAPT_PROMPT },
+    { role: 'user', content: withFeedback(lines, feedback).join('\n') },
+  ], (reply) => validateStory(reply, lz), { temperature: 0.5, rotate: true });
 }

@@ -27,7 +27,7 @@ export class NotFoundError extends Error {
   }
 }
 
-function builtLevels(settings) {
+export function builtLevels(settings) {
   const top = LEVELS.indexOf(settings.built_up_to);
   return LEVELS.slice(0, top === -1 ? LEVELS.length : top + 1);
 }

@@ -1,11 +1,16 @@
+import { randomUUID } from 'node:crypto';
 import { Router } from 'express';
 import { LlmOfflineError, MAX_TEXT } from '../chat.js';
 import { segment, wordKey } from '../known-words.js';
+import { currentLevel, nextLevel } from '../levels.js';
 import {
   BANDS, bandIndex, bandOf, coverage, loadKnown, questionLangs, usefulness,
 } from '../readings/coverage.js';
-import { loadLemmatizer, sentencesOf } from '../readings/lemmas.js';
-import { generateQuestions, lookupMeaning, translateSentence } from '../readings/tutor.js';
+import { loadLemmatizer, sentencesOf, textLemmas } from '../readings/lemmas.js';
+import {
+  adaptText, generateQuestions, lookupMeaning, nextGenre, targetWords, translateSentence, writeStory,
+} from '../readings/tutor.js';
+import { TutorReplyError } from '../readings/validate.js';
 import { withTransaction } from '../session.js';
 import { getSettings } from '../settings.js';
 import { findCourseItem, idParam } from './reading.js';
@@ -35,6 +40,9 @@ const SCORE_ERROR = `${SCORE_FIELDS.join(', ')} must be non-negative integers`;
 const CORRECT_ERROR = 'correctEn and correctFr must not exceed totalEn and totalFr';
 const RECAP_RESULTS = ['knew', 'didnt'];
 const MAX_GLOSSES = 3;
+const MAX_TOPIC = 80;
+const TOPIC_ERROR = `topic must be a string of at most ${MAX_TOPIC} characters`;
+const MAX_REPLACED = 15;
 
 const isBand = (band) => typeof band === 'string' && bandIndex(band) !== -1;
 
@@ -267,6 +275,76 @@ function nearestBand(counts, band) {
   return best && { band: best.band, count: best.count };
 }
 
+// A tutor text's coverage, the band it landed in and how many bands that is from `band`.
+function landed(text, { band, lz, known }) {
+  const lemmas = textLemmas(text.bodyFr, lz);
+  const cov = coverage(lemmas, known);
+  const landedBand = bandOf(cov.pct);
+  return { ...text, lemmas, cov, landedBand, distance: Math.abs(bandIndex(landedBand) - bandIndex(band)) };
+}
+
+// What the retry is told: the most frequent unknown words to replace, or the target words to add.
+function bandFeedback(attempt, band, targets) {
+  if (bandIndex(attempt.landedBand) > bandIndex(band)) {
+    const words = [...attempt.cov.unknown].sort((a, b) => b[1] - a[1]).slice(0, MAX_REPLACED).map(([lemma]) => lemma);
+    return `Replace these words: ${words.join(', ')}`;
+  }
+  return `Use more new words, including: ${targets.map((t) => t.fr).join(', ')}`;
+}
+
+// `write(feedback?)` once, and once more with feedback when it lands outside `context.band`. The
+// attempt closer to the band is kept (the first on a tie, or when the second fails).
+async function writeInBand(write, context) {
+  const first = landed(await write(), context);
+  if (first.distance === 0) return first;
+  let second;
+  try {
+    second = landed(await write(bandFeedback(first, context.band, context.targets)), context);
+  } catch (err) {
+    if (err instanceof TutorReplyError || err instanceof LlmOfflineError) return first;
+    throw err;
+  }
+  return second.distance < first.distance ? second : first;
+}
+
+// The learner's level for easy to stretch texts, the next CEFR level for hard and deep end ones.
+async function levelFor(db, band) {
+  const level = await currentLevel(db);
+  return bandIndex(band) >= bandIndex('hard') ? nextLevel(level) ?? level : level;
+}
+
+const READING_INSERT = `
+  insert into readings (source, source_id, cefr_level, title, body_fr, credits, licence, licence_url, source_url,
+                        adapted_from, target_band, genre, lemmas, word_count, sentences_en)
+  values ('llm', $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14)
+  returning id`;
+
+// `fields`: credits, licence, licenceUrl, sourceUrl, adaptedFrom, targetBand, genre.
+async function saveTutorText(db, attempt, fields) {
+  const sentencesEn = Object.fromEntries((attempt.sentencesEn ?? []).map((en, i) => [String(i), en]));
+  const { rows: [row] } = await db.query(READING_INSERT, [
+    `llm-${randomUUID()}`, await levelFor(db, attempt.landedBand), attempt.title, attempt.bodyFr, fields.credits,
+    fields.licence, fields.licenceUrl, fields.sourceUrl, fields.adaptedFrom, fields.targetBand, fields.genre,
+    attempt.lemmas, attempt.lemmas.length, sentencesEn,
+  ]);
+  return row.id;
+}
+
+function tutorTextDto(id, title, band, cov) {
+  return { id, title, band, landedBand: bandOf(cov.pct), pct: cov.pct };
+}
+
+// The tutor's text; null once a 503 is sent because it is offline.
+async function orOffline(res, write) {
+  try {
+    return await write();
+  } catch (err) {
+    if (!(err instanceof LlmOfflineError)) throw err;
+    res.status(503).json({ error: err.message });
+    return null;
+  }
+}
+
 export function libraryRoutes({ pool, llm }) {
   const router = Router();
   router.param('id', idParam);
@@ -437,6 +515,71 @@ export function libraryRoutes({ pool, llm }) {
     const counts = await withTransaction(pool, (client) => addLookups(client, reading, [...new Set(ids)]));
     if (!counts) return res.status(400).json({ error: 'lookupIds must be look-ups of this reading' });
     res.json({ ...counts, newPerDay: (await getSettings(pool)).new_per_day });
+  });
+
+  // The learner's known words, sorted, for the tutor's prompt; and the band check's context.
+  async function bandContext(band) {
+    const lz = await loadLemmatizer(pool);
+    const known = await loadKnown(pool, lz);
+    return { band, lz, known, knownList: [...known].sort(), targets: await targetWords(pool, band) };
+  }
+
+  router.post('/library/story', async (req, res) => {
+    const { band, topic } = req.body ?? {};
+    if (!isBand(band)) return res.status(400).json({ error: BAND_ERROR });
+    if (topic !== undefined && topic !== null && (typeof topic !== 'string' || topic.length > MAX_TOPIC)) {
+      return res.status(400).json({ error: TOPIC_ERROR });
+    }
+
+    const context = await bandContext(band);
+    const genre = await nextGenre(pool);
+    const attempt = await orOffline(res, () => writeInBand((feedback) => writeStory(llm, {
+      band, topic: topic?.trim() || null, known: context.knownList, targets: context.targets, genre, lz: context.lz,
+      feedback,
+    }), context));
+    if (!attempt) return;
+    const id = await saveTutorText(pool, attempt, {
+      credits: `Écrit par le tuteur (${llm.activeModel() ?? 'tuteur'})`, licence: 'Texte généré', licenceUrl: null,
+      sourceUrl: null, adaptedFrom: null, targetBand: band, genre,
+    });
+    res.status(201).json(tutorTextDto(id, attempt.title, band, attempt.cov));
+  });
+
+  // An elaborated version of a reading for `band`, written once per band and reused after that.
+  router.post('/readings/:id/adapt', async (req, res) => {
+    const band = req.body?.band;
+    if (!isBand(band)) return res.status(400).json({ error: BAND_ERROR });
+    const { rows: [original] } = await pool.query('select * from readings where id = $1', [req.id]);
+    if (!original) return res.status(404).json({ error: 'reading not found' });
+
+    const context = await bandContext(band);
+    const findAdaptation = async (db) => (await db.query(
+      'select id, title, lemmas from readings where adapted_from = $1 and target_band = $2 order by id limit 1',
+      [req.id, band],
+    )).rows[0];
+    const savedDto = (row) => tutorTextDto(row.id, row.title, band, coverage(row.lemmas, context.known));
+    const saved = await findAdaptation(pool);
+    if (saved) return res.json(savedDto(saved));
+
+    const attempt = await orOffline(res, () => writeInBand((feedback) => adaptText(llm, {
+      band, title: original.title, bodyFr: original.body_fr, known: context.knownList, lz: context.lz, feedback,
+    }), context));
+    if (!attempt) return;
+    // The original is locked, so a concurrent request for the same band saves one adaptation.
+    const result = await withTransaction(pool, async (client) => {
+      const { rowCount } = await client.query('select 1 from readings where id = $1 for update', [req.id]);
+      if (rowCount === 0) return null;
+      const existing = await findAdaptation(client);
+      if (existing) return { status: 200, body: savedDto(existing) };
+      const id = await saveTutorText(client, { ...attempt, title: original.title }, {
+        credits: original.credits ? `${original.credits} · adapté par le tuteur` : 'Adapté par le tuteur',
+        licence: original.licence, licenceUrl: original.licence_url, sourceUrl: original.source_url,
+        adaptedFrom: req.id, targetBand: band, genre: null,
+      });
+      return { status: 201, body: tutorTextDto(id, original.title, band, attempt.cov) };
+    });
+    if (!result) return res.status(404).json({ error: 'reading not found' });
+    res.status(result.status).json(result.body);
   });
 
   return router;
