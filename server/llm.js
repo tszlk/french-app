@@ -161,12 +161,14 @@ function endpointClient({ baseUrl, model, apiKey, timeoutMs, healthTimeoutMs, fe
 // `endpoints` lists the servers to try, in order of preference ({ baseUrl, model, apiKey });
 // a single server can be given as baseUrl, model and apiKey instead. Each call goes to the
 // first server that answers its health probe; one that fails a call is skipped until it
-// answers a probe again (60 s later).
+// answers a probe again (60 s later). A call with `rotate: true` takes turns among the
+// servers that answer instead.
 export function createLlmClient({
   endpoints, baseUrl, model, apiKey, timeoutMs, healthTimeoutMs = HEALTH_TIMEOUT_MS, fetchImpl = fetch, now = Date.now,
 }) {
   const servers = (endpoints ?? [{ baseUrl, model, apiKey }])
     .map((e) => endpointClient({ ...e, timeoutMs, healthTimeoutMs, fetchImpl, now }));
+  let turn = 0;
 
   // Probes run side by side; the first server in the list that answers wins.
   async function firstReachable() {
@@ -175,11 +177,17 @@ export function createLlmClient({
     return null;
   }
 
+  async function nextReachable() {
+    const up = await Promise.all(servers.map((s) => s.health()));
+    const reachable = servers.filter((_, i) => up[i]);
+    return reachable.length ? reachable[turn++ % reachable.length] : null;
+  }
+
   // With one server there is nothing to choose, so a call never waits for a probe.
   // When none answers, the first one is tried anyway and the call fails as it would.
-  async function server() {
+  async function server(rotate) {
     if (servers.length === 1) return servers[0];
-    return (await firstReachable()) ?? servers[0];
+    return (await (rotate ? nextReachable() : firstReachable())) ?? servers[0];
   }
 
   return {
@@ -198,10 +206,10 @@ export function createLlmClient({
       return servers.find((s) => s.lastHealth() === true)?.model ?? null;
     },
     async chat(messages, opts) {
-      return (await server()).chat(messages, opts);
+      return (await server(opts?.rotate)).chat(messages, opts);
     },
     async chatJson(messages, requiredKeys = [], opts) {
-      return (await server()).chatJson(messages, requiredKeys, opts);
+      return (await server(opts?.rotate)).chatJson(messages, requiredKeys, opts);
     },
   };
 }

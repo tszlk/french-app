@@ -209,13 +209,13 @@ test('health: an unparseable chatJson reply also marks the LLM unhealthy', async
 });
 
 // Two servers, A then B; `up` says which answer. Records every request's URL, key and body.
-function twoServers(up) {
+function twoServers(up, content = (server) => `from ${server}`) {
   const requests = [];
   const fetchImpl = async (url, init) => {
     const server = url.startsWith('http://a') ? 'a' : 'b';
     requests.push({ server, url, auth: init.headers?.authorization, body: init.body ? JSON.parse(init.body) : null });
     if (!up[server]) throw new TypeError('fetch failed');
-    return url.endsWith('/models') ? jsonResponse({ data: [] }) : jsonResponse({ choices: [{ message: { content: `from ${server}` } }] });
+    return url.endsWith('/models') ? jsonResponse({ data: [] }) : jsonResponse({ choices: [{ message: { content: content(server) } }] });
   };
   return { fetchImpl, requests };
 }
@@ -269,6 +269,45 @@ test('endpoints: cachedHealth is true as soon as any endpoint is known to answer
   const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
   await llm.health();
   assert.equal(llm.cachedHealth(), true);
+});
+
+const jsonFrom = (server) => JSON.stringify({ from: server });
+const ask = (llm, opts) => llm.chatJson([{ role: 'user', content: 'q' }], ['from'], opts);
+
+test('rotate alternates between two healthy servers', async () => {
+  const { fetchImpl, requests } = twoServers({ a: true, b: true }, jsonFrom);
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  const replies = [];
+  for (let i = 0; i < 3; i++) replies.push((await ask(llm, { rotate: true, temperature: 0.7 })).from);
+  assert.deepEqual(replies, ['a', 'b', 'a']);
+  const chats = requests.filter((r) => r.url.endsWith('/chat/completions'));
+  assert.deepEqual(chats.map((r) => r.body.model), ['model-a', 'model-b', 'model-a']);
+  assert.equal(chats[0].body.temperature, 0.7);
+  assert.equal(chats[0].body.rotate, undefined, 'not sent to the server');
+});
+
+test('rotate with one healthy server always uses it', async () => {
+  const { fetchImpl } = twoServers({ a: false, b: true }, jsonFrom);
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  const replies = [];
+  for (let i = 0; i < 3; i++) replies.push((await ask(llm, { rotate: true })).from);
+  assert.deepEqual(replies, ['b', 'b', 'b']);
+});
+
+test('rotate with a single configured server uses it without probing', async () => {
+  const { fetchImpl, requests } = replyWith({ content: '{"from":"x"}' });
+  const llm = createLlmClient({ ...BASE, fetchImpl });
+  assert.deepEqual(await ask(llm, { rotate: true }), { from: 'x' });
+  assert.deepEqual(requests.map((r) => r.url), ['http://llm.test/v1/chat/completions']);
+});
+
+test('without rotate, calls keep going to the first healthy server', async () => {
+  const { fetchImpl } = twoServers({ a: true, b: true }, jsonFrom);
+  const llm = createLlmClient({ ...ENDPOINTS, fetchImpl });
+  const replies = [];
+  for (let i = 0; i < 2; i++) replies.push((await ask(llm, {})).from);
+  for (let i = 0; i < 2; i++) replies.push((await ask(llm, { rotate: false })).from);
+  assert.deepEqual(replies, ['a', 'a', 'a', 'a']);
 });
 
 test('activeModel: the single endpoint\'s model once it answers', async () => {
