@@ -9,6 +9,7 @@ import { lessonListView, lessonView } from './views/lesson.js';
 import { libraryView } from './views/library.js';
 import { myWordsView } from './views/my-words.js';
 import { placementView } from './views/placement.js';
+import { readingPageView } from './views/reading.js';
 import { sessionView } from './views/session.js';
 import { settingsView } from './views/settings.js';
 
@@ -26,6 +27,7 @@ const ROUTES = [
   { pattern: /^\/lessons$/, screen: 'lessons', nav: '#/lessons', view: lessonListView },
   { pattern: /^\/lesson\/([^/]+)$/, screen: 'lesson', nav: '#/lessons', view: lessonView },
   { pattern: /^\/reading$/, screen: 'library', nav: '#/reading', view: libraryView },
+  { pattern: /^\/reading\/([^/]+)$/, screen: 'reading', nav: '#/reading', view: readingPageView },
   { pattern: /^\/chat$/, screen: 'chat', nav: '#/chat', view: chatView },
   { pattern: /^\/settings$/, screen: 'settings', nav: '#/settings', view: settingsView },
   { pattern: /^\/feedback$/, screen: 'feedback', nav: '#/feedback', view: feedbackView },

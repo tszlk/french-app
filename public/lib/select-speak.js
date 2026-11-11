@@ -14,14 +14,29 @@ export function selectionSpeech(text) {
   return out && out.length <= MAX_CHARS ? out : null;
 }
 
-function selectionInScope(selection) {
+// The selection's range when it is not empty and lies within one French scope; else null.
+function selectedRange(selection) {
   if (!selection || selection.isCollapsed || selection.rangeCount === 0) return null;
   if (isTextField(document.activeElement)) return null;
   const range = selection.getRangeAt(0);
   const start = range.startContainer;
   const host = (start.nodeType === Node.ELEMENT_NODE ? start : start.parentElement)?.closest(SCOPE);
-  if (!host || !host.contains(range.endContainer)) return null;
-  const text = selectionSpeech(selection.toString());
+  return host && host.contains(range.endContainer) ? range : null;
+}
+
+function selectionInScope(selection) {
+  const range = selectedRange(selection);
+  const text = range && selectionSpeech(selection.toString());
+  return text ? { text, range } : null;
+}
+
+// The current selection when it lies inside `host` (French text): its text, whitespace runs as one
+// space, and its range; null otherwise. Unlike the 🔊 button, a long selection is still returned.
+export function selectionIn(host) {
+  const selection = document.getSelection();
+  const range = selectedRange(selection);
+  if (!range || !host.contains(range.startContainer) || !host.contains(range.endContainer)) return null;
+  const text = selection.toString().replace(/\s+/g, ' ').trim();
   return text ? { text, range } : null;
 }
 
