@@ -1,6 +1,7 @@
 import { LEVELS } from './seed.js';
 
-// Mirrors the rows migrations/001_init.sql inserts; used when a row is missing.
+// Mirrors the rows migrations/001_init.sql inserts (reading_band has no row until it is set);
+// used when a row is missing.
 export const DEFAULT_SETTINGS = {
   new_per_day: 12,
   retention: 0.9,
@@ -8,7 +9,11 @@ export const DEFAULT_SETTINGS = {
   session_minutes: 25,
   built_up_to: 'A2',
   phase: 1,
+  reading_band: 'stretch',
 };
+
+// The reading library's bands, easiest first.
+const BAND_IDS = ['easy', 'comfortable', 'stretch', 'hard', 'deep'];
 
 const isNumberIn = (min, max) => (v) => typeof v === 'number' && v >= min && v <= max;
 const isIntIn = (min, max) => (v) => Number.isInteger(v) && v >= min && v <= max;
@@ -20,6 +25,7 @@ const VALID = {
   session_minutes: isIntIn(5, 180),
   built_up_to: (v) => LEVELS.includes(v),
   phase: isIntIn(1, 100),
+  reading_band: (v) => BAND_IDS.includes(v),
 };
 
 // `db` is a pool or a client.

@@ -150,7 +150,17 @@ describe('/api/settings', () => {
     assert.equal(status, 200);
     assert.deepEqual(body, {
       new_per_day: 12, retention: 0.9, slow_rate: 0.75, session_minutes: 25, built_up_to: 'A2', phase: 1,
+      reading_band: 'stretch',
     });
+  });
+
+  test('PUT accepts a reading band and rejects an unknown one', async () => {
+    const ok = await call('PUT', '/api/settings', { reading_band: 'hard' });
+    assert.equal(ok.status, 200);
+    assert.equal(ok.body.reading_band, 'hard');
+    assert.equal((await call('PUT', '/api/settings', { reading_band: 'medium' })).status, 400);
+    assert.equal((await call('GET', '/api/settings')).body.reading_band, 'hard');
+    await call('PUT', '/api/settings', { reading_band: 'stretch' });
   });
 
   test('PUT updates known settings and rejects invalid ones', async () => {

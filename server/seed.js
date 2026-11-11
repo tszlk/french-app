@@ -331,7 +331,7 @@ const UPSERT_PAIR = `
 const UPSERT_READING = `
   insert into readings (cefr_level, title, body_fr, body_en)
   values ($1, $2, $3, $4)
-  on conflict (cefr_level, title) do update set body_fr = excluded.body_fr, body_en = excluded.body_en`;
+  on conflict (cefr_level, title) where source = 'curated' do update set body_fr = excluded.body_fr, body_en = excluded.body_en`;
 
 // Removes curated content the seed no longer has, unless the learner's progress refers to it:
 // items with cards, lessons whose items remain, pair sets with trials and readings already read.
