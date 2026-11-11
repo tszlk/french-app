@@ -2,8 +2,7 @@ import { api } from '../api.js';
 import { nextVoiceIndex } from '../audio.js';
 import { childSignal, el, onKeys, setChildren, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
-import { boldParts, scoreAnswers, scoreLine, sentenceWith } from '../lib/reading.js';
-import { splitSentences } from '../lib/sentences.js';
+import { boldParts, scoreAnswers, scoreLine } from '../lib/reading.js';
 import { segment } from '../lib/words.js';
 import {
   lookUpPopup, MAX_SELECTION_WORDS, onSelection, selectionBox, TOO_LONG, wordSpan, wordsIn, wordsText,
@@ -66,8 +65,9 @@ function questionsStep(root, reading, { signal, band, skippable }) {
   return new Promise((resolve) => {
     const keys = childSignal(signal);
     const popup = lookUpPopup({ reading, host: root, signal: keys.signal, voiceIndex: nextVoiceIndex() });
-    const sentences = splitSentences(reading.words).map((s) => s.text);
     const sheet = stepSheet(root, 'Questions');
+    // Any popup of the reading view, the text's or a question's.
+    const popupOpen = () => (root.closest('.reading-wrap') ?? root).querySelector('.word-pop') !== null;
     // What Enter presses, and the current question's state.
     let primary = null;
     let current = null;
@@ -81,8 +81,9 @@ function questionsStep(root, reading, { signal, band, skippable }) {
       ? el('button', { type: 'button', class: 'btn btn-quiet', onclick: finish }, 'Skip')
       : null);
 
+    // Off while a popup is open: a digit would pick an answer that cannot be taken back.
     onKeys(keys.signal, (e) => {
-      if (e.defaultPrevented || popup.isOpen()) return;
+      if (e.defaultPrevented || popupOpen()) return;
       if (e.key === 'Enter' && primary && !primary.hidden && shouldHandleKey(e, { owned: [primary] })) {
         e.preventDefault();
         if (!e.repeat) primary.click();
@@ -98,14 +99,12 @@ function questionsStep(root, reading, { signal, band, skippable }) {
         toast(TOO_LONG);
         return;
       }
-      openInText(wordsText(words), { box: selectionBox(range) });
+      openInQuestion(wordsText(words), { box: selectionBox(range) });
     });
 
-    // A French question's word or phrase, looked up in the sentence of the reading that holds it.
-    // The question has its own EN.
-    function openInText(text, where) {
-      const index = sentenceWith(sentences, text, current.question.evidenceSentence);
-      popup.open({ text, sentenceIndex: index === -1 ? null : index, withEnglish: false, ...where });
+    // A French question's word or phrase, looked up in the question (POST /lookup { questionId }).
+    function openInQuestion(text, where) {
+      popup.open({ text, questionId: current.question.id, ...where });
     }
 
     load();
@@ -147,7 +146,7 @@ function questionsStep(root, reading, { signal, band, skippable }) {
         const fr = q.lang === 'fr';
         const text = el('p', { class: 'question-text', lang: fr ? 'fr' : 'en' }, fr
           ? segment(q.question).map((run) => (run.isWord
-            ? wordSpan(run.text, 'word', (anchor) => openInText(run.text, { anchor, say: true }))
+            ? wordSpan(run.text, 'word', (anchor) => openInQuestion(run.text, { anchor, say: true }))
             : run.text))
           : q.question);
         const questionEn = fr && q.questionEn ? el('p', { class: 'question-en muted', lang: 'en', hidden: true }, q.questionEn) : null;

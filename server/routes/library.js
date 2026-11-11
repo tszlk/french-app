@@ -36,6 +36,8 @@ const SOURCE_GROUPS = {
 const BAND_ERROR = `band must be one of ${BANDS.map((b) => b.id).join(', ')}`;
 const SOURCE_ERROR = `source must be one of ${Object.keys(SOURCE_GROUPS).join(', ')}`;
 const INDEX_ERROR = 'sentenceIndex must be a non-negative integer';
+const QUESTION_ID_ERROR = 'questionId must be a positive integer';
+const SOURCE_ONE_ERROR = 'give exactly one of sentenceIndex and questionId';
 const TEXT_ERROR = `text must be a non-empty string of at most ${MAX_TEXT} characters`;
 const SCORE_ERROR = `${SCORE_FIELDS.join(', ')} must be non-negative integers`;
 const CORRECT_ERROR = 'correctEn and correctFr must not exceed totalEn and totalFr';
@@ -116,7 +118,20 @@ function recapGlosses(row) {
   return [...glosses.values()].slice(0, MAX_GLOSSES);
 }
 
-// The saved English of the sentences a look-up's sentence_fr covers, when every one of them has it.
+// A look-up in a French question is saved at a negative sentence_index: -(position + 1).
+const questionIndex = (position) => -(position + 1);
+
+// The English of a look-up's sentence_fr: the question's English for a look-up in a question, else
+// the saved English of the sentences it covers, when every one of them has it.
+async function lookupExampleEn(db, reading, row) {
+  if (row.sentence_index >= 0) return lookupSentenceEn(reading, row);
+  const { rows: [question] } = await db.query(
+    'select question_en from reading_questions where reading_id = $1 and position = $2',
+    [reading.id, -row.sentence_index - 1],
+  );
+  return question?.question_en ?? null;
+}
+
 function lookupSentenceEn(reading, row) {
   const parts = [];
   for (let i = row.sentence_index; i < reading.sentences.length && i - row.sentence_index < MAX_SELECTION_WORDS; i++) {
@@ -167,7 +182,7 @@ async function queueItem(client, item, reading, row) {
     'select exists (select 1 from cards where item_id = $1) as carded', [item.id],
   );
   if (carded) return { item, result: 'alreadyCarded' };
-  await client.query(ITEM_QUEUE, [item.id, row.sentence_fr, lookupSentenceEn(reading, row)]);
+  await client.query(ITEM_QUEUE, [item.id, row.sentence_fr, await lookupExampleEn(client, reading, row)]);
   return { item, result: 'queued' };
 }
 
@@ -178,7 +193,8 @@ async function addLookupItem(client, reading, row) {
   const en = recapGlosses(row);
   const tags = fr === wordKey(row.text) ? ['reading'] : ['reading', `met as ${row.text}`];
   const { rows: [created] } = await client.query(ITEM_INSERT, [
-    /\s/.test(fr) ? 'phrase' : 'word', fr, en, reading.cefr_level, row.sentence_fr, lookupSentenceEn(reading, row), tags,
+    /\s/.test(fr) ? 'phrase' : 'word', fr, en, reading.cefr_level, row.sentence_fr,
+    await lookupExampleEn(client, reading, row), tags,
   ]);
   if (created) return { item: created, result: 'added', withoutMeaning: en.length === 0 };
   // Another recap inserted it since the look-up above.
@@ -442,10 +458,15 @@ export function libraryRoutes({ pool, llm, config }) {
     res.json({ band, readings: listed.map((x) => x.row), nearest: listed.length ? null : nearestBand(counts, band) });
   });
 
-  // Saved even when the tutor is offline; its meaning is filled on a later tap.
+  // Saved even when the tutor is offline; its meaning is filled on a later tap. `sentenceIndex` looks up
+  // text in the reading; `questionId` in a French question (its text and options), saved at -(position + 1).
   router.post('/readings/:id/lookup', async (req, res) => {
-    const { sentenceIndex, text: raw } = req.body ?? {};
-    if (!isSentenceIndex(sentenceIndex)) return res.status(400).json({ error: INDEX_ERROR });
+    const { sentenceIndex, questionId, text: raw } = req.body ?? {};
+    const inQuestion = questionId !== undefined;
+    if (inQuestion === (sentenceIndex !== undefined)) return res.status(400).json({ error: SOURCE_ONE_ERROR });
+    if (inQuestion ? !isId(questionId) : !isSentenceIndex(sentenceIndex)) {
+      return res.status(400).json({ error: inQuestion ? QUESTION_ID_ERROR : INDEX_ERROR });
+    }
     if (typeof raw !== 'string' || raw.trim() === '' || raw.length > MAX_TEXT) {
       return res.status(400).json({ error: TEXT_ERROR });
     }
@@ -458,21 +479,39 @@ export function libraryRoutes({ pool, llm, config }) {
 
     const reading = await findReading(req.id);
     if (!reading) return res.status(404).json({ error: 'reading not found' });
-    const sentences = readingSentences(reading);
-    if (sentenceIndex >= sentences.length) return res.status(400).json({ error: 'sentenceIndex is out of range' });
-    const sentenceFr = selectedSentences(sentences, sentenceIndex, text);
-    if (sentenceFr === null) return res.status(400).json({ error: 'text is not in the sentence' });
+    // Where the look-up is saved, the sentence(s) saved with it, and what the tutor reads as the sentence.
+    let index;
+    let sentenceFr;
+    let context;
+    if (inQuestion) {
+      const { rows: [question] } = await pool.query(
+        'select position, question_fr, options_fr from reading_questions where id = $1 and reading_id = $2',
+        [questionId, req.id],
+      );
+      if (!question) return res.status(404).json({ error: 'question not found' });
+      context = [question.question_fr, ...question.options_fr].join(' ');
+      if (!matchKey(context).includes(matchKey(text))) return res.status(400).json({ error: 'text is not in the question' });
+      index = questionIndex(question.position);
+      sentenceFr = question.question_fr;
+    } else {
+      const sentences = readingSentences(reading);
+      if (sentenceIndex >= sentences.length) return res.status(400).json({ error: 'sentenceIndex is out of range' });
+      sentenceFr = selectedSentences(sentences, sentenceIndex, text);
+      if (sentenceFr === null) return res.status(400).json({ error: 'text is not in the sentence' });
+      index = sentenceIndex;
+      context = sentenceFr;
+    }
 
     const meanings = await courseMeanings(pool, text);
     const { rows: [saved] } = await pool.query(
       'select * from reading_lookups where reading_id = $1 and sentence_index = $2 and text = $3',
-      [req.id, sentenceIndex, text],
+      [req.id, index, text],
     );
     if (saved?.meaning_en) return res.json(lookupDto(saved, meanings));
 
-    const meaning = await unlessOffline(() => lookupMeaning(llm, { sentence: sentenceFr, text }));
+    const meaning = await unlessOffline(() => lookupMeaning(llm, { sentence: context, text }));
     const { rows: [row] } = await pool.query(`${LOOKUP_UPSERT}${meaning ? LOOKUP_MEANING : ''} returning *`, [
-      req.id, sentenceIndex, sentenceFr, text, meaning?.lemma ?? null, meaning?.meaningEn ?? null,
+      req.id, index, sentenceFr, text, meaning?.lemma ?? null, meaning?.meaningEn ?? null,
       meaning?.noteEn ?? null, meaning?.pos ?? null, meaning?.gender ?? null, meaning?.dictionaryEn ?? [],
     ]);
     res.json(lookupDto(row, meanings));
@@ -537,7 +576,9 @@ export function libraryRoutes({ pool, llm, config }) {
   router.get('/readings/:id/recap', async (req, res) => {
     if (!(await findReading(req.id))) return res.status(404).json({ error: 'reading not found' });
     const { rows } = await pool.query(
-      'select * from reading_lookups where reading_id = $1 order by sentence_index, id', [req.id],
+      // The text's look-ups in reading order, then the questions' in question order.
+      `select * from reading_lookups where reading_id = $1
+        order by sentence_index < 0, abs(sentence_index), id`, [req.id],
     );
     const carded = await cardedTargets(pool, rows.map(recapTarget));
     res.json({ lookups: rows.map((row) => recapDto(row, carded.has(recapTarget(row)))) });

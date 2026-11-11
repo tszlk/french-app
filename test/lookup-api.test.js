@@ -73,7 +73,18 @@ async function addReading(bodyFr, sentencesEn = {}) {
   return r.id;
 }
 
+async function addQuestion(readingId, { position = 0, questionFr, optionsFr }) {
+  const { rows: [q] } = await pool.query(
+    `insert into reading_questions (reading_id, position, question_en, options_en, question_fr, options_fr, answer,
+                                    evidence_sentence)
+     values ($1, $2, 'Question?', '{a,b,c,d}', $3, $4, 0, 0) returning id`,
+    [readingId, position, questionFr, optionsFr],
+  );
+  return q.id;
+}
+
 const lookup = (id, sentenceIndex, text) => call('POST', `/api/readings/${id}/lookup`, { sentenceIndex, text });
+const lookupInQuestion = (id, questionId, text) => call('POST', `/api/readings/${id}/lookup`, { questionId, text });
 const lookups = async (id) => (await pool.query(
   'select * from reading_lookups where reading_id = $1 order by id', [id],
 )).rows;
@@ -155,6 +166,50 @@ test('400 for a sentence index out of range, empty or punctuation-only text, mor
 
   assert.equal((await lookup(id + 1, 0, 'chat')).status, 404);
   assert.equal((await call('POST', '/api/readings/abc/lookup', { sentenceIndex: 0, text: 'chat' })).status, 400);
+});
+
+test('a look-up in a French question: the question and its options are the context, stored at -(position + 1)', async () => {
+  const id = await addReading('Le chat dort. Il rêve.');
+  const questionId = await addQuestion(id, {
+    position: 2, questionFr: 'Que fait le chat ?', optionsFr: ['Il dort', 'Il court', 'Il chante', 'Il nage'],
+  });
+  const res = await lookupInQuestion(id, questionId, 'Que fait');
+  assert.equal(res.status, 200);
+  assert.equal(res.body.meaningEn, 'is eating');
+  const [row] = await lookups(id);
+  assert.deepEqual([row.sentence_index, row.sentence_fr, row.text], [-3, 'Que fait le chat ?', 'Que fait']);
+  assert.equal(JSON.parse(tutor.log[0].messages[1].content).sentence,
+    'Que fait le chat ? Il dort Il court Il chante Il nage');
+
+  assert.equal((await lookupInQuestion(id, questionId, 'Que fait')).status, 200);
+  assert.equal(tutor.calls, 1, 'a repeat tap is answered from the saved look-up');
+  assert.equal((await lookupInQuestion(id, questionId, 'court')).status, 200, 'an option counts as context');
+  assert.equal((await lookupInQuestion(id, questionId, 'rêve')).status, 400, 'the reading is not the context');
+  assert.equal((await lookups(id)).length, 2);
+});
+
+test('question look-ups: 404 for a question of another reading, 400 unless exactly one of questionId and sentenceIndex', async () => {
+  const id = await addReading('Le chat dort.');
+  const questionId = await addQuestion(id, { questionFr: 'Où dort le chat ?', optionsFr: ['Ici', 'Là', 'Dehors', 'Dedans'] });
+  const other = await addReading('Le chien court.');
+  const otherQuestion = await addQuestion(other, { questionFr: 'Que fait le chien ?', optionsFr: ['a', 'b', 'c', 'd'] });
+
+  assert.equal((await lookupInQuestion(id, otherQuestion, 'Que fait')).status, 404);
+  assert.equal((await lookupInQuestion(id, otherQuestion + 1, 'Que fait')).status, 404);
+
+  const words = (n) => Array(n).fill('chat').join(' ');
+  for (const body of [
+    { text: 'chat' },
+    { sentenceIndex: 0, questionId, text: 'chat' },
+    { questionId: 0, text: 'chat' }, { questionId: '1', text: 'chat' }, { questionId: 1.5, text: 'chat' },
+    { questionId, text: '?!' }, { questionId, text: '' }, { questionId, text: words(26) },
+  ]) {
+    const res = await call('POST', `/api/readings/${id}/lookup`, body);
+    assert.equal(res.status, 400, JSON.stringify(body));
+    assert.equal(typeof res.body.error, 'string');
+  }
+  assert.equal(tutor.calls, 0, 'nothing invalid reaches the tutor');
+  assert.equal((await lookups(id)).length, 0);
 });
 
 test('offline: the look-up is saved without a meaning; course meanings are returned when the word is an item', async () => {

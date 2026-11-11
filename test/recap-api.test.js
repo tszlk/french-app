@@ -144,6 +144,33 @@ test('a course word without cards is queued, not duplicated, and introduceItems 
   assert.deepEqual(introduced.slice(0, 4).map((i) => i.fr), ['aller', 'manger', 'grenouille', 'bonjour']);
 });
 
+test('a look-up from a French question takes the question’s English as its example, and comes after the text’s', async () => {
+  const lieu = await addItem('lieu', { unit: 3 });
+  const id = await addReading('Le chat dort. Il rêve.', { 0: 'The cat sleeps.', 1: 'He dreams.' });
+  await pool.query(
+    `insert into reading_questions (reading_id, position, question_en, options_en, question_fr, options_fr, answer,
+                                    evidence_sentence)
+     values ($1, 1, 'In what place is the cat sleeping?', '{a,b,c,d}', 'En quel lieu dort le chat ?',
+             '{Ici,Là,Dehors,Dedans}', 0, 0)`,
+    [id],
+  );
+  const question = 'En quel lieu dort le chat ?';
+  const quel = await addLookup(id, { sentenceIndex: -2, sentenceFr: question, text: 'quel', meaningEn: 'which', lemma: 'quel' });
+  const lieuLookup = await addLookup(id, { sentenceIndex: -2, sentenceFr: question, text: 'lieu', meaningEn: 'place' });
+  const dort = await addLookup(id, { sentenceIndex: 1, sentenceFr: 'Il rêve.', text: 'rêve', meaningEn: 'dreams' });
+
+  const { body } = await recap(id);
+  assert.deepEqual(body.lookups.map((l) => l.id), [dort, quel, lieuLookup], 'question look-ups come last');
+
+  const res = await add(id, [quel, lieuLookup]);
+  assert.deepEqual(res.body, { added: 1, queued: 1, withoutMeaning: 0, alreadyCarded: 0, newPerDay: 12 });
+  const created = await item((await lookupRow(quel)).added_item_id);
+  assert.deepEqual([created.fr, created.example_fr, created.example_en],
+    ['quel', question, 'In what place is the cat sleeping?']);
+  const queued = await item(lieu.id);
+  assert.deepEqual([queued.example_fr, queued.example_en], [question, 'In what place is the cat sleeping?']);
+});
+
 test('a word already carded is reported, not changed', async () => {
   const chat = await addItem('chat', { exampleFr: null });
   await pool.query(`insert into cards (item_id, direction) values ($1, 'recog'), ($1, 'prod')`, [chat.id]);

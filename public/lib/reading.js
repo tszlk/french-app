@@ -41,7 +41,9 @@ function isWhole(out, start, end) {
   return !before && !after;
 }
 
-function find(text, wanted, { wholeOnly = false } = {}) {
+// Where `wanted` is in `text` ({ start, end } offsets in `text`), ignoring case, ’ vs ' and kinds of
+// space: the first whole-word match, else the first match inside a word; null when absent.
+export function findSpan(text, wanted) {
   const needle = matchForm(wanted).out.trim();
   if (!needle) return null;
   const { out, at } = matchForm(text);
@@ -51,30 +53,18 @@ function find(text, wanted, { wholeOnly = false } = {}) {
     if (isWhole(out, i, i + needle.length)) return span;
     first ??= span;
   }
-  return wholeOnly ? null : first;
-}
-
-// Where `wanted` is in `text` ({ start, end } offsets in `text`), ignoring case, ’ vs ' and kinds of
-// space: the first whole-word match, else the first match inside a word; null when absent.
-export function findSpan(text, wanted) {
-  return find(text, wanted);
+  return first;
 }
 
 // `sentence` cut into parts, the part `text` matches (see findSpan) marked bold.
 export function boldParts(sentence, text) {
-  const span = find(sentence, text);
+  const span = findSpan(sentence, text);
   if (!span) return [{ text: sentence, bold: false }];
   return [
     { text: sentence.slice(0, span.start), bold: false },
     { text: sentence.slice(span.start, span.end), bold: true },
     { text: sentence.slice(span.end), bold: false },
   ].filter((part) => part.text !== '');
-}
-
-// The index of the sentence holding `text` as whole words, trying `preferred` first; -1 if none.
-export function sentenceWith(sentences, text, preferred) {
-  const order = [preferred, ...sentences.keys()].filter((i) => i >= 0 && i < sentences.length);
-  return order.find((i) => find(sentences[i], text, { wholeOnly: true }) !== null) ?? -1;
 }
 
 // POST /attempt's score: `choices[i]` is the option picked for `questions[i]`.

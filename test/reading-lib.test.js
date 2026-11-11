@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  bandChip, boldParts, creditParts, findSpan, offersAdaptation, scoreAnswers, scoreLine, sentenceWith,
+  bandChip, boldParts, creditParts, findSpan, offersAdaptation, scoreAnswers, scoreLine,
 } from '../public/lib/reading.js';
 import { segment, wordKey } from '../public/lib/words.js';
 import * as server from '../server/known-words.js';
@@ -41,16 +41,6 @@ test('findSpan gives offsets in the original text, falling back to a part of a w
   assert.deepEqual(findSpan('Il  lave  LA table', 'la'), { start: 10, end: 12 });
   assert.deepEqual(findSpan('Il lave', 'la'), { start: 3, end: 5 });
   assert.equal(findSpan('Il lave', 'chat'), null);
-});
-
-test('sentenceWith finds the sentence holding a whole word, the preferred one first', () => {
-  const sentences = ['Le chat dort.', 'Il lave la table.', 'La table est grande.'];
-  assert.equal(sentenceWith(sentences, 'table', 2), 2);
-  assert.equal(sentenceWith(sentences, 'table', 0), 1);
-  assert.equal(sentenceWith(sentences, 'Lave', 0), 1);
-  assert.equal(sentenceWith(sentences, 'chien', 0), -1);
-  // "la" inside "lave" alone is not enough.
-  assert.equal(sentenceWith(['Il lave.'], 'la', 0), -1);
 });
 
 test('scoreAnswers splits the score by language; scoreLine leaves out a language with no questions', () => {

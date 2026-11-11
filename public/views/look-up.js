@@ -78,7 +78,7 @@ export function selectionBox(range) {
 // elsewhere.
 export function lookUpPopup({ reading, host, signal, voiceIndex }) {
   let popup = null;
-  // `${sentenceIndex} ${text}` → a look-up that has its meaning; others are asked again.
+  // Where and what was looked up → a look-up that has its meaning; others are asked again.
   const found = new Map();
 
   document.addEventListener('click', (e) => {
@@ -92,18 +92,20 @@ export function lookUpPopup({ reading, host, signal, voiceIndex }) {
   });
   signal.addEventListener('abort', () => close(), { once: true });
 
-  // sentenceIndex: where the text starts (null: not in the reading); lastIndex: where it ends.
+  // Text of the reading: sentenceIndex, where it starts, and lastIndex, where it ends; EN gives their
+  // English. Text of a French question: questionId instead (the question has its own EN).
   // anchor: the tapped word; box: { left, bottom } in viewport pixels when there is no anchor.
-  // withEnglish: offer EN, the English of those sentences.
   function open({
-    text, sentenceIndex, lastIndex = sentenceIndex, anchor = null, box = null, say = false, withEnglish = true,
+    text, sentenceIndex = null, lastIndex = sentenceIndex, questionId = null, anchor = null, box = null, say = false,
   }) {
     if (signal.aborted) return;
-    if (popup && popup.text === text && popup.sentenceIndex === sentenceIndex) return;
+    const where = questionId === null ? { sentenceIndex } : { questionId };
+    const key = `${JSON.stringify(where)} ${text}`;
+    if (popup?.key === key) return;
     close();
     const body = el('div', { class: 'word-pop-body', 'aria-live': 'polite' });
     const english = el('p', { class: 'word-pop-en', lang: 'en', hidden: true });
-    const enButton = sentenceIndex === null || !withEnglish ? null : el('button', {
+    const enButton = questionId !== null ? null : el('button', {
       type: 'button', class: 'btn-inline word-pop-en-button', 'aria-expanded': 'false',
       title: 'This sentence in English', onclick: () => toggleEnglish(current),
     }, 'EN');
@@ -115,19 +117,14 @@ export function lookUpPopup({ reading, host, signal, voiceIndex }) {
         el('button', { type: 'button', class: 'btn-inline word-pop-close', 'aria-label': 'Close', onclick: () => close() }, '×')),
       body,
       english);
-    const current = { node, anchor, text, sentenceIndex, lastIndex, body, english, enButton };
+    const current = { node, anchor, key, where, text, sentenceIndex, lastIndex, body, english, enButton };
     popup = current;
     anchor?.setAttribute('aria-expanded', 'true');
     host.append(node);
     place(node, anchor?.getBoundingClientRect() ?? box);
     node.focus({ preventScroll: true });
     if (say) speak(text, { voiceIndex });
-
-    if (sentenceIndex === null) {
-      body.replaceChildren(el('p', { class: 'muted small' }, 'Not in the text, so there is no meaning in context.'));
-    } else {
-      lookUp(current);
-    }
+    lookUp(current);
   }
 
   function place(node, box) {
@@ -150,17 +147,16 @@ export function lookUpPopup({ reading, host, signal, voiceIndex }) {
   }
 
   async function lookUp(current) {
-    const key = `${current.sentenceIndex} ${current.text}`;
-    let result = found.get(key);
+    let result = found.get(current.key);
     if (!result) {
       current.body.replaceChildren(el('p', { class: 'muted small' }, 'Looking it up…'));
       try {
-        result = await api.post(`/readings/${reading.id}/lookup`, { sentenceIndex: current.sentenceIndex, text: current.text });
+        result = await api.post(`/readings/${reading.id}/lookup`, { ...current.where, text: current.text });
       } catch (err) {
         if (popup === current) current.body.replaceChildren(el('p', { class: 'warn small' }, err.message));
         return;
       }
-      if (result.meaningEn) found.set(key, result);
+      if (result.meaningEn) found.set(current.key, result);
     }
     if (popup === current) setChildren(current.body, meaningLines(result));
   }
