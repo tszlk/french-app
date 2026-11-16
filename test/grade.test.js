@@ -268,3 +268,67 @@ test('drill accepts alt_fr answers', async () => {
   assert.equal(r.verdict, 'correct');
   assert.equal(r.expected, 'est');
 });
+
+const drill = {
+  fr: 'mange', alt_fr: [], en: ['He eats an apple.'], prompt: 'Il ___ une pomme. (manger)',
+  kind: 'grammar_drill', pos: null, gender: null, note: 'Present tense: il mange, no accent.',
+};
+
+test('a drill with only an accent wrong hints its note on attempt 1', async () => {
+  const llm = fakeLlm();
+  const r = await gradeAnswer({ item: drill, direction: 'drill', answer: 'mangé', attempt: 1, llm });
+  assert.deepEqual(
+    { verdict: r.verdict, final: r.final, rating: r.rating, hint: r.hint, errorType: r.errorType, expected: r.expected },
+    { verdict: 'wrong', final: false, rating: null, hint: 'Present tense: il mange, no accent.', errorType: 'accent', expected: null },
+  );
+  assert.ok(r.diff);
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
+test('a drill with only an accent wrong on attempt 2 is final Again', async () => {
+  const r = await gradeAnswer({ item: drill, direction: 'drill', answer: 'mangé', attempt: 2, llm: fakeLlm() });
+  assert.deepEqual(
+    { verdict: r.verdict, final: r.final, rating: r.rating, errorType: r.errorType, expected: r.expected },
+    { verdict: 'wrong', final: true, rating: 'again', errorType: 'accent', expected: 'mange' },
+  );
+});
+
+test('a drill with an empty note falls back to the starts-with hint', async () => {
+  const r = await gradeAnswer({ item: { ...drill, note: '' }, direction: 'drill', answer: 'boit', attempt: 1, llm: fakeLlm() });
+  assert.equal(r.final, false);
+  assert.equal(r.hint, 'Hint: starts with "ma"');
+});
+
+test('a word card with only an accent wrong is still Good', async () => {
+  const ecole = { ...maison, fr: 'école', en: ['school'] };
+  const r = await gradeAnswer({ item: ecole, direction: 'prod', answer: 'ecole', attempt: 1, llm: fakeLlm() });
+  assert.deepEqual({ verdict: r.verdict, final: r.final, rating: r.rating }, { verdict: 'accent', final: true, rating: 'good' });
+});
+
+test('a sentence drill with an instruction is marked by the exercise tutor', async () => {
+  const llm = fakeLlm({ reply: { correct: false, error_type: 'word_order', error_span: 'pas ne' } });
+  const item = {
+    ...drill, fr: 'Je ne travaille pas.', prompt: 'Je travaille.', en: ["I don't work."],
+    instruction: 'Make it negative.', note: 'ne … pas goes around the verb.',
+  };
+  const first = await gradeAnswer({ item, direction: 'drill', answer: 'Je pas ne travaille.', attempt: 1, llm });
+  assert.match(llm.log[0].messages[0].content, /^You mark a beginner's French grammar exercise/);
+  assert.deepEqual(
+    { verdict: first.verdict, final: first.final, hint: first.hint, errorType: first.errorType, errorSpan: first.errorSpan, gradedBy: first.gradedBy },
+    { verdict: 'wrong', final: false, hint: 'ne … pas goes around the verb.', errorType: 'word_order', errorSpan: 'pas ne', gradedBy: 'llm' },
+  );
+  assert.deepEqual(JSON.parse(llm.log[0].messages[1].content), {
+    instruction: 'Make it negative.', prompt: 'Je travaille.', note: 'ne … pas goes around the verb.',
+    accepted: ['Je ne travaille pas.'], learner_answer: 'Je pas ne travaille.',
+  });
+  const second = await gradeAnswer({ item, direction: 'drill', answer: 'Je pas ne travaille.', attempt: 2, llm });
+  assert.deepEqual({ final: second.final, rating: second.rating }, { final: true, rating: 'again' });
+});
+
+test('a sentence drill without an instruction keeps the review tutor', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const item = { ...drill, fr: 'Je ne travaille pas.', prompt: 'Je travaille.', en: ["I don't work."] };
+  const r = await gradeAnswer({ item, direction: 'drill', answer: 'Je travaille pas.', attempt: 1, llm });
+  assert.match(llm.log[0].messages[0].content, /You grade a beginner's French/);
+  assert.equal(r.verdict, 'correct');
+});

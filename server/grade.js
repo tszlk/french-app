@@ -1,10 +1,10 @@
 import { checkAnswer } from './grader.js';
 import { LlmError } from './llm.js';
+import { ERROR_TYPES, LLM_MIN_WORDS, exerciseLlmGrade } from './exercises/mark.js';
 
-export const ERROR_TYPES = ['gender', 'agreement', 'conjugation', 'word_order', 'vocab', 'spelling', 'accent', 'other'];
+export { ERROR_TYPES };
 
 const TYPO_HINT = 'Almost — check your spelling.';
-const LLM_MIN_WORDS = 3;
 
 const REPLY_FORMAT = `Reply ONLY with JSON {"correct":bool,"error_span":string,"error_type":one of [${ERROR_TYPES.join(',')}],"hint":string}.`;
 const HINT_RULE = 'The hint must not reveal the full answer; max 20 words.';
@@ -94,8 +94,10 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
     verdict, final: true, rating: null, expected, hint: null,
     errorType: null, errorSpan: null, diff, gradedBy: 'rule',
   };
+  // Drill cards are grammar: a wrong accent is a wrong answer.
+  const drill = item.kind === 'grammar_drill';
 
-  if (verdict === 'correct' || verdict === 'accent') {
+  if (verdict === 'correct' || (verdict === 'accent' && !drill)) {
     return { ...result, rating: 'good', errorType: verdict === 'accent' ? 'accent' : null };
   }
   if (verdict === 'typo') {
@@ -103,13 +105,18 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
     return { ...result, final: false, expected: null, hint: TYPO_HINT, errorType: 'spelling' };
   }
 
-  const wrong = { ...result, verdict: 'wrong' };
+  const wrong = { ...result, verdict: 'wrong', errorType: verdict === 'accent' ? 'accent' : null };
   let llmVerdict = null;
   if (verdict === 'wrong' && (expected ?? '').trim().split(/\s+/).length >= LLM_MIN_WORDS) {
     const self = { ...result, verdict: 'self', gradedBy: 'self' };
     if (!(await llm.health())) return self;
     try {
-      llmVerdict = await llmGrade(llm, item, direction, answer, expected);
+      llmVerdict = drill && item.instruction
+        ? await exerciseLlmGrade(llm, {
+          instruction: item.instruction, prompt: item.prompt, note: item.note,
+          answers: acceptedAnswers(item, direction), answer,
+        })
+        : await llmGrade(llm, item, direction, answer, expected);
     } catch (err) {
       if (err instanceof LlmError) return self;
       throw err;
@@ -121,7 +128,7 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
   if (attempt === 1) {
     return {
       ...wrong, final: false, expected: null,
-      hint: llmVerdict?.hint ?? ruleHint(item, direction, expected),
+      hint: llmVerdict?.hint ?? ((drill && item.note) || ruleHint(item, direction, expected)),
     };
   }
   return { ...wrong, rating: 'again' };
