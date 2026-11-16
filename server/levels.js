@@ -9,8 +9,9 @@ const COMPLETE_PCT = 0.85;
 const PLACEMENT_SIZE = 30;
 const PLACEMENT_PASS = 0.8;
 
-// Items that count towards a level: anything with an English meaning.
-const COUNTED = 'cardinality(i.en) > 0';
+// Items that count towards a level: anything with an English meaning, except the items of a
+// lesson's later exercises (only Exercice 1 is introduced as drill cards).
+const COUNTED = `cardinality(i.en) > 0 and coalesce((select e.position from exercises e where e.id = i.exercise_id), 1) = 1`;
 // Placement asks recog/prod questions, so it draws words and phrases only.
 const PLACEABLE = `${COUNTED} and i.kind <> 'grammar_drill'`;
 

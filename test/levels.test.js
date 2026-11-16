@@ -153,6 +153,28 @@ describe('computeMastery', () => {
     assert.equal((await stateOf('C2')).mastered_pct, 0);
   });
 
+  test("only Exercice 1 items of a lesson's exercises count towards a level", async () => {
+    await pool.query(
+      `insert into lessons (slug, cefr_level, unit, sort_order, title, body_md) values ('a1-01-test', 'A1', 1, 0, 'Test', '# Test')`,
+    );
+    const { rows: [first, second] } = await pool.query(
+      `insert into exercises (lesson_slug, position, type, level, instruction)
+       values ('a1-01-test', 1, 'fill', 1, 'Complete.'), ('a1-01-test', 2, 'transform', 2, 'Transform.')
+       returning id`,
+    );
+    const drill = async (fr, exerciseId) => {
+      const id = await addItem('A1', fr, [`${fr} in English`], { kind: 'grammar_drill' });
+      await pool.query('update items set exercise_id = $2 where id = $1', [id, exerciseId]);
+    };
+    await addItem('A1', 'un', ['one']);
+    assert.equal((await computeMastery(pool))[0].total, 1);
+
+    await drill('deux', second.id);
+    assert.equal((await computeMastery(pool))[0].total, 1, 'an Exercice 2 item without a card');
+    await drill('trois', first.id);
+    assert.equal((await computeMastery(pool))[0].total, 2, 'an Exercice 1 item still counts');
+  });
+
   test('sets completed_at at 85% only once the placement is passed', async () => {
     await addLevel('A2', 4, { mastered: true });
     await computeMastery(pool);

@@ -56,15 +56,17 @@ export async function withTransaction(pool, fn) {
   }
 }
 
-async function insertCard(client, itemId, direction, state, introducedAt) {
+// Resolves to false when the card already exists.
+async function insertCard(client, itemId, direction, state, introducedAt, { fromExercise = false } = {}) {
   const row = toRow(state);
-  const placeholders = CARD_FIELDS.map((_, i) => `$${i + 4}`).join(', ');
-  await client.query(
-    `insert into cards (item_id, direction, introduced_at, ${CARD_FIELDS.join(', ')})
-     values ($1, $2, $3, ${placeholders})
+  const placeholders = CARD_FIELDS.map((_, i) => `$${i + 5}`).join(', ');
+  const { rowCount } = await client.query(
+    `insert into cards (item_id, direction, introduced_at, from_exercise, ${CARD_FIELDS.join(', ')})
+     values ($1, $2, $3, $4, ${placeholders})
      on conflict (item_id, direction) do nothing`,
-    [itemId, direction, introducedAt, ...CARD_FIELDS.map((f) => row[f])],
+    [itemId, direction, introducedAt, fromExercise, ...CARD_FIELDS.map((f) => row[f])],
   );
+  return rowCount > 0;
 }
 
 // ---------- introducing new items ----------
@@ -77,7 +79,8 @@ export async function introduceItems(pool, now, tz) {
     const settings = await getSettings(client);
     const { rows: [{ n: introducedToday }] } = await client.query(
       `select count(*)::int as n from cards
-        where direction in ('recog', 'drill') and (introduced_at at time zone $1)::date = $2::date`,
+        where direction in ('recog', 'drill') and (introduced_at at time zone $1)::date = $2::date
+          and not from_exercise`,
       [tz, today],
     );
     // Words introduced but never tested stay in the new block, which never grows past new_per_day.
@@ -103,6 +106,7 @@ export async function introduceItems(pool, now, tz) {
     const units = items.filter((i) => i.unit !== null);
     const { rows: drills } = await client.query(
       `select d.id from items d join lessons l on l.slug = d.lesson_slug
+         join exercises e on e.id = d.exercise_id and e.position = 1
         where d.kind = 'grammar_drill'
           and (l.cefr_level, l.unit) in (select * from unnest($1::text[], $2::int[]))
           and not exists (select 1 from cards c where c.item_id = d.id)
@@ -140,6 +144,9 @@ function cardDto(row) {
     gender: row.gender,
     pos: row.pos,
     lessonSlug: row.lesson_slug,
+    exerciseType: row.exercise_type,
+    instruction: row.instruction,
+    options: row.options,
   };
 }
 
@@ -183,7 +190,8 @@ const HELD_BACK = (a, b) => `not (c.direction <> 'drill' and c.item_id = any($${
 
 async function dueReviews(pool, now, tz, held) {
   const { rows } = await pool.query(
-    `select c.id as card_id, c.item_id, c.direction, i.* from cards c join items i on i.id = c.item_id
+    `select c.id as card_id, c.item_id, c.direction, i.*, e.type as exercise_type, e.instruction
+       from cards c join items i on i.id = c.item_id left join exercises e on e.id = i.exercise_id
       where c.due <= $1 and ${HELD_BACK(2, 3)}
       order by (c.due at time zone $4)::date, random()
       limit $5`,
@@ -335,8 +343,9 @@ export async function buildSession(pool, llm, now, config) {
 
 async function loadCard(db, cardId, { lock = false } = {}) {
   const { rows: [card] } = await db.query(
-    `select c.*, i.fr, i.alt_fr, i.en, i.prompt, i.kind, i.pos, i.gender
-       from cards c join items i on i.id = c.item_id
+    `select c.*, i.fr, i.alt_fr, i.en, i.prompt, i.kind, i.pos, i.gender, i.note, i.options,
+            e.instruction, e.type as "exerciseType"
+       from cards c join items i on i.id = c.item_id left join exercises e on e.id = i.exercise_id
       where c.id = $1 ${lock ? 'for update of c' : ''}`,
     [cardId],
   );
@@ -362,6 +371,32 @@ async function logReview(client, { cardId, ts, rating, answer, correct, errorTyp
      values ($1, $2, $3, $4, $5, $6, $7, $8, $9)`,
     [cardId, ts, rating, answer, correct, errorType, hintUsed, msTaken, gradedBy],
   );
+}
+
+async function lockDrillCard(client, itemId) {
+  const { rows: [card] } = await client.query(
+    `select id, due from cards where item_id = $1 and direction = 'drill' for update`,
+    [itemId],
+  );
+  return card;
+}
+
+// Rates an exercise item's drill card inside the caller's transaction: creates the card if the
+// item has none, reviews it if it is due, and otherwise leaves it alone.
+export async function rateDrillItem(client, { itemId, rating, answer, correct, errorType, gradedBy }, now) {
+  let card = await lockDrillCard(client, itemId);
+  let created = false;
+  if (!card) {
+    created = await insertCard(client, itemId, 'drill', newCardState(now), now, { fromExercise: true });
+    // When a concurrent Check created it first, this reads (and locks) that card once it commits.
+    card = await lockDrillCard(client, itemId);
+  }
+  if (card.due > now) return 'not_due';
+  await applyReview(client, card.id, rating, now);
+  await logReview(client, {
+    cardId: card.id, ts: now, rating, answer, correct, errorType, hintUsed: false, msTaken: null, gradedBy,
+  });
+  return created ? 'created' : 'reviewed';
 }
 
 const CORRECT = { correct: true, accent: true, typo: false, wrong: false, self: null };
