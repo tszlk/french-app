@@ -3,9 +3,10 @@ import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
-import { createInterface } from 'node:readline/promises';
+import { createInterface } from 'node:readline';
 import { DEFAULTS } from '../server/config.js';
 import { envLine } from './env-file.js';
+import { ask as askLine, askSecret as askHidden } from './prompt.js';
 
 const ENV_PATH = new URL('../.env', import.meta.url);
 const EXAMPLE_PATH = new URL('../.env.example', import.meta.url);
@@ -65,22 +66,12 @@ function providerDefaults(config, auth, id) {
 const rl = createInterface({ input: process.stdin, output: process.stdout });
 
 async function ask(question, fallback = '') {
-  const answer = (await rl.question(fallback ? `${question} [${fallback}]: ` : `${question}: `)).trim();
+  const answer = await askLine(rl, fallback ? `${question} [${fallback}]: ` : `${question}: `);
   return answer || fallback;
 }
 
-// Prints the prompt itself, then mutes readline's echo so the typed secret never shows.
-async function askSecret(question, { hasFallback = false } = {}) {
-  process.stdout.write(hasFallback ? `${question} [press Enter to keep the found value]: ` : `${question}: `);
-  const write = rl._writeToOutput;
-  rl._writeToOutput = (s) => {
-    if (s.includes('\n')) write.call(rl, '\n');
-  };
-  try {
-    return (await rl.question('')).trim();
-  } finally {
-    rl._writeToOutput = write;
-  }
+function askSecret(question, { hasFallback = false } = {}) {
+  return askHidden(rl, `${question} (typing is hidden)${hasFallback ? ' [press Enter to keep the found value]' : ''}: `);
 }
 
 try {

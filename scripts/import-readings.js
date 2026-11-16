@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import { readFile, writeFile } from 'node:fs/promises';
-import { createInterface } from 'node:readline/promises';
+import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import { loadConfig } from '../server/config.js';
 import { createPool, ensureDatabase, maskUrl, migrate } from '../server/db.js';
@@ -11,24 +11,11 @@ import {
   withUserAgent,
 } from '../server/readings/import.js';
 import { envLine } from './env-file.js';
+import { ask, askSecret } from './prompt.js';
 
 const LEXIQUE_URL = 'http://www.lexique.org/databases/Lexique383/Lexique383.tsv';
 const DATA_DIR = fileURLToPath(new URL('../data/', import.meta.url));
 const ENV_PATH = new URL('../.env', import.meta.url);
-
-// Prints the prompt itself, then mutes readline's echo so the typed secret never shows (as in setup.js).
-async function askSecret(rl, question) {
-  process.stdout.write(`${question}: `);
-  const write = rl._writeToOutput;
-  rl._writeToOutput = (s) => {
-    if (s.includes('\n')) write.call(rl, '\n');
-  };
-  try {
-    return (await rl.question('')).trim();
-  } finally {
-    rl._writeToOutput = write;
-  }
-}
 
 // Sets each key in .env: its line is replaced when present, else appended.
 async function saveToEnv(values) {
@@ -52,9 +39,9 @@ async function storyweaverLogin() {
   console.log('StoryWeaver needs a free account (https://storyweaver.org.in). Press Enter to skip it.');
   const rl = createInterface({ input: process.stdin, output: process.stdout });
   try {
-    const email = (await rl.question('StoryWeaver email: ')).trim();
+    const email = await ask(rl, 'StoryWeaver email: ');
     if (!email) return 'no account given';
-    const password = await askSecret(rl, 'StoryWeaver password');
+    const password = await askSecret(rl, 'StoryWeaver password (typing is hidden): ');
     if (!password) return 'no password given';
     await saveToEnv({ STORYWEAVER_EMAIL: email, STORYWEAVER_PASSWORD: password });
     process.env.STORYWEAVER_EMAIL = email;
