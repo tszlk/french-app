@@ -145,8 +145,8 @@ Exercise items are marked with the existing `checkAnswer` (`server/grader.js`), 
 | `checkAnswer` verdict | Exercise verdict | Review rating |
 |---|---|---|
 | `correct` | correct | good |
-| `typo`, in a `transform`, `fix` or `translate` answer, the one edit (accents counting) inside a word of 5+ letters and not in its last 3 letters | correct, with the diff shown | hard |
-| any other `typo` (a one-word answer, or the edit in a word's ending, where French grammar lives: *mangez* / *manger*) | wrong, with the diff shown | again |
+| `typo`, in a `transform`, `fix` or `translate` answer, the one edit (accents counting) inside a word of 5+ letters and not in its last 3 letters. Letters only are counted, and an elided word (*d'*, *l'*, *qu'*) is a word of its own. | correct, with the diff shown | hard |
+| any other `typo`: a `fill` or `conjugate` answer, an elided word swapped (*l'eau* / *d'eau*), or the edit in a word's ending, where French grammar lives (*mangez* / *manger*) | wrong, with the diff shown | again |
 | `accent` | wrong, with the accent highlighted | again |
 | `wrong`, model answer under 3 words | wrong | again |
 | `wrong`, model answer of 3+ words | the tutor decides (below) | good / again |
