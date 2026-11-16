@@ -7,6 +7,15 @@ import { isSpace, shouldHandleKey } from '../lib/keys.js';
 
 export const ACCENTS = ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'î', 'ï', 'ô', 'ù', 'û', 'œ'];
 
+// Accent buttons that leave focus in the answer field; onInsert(ch) puts the letter there.
+export function accentRow(onInsert) {
+  return el('div', { class: 'accents', role: 'group', 'aria-label': 'Insert an accented letter' },
+    ACCENTS.map((ch) => el('button', {
+      type: 'button', class: 'accent-key', tabindex: '-1',
+      onmousedown: (e) => e.preventDefault(), onclick: () => onInsert(ch),
+    }, ch)));
+}
+
 const EYEBROW = {
   recog: 'French → English',
   prod: 'English → French',
@@ -95,13 +104,7 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     const audioRow = el('div', { class: 'card-audio' },
       el('button', { type: 'button', class: 'btn btn-quiet', onclick: () => listen(false) }, '🔊 Listen ', kbd('Space')),
       el('button', { type: 'button', class: 'btn btn-quiet', onclick: () => listen(true) }, 'Slow ', kbd('S')));
-    const accents = card.answerLang === 'fr'
-      ? el('div', { class: 'accents', role: 'group', 'aria-label': 'Insert an accented letter' },
-        ACCENTS.map((ch) => el('button', {
-          type: 'button', class: 'accent-key', tabindex: '-1',
-          onmousedown: (e) => e.preventDefault(), onclick: () => insert(ch),
-        }, ch)))
-      : null;
+    const accents = card.answerLang === 'fr' ? accentRow(insert) : null;
     const feedback = el('div', { class: 'feedback', 'aria-live': 'polite' });
     const actions = el('div', { class: 'card-actions' });
     const article = el('article', { class: `sheet card card-${card.direction}`, tabindex: '-1' },

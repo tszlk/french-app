@@ -1,81 +1,12 @@
 import { api } from '../api.js';
 import { diffHtml, hasMistakes } from '../lib/diff.js';
 import { el, toast } from '../lib/dom.js';
-import { exerciseHeading, placeTile, removeTile, tileAnswer, tiles, TYPE_LABELS, TYPED_TYPES } from '../lib/exercises.js';
-import { ACCENTS } from './review-card.js';
+import { exerciseHeading, TYPE_LABELS, TYPED_TYPES } from '../lib/exercises.js';
+import { answerControl } from './exercise-controls.js';
+import { accentRow } from './review-card.js';
 
 const PRACTICE_LABEL = 'Tutor practice — not saved';
 const OFFLINE_LABEL = 'Tutor offline';
-
-// ---------- answer controls: one per item ----------
-
-function typedControl(n, lang, hooks) {
-  const input = el('input', {
-    type: 'text', class: 'exercise-input', lang, autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false',
-    'aria-label': `Answer ${n}`,
-  });
-  input.addEventListener('focus', () => hooks.focused(input));
-  input.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' || e.isComposing || e.altKey || e.ctrlKey || e.metaKey) return;
-    e.preventDefault();
-    if (!e.repeat) hooks.enter(input);
-  });
-  return {
-    node: input,
-    input,
-    value: () => input.value,
-    clear: () => { input.value = ''; },
-    enable: (on) => { input.disabled = !on; },
-    focus: () => input.focus(),
-  };
-}
-
-function choiceControl(n, options) {
-  let chosen = null;
-  const buttons = options.map((option, i) => el('button', {
-    type: 'button', class: 'chip', lang: 'fr', 'aria-pressed': 'false', onclick: () => pick(i),
-  }, option));
-  function pick(i) {
-    chosen = i;
-    buttons.forEach((b, j) => b.setAttribute('aria-pressed', String(j === i)));
-  }
-  return {
-    node: el('div', { class: 'chips exercise-choices', role: 'group', 'aria-label': `Options for ${n}` }, buttons),
-    value: () => (chosen === null ? '' : options[chosen]),
-    clear: () => { chosen = null; buttons.forEach((b) => b.setAttribute('aria-pressed', 'false')); },
-    enable: (on) => { for (const b of buttons) b.disabled = !on; },
-    focus: () => buttons[0]?.focus(),
-  };
-}
-
-function orderControl(n, options) {
-  let state = tiles(options);
-  let enabled = true;
-  const line = el('div', { class: 'tile-line', role: 'group', 'aria-label': `Your sentence for ${n}` });
-  const pool = el('div', { class: 'tile-pool', role: 'group', 'aria-label': `Words for ${n}` });
-
-  function render(refocus = false) {
-    line.replaceChildren(...state.placed.map((i, k) => el('button', {
-      type: 'button', class: 'tile tile-placed', lang: 'fr', disabled: !enabled, title: 'Take this word back',
-      onclick: () => { state = removeTile(state, k); render(true); },
-    }, state.tiles[i])));
-    if (state.placed.length === 0) line.append(el('span', { class: 'muted small' }, 'Tap the words in order.'));
-    pool.replaceChildren(...state.tiles.flatMap((t, i) => (state.placed.includes(i) ? [] : [el('button', {
-      type: 'button', class: 'tile', lang: 'fr', disabled: !enabled,
-      onclick: () => { state = placeTile(state, i); render(true); },
-    }, t)])));
-    // The tapped tile moved, so keep keyboard focus inside the control.
-    if (refocus) (pool.querySelector('button') ?? line.querySelector('button:last-child'))?.focus();
-  }
-  render();
-  return {
-    node: el('div', { class: 'tiles' }, line, pool),
-    value: () => tileAnswer(state),
-    clear: () => { state = tiles(options); render(); },
-    enable: (on) => { enabled = on; render(); },
-    focus: () => pool.querySelector('button')?.focus(),
-  };
-}
 
 // ---------- one item: its control and, once checked, its result ----------
 
@@ -99,17 +30,16 @@ const MARKS = { correct: '✓', wrong: '✗', self: '?', unsure: '?' };
 
 function itemRow(type, item, n, hooks) {
   const typed = TYPED_TYPES.has(type);
-  const control = typed
-    ? typedControl(n, 'fr', hooks)
-    : type === 'choice' ? choiceControl(n, item.options ?? []) : orderControl(n, item.options ?? []);
+  const control = answerControl(type, item, n, hooks);
   const mark = el('span', { class: 'exercise-mark', 'aria-hidden': 'true' });
   const status = el('span', { class: 'visually-hidden' });
   const feedback = el('div', { class: 'exercise-feedback', 'aria-live': 'polite' });
-  const node = el('li', { class: 'exercise-item' },
-    el('p', { class: 'exercise-q' },
-      type === 'order' ? null : el('span', { class: 'exercise-prompt', lang: type === 'translate' ? 'en' : 'fr' }, item.prompt),
-      mark, status),
-    item.en && type !== 'translate' ? el('p', { class: 'muted small exercise-en' }, item.en) : null,
+  const head = control.head ?? el('span', { class: 'exercise-prompt', lang: type === 'translate' ? 'en' : 'fr' }, item.prompt);
+  const q = el('div', { class: 'exercise-q' }, head, mark, status);
+  const en = item.en && type !== 'translate' ? el('p', { class: 'muted small exercise-en' }, item.en) : null;
+  // An order item has no prompt line: its number sits on the English hint, else on the tiles.
+  const node = el('li', { class: `exercise-item exercise-item-${type}` },
+    control.head ? [en, q] : [q, en],
     control.node,
     feedback);
 
@@ -166,14 +96,19 @@ function itemRow(type, item, n, hooks) {
 }
 
 // ---------- one exercise ----------
-// check(answers, { retry }) → { score, best, results } with results in item order;
-// markSelf(index, right) → { score, best }.
+// check(answers, { retry }) → { score, total, best?, results } with results in item order;
+// markSelf(index, right) → { score, total, best? }. `record` ({ last, best, total }) is the
+// saved history of a curated exercise, null for More practice.
 
-function exerciseBlock({ type, heading, tag, instruction, items, total, best, check, markSelf }) {
-  const typed = TYPED_TYPES.has(type);
+const isScore = (v) => v !== null && v !== undefined;
+
+function exerciseBlock({ type, heading, tag, instruction, items, record, check, markSelf }) {
   let phase = 'answer'; // answer → marked
   let retrying = false;
   let busy = false;
+  let selfInFlight = 0;
+  // Start again (and Retry) bump this, so a response for an earlier round is ignored.
+  let generation = 0;
   let lastInput = null;
 
   const rows = items.map((item, i) => itemRow(type, item, i + 1, {
@@ -186,15 +121,10 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
     },
   }));
 
-  const bestLine = el('p', { class: 'muted small exercise-best' });
+  const recordLine = el('p', { class: 'muted small exercise-record' });
   const scoreLine = el('p', { class: 'score-line exercise-score', 'aria-live': 'polite' });
   const scoreNote = el('p', { class: 'muted small' });
-  const accents = typed
-    ? el('div', { class: 'accents', role: 'group', 'aria-label': 'Insert an accented letter' },
-      ACCENTS.map((ch) => el('button', {
-        type: 'button', class: 'accent-key', tabindex: '-1', onmousedown: (e) => e.preventDefault(), onclick: () => insert(ch),
-      }, ch)))
-    : null;
+  const accents = TYPED_TYPES.has(type) ? accentRow(insert) : null;
   const checkBtn = el('button', { type: 'button', class: 'btn btn-primary', onclick: () => submit() }, 'Check');
   const retryBtn = el('button', { type: 'button', class: 'btn btn-quiet', onclick: () => retryWrong() }, 'Retry wrong ones');
   const againBtn = el('button', { type: 'button', class: 'btn btn-quiet', onclick: () => startAgain() }, 'Start again');
@@ -203,25 +133,43 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
       el('h3', { class: 'exercise-title' }, heading),
       tag ? el('span', { class: 'tag' }, tag) : null),
     el('p', { class: 'exercise-instruction' }, instruction),
-    bestLine,
+    recordLine,
     el('ol', { class: 'exercise-list' }, rows.map((r) => r.node)),
     accents,
     scoreLine,
     scoreNote,
     el('div', { class: 'card-actions' }, againBtn, retryBtn, checkBtn));
 
-  setBest(best);
+  renderRecord();
   refresh();
 
-  function setBest(value) {
-    best = value ?? null;
-    bestLine.textContent = best === null || total === undefined ? '' : `Best ${best}/${total}`;
-    bestLine.hidden = !bestLine.textContent;
+  function renderRecord() {
+    const parts = [];
+    if (record && isScore(record.last)) parts.push(`Last ${record.last}/${record.total}`);
+    if (record && isScore(record.best)) parts.push(`Best ${record.best}/${record.total}`);
+    recordLine.textContent = parts.join(' · ');
+    recordLine.hidden = parts.length === 0;
   }
 
-  function setScore(score) {
-    scoreLine.textContent = score === null || score === undefined ? '' : `${score}/${items.length}`;
+  // A finished score becomes the exercise's last; best always comes from the server.
+  function updateRecord(res) {
+    if (!record) return;
+    if (isScore(res.total)) record.total = res.total;
+    if (isScore(res.score)) record.last = res.score;
+    if (res.best !== undefined) record.best = res.best;
+    renderRecord();
+  }
+
+  function setScore(score, total) {
+    scoreLine.textContent = isScore(score) ? `${score}/${total}` : '';
     scoreLine.hidden = !scoreLine.textContent;
+  }
+
+  function lockButtons() {
+    const locked = busy || selfInFlight > 0;
+    checkBtn.disabled = locked;
+    retryBtn.disabled = locked;
+    againBtn.disabled = locked;
   }
 
   function refresh() {
@@ -233,6 +181,7 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
     if (accents) accents.hidden = marked;
     if (!marked && !retrying) setScore(null);
     scoreNote.hidden = !scoreNote.textContent;
+    lockButtons();
   }
 
   function insert(ch) {
@@ -248,13 +197,14 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
 
   function setBusy(on) {
     busy = on;
-    checkBtn.disabled = on;
     section.setAttribute('aria-busy', String(on));
     for (const r of rows) if (r.status === 'open') r.control.enable(!on);
+    lockButtons();
   }
 
   async function submit() {
-    if (busy || phase !== 'answer') return;
+    if (busy || selfInFlight || phase !== 'answer') return;
+    const gen = generation;
     const open = rows.filter((r) => r.status === 'open');
     const answers = rows.map((r) => r.answer());
     setBusy(true);
@@ -262,11 +212,13 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
     try {
       res = await check(answers, { retry: retrying });
     } catch (err) {
+      if (gen !== generation) return;
       toast(err.message, 'error');
       setBusy(false);
       focusFirstOpen();
       return;
     }
+    if (gen !== generation) return;
     setBusy(false);
     const retry = retrying;
     for (const r of open) {
@@ -277,38 +229,48 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
     phase = 'marked';
     if (retry) {
       scoreNote.textContent = 'Retries are for practice: your score stays as it was.';
+      updateRecord({ best: res.best });
     } else {
-      setScore(res.score);
-      scoreNote.textContent = res.score === null || res.score === undefined
-        ? 'Mark the items the tutor couldn\'t check to get your score.'
-        : '';
+      setScore(res.score, res.total);
+      scoreNote.textContent = isScore(res.score) ? '' : 'Mark the items the tutor couldn\'t check to get your score.';
+      updateRecord(res);
     }
-    if (res.best !== undefined) setBest(res.best);
     refresh();
     (retryBtn.hidden ? againBtn : retryBtn).focus({ preventScroll: true });
   }
 
   async function selfMark(row, index, right) {
+    if (busy) return;
+    const gen = generation;
+    selfInFlight += 1;
     row.selfBusy(true);
+    lockButtons();
     let res;
     try {
       res = await markSelf(index, right);
     } catch (err) {
-      toast(err.message, 'error');
-      row.selfBusy(false);
+      if (gen === generation) {
+        toast(err.message, 'error');
+        row.selfBusy(false);
+      }
       return;
+    } finally {
+      selfInFlight -= 1;
+      lockButtons();
     }
+    if (gen !== generation) return;
     row.selfMarked(right);
-    if (res.score !== null && res.score !== undefined) {
-      setScore(res.score);
+    if (isScore(res.score)) {
+      setScore(res.score, res.total);
       scoreNote.textContent = '';
     }
-    if (res.best !== undefined) setBest(res.best);
+    updateRecord(res);
     refresh();
   }
 
   function retryWrong() {
-    if (busy) return;
+    if (busy || selfInFlight) return;
+    generation += 1;
     retrying = true;
     phase = 'answer';
     for (const r of rows) if (r.status === 'wrong' || r.status === 'unsure') r.reset();
@@ -318,7 +280,8 @@ function exerciseBlock({ type, heading, tag, instruction, items, total, best, ch
   }
 
   function startAgain() {
-    if (busy) return;
+    if (busy || selfInFlight) return;
+    generation += 1;
     retrying = false;
     phase = 'answer';
     for (const r of rows) r.reset();
@@ -340,8 +303,7 @@ export function exerciseSection(exercise) {
     heading: exerciseHeading(exercise),
     instruction: exercise.instruction,
     items: exercise.items,
-    total: exercise.total,
-    best: exercise.best,
+    record: { last: exercise.last, best: exercise.best, total: exercise.total },
     async check(answers, { retry }) {
       const body = { answers: ids.map((itemId, i) => ({ itemId, answer: answers[i] })) };
       if (retry) body.attemptId = attemptId;
@@ -357,6 +319,7 @@ export function exerciseSection(exercise) {
 // ---------- More practice: written by the tutor, marked but never saved ----------
 
 function practiceBlock(practice) {
+  const total = practice.items.length;
   let correct = 0;
   let pending = new Set();
   return exerciseBlock({
@@ -365,6 +328,7 @@ function practiceBlock(practice) {
     tag: PRACTICE_LABEL,
     instruction: practice.instruction,
     items: practice.items,
+    record: null,
     async check(answers, { retry }) {
       const { results } = await api.post('/practice/check', {
         type: practice.type,
@@ -373,14 +337,14 @@ function practiceBlock(practice) {
           prompt: item.prompt, options: item.options, answer: item.answer, note: item.note ?? '', given: answers[i],
         })),
       });
-      if (retry) return { results };
+      if (retry) return { results, total };
       correct = results.filter((r) => r.verdict === 'correct').length;
       pending = new Set(results.flatMap((r, i) => (r.verdict === 'self' ? [i] : [])));
-      return { results, score: pending.size ? null : correct };
+      return { results, total, score: pending.size ? null : correct };
     },
     async markSelf(index, right) {
       if (pending.delete(index) && right) correct += 1;
-      return { score: pending.size ? null : correct };
+      return { total, score: pending.size ? null : correct };
     },
   });
 }
