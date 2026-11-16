@@ -36,6 +36,7 @@ let llm;
 let llmHealthy = true;
 let generate;
 let blindWrong;
+let blindReply;
 
 before(async () => {
   pool = await getTestPool();
@@ -52,6 +53,7 @@ before(async () => {
       }
       if (system === BLIND_PROMPT) {
         const { items } = JSON.parse(messages[1].content);
+        if (blindReply) return blindReply(items, key);
         return { answers: items.map((i) => (blindWrong.has(i.prompt) ? 'xyz' : key.get(i.prompt))) };
       }
       return { correct: false, error_type: 'other', error_span: '' };
@@ -74,6 +76,7 @@ beforeEach(async () => {
   llmHealthy = true;
   generate = () => ({ items: FILL.slice(0, 6) });
   blindWrong = new Set();
+  blindReply = null;
   llm.log.length = 0;
   await pool.query('truncate cards, review_log, exercise_attempts restart identity cascade');
 });
@@ -166,6 +169,24 @@ describe('POST /api/lessons/:slug/practice', () => {
     assert.equal(callsTo(BLIND_PROMPT).length, 0);
   });
 
+  test('an unparseable blind reply drops every item: 422', async () => {
+    blindReply = () => 'I think the answers are suis, es, sommes.';
+    const { status, body } = await practice({ type: 'fill' });
+    assert.deepEqual([status, body], [422, { error: NOT_GOOD }]);
+    assert.equal(callsTo(BLIND_PROMPT).length, 1);
+  });
+
+  test('a blind reply with fewer answers than items drops the unanswered ones', async () => {
+    blindReply = (items, key) => ({ answers: items.slice(0, 4).map((i) => key.get(i.prompt)) });
+    const kept = await practice({ type: 'fill' });
+    assert.equal(kept.status, 200);
+    assert.deepEqual(kept.body.items, FILL.slice(0, 4));
+
+    blindReply = (items, key) => ({ answers: items.slice(0, 3).map((i) => key.get(i.prompt)) });
+    const { status, body } = await practice({ type: 'fill' });
+    assert.deepEqual([status, body], [422, { error: NOT_GOOD }]);
+  });
+
   test('tutor offline is 503', async () => {
     llmHealthy = false;
     const { status, body } = await practice({ type: 'fill' });
@@ -197,7 +218,7 @@ describe('POST /api/lessons/:slug/practice', () => {
     assert.ok(!user.includes('Nous ___ en classe.'), 'only two model items');
 
     const [blind] = callsTo(BLIND_PROMPT);
-    assert.equal(blind.opts.temperature, 0);
+    assert.deepEqual([blind.opts.temperature, blind.opts.timeoutMs], [0, TIMEOUT_MS]);
     const sent = blind.messages[1].content;
     assert.doesNotMatch(sent, /"answer"|"note"/);
     assert.ok(choice.every((i) => !sent.includes(i.note)));
@@ -210,6 +231,12 @@ describe('POST /api/lessons/:slug/practice', () => {
     assert.equal(body.type, 'translate');
     assert.equal(body.instruction, 'Translate into French.');
     assert.ok(body.items.every((i) => i.en === null && i.options === null));
+
+    llm.log.length = 0;
+    const fix = await practice({ type: 'fix' });
+    assert.equal(fix.status, 200);
+    assert.equal(fix.body.instruction, 'Spot and fix the mistake', 'a type the lesson lacks takes its label');
+    assert.ok(callsTo(GENERATE_PROMPT)[0].messages[1].content.endsWith('Model items: []'));
 
     assert.equal((await call('POST', '/api/lessons/no-such-lesson/practice', {})).status, 404);
     for (const type of ['nope', 3, '']) assert.equal((await practice({ type })).status, 400, String(type));

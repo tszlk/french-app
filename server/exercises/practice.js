@@ -1,3 +1,4 @@
+import { TYPE_LABELS } from '../../public/lib/exercises.js';
 import { checkAnswer, normalize } from '../grader.js';
 import { LlmReplyError } from '../llm.js';
 import { askTutorJson } from '../readings/tutor.js';
@@ -9,16 +10,6 @@ import { lessonExercises } from './store.js';
 export const PRACTICE_SIZE = 6;
 export const MIN_PRACTICE = 4;
 const MODEL_ITEMS = 2;
-
-const TYPE_LABELS = {
-  fill: 'Fill in the blank',
-  choice: 'Multiple choice',
-  conjugate: 'Conjugate',
-  transform: 'Transform',
-  fix: 'Spot and fix the mistake',
-  order: 'Put the words in order',
-  translate: 'Translate into French',
-};
 
 const GENERATE_PROMPT = 'You write French grammar exercises for an English-speaking learner. Write 6 new items of the '
   + "given type that practise the lesson's rules, at the lesson's level. Reply ONLY with JSON "
@@ -45,13 +36,13 @@ export function defaultPracticeType(stats) {
   return [...attempted].sort((a, b) => ratio(a) - ratio(b) || b.level - a.level || byPosition(a, b))[0].type;
 }
 
-export async function answerBlind(llm, { type, instruction, items }) {
+export async function answerBlind(llm, { type, instruction, items }, { timeoutMs } = {}) {
   let answers = [];
   try {
     const reply = await askTutorJson(llm, [
       { role: 'system', content: BLIND_PROMPT },
       { role: 'user', content: JSON.stringify({ type, instruction, items: items.map(({ prompt, options }) => ({ prompt, options })) }) },
-    ], ['answers'], { temperature: 0 });
+    ], ['answers'], { temperature: 0, timeoutMs });
     if (Array.isArray(reply.answers)) answers = reply.answers;
   } catch (err) {
     if (!(err instanceof LlmReplyError)) throw err;
@@ -127,7 +118,7 @@ export async function makePractice(pool, llm, { slug, type, timeoutMs }) {
   }
   if (candidates.length < MIN_PRACTICE) throw new PracticeError();
 
-  const blind = await answerBlind(llm, { type: practiceType, instruction, items: candidates });
+  const blind = await answerBlind(llm, { type: practiceType, instruction, items: candidates }, { timeoutMs });
   const items = candidates
     .filter((item, i) => checkAnswer(blind[i], item.answer, { lang: 'fr' }).verdict === 'correct')
     .slice(0, PRACTICE_SIZE);

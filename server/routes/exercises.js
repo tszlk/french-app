@@ -1,10 +1,11 @@
 import { Router } from 'express';
-import { LlmOfflineError, MAX_TEXT } from '../chat.js';
+import { MAX_TEXT } from '../chat.js';
 import { DEFAULTS } from '../config.js';
 import { checkPractice, makePractice } from '../exercises/practice.js';
 import { EXERCISE_TYPES, itemShapeErrors } from '../exercises/shape.js';
 import { checkExercise, markSelf } from '../exercises/store.js';
 import { BadRequestError } from '../levels.js';
+import { sendOrOffline } from './chat.js';
 import { idParam } from './reading.js';
 
 const MAX_INT = 2 ** 31 - 1;
@@ -71,15 +72,6 @@ function practiceCheckError(body) {
     if (errors.length) return `item ${n}: ${errors.join('; ')}`;
   }
   return null;
-}
-
-async function sendOrOffline(res, work) {
-  try {
-    res.json(await work());
-  } catch (err) {
-    if (err instanceof LlmOfflineError) return res.status(503).json({ error: err.message });
-    throw err;
-  }
 }
 
 export function exercisesRoutes({ pool, llm, config }) {

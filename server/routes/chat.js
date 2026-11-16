@@ -27,7 +27,8 @@ function explainBodyError(body) {
   return null;
 }
 
-async function sendOrOffline(res, work) {
+// LlmOfflineError has no `expose`, so the app's error handler would make it a 500.
+export async function sendOrOffline(res, work) {
   try {
     res.json(await work());
   } catch (err) {
