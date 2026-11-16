@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with a direct object pronoun: me, te, le, la, l', nous, vous or les.",
     "items": [
       {
         "prompt": "Le menu ? Je ___ regarde. (the menu)",
@@ -10,7 +10,7 @@
           "le"
         ],
         "en": "The menu? I'm looking at it.",
-        "note": ""
+        "note": "Le menu is masculine singular, so it becomes le, before the verb."
       },
       {
         "prompt": "La soupe ? Je ___ prends. (the soup)",
@@ -18,7 +18,7 @@
           "la"
         ],
         "en": "The soup? I'll have it.",
-        "note": ""
+        "note": "La soupe is feminine singular, so it becomes la, before the verb."
       },
       {
         "prompt": "Les frites ? Nous ___ adorons. (the chips)",
@@ -26,7 +26,7 @@
           "les"
         ],
         "en": "Chips? We love them.",
-        "note": ""
+        "note": "A plural object becomes les; les doesn't elide before a vowel."
       },
       {
         "prompt": "L'addition ? Le serveur ___ apporte. (the bill)",
@@ -34,7 +34,7 @@
           "l'"
         ],
         "en": "The bill? The waiter is bringing it.",
-        "note": ""
+        "note": "La becomes l' before a vowel: le serveur l'apporte."
       },
       {
         "prompt": "Le serveur ___ regarde. (us)",
@@ -42,7 +42,7 @@
           "nous"
         ],
         "en": "The waiter is looking at us.",
-        "note": ""
+        "note": "Us is nous, and it goes before the verb."
       },
       {
         "prompt": "Je ___ invite au restaurant ce soir. (you, informal)",
@@ -50,7 +50,7 @@
           "t'"
         ],
         "en": "I'm taking you out to the restaurant tonight.",
-        "note": ""
+        "note": "Te becomes t' before a vowel: je t'invite."
       },
       {
         "prompt": "Tu ___ entends ? (me)",
@@ -58,7 +58,7 @@
           "m'"
         ],
         "en": "Can you hear me?",
-        "note": ""
+        "note": "Me becomes m' before a vowel: tu m'entends."
       },
       {
         "prompt": "Le dessert ? Je ne ___ veux pas. (the dessert)",
@@ -66,7 +66,7 @@
           "le"
         ],
         "en": "The dessert? I don't want it.",
-        "note": ""
+        "note": "In the negative, ne goes before the pronoun: je ne le veux pas."
       },
       {
         "prompt": "Le plat du jour ? Je vais ___ goûter. (the dish of the day)",
@@ -74,7 +74,7 @@
           "le"
         ],
         "en": "The dish of the day? I'm going to try it.",
-        "note": ""
+        "note": "With an infinitive, the pronoun goes before the infinitive: je vais le goûter."
       },
       {
         "prompt": "La tarte ? On va ___ partager. (the tart)",
@@ -82,7 +82,7 @@
           "la"
         ],
         "en": "The tart? We're going to share it.",
-        "note": ""
+        "note": "With an infinitive, the pronoun goes before the infinitive: on va la partager."
       },
       {
         "prompt": "Le vin ? Je ___ ai choisi. (the wine)",
@@ -90,7 +90,7 @@
           "l'"
         ],
         "en": "The wine? I chose it.",
-        "note": ""
+        "note": "In the passé composé, the pronoun goes before avoir: je l'ai choisi."
       },
       {
         "prompt": "Vos amis ? Je ___ attends ici. (your friends)",
@@ -98,7 +98,7 @@
           "les"
         ],
         "en": "Your friends? I'm waiting for them here.",
-        "note": ""
+        "note": "A plural object becomes les; attendre takes a direct object, with no preposition."
       },
       {
         "prompt": "Le poivre ? Prends-___ ! (the pepper)",
@@ -106,7 +106,7 @@
           "le"
         ],
         "en": "The pepper? Take it!",
-        "note": ""
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: prends-le."
       },
       {
         "prompt": "Je ___ appelle demain, monsieur. (you, formal)",
@@ -114,7 +114,7 @@
           "vous"
         ],
         "en": "I'll call you tomorrow, sir.",
-        "note": ""
+        "note": "Formal you is vous, and it goes before the verb."
       },
       {
         "prompt": "Le café ? Nous ne ___ buvons pas. (the coffee)",
@@ -122,7 +122,7 @@
           "le"
         ],
         "en": "Coffee? We don't drink it.",
-        "note": ""
+        "note": "In the negative, ne goes before the pronoun: nous ne le buvons pas."
       },
       {
         "prompt": "Ces restaurants ? Je ne ___ connais pas. (these restaurants)",
@@ -130,7 +130,476 @@
           "les"
         ],
         "en": "These restaurants? I don't know them.",
-        "note": ""
+        "note": "A plural object becomes les; ne goes before it: je ne les connais pas."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun or the right word order.",
+    "items": [
+      {
+        "prompt": "La carte ? Je ___ lis.",
+        "options": [
+          "le",
+          "la",
+          "les"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "The menu? I'm reading it.",
+        "note": "La carte is feminine singular, so it becomes la."
+      },
+      {
+        "prompt": "Les desserts ? Tu ___ choisis.",
+        "options": [
+          "les",
+          "le",
+          "la"
+        ],
+        "answer": [
+          "les"
+        ],
+        "en": "The desserts? You choose them.",
+        "note": "A plural object becomes les."
+      },
+      {
+        "prompt": "Le pain ? Nous ___ achetons ici.",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "answer": [
+          "l'"
+        ],
+        "en": "The bread? We buy it here.",
+        "note": "Le becomes l' before a vowel: nous l'achetons."
+      },
+      {
+        "prompt": "Je ___ aime.",
+        "options": [
+          "te",
+          "toi",
+          "t'"
+        ],
+        "answer": [
+          "t'"
+        ],
+        "en": "I love you.",
+        "note": "Te becomes t' before a vowel: je t'aime."
+      },
+      {
+        "prompt": "Le gâteau ? ___.",
+        "options": [
+          "Je mange le",
+          "Je le mange",
+          "Je mange-le"
+        ],
+        "answer": [
+          "Je le mange"
+        ],
+        "en": "The cake? I'm eating it.",
+        "note": "The pronoun goes before the conjugated verb, not after it."
+      },
+      {
+        "prompt": "Le fromage ? Je ___.",
+        "options": [
+          "le ne prends pas",
+          "ne prends pas le",
+          "ne le prends pas"
+        ],
+        "answer": [
+          "ne le prends pas"
+        ],
+        "en": "The cheese? I'm not having it.",
+        "note": "In the negative, ne goes before the pronoun: je ne le prends pas."
+      },
+      {
+        "prompt": "La voiture ? Je ___ demain.",
+        "options": [
+          "vais laver la",
+          "vais la laver",
+          "vais laver-la"
+        ],
+        "answer": [
+          "vais la laver"
+        ],
+        "en": "The car? I'm going to wash it tomorrow.",
+        "note": "With an infinitive, the pronoun goes before the infinitive: je vais la laver."
+      },
+      {
+        "prompt": "Les clés ? ___ !",
+        "options": [
+          "Les prends",
+          "Prends-les",
+          "Prends les"
+        ],
+        "answer": [
+          "Prends-les"
+        ],
+        "en": "The keys? Take them!",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: prends-les."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the object with le, la, l', les, nous or vous, in the right place.",
+    "items": [
+      {
+        "prompt": "Je regarde la télé.",
+        "answer": [
+          "Je la regarde."
+        ],
+        "en": "I'm watching it.",
+        "note": "La télé is feminine: la, before the verb."
+      },
+      {
+        "prompt": "Nous invitons nos voisins.",
+        "answer": [
+          "Nous les invitons."
+        ],
+        "en": "We're inviting them.",
+        "note": "A plural object becomes les, before the verb."
+      },
+      {
+        "prompt": "Il prend le bus.",
+        "answer": [
+          "Il le prend."
+        ],
+        "en": "He takes it.",
+        "note": "Le bus is masculine: le, before the verb."
+      },
+      {
+        "prompt": "Tu aimes cette chanson ?",
+        "answer": [
+          "Tu l'aimes ?"
+        ],
+        "en": "Do you like it?",
+        "note": "La becomes l' before a vowel: tu l'aimes."
+      },
+      {
+        "prompt": "Je ne connais pas ce quartier.",
+        "answer": [
+          "Je ne le connais pas."
+        ],
+        "en": "I don't know it.",
+        "note": "In the negative, ne goes before the pronoun: je ne le connais pas."
+      },
+      {
+        "prompt": "Elle va acheter la robe.",
+        "answer": [
+          "Elle va l'acheter."
+        ],
+        "en": "She's going to buy it.",
+        "note": "With an infinitive, the pronoun goes before it; la becomes l' before a vowel."
+      },
+      {
+        "prompt": "Vous ne mangez pas les légumes ?",
+        "answer": [
+          "Vous ne les mangez pas ?"
+        ],
+        "en": "Aren't you eating them?",
+        "note": "In the negative, ne goes before the pronoun: vous ne les mangez pas."
+      },
+      {
+        "prompt": "J'ai vu le match.",
+        "answer": [
+          "Je l'ai vu."
+        ],
+        "en": "I saw it.",
+        "note": "In the passé composé, the pronoun goes before avoir: je l'ai vu."
+      },
+      {
+        "prompt": "Finis ton café !",
+        "answer": [
+          "Finis-le !"
+        ],
+        "en": "Finish it!",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: finis-le."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order. The pronoun goes before the verb, except in a positive order.",
+    "items": [
+      {
+        "prompt": "vois / le / pas / je / ne",
+        "options": [
+          "vois",
+          "le",
+          "pas",
+          "je",
+          "ne"
+        ],
+        "answer": [
+          "Je ne le vois pas."
+        ],
+        "en": "I can't see him.",
+        "note": "In the negative, ne goes before the pronoun: je ne le vois pas."
+      },
+      {
+        "prompt": "acheté / hier / je / l'ai",
+        "options": [
+          "acheté",
+          "hier",
+          "je",
+          "l'ai"
+        ],
+        "answer": [
+          "Je l'ai acheté hier.",
+          "Hier je l'ai acheté."
+        ],
+        "en": "The bread? I bought it yesterday.",
+        "note": "In the passé composé, the pronoun goes before avoir: je l'ai acheté."
+      },
+      {
+        "prompt": "appeler / les / je / vais",
+        "options": [
+          "appeler",
+          "les",
+          "je",
+          "vais"
+        ],
+        "answer": [
+          "Je vais les appeler."
+        ],
+        "en": "I'm going to call them.",
+        "note": "With an infinitive, the pronoun goes before the infinitive: je vais les appeler."
+      },
+      {
+        "prompt": "attend / professeur / nous / le",
+        "options": [
+          "attend",
+          "professeur",
+          "nous",
+          "le"
+        ],
+        "answer": [
+          "Le professeur nous attend."
+        ],
+        "en": "The teacher is waiting for us.",
+        "note": "Us is nous, and it goes before the verb."
+      },
+      {
+        "prompt": "demain / t'appelle / je",
+        "options": [
+          "demain",
+          "t'appelle",
+          "je"
+        ],
+        "answer": [
+          "Je t'appelle demain.",
+          "Demain je t'appelle."
+        ],
+        "en": "I'll call you tomorrow.",
+        "note": "Te becomes t' before a vowel and goes before the verb."
+      },
+      {
+        "prompt": "aimez / les / pas / vous / ne",
+        "options": [
+          "aimez",
+          "les",
+          "pas",
+          "vous",
+          "ne"
+        ],
+        "answer": [
+          "Vous ne les aimez pas ?"
+        ],
+        "en": "Don't you like them?",
+        "note": "In the negative, ne goes before the pronoun: vous ne les aimez pas."
+      },
+      {
+        "prompt": "soir / porter / elle / la / ce / va",
+        "options": [
+          "soir",
+          "porter",
+          "elle",
+          "la",
+          "ce",
+          "va"
+        ],
+        "answer": [
+          "Elle va la porter ce soir.",
+          "Ce soir elle va la porter."
+        ],
+        "en": "The dress? She's going to wear it tonight.",
+        "note": "With an infinitive, the pronoun goes before the infinitive: elle va la porter."
+      },
+      {
+        "prompt": "table / mets-la / la / sur",
+        "options": [
+          "table",
+          "mets-la",
+          "la",
+          "sur"
+        ],
+        "answer": [
+          "Mets-la sur la table.",
+          "Sur la table mets-la."
+        ],
+        "en": "The bottle? Put it on the table.",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: mets-la."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with an object pronoun. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le livre ? Je lis le.",
+        "answer": [
+          "Le livre ? Je le lis."
+        ],
+        "en": "The book? I'm reading it.",
+        "note": "The pronoun goes before the conjugated verb, not after it."
+      },
+      {
+        "prompt": "La musique ? Je la adore.",
+        "answer": [
+          "La musique ? Je l'adore."
+        ],
+        "en": "Music? I love it.",
+        "note": "La becomes l' before a vowel: je l'adore."
+      },
+      {
+        "prompt": "Les photos ? Je ne regarde pas les.",
+        "answer": [
+          "Les photos ? Je ne les regarde pas."
+        ],
+        "en": "The photos? I'm not looking at them.",
+        "note": "In the negative, the pronoun still goes before the verb: je ne les regarde pas."
+      },
+      {
+        "prompt": "Ce film ? Je le vais voir.",
+        "answer": [
+          "Ce film ? Je vais le voir."
+        ],
+        "en": "That film? I'm going to see it.",
+        "note": "With an infinitive, the pronoun goes before the infinitive: je vais le voir."
+      },
+      {
+        "prompt": "Le gâteau ? Le goûte !",
+        "answer": [
+          "Le gâteau ? Goûte-le !"
+        ],
+        "en": "The cake? Taste it!",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: goûte-le."
+      },
+      {
+        "prompt": "Ton frère ? Je la connais bien.",
+        "answer": [
+          "Ton frère ? Je le connais bien."
+        ],
+        "en": "Your brother? I know him well.",
+        "note": "Ton frère is masculine, so the pronoun is le."
+      },
+      {
+        "prompt": "Ma mère appelle me tous les jours.",
+        "answer": [
+          "Ma mère m'appelle tous les jours."
+        ],
+        "en": "My mother calls me every day.",
+        "note": "Me goes before the verb, and becomes m' before a vowel."
+      },
+      {
+        "prompt": "Le message ? J'ai le lu.",
+        "answer": [
+          "Le message ? Je l'ai lu."
+        ],
+        "en": "The message? I've read it.",
+        "note": "In the passé composé, the pronoun goes before avoir: je l'ai lu."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use an object pronoun.",
+    "items": [
+      {
+        "prompt": "I know him.",
+        "answer": [
+          "Je le connais."
+        ],
+        "note": "Him is le, before the verb: je le connais."
+      },
+      {
+        "prompt": "Do you love me?",
+        "answer": [
+          "Tu m'aimes ?",
+          "Est-ce que tu m'aimes ?",
+          "M'aimes-tu ?",
+          "Vous m'aimez ?",
+          "Est-ce que vous m'aimez ?",
+          "M'aimez-vous ?"
+        ],
+        "note": "Me becomes m' before a vowel and goes before the verb."
+      },
+      {
+        "prompt": "We're going to buy it.",
+        "answer": [
+          "Nous allons l'acheter.",
+          "On va l'acheter."
+        ],
+        "note": "With an infinitive, the pronoun goes before it; le and la become l' before a vowel."
+      },
+      {
+        "prompt": "I don't understand you.",
+        "answer": [
+          "Je ne te comprends pas.",
+          "Je ne vous comprends pas."
+        ],
+        "note": "In the negative, ne goes before the pronoun: je ne te comprends pas."
+      },
+      {
+        "prompt": "They're waiting for us.",
+        "answer": [
+          "Ils nous attendent.",
+          "Elles nous attendent."
+        ],
+        "note": "Attendre takes a direct object, so us is nous, before the verb."
+      },
+      {
+        "prompt": "The soup? I don't like it.",
+        "answer": [
+          "La soupe ? Je ne l'aime pas."
+        ],
+        "note": "La becomes l' before a vowel; ne goes before it: je ne l'aime pas."
+      },
+      {
+        "prompt": "Look at me!",
+        "answer": [
+          "Regarde-moi !",
+          "Regardez-moi !"
+        ],
+        "note": "In a positive order, the pronoun follows the verb, and me becomes moi."
+      },
+      {
+        "prompt": "I saw him yesterday.",
+        "answer": [
+          "Je l'ai vu hier.",
+          "Hier je l'ai vu.",
+          "Hier, je l'ai vu."
+        ],
+        "note": "In the passé composé, the pronoun goes before avoir: je l'ai vu."
+      },
+      {
+        "prompt": "She invites us every year.",
+        "answer": [
+          "Elle nous invite chaque année.",
+          "Elle nous invite tous les ans."
+        ],
+        "note": "Us is nous, and it goes before the verb."
       }
     ]
   }

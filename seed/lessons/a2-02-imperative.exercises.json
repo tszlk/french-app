@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each instruction with the imperative of the verb in brackets.",
     "items": [
       {
         "prompt": "___ à gauche après le pont. (tourner, imperative vous)",
@@ -10,7 +10,7 @@
           "Tournez"
         ],
         "en": "Turn left after the bridge.",
-        "note": ""
+        "note": "The vous imperative is the present form without vous: tournez."
       },
       {
         "prompt": "___ tout droit jusqu'au carrefour. (continuer, imperative tu)",
@@ -18,7 +18,7 @@
           "Continue"
         ],
         "en": "Keep going straight ahead to the crossroads.",
-        "note": ""
+        "note": "-er verbs drop the -s in the tu imperative: continue."
       },
       {
         "prompt": "___ la rue au passage piéton. (traverser, imperative vous)",
@@ -26,7 +26,7 @@
           "Traversez"
         ],
         "en": "Cross the street at the pedestrian crossing.",
-        "note": ""
+        "note": "The vous imperative is the present form without vous: traversez."
       },
       {
         "prompt": "___ la deuxième rue à droite. (prendre, imperative tu)",
@@ -34,7 +34,7 @@
           "Prends"
         ],
         "en": "Take the second street on the right.",
-        "note": ""
+        "note": "Verbs not in -er keep the -s of the tu present: prends."
       },
       {
         "prompt": "___ le bus, c'est plus rapide ! (prendre, imperative nous)",
@@ -42,7 +42,7 @@
           "Prenons"
         ],
         "en": "Let's take the bus, it's quicker!",
-        "note": ""
+        "note": "Let's is the nous present form without nous: prenons."
       },
       {
         "prompt": "___ les panneaux pour la gare. (suivre, imperative vous)",
@@ -50,7 +50,7 @@
           "Suivez"
         ],
         "en": "Follow the signs for the station.",
-        "note": ""
+        "note": "The vous imperative is the present form without vous: suivez."
       },
       {
         "prompt": "___ à la plage à pied ! (aller, imperative nous)",
@@ -58,7 +58,7 @@
           "Allons"
         ],
         "en": "Let's walk to the beach!",
-        "note": ""
+        "note": "Let's is the nous present form without nous: allons."
       },
       {
         "prompt": "___ à droite au rond-point. (aller, imperative tu)",
@@ -66,7 +66,7 @@
           "Va"
         ],
         "en": "Go right at the roundabout.",
-        "note": ""
+        "note": "Like -er verbs, aller drops the -s in the tu imperative: va."
       },
       {
         "prompt": "___ à l'heure demain ! (être, imperative tu)",
@@ -74,7 +74,7 @@
           "Sois"
         ],
         "en": "Be on time tomorrow!",
-        "note": ""
+        "note": "Être has an irregular imperative: sois, soyons, soyez."
       },
       {
         "prompt": "___ prêts à huit heures ! (être, imperative vous)",
@@ -82,7 +82,7 @@
           "Soyez"
         ],
         "en": "Be ready at eight o'clock!",
-        "note": ""
+        "note": "Être has an irregular imperative: sois, soyons, soyez."
       },
       {
         "prompt": "N'___ pas peur, ce n'est pas loin. (avoir, imperative tu)",
@@ -90,7 +90,7 @@
           "aie"
         ],
         "en": "Don't be afraid, it's not far.",
-        "note": ""
+        "note": "Avoir has an irregular imperative: aie, ayons, ayez."
       },
       {
         "prompt": "Ne ___ pas ici, c'est dangereux ! (traverser, imperative tu)",
@@ -98,7 +98,7 @@
           "traverse"
         ],
         "en": "Don't cross here, it's dangerous!",
-        "note": ""
+        "note": "Ne ... pas goes around the verb; -er verbs drop the -s with tu."
       },
       {
         "prompt": "___-moi le chemin, s'il vous plaît. (montrer, imperative vous)",
@@ -106,7 +106,7 @@
           "Montrez"
         ],
         "en": "Show me the way, please.",
-        "note": ""
+        "note": "The vous imperative is the present form without vous; moi follows it with a hyphen."
       },
       {
         "prompt": "___ ici cinq minutes. (attendre, imperative nous)",
@@ -114,7 +114,7 @@
           "Attendons"
         ],
         "en": "Let's wait here for five minutes.",
-        "note": ""
+        "note": "Let's is the nous present form without nous: attendons."
       },
       {
         "prompt": "___ le plan, c'est là ! (regarder, imperative tu)",
@@ -122,7 +122,7 @@
           "Regarde"
         ],
         "en": "Look at the map, it's there!",
-        "note": ""
+        "note": "-er verbs drop the -s in the tu imperative: regarde."
       },
       {
         "prompt": "___ l'avenue jusqu'au bout. (descendre, imperative vous)",
@@ -130,7 +130,7 @@
           "Descendez"
         ],
         "en": "Go down the avenue to the end.",
-        "note": ""
+        "note": "The vous imperative is the present form without vous: descendez."
       },
       {
         "prompt": "___ ta leçon avant de sortir. (finir, imperative tu)",
@@ -138,7 +138,496 @@
           "Finis"
         ],
         "en": "Finish your lesson before going out.",
-        "note": ""
+        "note": "Verbs not in -er keep the -s of the tu present: finis."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right imperative form.",
+    "items": [
+      {
+        "prompt": "___ la fenêtre, s'il te plaît.",
+        "options": [
+          "Fermes",
+          "Ferme"
+        ],
+        "answer": [
+          "Ferme"
+        ],
+        "en": "Close the window, please.",
+        "note": "-er verbs drop the -s in the tu imperative: ferme."
+      },
+      {
+        "prompt": "___ du pain à la boulangerie.",
+        "options": [
+          "Achète",
+          "Achètes"
+        ],
+        "answer": [
+          "Achète"
+        ],
+        "en": "Buy some bread at the bakery.",
+        "note": "-er verbs drop the -s in the tu imperative: achète."
+      },
+      {
+        "prompt": "___ une carte postale pour mamie.",
+        "options": [
+          "Choisi",
+          "Choisis",
+          "Choisit"
+        ],
+        "answer": [
+          "Choisis"
+        ],
+        "en": "Choose a postcard for Grandma.",
+        "note": "Verbs not in -er keep the -s of the tu present: choisis."
+      },
+      {
+        "prompt": "___ sages, les enfants !",
+        "options": [
+          "Êtes",
+          "Sois",
+          "Soyez"
+        ],
+        "answer": [
+          "Soyez"
+        ],
+        "en": "Be good, children!",
+        "note": "Être has an irregular imperative: soyez with vous."
+      },
+      {
+        "prompt": "N'___ pas peur, madame.",
+        "options": [
+          "avez",
+          "ayez"
+        ],
+        "answer": [
+          "ayez"
+        ],
+        "en": "Don't be afraid, madam.",
+        "note": "Avoir has an irregular imperative: ayez with vous."
+      },
+      {
+        "prompt": "Attendez-___ ici !",
+        "options": [
+          "me",
+          "moi"
+        ],
+        "answer": [
+          "moi"
+        ],
+        "en": "Wait for me here!",
+        "note": "After the verb in a positive order, me becomes moi."
+      },
+      {
+        "prompt": "Asseyez-___, monsieur.",
+        "options": [
+          "toi",
+          "vous"
+        ],
+        "answer": [
+          "vous"
+        ],
+        "en": "Sit down, sir.",
+        "note": "A reflexive verb keeps its pronoun after the verb: asseyez-vous with vous."
+      },
+      {
+        "prompt": "___ la rue ici, c'est dangereux.",
+        "options": [
+          "Ne pas traversez",
+          "Ne traversez pas",
+          "Traversez ne pas"
+        ],
+        "answer": [
+          "Ne traversez pas"
+        ],
+        "en": "Don't cross the street here, it's dangerous.",
+        "note": "Ne ... pas goes around the verb: ne traversez pas."
+      },
+      {
+        "prompt": "___-y, c'est facile !",
+        "options": [
+          "Va",
+          "Vas"
+        ],
+        "answer": [
+          "Vas"
+        ],
+        "en": "Go on, it's easy!",
+        "note": "Before y, the tu form gets its s back: vas-y."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Turn each sentence into an instruction with the imperative.",
+    "items": [
+      {
+        "prompt": "Tu prends le métro.",
+        "answer": [
+          "Prends le métro."
+        ],
+        "en": "Take the metro.",
+        "note": "Drop the subject; prendre keeps the -s of tu prends."
+      },
+      {
+        "prompt": "Tu écoutes le guide.",
+        "answer": [
+          "Écoute le guide."
+        ],
+        "en": "Listen to the guide.",
+        "note": "Drop the subject; -er verbs also drop the -s with tu: écoute."
+      },
+      {
+        "prompt": "Vous parlez plus lentement.",
+        "answer": [
+          "Parlez plus lentement."
+        ],
+        "en": "Speak more slowly.",
+        "note": "The vous imperative is the present form without vous: parlez."
+      },
+      {
+        "prompt": "Nous mangeons dehors.",
+        "answer": [
+          "Mangeons dehors."
+        ],
+        "en": "Let's eat outside.",
+        "note": "Let's is the nous present form without nous: mangeons."
+      },
+      {
+        "prompt": "Tu vas à la poste.",
+        "answer": [
+          "Va à la poste."
+        ],
+        "en": "Go to the post office.",
+        "note": "Aller drops the -s in the tu imperative: va."
+      },
+      {
+        "prompt": "Vous êtes patients.",
+        "answer": [
+          "Soyez patients."
+        ],
+        "en": "Be patient.",
+        "note": "Être has an irregular imperative: soyez with vous."
+      },
+      {
+        "prompt": "Vous avez confiance.",
+        "answer": [
+          "Ayez confiance."
+        ],
+        "en": "Have confidence.",
+        "note": "Avoir has an irregular imperative: ayez with vous."
+      },
+      {
+        "prompt": "Tu ne fumes pas ici.",
+        "answer": [
+          "Ne fume pas ici."
+        ],
+        "en": "Don't smoke here.",
+        "note": "Ne ... pas goes around the verb; -er verbs drop the -s with tu."
+      },
+      {
+        "prompt": "Vous n'oubliez pas vos billets.",
+        "answer": [
+          "N'oubliez pas vos billets."
+        ],
+        "en": "Don't forget your tickets.",
+        "note": "Ne ... pas goes around the verb; ne becomes n' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make an instruction.",
+    "items": [
+      {
+        "prompt": "troisième / prenez / droite / la / à",
+        "options": [
+          "troisième",
+          "prenez",
+          "droite",
+          "la",
+          "à"
+        ],
+        "answer": [
+          "Prenez la troisième à droite."
+        ],
+        "en": "Take the third on the right.",
+        "note": "The imperative starts the sentence, with no subject pronoun."
+      },
+      {
+        "prompt": "pas / courez / dans / ne / couloir / le",
+        "options": [
+          "pas",
+          "courez",
+          "dans",
+          "ne",
+          "couloir",
+          "le"
+        ],
+        "answer": [
+          "Ne courez pas dans le couloir.",
+          "Dans le couloir ne courez pas."
+        ],
+        "en": "Don't run in the corridor.",
+        "note": "Ne ... pas goes around the verb: ne courez pas."
+      },
+      {
+        "prompt": "piscine / allons / la / à",
+        "options": [
+          "piscine",
+          "allons",
+          "la",
+          "à"
+        ],
+        "answer": [
+          "Allons à la piscine."
+        ],
+        "en": "Let's go to the swimming pool.",
+        "note": "Let's is the nous present form without nous: allons."
+      },
+      {
+        "prompt": "valise / aidez-moi / porter / cette / à",
+        "options": [
+          "valise",
+          "aidez-moi",
+          "porter",
+          "cette",
+          "à"
+        ],
+        "answer": [
+          "Aidez-moi à porter cette valise."
+        ],
+        "en": "Help me carry this suitcase.",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: aidez-moi."
+      },
+      {
+        "prompt": "sucre / mange / pas / de / ne / trop",
+        "options": [
+          "sucre",
+          "mange",
+          "pas",
+          "de",
+          "ne",
+          "trop"
+        ],
+        "answer": [
+          "Ne mange pas trop de sucre."
+        ],
+        "en": "Don't eat too much sugar.",
+        "note": "Ne ... pas goes around the verb; -er verbs drop the -s with tu."
+      },
+      {
+        "prompt": "l'heure / soyons / à",
+        "options": [
+          "l'heure",
+          "soyons",
+          "à"
+        ],
+        "answer": [
+          "Soyons à l'heure."
+        ],
+        "en": "Let's be on time.",
+        "note": "Être has an irregular imperative: soyons for let's."
+      },
+      {
+        "prompt": "carrefour / à / tournez / au / gauche",
+        "options": [
+          "carrefour",
+          "à",
+          "tournez",
+          "au",
+          "gauche"
+        ],
+        "answer": [
+          "Tournez à gauche au carrefour.",
+          "Au carrefour tournez à gauche."
+        ],
+        "en": "Turn left at the crossroads.",
+        "note": "The vous imperative is the present form without vous: tournez."
+      },
+      {
+        "prompt": "gare / attendez-moi / la / devant",
+        "options": [
+          "gare",
+          "attendez-moi",
+          "la",
+          "devant"
+        ],
+        "answer": [
+          "Attendez-moi devant la gare.",
+          "Devant la gare attendez-moi."
+        ],
+        "en": "Wait for me outside the station.",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen, and me becomes moi."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with the imperative. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Tournes à droite après la poste.",
+        "answer": [
+          "Tourne à droite après la poste."
+        ],
+        "en": "Turn right after the post office.",
+        "note": "-er verbs drop the -s in the tu imperative: tourne."
+      },
+      {
+        "prompt": "Vous suivez-moi jusqu'à la sortie.",
+        "answer": [
+          "Suivez-moi jusqu'à la sortie."
+        ],
+        "en": "Follow me to the exit.",
+        "note": "The imperative has no subject pronoun: suivez-moi."
+      },
+      {
+        "prompt": "Me excusez, je cherche la gare.",
+        "answer": [
+          "Excusez-moi, je cherche la gare.",
+          "Excusez-moi je cherche la gare."
+        ],
+        "en": "Excuse me, I'm looking for the station.",
+        "note": "In a positive order, the pronoun follows the verb, and me becomes moi."
+      },
+      {
+        "prompt": "Va-y, c'est ton tour !",
+        "answer": [
+          "Vas-y, c'est ton tour !",
+          "Vas-y c'est ton tour !"
+        ],
+        "en": "Go on, it's your turn!",
+        "note": "Before y, the tu form gets its s back: vas-y."
+      },
+      {
+        "prompt": "Êtes gentils avec votre voisine.",
+        "answer": [
+          "Soyez gentils avec votre voisine."
+        ],
+        "en": "Be nice to your neighbour.",
+        "note": "Être has an irregular imperative: soyez, not êtes."
+      },
+      {
+        "prompt": "Ne pas fermez la porte.",
+        "answer": [
+          "Ne fermez pas la porte."
+        ],
+        "en": "Don't close the door.",
+        "note": "Ne ... pas goes around the verb: ne fermez pas."
+      },
+      {
+        "prompt": "Assieds-tu ici, Paul.",
+        "answer": [
+          "Assieds-toi ici, Paul.",
+          "Assieds-toi ici Paul."
+        ],
+        "en": "Sit here, Paul.",
+        "note": "After the verb in a positive order, te becomes toi: assieds-toi."
+      },
+      {
+        "prompt": "Finit ton assiette !",
+        "answer": [
+          "Finis ton assiette !"
+        ],
+        "en": "Finish your plate!",
+        "note": "The tu imperative of finir is the tu present form: finis."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the imperative.",
+    "items": [
+      {
+        "prompt": "Turn right at the traffic lights.",
+        "answer": [
+          "Tournez à droite au feu.",
+          "Tourne à droite au feu.",
+          "Tournez à droite aux feux.",
+          "Tourne à droite aux feux.",
+          "Tournez à droite au feu rouge.",
+          "Tourne à droite au feu rouge."
+        ],
+        "note": "The imperative has no subject: tournez with vous, tourne with tu."
+      },
+      {
+        "prompt": "Let's take the train.",
+        "answer": [
+          "Prenons le train."
+        ],
+        "note": "Let's is the nous present form without nous: prenons."
+      },
+      {
+        "prompt": "Don't be late!",
+        "answer": [
+          "Ne sois pas en retard !",
+          "Ne soyez pas en retard !"
+        ],
+        "note": "Être has an irregular imperative, sois or soyez; ne ... pas goes around it."
+      },
+      {
+        "prompt": "Listen to me!",
+        "answer": [
+          "Écoute-moi !",
+          "Écoutez-moi !"
+        ],
+        "note": "In a positive order, the pronoun follows the verb with a hyphen, and me becomes moi."
+      },
+      {
+        "prompt": "Don't forget your passport.",
+        "answer": [
+          "N'oublie pas ton passeport.",
+          "N'oubliez pas votre passeport.",
+          "N'oubliez pas vos passeports."
+        ],
+        "note": "Ne ... pas goes around the verb; -er verbs drop the -s with tu."
+      },
+      {
+        "prompt": "Be careful!",
+        "answer": [
+          "Sois prudent !",
+          "Sois prudente !",
+          "Soyez prudent !",
+          "Soyez prudente !",
+          "Soyez prudents !",
+          "Soyez prudentes !",
+          "Fais attention !",
+          "Faites attention !"
+        ],
+        "note": "Être has an irregular imperative: sois, soyez."
+      },
+      {
+        "prompt": "Let's visit the museum.",
+        "answer": [
+          "Visitons le musée."
+        ],
+        "note": "Let's is the nous present form without nous: visitons."
+      },
+      {
+        "prompt": "Don't speak so fast.",
+        "answer": [
+          "Ne parle pas si vite.",
+          "Ne parlez pas si vite.",
+          "Ne parle pas aussi vite.",
+          "Ne parlez pas aussi vite."
+        ],
+        "note": "Ne ... pas goes around the verb; -er verbs drop the -s with tu."
+      },
+      {
+        "prompt": "Take an umbrella!",
+        "answer": [
+          "Prends un parapluie !",
+          "Prenez un parapluie !"
+        ],
+        "note": "Prendre keeps the -s of the tu present: prends."
       }
     ]
   }

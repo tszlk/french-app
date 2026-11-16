@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Put the verb into the passé composé with être, and make the participle agree with the subject.",
     "items": [
       {
         "prompt": "Hier, je ___ au bureau à pied. (aller, passé composé; je = Marc)",
@@ -10,7 +10,7 @@
           "suis allé"
         ],
         "en": "Yesterday I walked to the office.",
-        "note": ""
+        "note": "Aller takes être, and the participle agrees with the subject: Marc → allé."
       },
       {
         "prompt": "Elle ___ à la retraite l'année dernière. (partir, passé composé)",
@@ -18,7 +18,7 @@
           "est partie"
         ],
         "en": "She retired last year.",
-        "note": ""
+        "note": "Partir takes être; elle is feminine, so add -e: partie."
       },
       {
         "prompt": "Nous ___ tard au travail. (arriver, passé composé; nous = Paul et Luc)",
@@ -26,7 +26,7 @@
           "sommes arrivés"
         ],
         "en": "We arrived late at work.",
-        "note": ""
+        "note": "Arriver takes être; a masculine plural subject adds -s: arrivés."
       },
       {
         "prompt": "Ils ___ au bureau jusqu'à huit heures. (rester, passé composé)",
@@ -34,7 +34,7 @@
           "sont restés"
         ],
         "en": "They stayed at the office until eight o'clock.",
-        "note": ""
+        "note": "Rester takes être; ils is masculine plural, so add -s: restés."
       },
       {
         "prompt": "Marie ___ infirmière en 2020. (devenir, passé composé)",
@@ -42,7 +42,7 @@
           "est devenue"
         ],
         "en": "Marie became a nurse in 2020.",
-        "note": ""
+        "note": "Devenir takes être; Marie is feminine, so add -e: devenue."
       },
       {
         "prompt": "Tu ___ à quelle heure, Paul ? (rentrer, passé composé)",
@@ -50,7 +50,7 @@
           "es rentré"
         ],
         "en": "What time did you get home, Paul?",
-        "note": ""
+        "note": "Rentrer takes être; tu is Paul, masculine singular: rentré."
       },
       {
         "prompt": "Anne et Léa ___ déjeuner ensemble. (sortir, passé composé)",
@@ -58,7 +58,7 @@
           "sont sorties"
         ],
         "en": "Anne and Léa went out for lunch together.",
-        "note": ""
+        "note": "Sortir takes être; two women are feminine plural, so add -es: sorties."
       },
       {
         "prompt": "Le patron ___ dans mon bureau. (entrer, passé composé)",
@@ -66,7 +66,7 @@
           "est entré"
         ],
         "en": "The boss came into my office.",
-        "note": ""
+        "note": "Entrer takes être; le patron is masculine singular: entré."
       },
       {
         "prompt": "Vous ___ par l'escalier, madame ? (monter, passé composé)",
@@ -74,7 +74,7 @@
           "êtes montée"
         ],
         "en": "Did you go up by the stairs, madam?",
-        "note": ""
+        "note": "Vous for one woman takes -e, not -s: vous êtes montée."
       },
       {
         "prompt": "La secrétaire ___ dans l'escalier. (tomber, passé composé)",
@@ -82,7 +82,7 @@
           "est tombée"
         ],
         "en": "The secretary fell on the stairs.",
-        "note": ""
+        "note": "Tomber takes être; la secrétaire is feminine, so add -e: tombée."
       },
       {
         "prompt": "Nous ___ de vacances hier. (revenir, passé composé; nous = Claire et Sophie)",
@@ -90,7 +90,7 @@
           "sommes revenues"
         ],
         "en": "We came back from holiday yesterday.",
-        "note": ""
+        "note": "Revenir takes être; nous for two women adds -es: revenues."
       },
       {
         "prompt": "Je ___ à Lyon en 1990. (naître, passé composé; je = Julie)",
@@ -98,7 +98,7 @@
           "suis née"
         ],
         "en": "I was born in Lyon in 1990.",
-        "note": ""
+        "note": "Naître takes être and its participle is né; Julie adds -e: née."
       },
       {
         "prompt": "Il ___ du bus devant l'usine. (descendre, passé composé)",
@@ -106,7 +106,7 @@
           "est descendu"
         ],
         "en": "He got off the bus outside the factory.",
-        "note": ""
+        "note": "Descendre with no direct object takes être: il est descendu."
       },
       {
         "prompt": "Mes collègues ___ me voir à l'hôpital. (venir, passé composé; collègues = Marc et Julie)",
@@ -114,7 +114,7 @@
           "sont venus"
         ],
         "en": "My colleagues came to see me at the hospital.",
-        "note": ""
+        "note": "A mixed group takes the masculine plural: venus."
       },
       {
         "prompt": "Je ___ au travail hier. (aller, passé composé, negative; je = Thomas)",
@@ -122,7 +122,7 @@
           "ne suis pas allé"
         ],
         "en": "I didn't go to work yesterday.",
-        "note": ""
+        "note": "Ne ... pas goes around être: je ne suis pas allé."
       },
       {
         "prompt": "Elles ___ chez le patron ce matin. (passer, passé composé)",
@@ -130,7 +130,452 @@
           "sont passées"
         ],
         "en": "They dropped by the boss's place this morning.",
-        "note": ""
+        "note": "Passer (to drop by) takes être; elles is feminine plural: passées."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose être or avoir, or the right form of the participle.",
+    "items": [
+      {
+        "prompt": "Nous ___ allés au marché.",
+        "options": [
+          "avons",
+          "sommes"
+        ],
+        "answer": [
+          "sommes"
+        ],
+        "en": "We went to the market.",
+        "note": "Aller takes être in the passé composé."
+      },
+      {
+        "prompt": "___ mangé une pomme.",
+        "options": [
+          "Je suis",
+          "J'ai"
+        ],
+        "answer": [
+          "J'ai"
+        ],
+        "en": "I ate an apple.",
+        "note": "Most verbs, like manger, take avoir; only about 17 take être."
+      },
+      {
+        "prompt": "Elle ___ sortie avec ses amis.",
+        "options": [
+          "est",
+          "a"
+        ],
+        "answer": [
+          "est"
+        ],
+        "en": "She went out with her friends.",
+        "note": "Sortir with no direct object takes être, and the participle agrees: sortie."
+      },
+      {
+        "prompt": "Elle ___ sorti le chien.",
+        "options": [
+          "est",
+          "a"
+        ],
+        "answer": [
+          "a"
+        ],
+        "en": "She took the dog out.",
+        "note": "With a direct object, sortir takes avoir: elle a sorti le chien."
+      },
+      {
+        "prompt": "Ils ___ montés au troisième étage.",
+        "options": [
+          "ont",
+          "sont"
+        ],
+        "answer": [
+          "sont"
+        ],
+        "en": "They went up to the third floor.",
+        "note": "Monter with no direct object takes être: ils sont montés."
+      },
+      {
+        "prompt": "Ils ___ monté les valises.",
+        "options": [
+          "sont",
+          "ont"
+        ],
+        "answer": [
+          "ont"
+        ],
+        "en": "They took the suitcases up.",
+        "note": "With a direct object, monter takes avoir: ils ont monté les valises."
+      },
+      {
+        "prompt": "Ma grand-mère est ___ en 1940.",
+        "options": [
+          "né",
+          "née",
+          "nés"
+        ],
+        "answer": [
+          "née"
+        ],
+        "en": "My grandmother was born in 1940.",
+        "note": "With être, the participle agrees with the subject: ma grand-mère → née."
+      },
+      {
+        "prompt": "Mes amies sont ___ en retard.",
+        "options": [
+          "arrivées",
+          "arrivé",
+          "arrivée"
+        ],
+        "answer": [
+          "arrivées"
+        ],
+        "en": "My friends (female) arrived late.",
+        "note": "Mes amies is feminine plural, so add -es: arrivées."
+      },
+      {
+        "prompt": "Hier, Léa ___ chez elle.",
+        "options": [
+          "a resté",
+          "est resté",
+          "est restée"
+        ],
+        "answer": [
+          "est restée"
+        ],
+        "en": "Yesterday Léa stayed at home.",
+        "note": "Rester takes être; Léa is feminine, so add -e: restée."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the passé composé. Choose être or avoir, and make the participle agree.",
+    "items": [
+      {
+        "prompt": "Ma sœur (arriver) ___ à midi.",
+        "answer": [
+          "est arrivée"
+        ],
+        "en": "My sister arrived at noon.",
+        "note": "Arriver takes être; ma sœur is feminine, so add -e: arrivée."
+      },
+      {
+        "prompt": "Les enfants (rentrer) ___ de l'école.",
+        "answer": [
+          "sont rentrés"
+        ],
+        "en": "The children came home from school.",
+        "note": "Rentrer takes être; les enfants is masculine plural: rentrés."
+      },
+      {
+        "prompt": "Mon grand-père (mourir) ___ en 2015.",
+        "answer": [
+          "est mort"
+        ],
+        "en": "My grandfather died in 2015.",
+        "note": "Mourir takes être, and its participle is mort."
+      },
+      {
+        "prompt": "Claire et Julie (partir) ___ en vacances.",
+        "answer": [
+          "sont parties"
+        ],
+        "en": "Claire and Julie went on holiday.",
+        "note": "Partir takes être; two women are feminine plural: parties."
+      },
+      {
+        "prompt": "Paul (ne pas / venir) ___ à la fête.",
+        "answer": [
+          "n'est pas venu"
+        ],
+        "en": "Paul didn't come to the party.",
+        "note": "Ne ... pas goes around être, and ne becomes n': n'est pas venu."
+      },
+      {
+        "prompt": "Tu (sortir) ___ hier soir, Sophie ?",
+        "answer": [
+          "es sortie"
+        ],
+        "en": "Did you go out last night, Sophie?",
+        "note": "Sortir takes être; tu is Sophie, so add -e: sortie."
+      },
+      {
+        "prompt": "Marc et moi, nous (aller) ___ au cinéma.",
+        "answer": [
+          "sommes allés"
+        ],
+        "en": "Marc and I went to the cinema.",
+        "note": "A group with a man in it takes the masculine plural: allés."
+      },
+      {
+        "prompt": "Elle (descendre) ___ la poubelle.",
+        "answer": [
+          "a descendu"
+        ],
+        "en": "She took the bin down.",
+        "note": "With a direct object, descendre takes avoir: elle a descendu la poubelle."
+      },
+      {
+        "prompt": "Vous (venir) ___ en train, mesdames ?",
+        "answer": [
+          "êtes venues"
+        ],
+        "en": "Did you come by train, ladies?",
+        "note": "Vous for several women takes -es: vous êtes venues."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the passé composé. Watch the auxiliary and the agreement.",
+    "items": [
+      {
+        "prompt": "Elle va à la banque.",
+        "answer": [
+          "Elle est allée à la banque."
+        ],
+        "en": "She went to the bank.",
+        "note": "Aller takes être; elle is feminine, so add -e: allée."
+      },
+      {
+        "prompt": "Paul et Marie partent à huit heures.",
+        "answer": [
+          "Paul et Marie sont partis à huit heures."
+        ],
+        "en": "Paul and Marie left at eight o'clock.",
+        "note": "A mixed group takes the masculine plural: partis."
+      },
+      {
+        "prompt": "Mes cousines viennent dimanche.",
+        "answer": [
+          "Mes cousines sont venues dimanche."
+        ],
+        "en": "My cousins (female) came on Sunday.",
+        "note": "Venir takes être; mes cousines is feminine plural: venues."
+      },
+      {
+        "prompt": "Il tombe dans la rue.",
+        "answer": [
+          "Il est tombé dans la rue."
+        ],
+        "en": "He fell in the street.",
+        "note": "Tomber takes être: il est tombé."
+      },
+      {
+        "prompt": "Tu montes les courses ?",
+        "answer": [
+          "Tu as monté les courses ?"
+        ],
+        "en": "Did you take the shopping up?",
+        "note": "With a direct object, monter takes avoir: tu as monté les courses."
+      },
+      {
+        "prompt": "Les filles ne sortent pas ce soir.",
+        "answer": [
+          "Les filles ne sont pas sorties ce soir."
+        ],
+        "en": "The girls didn't go out tonight.",
+        "note": "Ne ... pas goes around être; les filles is feminine plural: sorties."
+      },
+      {
+        "prompt": "Ma fille entre dans la cuisine.",
+        "answer": [
+          "Ma fille est entrée dans la cuisine."
+        ],
+        "en": "My daughter came into the kitchen.",
+        "note": "Entrer takes être; ma fille is feminine, so add -e: entrée."
+      },
+      {
+        "prompt": "Je passe une semaine à Rome.",
+        "answer": [
+          "J'ai passé une semaine à Rome."
+        ],
+        "en": "I spent a week in Rome.",
+        "note": "Passer + a length of time is a direct object, so it takes avoir."
+      },
+      {
+        "prompt": "Le facteur passe à dix heures.",
+        "answer": [
+          "Le facteur est passé à dix heures."
+        ],
+        "en": "The postman came by at ten o'clock.",
+        "note": "Passer (to come by) has no direct object, so it takes être: est passé."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with the passé composé. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ma mère a partie à six heures.",
+        "answer": [
+          "Ma mère est partie à six heures."
+        ],
+        "en": "My mother left at six o'clock.",
+        "note": "Partir takes être, not avoir: elle est partie."
+      },
+      {
+        "prompt": "Les enfants sont arrivé à l'école.",
+        "answer": [
+          "Les enfants sont arrivés à l'école."
+        ],
+        "en": "The children arrived at school.",
+        "note": "With être, a plural subject adds -s: arrivés."
+      },
+      {
+        "prompt": "Mes parents ont restés à la maison.",
+        "answer": [
+          "Mes parents sont restés à la maison."
+        ],
+        "en": "My parents stayed at home.",
+        "note": "Rester takes être, not avoir: ils sont restés."
+      },
+      {
+        "prompt": "Julie est venu avec son mari.",
+        "answer": [
+          "Julie est venue avec son mari."
+        ],
+        "en": "Julie came with her husband.",
+        "note": "With être, the participle agrees with the subject: Julie → venue."
+      },
+      {
+        "prompt": "Il est sorti la voiture du garage.",
+        "answer": [
+          "Il a sorti la voiture du garage."
+        ],
+        "en": "He took the car out of the garage.",
+        "note": "With a direct object, sortir takes avoir: il a sorti la voiture."
+      },
+      {
+        "prompt": "Ma tante est né à Marseille.",
+        "answer": [
+          "Ma tante est née à Marseille."
+        ],
+        "en": "My aunt was born in Marseille.",
+        "note": "With être, the participle agrees: ma tante is feminine, so née."
+      },
+      {
+        "prompt": "Paul et Léa sont parties ensemble.",
+        "answer": [
+          "Paul et Léa sont partis ensemble."
+        ],
+        "en": "Paul and Léa left together.",
+        "note": "A mixed group takes the masculine plural: partis."
+      },
+      {
+        "prompt": "Elles ne sont allées pas au bureau.",
+        "answer": [
+          "Elles ne sont pas allées au bureau."
+        ],
+        "en": "They didn't go to the office.",
+        "note": "Ne ... pas goes around être, so pas comes before the participle."
+      },
+      {
+        "prompt": "Vous êtes arrivés tard, madame ?",
+        "answer": [
+          "Vous êtes arrivée tard, madame ?"
+        ],
+        "en": "Did you arrive late, madam?",
+        "note": "Vous for one woman takes -e, not -s: vous êtes arrivée."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the passé composé, and make the participle agree.",
+    "items": [
+      {
+        "prompt": "I went to the cinema.",
+        "answer": [
+          "Je suis allé au cinéma.",
+          "Je suis allée au cinéma."
+        ],
+        "note": "Aller takes être; add -e if the speaker is a woman."
+      },
+      {
+        "prompt": "She arrived late.",
+        "answer": [
+          "Elle est arrivée en retard.",
+          "Elle est arrivée tard."
+        ],
+        "note": "Arriver takes être; elle is feminine, so add -e: arrivée."
+      },
+      {
+        "prompt": "We stayed at home.",
+        "answer": [
+          "Nous sommes restés à la maison.",
+          "Nous sommes restées à la maison.",
+          "On est restés à la maison.",
+          "On est restées à la maison.",
+          "On est resté à la maison.",
+          "Nous sommes restés chez nous.",
+          "Nous sommes restées chez nous.",
+          "On est restés chez nous.",
+          "On est restées chez nous.",
+          "On est resté chez nous."
+        ],
+        "note": "Rester takes être; with nous, the participle is plural: restés or restées."
+      },
+      {
+        "prompt": "My brother was born in 2001.",
+        "answer": [
+          "Mon frère est né en 2001."
+        ],
+        "note": "Naître takes être, and its participle is né."
+      },
+      {
+        "prompt": "Did your parents come?",
+        "answer": [
+          "Tes parents sont venus ?",
+          "Est-ce que tes parents sont venus ?",
+          "Tes parents sont-ils venus ?",
+          "Vos parents sont venus ?",
+          "Est-ce que vos parents sont venus ?",
+          "Vos parents sont-ils venus ?"
+        ],
+        "note": "Venir takes être; parents is masculine plural: venus."
+      },
+      {
+        "prompt": "They didn't leave.",
+        "answer": [
+          "Ils ne sont pas partis.",
+          "Elles ne sont pas parties."
+        ],
+        "note": "Ne ... pas goes around être; the participle agrees with ils or elles."
+      },
+      {
+        "prompt": "He went up to his room.",
+        "answer": [
+          "Il est monté dans sa chambre."
+        ],
+        "note": "Monter with no direct object takes être: il est monté."
+      },
+      {
+        "prompt": "We took the suitcases down.",
+        "answer": [
+          "Nous avons descendu les valises.",
+          "On a descendu les valises."
+        ],
+        "note": "With a direct object, descendre takes avoir: nous avons descendu les valises."
+      },
+      {
+        "prompt": "My grandmother died last year.",
+        "answer": [
+          "Ma grand-mère est morte l'année dernière.",
+          "Ma grand-mère est morte l'an dernier.",
+          "Ma grand-mère est morte l'année passée."
+        ],
+        "note": "Mourir takes être; its participle mort agrees: ma grand-mère est morte."
       }
     ]
   }

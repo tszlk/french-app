@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Write the past participle of the verb in brackets, with the right agreement.",
     "items": [
       {
         "prompt": "Les devoirs ? Je les ai ___. (finir)",
@@ -10,7 +10,7 @@
           "finis"
         ],
         "en": "The homework? I've finished it.",
-        "note": ""
+        "note": "Les (les devoirs) comes before avoir, so the participle agrees: masculine plural finis."
       },
       {
         "prompt": "La leçon ? Tu l'as ___ ? (comprendre)",
@@ -18,7 +18,7 @@
           "comprise"
         ],
         "en": "The lesson? Did you understand it?",
-        "note": ""
+        "note": "L' (la leçon) comes before avoir and is feminine, so add -e: comprise."
       },
       {
         "prompt": "Ma note ? Je l'ai ___ ce matin. (recevoir)",
@@ -26,7 +26,7 @@
           "reçue"
         ],
         "en": "My mark? I got it this morning.",
-        "note": ""
+        "note": "L' (ma note) comes before avoir and is feminine, so add -e: reçue."
       },
       {
         "prompt": "Les filles sont ___ à la bibliothèque. (aller)",
@@ -34,7 +34,7 @@
           "allées"
         ],
         "en": "The girls went to the library.",
-        "note": ""
+        "note": "With être, the participle agrees with the subject: les filles → allées."
       },
       {
         "prompt": "Elle a ___ son examen de maths. (réussir)",
@@ -42,7 +42,7 @@
           "réussi"
         ],
         "en": "She passed her maths exam.",
-        "note": ""
+        "note": "With avoir, the participle doesn't agree with the subject: elle a réussi."
       },
       {
         "prompt": "Les exercices ? Le prof les a ___. (expliquer)",
@@ -50,7 +50,7 @@
           "expliqués"
         ],
         "en": "The exercises? The teacher explained them.",
-        "note": ""
+        "note": "Les (les exercices) comes before avoir, so add -s: expliqués."
       },
       {
         "prompt": "Anne et Léa sont ___ en retard au cours. (arriver)",
@@ -58,7 +58,7 @@
           "arrivées"
         ],
         "en": "Anne and Léa arrived late for class.",
-        "note": ""
+        "note": "With être, the participle agrees with the subject: Anne et Léa → arrivées."
       },
       {
         "prompt": "Ces mots ? Tu les as ___ ? (oublier)",
@@ -66,7 +66,7 @@
           "oubliés"
         ],
         "en": "Those words? Have you forgotten them?",
-        "note": ""
+        "note": "Les (ces mots) comes before avoir, so add -s: oubliés."
       },
       {
         "prompt": "Elle s'est ___ dans l'exercice. (se tromper)",
@@ -74,7 +74,7 @@
           "trompée"
         ],
         "en": "She made a mistake in the exercise.",
-        "note": ""
+        "note": "Reflexive verbs take être and agree with the subject: elle s'est trompée."
       },
       {
         "prompt": "Ils se sont ___ à l'université. (s'inscrire)",
@@ -82,7 +82,7 @@
           "inscrits"
         ],
         "en": "They enrolled at the university.",
-        "note": ""
+        "note": "Reflexive verbs take être and agree with the subject: ils se sont inscrits."
       },
       {
         "prompt": "Ma sœur est ___ au lycée en septembre. (entrer)",
@@ -90,7 +90,7 @@
           "entrée"
         ],
         "en": "My sister started high school in September.",
-        "note": ""
+        "note": "With être, the participle agrees with the subject: ma sœur → entrée."
       },
       {
         "prompt": "Mes notes ? Je ne les ai pas ___. (voir)",
@@ -98,7 +98,7 @@
           "vues"
         ],
         "en": "My marks? I haven't seen them.",
-        "note": ""
+        "note": "Les (mes notes) comes before avoir and is feminine plural: vues."
       },
       {
         "prompt": "Les élèves ont ___ leurs livres. (oublier)",
@@ -106,7 +106,7 @@
           "oublié"
         ],
         "en": "The pupils forgot their books.",
-        "note": ""
+        "note": "With avoir and the object after the verb, there's no agreement: ont oublié."
       },
       {
         "prompt": "Cette langue ? Elle l'a ___ en deux ans. (apprendre)",
@@ -114,7 +114,7 @@
           "apprise"
         ],
         "en": "That language? She learnt it in two years.",
-        "note": ""
+        "note": "L' (cette langue) comes before avoir and is feminine, so add -e: apprise."
       },
       {
         "prompt": "La rentrée s'est bien ___. (se passer)",
@@ -122,7 +122,7 @@
           "passée"
         ],
         "en": "The start of the school year went well.",
-        "note": ""
+        "note": "Reflexive verbs take être and agree with the subject: la rentrée s'est passée."
       },
       {
         "prompt": "Ces lettres ? Je les ai ___ hier. (écrire)",
@@ -130,7 +130,427 @@
           "écrites"
         ],
         "en": "Those letters? I wrote them yesterday.",
-        "note": ""
+        "note": "Les (ces lettres) comes before avoir and is feminine plural: écrites."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form of the participle.",
+    "items": [
+      {
+        "prompt": "La porte ? Je l'ai ___.",
+        "options": [
+          "ouvert",
+          "ouverte",
+          "ouverts"
+        ],
+        "answer": [
+          "ouverte"
+        ],
+        "en": "The door? I opened it.",
+        "note": "L' (la porte) comes before avoir and is feminine, so add -e: ouverte."
+      },
+      {
+        "prompt": "Elle a ___ une lettre à son frère.",
+        "options": [
+          "écrite",
+          "écrit"
+        ],
+        "answer": [
+          "écrit"
+        ],
+        "en": "She wrote a letter to her brother.",
+        "note": "With avoir and the object after the verb, there's no agreement: elle a écrit."
+      },
+      {
+        "prompt": "Les filles se sont ___ tôt.",
+        "options": [
+          "levé",
+          "levés",
+          "levées"
+        ],
+        "answer": [
+          "levées"
+        ],
+        "en": "The girls got up early.",
+        "note": "Reflexive verbs agree with the subject: les filles se sont levées."
+      },
+      {
+        "prompt": "Ces chaussures ? Je les ai ___ hier.",
+        "options": [
+          "acheté",
+          "achetées",
+          "achetés"
+        ],
+        "answer": [
+          "achetées"
+        ],
+        "en": "These shoes? I bought them yesterday.",
+        "note": "Les (ces chaussures) comes before avoir and is feminine plural: achetées."
+      },
+      {
+        "prompt": "Nous avons ___ nos valises.",
+        "options": [
+          "faits",
+          "faites",
+          "fait"
+        ],
+        "answer": [
+          "fait"
+        ],
+        "en": "We've packed our suitcases.",
+        "note": "With avoir and the object after the verb, there's no agreement: avons fait."
+      },
+      {
+        "prompt": "Ma tante est ___ hier.",
+        "options": [
+          "venu",
+          "venue",
+          "venus"
+        ],
+        "answer": [
+          "venue"
+        ],
+        "en": "My aunt came yesterday.",
+        "note": "With être, the participle agrees with the subject: ma tante → venue."
+      },
+      {
+        "prompt": "Les gâteaux ? Les enfants les ont ___.",
+        "options": [
+          "mangé",
+          "mangées",
+          "mangés"
+        ],
+        "answer": [
+          "mangés"
+        ],
+        "en": "The cakes? The children ate them.",
+        "note": "Les (les gâteaux) comes before avoir, so add -s: mangés."
+      },
+      {
+        "prompt": "Mes sœurs ont ___ le train.",
+        "options": [
+          "prises",
+          "pris"
+        ],
+        "answer": [
+          "pris"
+        ],
+        "en": "My sisters took the train.",
+        "note": "With avoir, the participle doesn't agree with the subject: ont pris."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the passé composé, with the right agreement.",
+    "items": [
+      {
+        "prompt": "Mes cousines (arriver) ___ hier soir.",
+        "answer": [
+          "sont arrivées"
+        ],
+        "en": "My cousins (female) arrived last night.",
+        "note": "With être, the participle agrees with the subject: mes cousines → arrivées."
+      },
+      {
+        "prompt": "Ma mère (se reposer) ___ après le déjeuner.",
+        "answer": [
+          "s'est reposée"
+        ],
+        "en": "My mother had a rest after lunch.",
+        "note": "Reflexive verbs take être and agree with the subject: ma mère s'est reposée."
+      },
+      {
+        "prompt": "Les garçons (finir) ___ leurs devoirs.",
+        "answer": [
+          "ont fini"
+        ],
+        "en": "The boys finished their homework.",
+        "note": "With avoir and the object after the verb, there's no agreement: ont fini."
+      },
+      {
+        "prompt": "Sophie (partir) ___ à Londres.",
+        "answer": [
+          "est partie"
+        ],
+        "en": "Sophie left for London.",
+        "note": "With être, the participle agrees with the subject: Sophie → partie."
+      },
+      {
+        "prompt": "Les fleurs ? Paul les (acheter) ___ au marché.",
+        "answer": [
+          "a achetées"
+        ],
+        "en": "The flowers? Paul bought them at the market.",
+        "note": "Les (les fleurs) comes before avoir and is feminine plural: achetées."
+      },
+      {
+        "prompt": "Anne et Marie (se perdre) ___ en ville.",
+        "answer": [
+          "se sont perdues"
+        ],
+        "en": "Anne and Marie got lost in town.",
+        "note": "Reflexive verbs take être and agree with the subject: se sont perdues."
+      },
+      {
+        "prompt": "Elle (ne pas / comprendre) ___ la question.",
+        "answer": [
+          "n'a pas compris"
+        ],
+        "en": "She didn't understand the question.",
+        "note": "With avoir and the object after the verb, there's no agreement: n'a pas compris."
+      },
+      {
+        "prompt": "Ces chansons ? Les enfants les (apprendre) ___ à l'école.",
+        "answer": [
+          "ont apprises"
+        ],
+        "en": "Those songs? The children learnt them at school.",
+        "note": "Les (ces chansons) comes before avoir and is feminine plural: apprises."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the object with le, la, l' or les, and make the participle agree.",
+    "items": [
+      {
+        "prompt": "J'ai lu la lettre.",
+        "answer": [
+          "Je l'ai lue."
+        ],
+        "en": "I read it.",
+        "note": "L' (la lettre) now comes before avoir and is feminine, so add -e: lue."
+      },
+      {
+        "prompt": "Tu as pris tes clés ?",
+        "answer": [
+          "Tu les as prises ?"
+        ],
+        "en": "Have you taken them?",
+        "note": "Les (tes clés) now comes before avoir and is feminine plural: prises."
+      },
+      {
+        "prompt": "Il a fini le livre.",
+        "answer": [
+          "Il l'a fini."
+        ],
+        "en": "He finished it.",
+        "note": "L' (le livre) is masculine singular, so the participle doesn't change: fini."
+      },
+      {
+        "prompt": "Nous avons vu les filles.",
+        "answer": [
+          "Nous les avons vues."
+        ],
+        "en": "We saw them.",
+        "note": "Les (les filles) now comes before avoir and is feminine plural: vues."
+      },
+      {
+        "prompt": "Elle a fait la vaisselle.",
+        "answer": [
+          "Elle l'a faite."
+        ],
+        "en": "She did it.",
+        "note": "L' (la vaisselle) now comes before avoir and is feminine, so add -e: faite."
+      },
+      {
+        "prompt": "Vous avez mis la table ?",
+        "answer": [
+          "Vous l'avez mise ?"
+        ],
+        "en": "Have you set it?",
+        "note": "L' (la table) now comes before avoir and is feminine, so add -e: mise."
+      },
+      {
+        "prompt": "Ils ont rencontré nos voisins.",
+        "answer": [
+          "Ils les ont rencontrés."
+        ],
+        "en": "They met them.",
+        "note": "Les (nos voisins) now comes before avoir, so add -s: rencontrés."
+      },
+      {
+        "prompt": "J'ai perdu ma montre.",
+        "answer": [
+          "Je l'ai perdue."
+        ],
+        "en": "I've lost it.",
+        "note": "L' (ma montre) now comes before avoir and is feminine, so add -e: perdue."
+      },
+      {
+        "prompt": "Tu as écouté les chansons ?",
+        "answer": [
+          "Tu les as écoutées ?"
+        ],
+        "en": "Did you listen to them?",
+        "note": "Les (les chansons) now comes before avoir and is feminine plural: écoutées."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with agreement. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ma sœur a finie ses études.",
+        "answer": [
+          "Ma sœur a fini ses études."
+        ],
+        "en": "My sister has finished her studies.",
+        "note": "With avoir, the participle doesn't agree with the subject: a fini."
+      },
+      {
+        "prompt": "Les cartes ? Je les ai envoyé.",
+        "answer": [
+          "Les cartes ? Je les ai envoyées."
+        ],
+        "en": "The cards? I've sent them.",
+        "note": "Les (les cartes) comes before avoir and is feminine plural: envoyées."
+      },
+      {
+        "prompt": "Mes parents sont rentré tard.",
+        "answer": [
+          "Mes parents sont rentrés tard."
+        ],
+        "en": "My parents came home late.",
+        "note": "With être, the participle agrees with the subject: mes parents → rentrés."
+      },
+      {
+        "prompt": "Elle s'est levé à sept heures.",
+        "answer": [
+          "Elle s'est levée à sept heures."
+        ],
+        "en": "She got up at seven o'clock.",
+        "note": "Reflexive verbs agree with the subject: elle s'est levée."
+      },
+      {
+        "prompt": "La chanson ? Tu l'as entendu ?",
+        "answer": [
+          "La chanson ? Tu l'as entendue ?"
+        ],
+        "en": "The song? Have you heard it?",
+        "note": "L' (la chanson) comes before avoir and is feminine, so add -e: entendue."
+      },
+      {
+        "prompt": "Les élèves ont faits leurs exercices.",
+        "answer": [
+          "Les élèves ont fait leurs exercices."
+        ],
+        "en": "The pupils did their exercises.",
+        "note": "With avoir and the object after the verb, there's no agreement: ont fait."
+      },
+      {
+        "prompt": "Les filles ont mangées au restaurant.",
+        "answer": [
+          "Les filles ont mangé au restaurant."
+        ],
+        "en": "The girls ate at the restaurant.",
+        "note": "With avoir, the participle doesn't agree with the subject: ont mangé."
+      },
+      {
+        "prompt": "Mes frères se sont trompé de route.",
+        "answer": [
+          "Mes frères se sont trompés de route."
+        ],
+        "en": "My brothers took the wrong road.",
+        "note": "Reflexive verbs agree with the subject: mes frères se sont trompés."
+      },
+      {
+        "prompt": "Ta valise ? Je l'ai mis dans la voiture.",
+        "answer": [
+          "Ta valise ? Je l'ai mise dans la voiture."
+        ],
+        "en": "Your suitcase? I've put it in the car.",
+        "note": "L' (ta valise) comes before avoir and is feminine, so add -e: mise."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Watch the agreement of the past participle.",
+    "items": [
+      {
+        "prompt": "The girls left at eight.",
+        "answer": [
+          "Les filles sont parties à huit heures.",
+          "Les filles sont parties à 8 heures.",
+          "Les filles sont parties à 8h.",
+          "Les filles sont parties à 8 h."
+        ],
+        "note": "With être, the participle agrees with the subject: les filles → parties."
+      },
+      {
+        "prompt": "My sister got dressed quickly.",
+        "answer": [
+          "Ma sœur s'est habillée vite.",
+          "Ma sœur s'est habillée rapidement."
+        ],
+        "note": "Reflexive verbs take être and agree with the subject: ma sœur s'est habillée."
+      },
+      {
+        "prompt": "My keys? I've found them.",
+        "answer": [
+          "Mes clés ? Je les ai trouvées.",
+          "Mes clefs ? Je les ai trouvées."
+        ],
+        "note": "Les (mes clés) comes before avoir and is feminine plural: trouvées."
+      },
+      {
+        "prompt": "The pizza? We ate it.",
+        "answer": [
+          "La pizza ? Nous l'avons mangée.",
+          "La pizza ? On l'a mangée."
+        ],
+        "note": "L' (la pizza) comes before avoir and is feminine, so add -e: mangée."
+      },
+      {
+        "prompt": "My parents have sold their house.",
+        "answer": [
+          "Mes parents ont vendu leur maison."
+        ],
+        "note": "With avoir and the object after the verb, there's no agreement: ont vendu."
+      },
+      {
+        "prompt": "The film? We saw it.",
+        "answer": [
+          "Le film ? Nous l'avons vu.",
+          "Le film ? On l'a vu."
+        ],
+        "note": "L' (le film) is masculine singular, so the participle doesn't change: vu."
+      },
+      {
+        "prompt": "We arrived together.",
+        "answer": [
+          "Nous sommes arrivés ensemble.",
+          "Nous sommes arrivées ensemble.",
+          "On est arrivés ensemble.",
+          "On est arrivées ensemble.",
+          "On est arrivé ensemble."
+        ],
+        "note": "With être, the participle agrees with nous: arrivés, or arrivées for women only."
+      },
+      {
+        "prompt": "Those photos? I took them in Rome.",
+        "answer": [
+          "Ces photos ? Je les ai prises à Rome.",
+          "Les photos ? Je les ai prises à Rome."
+        ],
+        "note": "Les (ces photos) comes before avoir and is feminine plural: prises."
+      },
+      {
+        "prompt": "The children went to bed early.",
+        "answer": [
+          "Les enfants se sont couchés tôt."
+        ],
+        "note": "Reflexive verbs take être and agree with the subject: les enfants se sont couchés."
       }
     ]
   }

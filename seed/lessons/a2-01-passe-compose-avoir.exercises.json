@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Put the verb in brackets into the passé composé: avoir + past participle.",
     "items": [
       {
         "prompt": "Hier soir, j'___ un film. (regarder, passé composé)",
@@ -10,7 +10,7 @@
           "ai regardé"
         ],
         "en": "Last night I watched a film.",
-        "note": ""
+        "note": "Passé composé is avoir + participle; -er verbs make the participle in -é: j'ai regardé."
       },
       {
         "prompt": "Tu ___ le train de huit heures ? (prendre, passé composé)",
@@ -18,7 +18,7 @@
           "as pris"
         ],
         "en": "Did you take the eight o'clock train?",
-        "note": ""
+        "note": "Prendre has an irregular participle, pris; with tu, avoir is as."
       },
       {
         "prompt": "Nous ___ nos billets au guichet. (acheter, passé composé)",
@@ -26,7 +26,7 @@
           "avons acheté"
         ],
         "en": "We bought our tickets at the ticket office.",
-        "note": ""
+        "note": "With nous, avoir is avons; -er verbs make the participle in -é: acheté."
       },
       {
         "prompt": "Elle ___ son avion ce matin. (rater, passé composé)",
@@ -34,7 +34,7 @@
           "a raté"
         ],
         "en": "She missed her plane this morning.",
-        "note": ""
+        "note": "With elle, avoir is a; -er verbs make the participle in -é: raté."
       },
       {
         "prompt": "Ils ___ deux heures à l'aéroport. (attendre, passé composé)",
@@ -42,7 +42,7 @@
           "ont attendu"
         ],
         "en": "They waited two hours at the airport.",
-        "note": ""
+        "note": "-re verbs make the participle in -u: attendre → attendu."
       },
       {
         "prompt": "J'___ un très bon voyage. (faire, passé composé)",
@@ -50,7 +50,7 @@
           "ai fait"
         ],
         "en": "I had a very good trip.",
-        "note": ""
+        "note": "Faire has an irregular participle: fait."
       },
       {
         "prompt": "On ___ la mer depuis l'avion. (voir, passé composé)",
@@ -58,7 +58,7 @@
           "a vu"
         ],
         "en": "We saw the sea from the plane.",
-        "note": ""
+        "note": "Voir has an irregular participle, vu; on takes the il form: on a vu."
       },
       {
         "prompt": "Nous ___ un café sur le quai. (boire, passé composé)",
@@ -66,7 +66,7 @@
           "avons bu"
         ],
         "en": "We drank a coffee on the platform.",
-        "note": ""
+        "note": "Boire has an irregular participle: bu."
       },
       {
         "prompt": "Il ___ les bagages dans le taxi. (mettre, passé composé)",
@@ -74,7 +74,7 @@
           "a mis"
         ],
         "en": "He put the luggage in the taxi.",
-        "note": ""
+        "note": "Mettre has an irregular participle: mis."
       },
       {
         "prompt": "Vous ___ beau temps à Nice ? (avoir, passé composé)",
@@ -82,7 +82,7 @@
           "avez eu"
         ],
         "en": "Did you have good weather in Nice?",
-        "note": ""
+        "note": "Avoir also takes avoir in the passé composé; its participle is eu: vous avez eu."
       },
       {
         "prompt": "Elles ___ leur séjour à Rome. (finir, passé composé)",
@@ -90,7 +90,7 @@
           "ont fini"
         ],
         "en": "They finished their stay in Rome.",
-        "note": ""
+        "note": "-ir verbs like finir make the participle in -i: fini."
       },
       {
         "prompt": "Mon père ___ pendant six heures. (conduire, passé composé)",
@@ -98,7 +98,7 @@
           "a conduit"
         ],
         "en": "My father drove for six hours.",
-        "note": ""
+        "note": "Conduire has an irregular participle: conduit."
       },
       {
         "prompt": "Tu ___ une carte postale à ta mère ? (écrire, passé composé)",
@@ -106,7 +106,7 @@
           "as écrit"
         ],
         "en": "Did you write a postcard to your mother?",
-        "note": ""
+        "note": "Écrire has an irregular participle: écrit."
       },
       {
         "prompt": "La compagnie ___ notre vol. (annuler, passé composé)",
@@ -114,7 +114,7 @@
           "a annulé"
         ],
         "en": "The airline cancelled our flight.",
-        "note": ""
+        "note": "A singular noun takes a; -er verbs make the participle in -é: annulé."
       },
       {
         "prompt": "Je ___ le métro ce matin. (prendre, passé composé, negative)",
@@ -122,7 +122,7 @@
           "n'ai pas pris"
         ],
         "en": "I didn't take the metro this morning.",
-        "note": ""
+        "note": "Ne ... pas goes around avoir, and ne becomes n' before ai: je n'ai pas pris."
       },
       {
         "prompt": "Nous ___ visiter le musée. (pouvoir, passé composé, negative)",
@@ -130,7 +130,450 @@
           "n'avons pas pu"
         ],
         "en": "We weren't able to visit the museum.",
-        "note": ""
+        "note": "Ne ... pas goes around avoir; pouvoir's participle is pu."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form to complete the passé composé.",
+    "items": [
+      {
+        "prompt": "Nous avons ___ la lettre.",
+        "options": [
+          "lit",
+          "lu",
+          "lire"
+        ],
+        "answer": [
+          "lu"
+        ],
+        "en": "We read the letter.",
+        "note": "Lire has an irregular participle: lu."
+      },
+      {
+        "prompt": "Tu as ___ ton passeport ?",
+        "options": [
+          "perdu",
+          "perds",
+          "perdre"
+        ],
+        "answer": [
+          "perdu"
+        ],
+        "en": "Have you lost your passport?",
+        "note": "-re verbs make the participle in -u: perdre → perdu."
+      },
+      {
+        "prompt": "Elle a ___ une robe rouge.",
+        "options": [
+          "choisit",
+          "choisir",
+          "choisi"
+        ],
+        "answer": [
+          "choisi"
+        ],
+        "en": "She chose a red dress.",
+        "note": "-ir verbs like choisir make the participle in -i: choisi."
+      },
+      {
+        "prompt": "J'ai ___ mon billet en ligne.",
+        "options": [
+          "réserve",
+          "réservé",
+          "réserver"
+        ],
+        "answer": [
+          "réservé"
+        ],
+        "en": "I booked my ticket online.",
+        "note": "-er verbs make the participle in -é: réservé."
+      },
+      {
+        "prompt": "Ils ont ___ les fenêtres.",
+        "options": [
+          "ouvri",
+          "ouvrir",
+          "ouvert"
+        ],
+        "answer": [
+          "ouvert"
+        ],
+        "en": "They opened the windows.",
+        "note": "Ouvrir has an irregular participle: ouvert."
+      },
+      {
+        "prompt": "Vous avez ___ la vérité ?",
+        "options": [
+          "dit",
+          "dis",
+          "dire"
+        ],
+        "answer": [
+          "dit"
+        ],
+        "en": "Did you tell the truth?",
+        "note": "Dire has an irregular participle: dit."
+      },
+      {
+        "prompt": "Hier, nous ___ au tennis.",
+        "options": [
+          "jouons",
+          "avons joué",
+          "jouer"
+        ],
+        "answer": [
+          "avons joué"
+        ],
+        "en": "Yesterday we played tennis.",
+        "note": "A finished action in the past takes the passé composé: avons joué."
+      },
+      {
+        "prompt": "Mes parents ___ un appartement à Lyon.",
+        "options": [
+          "a loué",
+          "avons loué",
+          "ont loué"
+        ],
+        "answer": [
+          "ont loué"
+        ],
+        "en": "My parents rented a flat in Lyon.",
+        "note": "A plural subject takes ont: mes parents ont loué."
+      },
+      {
+        "prompt": "Nous avons ___ partir tôt.",
+        "options": [
+          "du",
+          "dû",
+          "devu"
+        ],
+        "answer": [
+          "dû"
+        ],
+        "en": "We had to leave early.",
+        "note": "Devoir's participle is dû, with a circumflex."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the passé composé.",
+    "items": [
+      {
+        "prompt": "Tu (finir) ___ tes devoirs ?",
+        "answer": [
+          "as fini"
+        ],
+        "en": "Have you finished your homework?",
+        "note": "With tu, avoir is as; -ir verbs make the participle in -i: fini."
+      },
+      {
+        "prompt": "Mon frère (vendre) ___ sa voiture.",
+        "answer": [
+          "a vendu"
+        ],
+        "en": "My brother sold his car.",
+        "note": "-re verbs make the participle in -u: vendre → vendu."
+      },
+      {
+        "prompt": "Vous (être) ___ malade ?",
+        "answer": [
+          "avez été"
+        ],
+        "en": "Have you been ill?",
+        "note": "Être takes avoir in the passé composé; its participle is été."
+      },
+      {
+        "prompt": "Les enfants (dormir) ___ dans la voiture.",
+        "answer": [
+          "ont dormi"
+        ],
+        "en": "The children slept in the car.",
+        "note": "A plural noun takes ont; dormir makes the participle in -i: dormi."
+      },
+      {
+        "prompt": "Elle (vouloir) ___ payer l'addition.",
+        "answer": [
+          "a voulu"
+        ],
+        "en": "She wanted to pay the bill.",
+        "note": "Vouloir has an irregular participle: voulu."
+      },
+      {
+        "prompt": "On (oublier) ___ les clés.",
+        "answer": [
+          "a oublié"
+        ],
+        "en": "We forgot the keys.",
+        "note": "On takes the il form: on a oublié."
+      },
+      {
+        "prompt": "Je (ne pas / voir) ___ le film.",
+        "answer": [
+          "n'ai pas vu"
+        ],
+        "en": "I didn't see the film.",
+        "note": "Ne ... pas goes around avoir: je n'ai pas vu."
+      },
+      {
+        "prompt": "Ils (ne pas / répondre) ___ à mon message.",
+        "answer": [
+          "n'ont pas répondu"
+        ],
+        "en": "They didn't answer my message.",
+        "note": "Ne ... pas goes around avoir; -re verbs make the participle in -u."
+      },
+      {
+        "prompt": "Nous (ne pas / avoir) ___ de chance.",
+        "answer": [
+          "n'avons pas eu"
+        ],
+        "en": "We weren't lucky.",
+        "note": "Avoir's participle is eu; ne ... pas goes around avons."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the passé composé.",
+    "items": [
+      {
+        "prompt": "Je mange une pomme.",
+        "answer": [
+          "J'ai mangé une pomme."
+        ],
+        "en": "I ate an apple.",
+        "note": "Je becomes j' before ai; -er verbs make the participle in -é."
+      },
+      {
+        "prompt": "Nous prenons un taxi.",
+        "answer": [
+          "Nous avons pris un taxi."
+        ],
+        "en": "We took a taxi.",
+        "note": "Prendre has an irregular participle: pris."
+      },
+      {
+        "prompt": "Tu attends le bus.",
+        "answer": [
+          "Tu as attendu le bus."
+        ],
+        "en": "You waited for the bus.",
+        "note": "-re verbs make the participle in -u: attendu."
+      },
+      {
+        "prompt": "Elle lit le journal.",
+        "answer": [
+          "Elle a lu le journal."
+        ],
+        "en": "She read the newspaper.",
+        "note": "Lire has an irregular participle: lu."
+      },
+      {
+        "prompt": "Ils font les courses.",
+        "answer": [
+          "Ils ont fait les courses."
+        ],
+        "en": "They did the shopping.",
+        "note": "Faire has an irregular participle: fait."
+      },
+      {
+        "prompt": "Vous ouvrez la porte.",
+        "answer": [
+          "Vous avez ouvert la porte."
+        ],
+        "en": "You opened the door.",
+        "note": "Ouvrir has an irregular participle: ouvert."
+      },
+      {
+        "prompt": "On visite le château.",
+        "answer": [
+          "On a visité le château."
+        ],
+        "en": "We visited the castle.",
+        "note": "On takes the il form: on a visité."
+      },
+      {
+        "prompt": "Mes amis choisissent un restaurant.",
+        "answer": [
+          "Mes amis ont choisi un restaurant."
+        ],
+        "en": "My friends chose a restaurant.",
+        "note": "A plural noun takes ont; choisir makes the participle in -i: choisi."
+      },
+      {
+        "prompt": "Je ne trouve pas mes lunettes.",
+        "answer": [
+          "Je n'ai pas trouvé mes lunettes."
+        ],
+        "en": "I didn't find my glasses.",
+        "note": "In the negative, ne ... pas goes around avoir: je n'ai pas trouvé."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the passé composé. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'ai prendu le bus.",
+        "answer": [
+          "J'ai pris le bus."
+        ],
+        "en": "I took the bus.",
+        "note": "Prendre has an irregular participle: pris."
+      },
+      {
+        "prompt": "Nous avons finé le travail.",
+        "answer": [
+          "Nous avons fini le travail."
+        ],
+        "en": "We finished the work.",
+        "note": "-ir verbs make the participle in -i: fini."
+      },
+      {
+        "prompt": "Tu as attendé longtemps ?",
+        "answer": [
+          "Tu as attendu longtemps ?"
+        ],
+        "en": "Did you wait long?",
+        "note": "-re verbs make the participle in -u: attendu."
+      },
+      {
+        "prompt": "Il a mange une pizza.",
+        "answer": [
+          "Il a mangé une pizza."
+        ],
+        "en": "He ate a pizza.",
+        "note": "The participle of an -er verb ends in -é: mangé, not mange."
+      },
+      {
+        "prompt": "Je ai lu ce livre.",
+        "answer": [
+          "J'ai lu ce livre."
+        ],
+        "en": "I've read this book.",
+        "note": "Je becomes j' before ai: j'ai lu."
+      },
+      {
+        "prompt": "Elles a ouvert les cadeaux.",
+        "answer": [
+          "Elles ont ouvert les cadeaux."
+        ],
+        "en": "They opened the presents.",
+        "note": "With elles, avoir is ont."
+      },
+      {
+        "prompt": "Je n'ai vu pas Marie.",
+        "answer": [
+          "Je n'ai pas vu Marie."
+        ],
+        "en": "I didn't see Marie.",
+        "note": "Ne ... pas goes around avoir, so pas comes before the participle."
+      },
+      {
+        "prompt": "Vous avez faisé du ski ?",
+        "answer": [
+          "Vous avez fait du ski ?"
+        ],
+        "en": "Did you go skiing?",
+        "note": "Faire has an irregular participle: fait."
+      },
+      {
+        "prompt": "Ils ont voulé venir.",
+        "answer": [
+          "Ils ont voulu venir."
+        ],
+        "en": "They wanted to come.",
+        "note": "Vouloir has an irregular participle: voulu."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the passé composé.",
+    "items": [
+      {
+        "prompt": "I bought a new bike.",
+        "answer": [
+          "J'ai acheté un nouveau vélo.",
+          "J'ai acheté un vélo neuf."
+        ],
+        "note": "Je becomes j' before ai; -er verbs make the participle in -é: acheté."
+      },
+      {
+        "prompt": "We saw the Eiffel Tower.",
+        "answer": [
+          "Nous avons vu la tour Eiffel.",
+          "On a vu la tour Eiffel."
+        ],
+        "note": "Voir has an irregular participle: vu."
+      },
+      {
+        "prompt": "Did you finish your work?",
+        "answer": [
+          "Tu as fini ton travail ?",
+          "Est-ce que tu as fini ton travail ?",
+          "As-tu fini ton travail ?",
+          "Vous avez fini votre travail ?",
+          "Est-ce que vous avez fini votre travail ?",
+          "Avez-vous fini votre travail ?"
+        ],
+        "note": "-ir verbs like finir make the participle in -i: fini."
+      },
+      {
+        "prompt": "She didn't drink her coffee.",
+        "answer": [
+          "Elle n'a pas bu son café."
+        ],
+        "note": "Ne ... pas goes around avoir; boire's participle is bu."
+      },
+      {
+        "prompt": "They lost their keys.",
+        "answer": [
+          "Ils ont perdu leurs clés.",
+          "Elles ont perdu leurs clés.",
+          "Ils ont perdu leurs clefs.",
+          "Elles ont perdu leurs clefs."
+        ],
+        "note": "-re verbs make the participle in -u: perdu."
+      },
+      {
+        "prompt": "I wrote to my mother.",
+        "answer": [
+          "J'ai écrit à ma mère."
+        ],
+        "note": "Écrire has an irregular participle: écrit."
+      },
+      {
+        "prompt": "We had a problem.",
+        "answer": [
+          "Nous avons eu un problème.",
+          "On a eu un problème."
+        ],
+        "note": "Avoir's participle is eu: nous avons eu."
+      },
+      {
+        "prompt": "He put his coat on the bed.",
+        "answer": [
+          "Il a mis son manteau sur le lit."
+        ],
+        "note": "Mettre has an irregular participle: mis."
+      },
+      {
+        "prompt": "I didn't take any photos.",
+        "answer": [
+          "Je n'ai pas pris de photos.",
+          "Je n'ai pas pris de photo."
+        ],
+        "note": "Ne ... pas goes around avoir; after a negative, des becomes de."
       }
     ]
   }
