@@ -571,6 +571,41 @@ describe('buildSession', () => {
     }
   });
 
+  test("a due card from an exercise Check of an unseen lesson is reviewed; that lesson's Exercice 1 cards wait", async () => {
+    await pool.query(
+      `insert into lessons (slug, cefr_level, unit, sort_order, title, body_md) values ('a1-02-test', 'A1', 2, 0, 'Test', '# Test')`,
+    );
+    const { rows: exercises } = await pool.query(
+      `insert into exercises (lesson_slug, position, type, level, instruction)
+       values ('a1-02-test', 1, 'fill', 1, 'Complete.'), ('a1-02-test', 2, 'fill', 1, 'Complete again.')
+       returning id`,
+    );
+    const { rows: [first, checked] } = await pool.query(
+      `insert into items (kind, fr, en, prompt, lesson_slug, cefr_level, unit, pos, source, exercise_id)
+       values ('grammar_drill', 'ai', '{I have}', 'J''___ faim.', 'a1-02-test', 'A1', 2, 'drill', 'curated', $1),
+              ('grammar_drill', 'as', '{You have}', 'Tu ___ soif.', 'a1-02-test', 'A1', 2, 'drill', 'curated', $2)
+       returning id`,
+      [exercises[0].id, exercises[1].id],
+    );
+    await pool.query(`update settings set value = '20' where key = 'new_per_day'`);
+    try {
+      const earlier = new Date(NOV_6.getTime() - 2 * DAY_MS);
+      assert.equal(await rate(checked.id, earlier), 'created');
+      await pool.query(`update cards set due = $2 where item_id = $1`, [checked.id, earlier]);
+
+      const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
+      assert.equal(s.lesson.slug, 'a1-01-etre');
+      assert.ok((await drillCardOf(first.id)), "introduceItems made the unseen lesson's Exercice 1 card");
+      const later = s.reviews.filter((c) => c.lessonSlug === 'a1-02-test');
+      assert.deepEqual(later.map((c) => c.itemId), [checked.id]);
+      assert.equal(s.stats.dueToday, lessonDrills + 1);
+    } finally {
+      await pool.query(`update settings set value = '12' where key = 'new_per_day'`);
+      await pool.query(`delete from items where lesson_slug = 'a1-02-test'`);
+      await pool.query(`delete from lessons where slug = 'a1-02-test'`);
+    }
+  });
+
   test('reviews are capped at 150', async () => {
     await introduceItems(pool, NOV_6, TZ);
     const { rows } = await pool.query(

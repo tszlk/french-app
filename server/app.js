@@ -1,6 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import express from 'express';
 import { chatRoutes } from './routes/chat.js';
+import { exercisesRoutes } from './routes/exercises.js';
 import { feedbackRoutes } from './routes/feedback.js';
 import { healthRoutes } from './routes/health.js';
 import { lessonsRoutes } from './routes/lessons.js';
@@ -23,7 +24,7 @@ export function createApp({ pool, llm, config, logError = console.error, devRout
   app.use(
     '/api',
     sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps),
-    lessonsRoutes(deps), pairsRoutes(deps), readingRoutes(deps), libraryRoutes(deps), feedbackRoutes(deps),
+    lessonsRoutes(deps), exercisesRoutes(deps), pairsRoutes(deps), readingRoutes(deps), libraryRoutes(deps), feedbackRoutes(deps),
     chatRoutes(deps), reportRoutes(deps),
   );
   if (devRoutes) app.use('/api', devLevelRoutes(deps));

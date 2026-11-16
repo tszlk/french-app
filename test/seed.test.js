@@ -270,6 +270,34 @@ describe('applySeed', () => {
     }
   });
 
+  test('an exercise with attempts is kept, with its lesson, even when none of its items has a card', async () => {
+    const exercise5 = async () => (await pool.query(
+      `select id from exercises where lesson_slug = 'a1-01-etre' and position = 5`,
+    )).rows;
+    const [kept] = await exercise5();
+    const { rows: [attempt] } = await pool.query(
+      `insert into exercise_attempts (exercise_id, total, pending) values ($1, 6, '{1}') returning id`, [kept.id],
+    );
+    const without = structuredClone(seed);
+    without.lessons[0].exercises.pop();
+    const noLessons = { ...structuredClone(seed), lessons: [] };
+    try {
+      const counts = await applySeed(pool, without);
+      assert.deepEqual(counts.removed, { items: 6, lessons: 0, exercises: 0, pairs: 0, readings: 0 });
+      assert.deepEqual(await exercise5(), [kept]);
+
+      const gone = await applySeed(pool, noLessons);
+      assert.equal(gone.removed.exercises, 4, 'every exercise but the one with an attempt');
+      assert.equal(gone.removed.lessons, 0, 'the lesson stays while one of its exercises does');
+      assert.deepEqual(await exercise5(), [kept]);
+      const { rows } = await pool.query('select id from exercise_attempts where id = $1', [attempt.id]);
+      assert.deepEqual(rows, [{ id: attempt.id }]);
+    } finally {
+      await pool.query('truncate exercise_attempts restart identity');
+      await applySeed(pool, seed);
+    }
+  });
+
   test('keeps unit item fields, alt_fr and homographs with different pos', async () => {
     const { rows: [item] } = await pool.query(
       `select kind, alt_fr, en, gender, cefr_level, unit, lesson_slug, prompt from items where fr = 'enchanté'`,

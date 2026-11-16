@@ -71,18 +71,15 @@ describe('lessons', () => {
     assert.equal(typeof body[0].title, 'string');
   });
 
-  test('GET /api/lessons/a1-01-etre returns the lesson with ≥ 10 drills', async () => {
+  test('GET /api/lessons/a1-01-etre returns the lesson with its exercises', async () => {
     const { status, body } = await call('GET', '/api/lessons/a1-01-etre');
     assert.equal(status, 200);
     assert.equal(body.slug, 'a1-01-etre');
     assert.equal(body.level, 'A1');
     assert.equal(typeof body.title, 'string');
     assert.ok(body.bodyMd.length > 0);
-    // Until the route returns exercises, drills holds the items of every exercise.
-    assert.ok(body.drills.every((drill) => drill.prompt && drill.answers.length >= 1));
-    const fills = body.drills.filter((drill) => drill.prompt.includes('___'));
-    assert.ok(fills.length >= 10);
-    for (const drill of fills) assert.equal(typeof drill.en, 'string');
+    assert.equal(body.exercises.length, 5);
+    assert.ok(body.exercises[0].items.length >= 10);
   });
 
   test('an unknown lesson is 404', async () => {

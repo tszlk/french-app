@@ -184,9 +184,10 @@ async function newItemRows(pool, levels) {
 }
 
 // Cards kept out of the reviews and the forecast (alias c for cards, i for items): the recog
-// and prod cards of pending words ($a), and the drills of lessons not yet shown ($b).
+// and prod cards of pending words ($a), and the drills of lessons not yet shown ($b). A drill card
+// made by an exercise Check is never held: the learner has already done that exercise.
 const HELD_BACK = (a, b) => `not (c.direction <> 'drill' and c.item_id = any($${a}::int[]))
-  and not (c.direction = 'drill' and coalesce(i.lesson_slug = any($${b}::text[]), false))`;
+  and not (c.direction = 'drill' and not c.from_exercise and coalesce(i.lesson_slug = any($${b}::text[]), false))`;
 
 async function dueReviews(pool, now, tz, held) {
   const { rows } = await pool.query(

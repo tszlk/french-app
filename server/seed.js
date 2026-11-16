@@ -382,8 +382,8 @@ const UPSERT_READING = `
   on conflict (cefr_level, title) where source = 'curated' do update set body_fr = excluded.body_fr, body_en = excluded.body_en`;
 
 // Removes curated content the seed no longer has, unless the learner's progress refers to it:
-// items with cards, exercises with carded items, lessons whose items remain, pair sets with trials
-// and readings already read.
+// items with cards, exercises with carded items or attempts, lessons whose items or exercises remain,
+// pair sets with trials and readings already read.
 async function pruneSeed(client, seed, itemIds) {
   const rowCount = async (sql, params) => (await client.query(sql, params)).rowCount;
   const exerciseKeys = seed.lessons.flatMap((l) => l.exercises.map((_, i) => [l.slug, i + 1]));
@@ -399,13 +399,15 @@ async function pruneSeed(client, seed, itemIds) {
     exercises: await rowCount(
       `delete from exercises e
         where (e.lesson_slug, e.position) not in (select * from unnest($1::text[], $2::int[]))
-          and not exists (select 1 from items i join cards c on c.item_id = i.id where i.exercise_id = e.id)`,
+          and not exists (select 1 from items i join cards c on c.item_id = i.id where i.exercise_id = e.id)
+          and not exists (select 1 from exercise_attempts a where a.exercise_id = e.id)`,
       [exerciseKeys.map(([slug]) => slug), exerciseKeys.map(([, position]) => position)],
     ),
     lessons: await rowCount(
       `delete from lessons l
         where not (l.slug = any($1::text[]))
-          and not exists (select 1 from items i where i.lesson_slug = l.slug)`,
+          and not exists (select 1 from items i where i.lesson_slug = l.slug)
+          and not exists (select 1 from exercises e where e.lesson_slug = l.slug)`,
       [seed.lessons.map((l) => l.slug)],
     ),
     pairs: await rowCount(
