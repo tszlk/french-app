@@ -7,11 +7,12 @@ import { createPool, ensureDatabase, maskUrl, migrate } from '../server/db.js';
 import { downloadOnce } from '../server/importers.js';
 import { loadLemmatizer, parseLexiqueForms, resetLemmatizer, saveWordForms } from '../server/readings/lemmas.js';
 import {
-  USER_AGENT, backfillCuratedLemmas, runSources, storybooksSource, storyweaverSource, vikidiaSource, wikisourceSource,
-  withUserAgent,
+  REQUEST_TIMEOUT_MS, USER_AGENT, backfillCuratedLemmas, runSources, storybooksSource, storyweaverSignIn, storyweaverSource,
+  vikidiaSource, wikisourceSource, withUserAgent,
 } from '../server/readings/import.js';
 import { envLine } from './env-file.js';
 import { ask, askSecret } from './prompt.js';
+import { storyweaverLogin } from './storyweaver-login.js';
 
 const LEXIQUE_URL = 'http://www.lexique.org/databases/Lexique383/Lexique383.tsv';
 const DATA_DIR = fileURLToPath(new URL('../data/', import.meta.url));
@@ -29,28 +30,19 @@ async function saveToEnv(values) {
   await writeFile(ENV_PATH, text);
 }
 
-// StoryWeaver needs a free account: asked for once in a terminal and kept in .env. Returns why
-// StoryWeaver is skipped, or null.
-async function storyweaverLogin() {
-  if (process.env.STORYWEAVER_EMAIL && process.env.STORYWEAVER_PASSWORD) return null;
-  if (!process.stdin.isTTY) {
-    return 'no STORYWEAVER_EMAIL / STORYWEAVER_PASSWORD in .env, and this is not a terminal to ask in';
-  }
-  console.log('StoryWeaver needs a free account (https://storyweaver.org.in). Press Enter to skip it.');
-  const rl = createInterface({ input: process.stdin, output: process.stdout });
-  try {
-    const email = await ask(rl, 'StoryWeaver email: ');
-    if (!email) return 'no account given';
-    const password = await askSecret(rl, 'StoryWeaver password (typing is hidden): ');
-    if (!password) return 'no password given';
-    await saveToEnv({ STORYWEAVER_EMAIL: email, STORYWEAVER_PASSWORD: password });
-    process.env.STORYWEAVER_EMAIL = email;
-    process.env.STORYWEAVER_PASSWORD = password;
-    console.log('Saved STORYWEAVER_EMAIL / STORYWEAVER_PASSWORD to .env.');
-    return null;
-  } finally {
-    rl.close();
-  }
+function checkStoryweaver() {
+  const http = withUserAgent((url, init) => fetch(url, { ...init, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) }));
+  return storyweaverLogin({
+    env: process.env,
+    interactive: Boolean(process.stdin.isTTY),
+    openPrompt() {
+      const rl = createInterface({ input: process.stdin, output: process.stdout });
+      return { ask: (q) => ask(rl, q), askSecret: (q) => askSecret(rl, q), close: () => rl.close() };
+    },
+    signIn: async (email, password) => Boolean(await storyweaverSignIn(http, email, password)),
+    save: saveToEnv,
+    log: console.log,
+  });
 }
 
 const config = loadConfig();
@@ -72,7 +64,7 @@ try {
   resetLemmatizer();
   const lz = await loadLemmatizer(pool);
 
-  const skipStoryweaver = await storyweaverLogin();
+  const skipStoryweaver = await checkStoryweaver();
   const ctx = { fetchImpl: fetch, dataDir: DATA_DIR, env: process.env, userAgent: USER_AGENT, lz, log: console.log };
   const sources = [storybooksSource(ctx), ...(skipStoryweaver ? [] : [storyweaverSource(ctx)]), vikidiaSource(ctx), wikisourceSource(ctx)];
   if (skipStoryweaver) console.log(`StoryWeaver: skipped — ${skipStoryweaver}.`);

@@ -1,4 +1,4 @@
-// Plain text out of MediaWiki and ePub HTML: paragraphs separated by a blank line.
+// Plain text out of MediaWiki and StoryWeaver HTML: paragraphs separated by a blank line.
 
 const ENTITIES = {
   amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: '\u00a0',

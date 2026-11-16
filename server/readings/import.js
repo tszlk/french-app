@@ -4,7 +4,7 @@ import { downloadOnce } from '../importers.js';
 import { textLemmas } from './lemmas.js';
 import { openZim } from './zim.js';
 import { parseStorybook } from './sources/storybooks.js';
-import { parseEpub } from './sources/storyweaver.js';
+import { parseStoryweaverRead } from './sources/storyweaver.js';
 import { vikidiaArticle } from './sources/vikidia.js';
 import { wikisourceText } from './sources/wikisource.js';
 
@@ -295,15 +295,37 @@ function cookieJar() {
   };
 }
 
-// The first `downloadLinks` array anywhere in a reply.
-function findDownloadLinks(value) {
-  if (!value || typeof value !== 'object') return null;
-  if (Array.isArray(value.downloadLinks)) return value.downloadLinks;
-  for (const child of Object.values(value)) {
-    const found = findDownloadLinks(child);
-    if (found) return found;
+// Requests to StoryWeaver (paths are relative to it) with its session cookie; no other origin gets it.
+function storyweaverSession(http) {
+  const jar = cookieJar();
+  return async (url, init = {}) => {
+    const href = new URL(url, SW);
+    const own = href.origin === SW;
+    const headers = { Accept: 'application/json', ...init.headers };
+    if (own && jar.header()) headers.Cookie = jar.header();
+    const res = await http(href.href, { ...init, headers });
+    if (own) jar.take(res);
+    return res;
+  };
+}
+
+// Signs in and returns the logged-in session's request function; null when StoryWeaver turns the
+// email or password down.
+export async function storyweaverSignIn(http, email, password) {
+  const request = storyweaverSession(http);
+  const url = '/node/api/v1/users/sign_in';
+  const res = await request(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ user: { email, password } }),
+  });
+  if (res.status === 401) {
+    await res.body?.cancel();
+    return null;
   }
-  return null;
+  const reply = await (await ok(res, url)).json().catch(() => null);
+  const signedIn = typeof reply?.user?.email === 'string' && reply.user.email.toLowerCase() === email.toLowerCase();
+  return signedIn ? request : null;
 }
 
 export function storyweaverSource(ctx) {
@@ -315,21 +337,9 @@ export function storyweaverSource(ctx) {
       const password = env.STORYWEAVER_PASSWORD;
       if (!email || !password) throw new Error(STORYWEAVER_LOGIN_FAILED);
       const limit = limitOf(env.STORYWEAVER_LIMIT, STORYWEAVER_LIMIT);
-      const jar = cookieJar();
-      const request = async (url, init = {}) => {
-        const headers = { Accept: 'application/json', ...init.headers };
-        if (jar.header()) headers.Cookie = jar.header();
-        const res = await http(new URL(url, SW).href, { ...init, headers });
-        jar.take(res);
-        return res;
-      };
+      const request = await storyweaverSignIn(http, email, password);
+      if (!request) throw new Error(STORYWEAVER_LOGIN_FAILED);
       const json = async (url) => (await ok(await request(url), url)).json();
-
-      const login = await request('/api/v1/users/sign_in', {
-        method: 'POST',
-        body: new URLSearchParams({ 'api_v1_user[email]': email, 'api_v1_user[password]': password, 'api_v1_user[remember_me]': 'false' }),
-      });
-      if (!login.ok || !(await login.text()).includes(email)) throw new Error(STORYWEAVER_LOGIN_FAILED);
 
       const books = [];
       for (let page = 1; books.length < limit; page++) {
@@ -341,19 +351,15 @@ export function storyweaverSource(ctx) {
       }
 
       await eachItem(books.slice(0, limit), log, (b) => b.slug, async (book) => {
-        const links = findDownloadLinks(await json(`/node/api/v1/stories/${encodeURIComponent(book.slug)}/translations_and_videos`)) ?? [];
-        const link = links.find((l) => String(l.type).toLowerCase() === 'epub');
-        const href = link && (link.href ?? link.url ?? link.link);
-        if (!href) throw new Error('no ePub download');
-        const res = await ok(await request(href, { headers: { Accept: '*/*' } }), href);
-        const story = parseEpub(Buffer.from(await res.arrayBuffer()));
+        const story = parseStoryweaverRead(await json(`/api/v1/stories/${encodeURIComponent(book.slug)}/read`));
+        if (!story.text) throw new Error('no story text');
         await emit({
           source: 'storyweaver',
           sourceId: book.slug,
-          title: book.title || story.title,
+          title: book.title || story.title || book.slug,
           bodyFr: story.text,
           sourceUrl: `${SW}/en/stories/${book.slug}`,
-          credits: story.credits || (book.authors ?? []).map((a) => a.name).join(', '),
+          credits: story.credits,
           ...CC_BY,
           sourceLevel: book.level ? `StoryWeaver ${book.level}` : null,
           cefrLevel: cefrLevel('storyweaver', book.level),

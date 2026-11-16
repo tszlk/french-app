@@ -57,3 +57,10 @@ test('ask returns the trimmed answer and rejects when input closes first', async
   rl.close();
   await assert.rejects(pending, /Input closed/);
 });
+
+test('Ctrl+C at a question rejects it', async () => {
+  const { input, rl } = fakeTerminal();
+  const pending = askSecret(rl, 'Password: ');
+  input.write('\u0003');
+  await assert.rejects(pending, /Input closed/);
+});

@@ -1,27 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { readZip } from '../server/readings/zip.js';
 import { htmlToText } from '../server/readings/html-text.js';
 import { parseStorybook } from '../server/readings/sources/storybooks.js';
-import { parseEpub } from '../server/readings/sources/storyweaver.js';
+import { parseStoryweaverRead } from '../server/readings/sources/storyweaver.js';
 import { vikidiaArticle } from '../server/readings/sources/vikidia.js';
 import { wikisourceText } from '../server/readings/sources/wikisource.js';
-import { buildZip } from './helpers/zip-builder.js';
 
 const read = (name) => readFileSync(new URL(`./fixtures/readings/${name}`, import.meta.url), 'utf8');
-const asText = (zip) => Object.fromEntries([...zip].map(([name, data]) => [name, data.toString('utf8')]));
-
-test('readZip reads stored and deflated entries', () => {
-  const files = { 'a.txt': 'x', 'dossier/été.xhtml': '<p>Il fait très chaud.</p>'.repeat(20) };
-  assert.deepEqual(asText(readZip(buildZip(files, { deflate: false }))), files);
-  assert.deepEqual(asText(readZip(buildZip(files, { deflate: true }))), files);
-});
-
-test('readZip skips directory entries and rejects a file that is not a zip', () => {
-  assert.deepEqual([...readZip(buildZip({ 'OEBPS/': '', 'OEBPS/a.txt': 'x' })).keys()], ['OEBPS/a.txt']);
-  assert.throws(() => readZip(Buffer.from('Bonjour, ceci est un fichier texte.')), /not a zip file/);
-});
 
 test('htmlToText keeps paragraphs, drops scripts, tables, references, and decodes entities', () => {
   assert.equal(htmlToText('<p>L&#8217;eau&nbsp;!</p><table><tr><td>x</td></tr></table><p>Il <b>pleut</b><sup class="reference">[1]</sup>.</p><script>x</script>'),
@@ -62,28 +48,37 @@ test('parseStorybook reads the English original too', () => {
   assert.equal(s.licence, 'CC BY 4.0');
 });
 
-const page = (body) => `<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>Page</title></head><body>${body}</body></html>`;
+// pages: [pageType, pagePostion, html]
+const swReply = (pages, data = {}) => ({
+  ok: true,
+  data: { level: '1', slug: 'x', ...data, pages: pages.map(([pageType, pagePostion, html]) => ({ pageId: pagePostion, pagePostion, pageType, isLastStoryPage: false, html })) },
+});
 
-test('parseEpub follows the spine and drops attribution pages', () => {
-  const buf = buildZip({
-    mimetype: 'application/epub+zip',
-    'META-INF/container.xml': '<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>',
-    'OEBPS/content.opf': `<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="2.0">
-      <metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Le gros roi</dc:title><dc:creator opf:role="aut">A</dc:creator><dc:creator>B</dc:creator></metadata>
-      <manifest>
-        <item id="attrib" href="attrib.xhtml" media-type="application/xhtml+xml"/>
-        <item href="Text/p2.xhtml" id="p2" media-type="application/xhtml+xml"/>
-        <item id="p1" href="p1.xhtml" media-type="application/xhtml+xml"/>
-        <item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>
-      </manifest>
-      <spine toc="ncx"><itemref idref="p1"/><itemref idref="p2"/><itemref idref="attrib"/></spine>
-    </package>`,
-    'OEBPS/p1.xhtml': page('<p>Le roi court.</p>'),
-    'OEBPS/Text/p2.xhtml': page('<div><img src="chien.jpg"/></div><p>Le chien aussi.</p>'),
-    'OEBPS/attrib.xhtml': page('<p>This book was made possible by Pratham Books. It is licensed under a Creative Commons license. Read more stories on StoryWeaver.</p>'),
-    'OEBPS/cover.xhtml': page('<p>Couverture</p>'),
-  });
-  assert.deepEqual(parseEpub(buf), { title: 'Le gros roi', text: 'Le roi court.\n\nLe chien aussi.', credits: 'A, B' });
+test('parseStoryweaverRead: story pages without page counters, credits from the front cover', () => {
+  const s = parseStoryweaverRead(JSON.parse(read('storyweaver-read.json')));
+  assert.equal(s.title, 'Le gros roi et le chien maigre');
+  assert.equal(s.text, 'Voici un gros roi.\n\nLe gros roi a un chien maigre.\n\nLe gros roi et son chien maigre partent faire une promenade.\n\n'
+    + 'Le gros roi est devenu tout maigre.');
+  assert.equal(s.credits, 'Texte : Parismita · Illustrations : Parismita · Traduction : Sak Untala');
+});
+
+test('parseStoryweaverRead orders pages by position and joins several names', () => {
+  const s = parseStoryweaverRead(swReply([
+    ['StoryPage', 3, '<p>Deux.</p><div class="page_number">3/3</div>'],
+    ['BackCoverPage', 4, '<p>Pratham Books goes digital.</p>'],
+    ['FrontCoverPage', 1, '<p>Le titre</p><p>Author: A</p><p>Author: B</p><p>Illustrator: C, D</p>'],
+    ['StoryPage', 2, '<p>Un.</p><p>2 / 3</p>'],
+  ]));
+  assert.deepEqual(s, { title: 'Le titre', text: 'Un.\n\nDeux.', credits: 'Texte : A, B · Illustrations : C, D' });
+});
+
+test('parseStoryweaverRead falls back to the listed authors, then to the publisher', () => {
+  const pages = [['FrontCoverPage', 1, '<p>Titre</p>'], ['StoryPage', 2, '<p>Un.</p>']];
+  assert.equal(parseStoryweaverRead(swReply(pages, { authors: [{ name: 'Sak Untala', id: 1 }, 'Rina'] })).credits, 'Sak Untala, Rina');
+  assert.equal(parseStoryweaverRead(swReply(pages, { authors: [] })).credits, 'StoryWeaver (Pratham Books)');
+  const bare = parseStoryweaverRead(swReply([['StoryPage', 1, '<p>Un.</p>']]));
+  assert.deepEqual(bare, { title: null, text: 'Un.', credits: 'StoryWeaver (Pratham Books)' });
+  assert.equal(parseStoryweaverRead({ ok: false }).text, '');
 });
 
 const sentence = 'Le petit chat noir dort sur le tapis rouge.';

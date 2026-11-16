@@ -1,54 +1,31 @@
-import path from 'node:path';
-import { readZip } from '../zip.js';
-import { decodeEntities, htmlToText } from '../html-text.js';
+import { htmlToText } from '../html-text.js';
 
-// A StoryWeaver ePub: the story pages in spine order, without the attribution pages at the end.
+// A StoryWeaver `/api/v1/stories/<slug>/read` reply: the story pages in order, without their `2/10`
+// page counters. The front cover has the title and `Author: …` style credit lines.
 
-const ATTRIBUTION = /Creative Commons|storyweaver\.org/i;
+const CREDITS = [['Author', 'Texte'], ['Illustrator', 'Illustrations'], ['Translator', 'Traduction']];
+const PAGE_COUNTER = /^\d+\s*\/\s*\d+$/;
+const FALLBACK_CREDITS = 'StoryWeaver (Pratham Books)';
 
-const attr = (tag, name) => tag.match(new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`))?.slice(1).find((v) => v !== undefined);
-const textOf = (xml, tag) => [...xml.matchAll(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)</${tag}>`, 'g'))]
-  .map((m) => decodeEntities(m[1].replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim())
-  .filter(Boolean);
+const lines = (page) => (page ? htmlToText(page.html ?? '').split('\n\n') : []);
 
-function decodeHref(href) {
-  try {
-    return decodeURIComponent(href);
-  } catch {
-    return href;
+export function parseStoryweaverRead(json) {
+  const pages = [...(json?.data?.pages ?? [])].sort((a, b) => a.pagePostion - b.pagePostion);
+  const text = pages
+    .filter((p) => p.pageType === 'StoryPage')
+    .map((p) => lines(p).filter((line) => !PAGE_COUNTER.test(line)).join('\n\n'))
+    .filter(Boolean)
+    .join('\n\n');
+
+  const front = lines(pages.find((p) => p.pageType === 'FrontCoverPage'));
+  const names = new Map();
+  for (const line of front) {
+    const [, key, value] = line.match(/^(\w+)\s*:\s*(.+)$/) ?? [];
+    if (CREDITS.some(([k]) => k === key)) names.set(key, [...(names.get(key) ?? []), value.trim()]);
   }
-}
+  const authors = (json?.data?.authors ?? []).map((a) => (typeof a === 'string' ? a : a?.name)).filter(Boolean);
+  const credits = CREDITS.filter(([key]) => names.has(key)).map(([key, label]) => `${label} : ${names.get(key).join(', ')}`).join(' · ')
+    || authors.join(', ') || FALLBACK_CREDITS;
 
-function entry(files, name) {
-  const data = files.get(name);
-  if (!data) throw new Error(`ePub is missing ${name}`);
-  return data.toString('utf8');
-}
-
-export function parseEpub(buffer) {
-  const files = readZip(buffer);
-  const rootfile = entry(files, 'META-INF/container.xml').match(/<rootfile\b[^>]*>/)?.[0];
-  const opfPath = rootfile && attr(rootfile, 'full-path');
-  if (!opfPath) throw new Error('ePub container.xml names no package file');
-  const opf = entry(files, opfPath);
-
-  const hrefs = new Map();
-  for (const [item] of opf.matchAll(/<item\b[^>]*>/g)) {
-    const id = attr(item, 'id');
-    const href = attr(item, 'href');
-    if (id && href) hrefs.set(id, path.posix.join(path.posix.dirname(opfPath), decodeHref(decodeEntities(href).split('#')[0])));
-  }
-
-  const pages = [];
-  for (const [ref] of opf.matchAll(/<itemref\b[^>]*>/g)) {
-    const href = hrefs.get(attr(ref, 'idref'));
-    if (!href || !files.has(href)) continue;
-    const xhtml = files.get(href).toString('utf8');
-    const body = xhtml.match(/<body\b[^>]*>([\s\S]*)<\/body>/i)?.[1] ?? xhtml;
-    if (ATTRIBUTION.test(body)) continue;
-    const text = htmlToText(body);
-    if (text) pages.push(text);
-  }
-
-  return { title: textOf(opf, 'dc:title')[0] ?? '', text: pages.join('\n\n'), credits: textOf(opf, 'dc:creator').join(', ') };
+  return { title: front[0] || null, text, credits };
 }

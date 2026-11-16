@@ -1,13 +1,19 @@
 // Terminal questions for the setup scripts. They take a `node:readline` interface: readline/promises
 // writes through a private method, so muting its `_writeToOutput` hides nothing.
 
-// Resolves with the trimmed answer; rejects when the interface closes first (Ctrl+C).
+// Resolves with the trimmed answer; rejects when the input closes first or on Ctrl+C.
 export function ask(rl, question) {
   return new Promise((resolve, reject) => {
-    const onClose = () => reject(new Error('Input closed.'));
+    const onClose = () => {
+      rl.off('SIGINT', onInterrupt);
+      reject(new Error('Input closed.'));
+    };
+    const onInterrupt = () => rl.close();
     rl.once('close', onClose);
+    rl.once('SIGINT', onInterrupt);
     rl.question(question, (answer) => {
       rl.off('close', onClose);
+      rl.off('SIGINT', onInterrupt);
       resolve(answer.trim());
     });
   });

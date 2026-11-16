@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "data": {
+    "authors": [
+      {
+        "name": "Sak Untala",
+        "id": 3635,
+        "slug": "3635-sak-untala"
+      }
+    ],
+    "level": "1",
+    "slug": "4252-fat-king-thin-dog",
+    "frontStoryPagePosition": 2,
+    "pages": [
+      {
+        "pageId": 48566,
+        "pagePostion": 1,
+        "pageType": "FrontCoverPage",
+        "isLastStoryPage": false,
+        "html": "<div class=\"page-container-portrait story-page english\" id=\"storyReader\">  \n  <div class='fc_v_iT66_cB33 has_illustration illustration'>\n      \n  </div>\n  <div  class='fc_v_iT66_cB33 content front-cover-page'>\n\t<div class=\"logo-level\">\n    <div class=\"pub-logo pub_story_logo\">\n      \n    </div>\n\t\t\n  </div>\n\t<div class=\"cover-text\"  >\n\t<div class=\"textual\">\n  <p class=\"cover_title english \"><b>Le gros roi et le chien maigre</b></p>\n    <p class=\"cover_attribution english \">\n      Original Publisher:\n        <span class=\"contributor_attribution authors english english\">\n          Pratham Books\n        </span>\n    </p>\n  <p class=\"cover_attribution english \">\n      Author:\n      <span id=\"author_names\" class=\"contributor_attribution authors english english\">\n        Parismita\n      </span>\n  </p>\n  <p class=\"cover_attribution english \">\n    Illustrator:\n      <span class=\"contributor_attribution illustrators english english\">\n        Parismita\n      </span>\n   </p>\n  <p class=\"cover_attribution english \">\n    Translator:\n      <span class=\"contributor_attribution authors derivation_authors english english\">\n        Sak Untala\n      </span>\n   </p>\n\t</div>\n</div>\n</div>\n\n</div>\n"
+      },
+      {
+        "pageId": 48567,
+        "pagePostion": 2,
+        "pageType": "StoryPage",
+        "isLastStoryPage": false,
+        "html": "<div class=\"page-container-portrait story-page english\" id=\"storyReader\">  \n  <div class='sp_v_iT75_cB25 has_illustration illustration'>\n      \n  </div>\n  \n  <div id=\"pb-dictionary-loder\" class=\"pb-dictionary__loader\"></div>\n  <div id=\"pb-dictionary-tool-tip\" class=\"true pb-dictionary-tool-tip--padding\" ></div>\n<div class=' text-font-normal english sp_v_iT75_cB25 content ' dir=\"auto\">\n    <p class=\"wysiwyg-text-align-center\"><span class=\"text-font-normal\"><span class=\"text-font-large\">Voici un gros roi.</span></span></p>\n</div>\n  <div class=\"page_number english\">2/8</div>\n\n  <svg style=\"width:100%; height: 100%; position: absolute; top: 0; left: 0;\" viewbox=\"0 0 100 100\" preserveAspectRatio=\"none\" >\n  </svg>\n\n\n<script type=\"text/javascript\">\n  $(document).ready(function() {\n    var story_editor = new StoryEditor(new StoryEditorPage(), new StoryEditorService());\n    var dictionary = new HTMLContent();\n    if(story_editor.is_translate()) {\n      dictionary.init(document.getElementById(\"dictionaryStoryReader\"));\n    }\n  });\n</script>\n\n</div>\n"
+      },
+      {
+        "pageId": 48568,
+        "pagePostion": 3,
+        "pageType": "StoryPage",
+        "isLastStoryPage": false,
+        "html": "<div class=\"page-container-portrait story-page english\" id=\"storyReader\">  \n  <div class='sp_v_iT75_cB25 has_illustration illustration'>\n      \n  </div>\n  \n  <div id=\"pb-dictionary-loder\" class=\"pb-dictionary__loader\"></div>\n  <div id=\"pb-dictionary-tool-tip\" class=\"true pb-dictionary-tool-tip--padding\" ></div>\n<div class=' text-font-normal english sp_v_iT75_cB25 content ' dir=\"auto\">\n    <p class=\"wysiwyg-text-align-center\"><span class=\"text-font-large\">Le gros roi a un chien maigre. <br></span></p><p class=\"wysiwyg-text-align-center\"><span class=\"text-font-large\"><br></span></p><p class=\"wysiwyg-text-align-center\"><span class=\"text-font-large\">Le gros roi et son chien maigre partent faire une promenade.</span></p>\n</div>\n  <div class=\"page_number english\">3/8</div>\n\n  <svg style=\"width:100%; height: 100%; position: absolute; top: 0; left: 0;\" viewbox=\"0 0 100 100\" preserveAspectRatio=\"none\" >\n  </svg>\n\n\n<script type=\"text/javascript\">\n  $(document).ready(function() {\n    var story_editor = new StoryEditor(new StoryEditorPage(), new StoryEditorService());\n    var dictionary = new HTMLContent();\n    if(story_editor.is_translate()) {\n      dictionary.init(document.getElementById(\"dictionaryStoryReader\"));\n    }\n  });\n</script>\n\n</div>\n"
+      },
+      {
+        "pageId": 48573,
+        "pagePostion": 8,
+        "pageType": "StoryPage",
+        "isLastStoryPage": true,
+        "html": "<div class=\"page-container-portrait story-page english\" id=\"storyReader\">  \n  <div class='sp_v_iT75_cB25 has_illustration illustration'>\n      \n  </div>\n  \n  <div id=\"pb-dictionary-loder\" class=\"pb-dictionary__loader\"></div>\n  <div id=\"pb-dictionary-tool-tip\" class=\"true pb-dictionary-tool-tip--padding\" ></div>\n<div class=' text-font-normal english sp_v_iT75_cB25 content ' dir=\"auto\">\n    <p class=\"wysiwyg-text-align-center\"><span class=\"text-font-normal\"><span class=\"text-font-large\">Le gros roi est devenu tout maigre.</span></span></p>\n</div>\n  <div class=\"page_number english\">8/8</div>\n  <div id=\"lastSPage\" data-story-title=\"4252-fat-king-thin-dog\" data-story-read-id=\"\"></div>\n\n  <svg style=\"width:100%; height: 100%; position: absolute; top: 0; left: 0;\" viewbox=\"0 0 100 100\" preserveAspectRatio=\"none\" >\n  </svg>\n\n\n<script type=\"text/javascript\">\n  $(document).ready(function() {\n    var story_editor = new StoryEditor(new StoryEditorPage(), new StoryEditorService());\n    var dictionary = new HTMLContent();\n    if(story_editor.is_translate()) {\n      dictionary.init(document.getElementById(\"dictionaryStoryReader\"));\n    }\n  });\n</script>\n\n</div>\n"
+      },
+      {
+        "pageId": 48575,
+        "pagePostion": 10,
+        "pageType": "BackCoverPage",
+        "isLastStoryPage": false,
+        "html": "<div class=\"page-container-portrait story-page english\" id=\"storyReader\">  \n  <div class='bc_v_c100  illustration'>\n  </div>\n  <div class='bc_v_c100 content'>\n\t<div class=\"back-cover-top\">\n\t  <div class=\"top-section\">\n\t\t<p class=\"title\" dir=\"\">\n      <span class=\"back_cover_title english\">\n        Le gros roi et le chien maigre\n      </span>\n      <span class='english story_language'>(French)</span>\n\t\t</p>\n\t\t<p class=\"english synopsis \">\n\t\t\t Toi aussi, court avec le gros roi pour attraper le chien maigre !\n\t\t</p>\n  \t  </div>\n\t  <div class=\"english reading_level_help\">\n\t  <p>\n\t    \tThis is a Level 1 book for children who are eager to begin reading.\n\t  </p>\n\t  </div>\n    </div>\n  <div class=\"back-cover-bottom english\">\n   <div class=\"spp_logo_placeholder\">\n    \n   </div>\n  <div class=\"spp_about_us_footer\">\n    <span>\n      Pratham Books goes digital to weave a whole new chapter in the realm of multilingual children&#39;s stories. Knitting together children, authors, illustrators and publishers. Folding in teachers, and translators. To create a rich fabric of openly licensed multilingual stories for the children of India ­­ and the world. Our unique online platform, StoryWeaver, is a playground where children, parents, teachers and librarians can get creative. Come, start weaving today, and help us get a book in every child&#39;s hand!\n    </span>\n  </div>\n </div>\n</div>\n\n</div>\n"
+      }
+    ]
+  }
+}

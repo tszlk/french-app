@@ -6,11 +6,10 @@ import os from 'node:os';
 import path from 'node:path';
 import { getTestPool } from './helpers/db.js';
 import { buildZim } from './helpers/zim-builder.js';
-import { buildZip } from './helpers/zip-builder.js';
 import { makeLemmatizer, parseLexiqueForms } from '../server/readings/lemmas.js';
 import {
   STORYWEAVER_LOGIN_FAILED, USER_AGENT, backfillCuratedLemmas, cefrLevel, mostAccessible, runSources, storybookLevels,
-  storybooksSource, storyweaverSource, upsertReading, vikidiaSource, wikisourceSource,
+  storybooksSource, storyweaverSignIn, storyweaverSource, upsertReading, vikidiaSource, wikisourceSource, withUserAgent,
 } from '../server/readings/import.js';
 
 const TSV = [
@@ -261,75 +260,100 @@ test('storybookLevels reads each story’s level from a listing page', () => {
   assert.equal(storybookLevels('<title>One moment, please...</title>').size, 0);
 });
 
-function epub(title, pages) {
-  return buildZip({
-    mimetype: 'application/epub+zip',
-    'META-INF/container.xml': '<container><rootfiles><rootfile full-path="content.opf"/></rootfiles></container>',
-    'content.opf': `<package><metadata><dc:title>${title}</dc:title><dc:creator>Auteur</dc:creator></metadata><manifest>${
-      pages.map((_, i) => `<item id="p${i}" href="p${i}.xhtml"/>`).join('')}</manifest><spine>${pages.map((_, i) => `<itemref idref="p${i}"/>`).join('')}</spine></package>`,
-    ...Object.fromEntries(pages.map((p, i) => [`p${i}.xhtml`, `<html><body><p>${p}</p></body></html>`])),
-  });
-}
+const SW = 'https://storyweaver.org.in';
+const swPage = (pageType, pagePostion, html) => ({ pageId: pagePostion, pagePostion, pageType, isLastStoryPage: false, html });
 
-function storyweaver({ loginEmail = 'moi@example.com' } = {}) {
-  const sw = 'https://storyweaver.org.in';
+// Credentials it accepts: moi@example.com / "secret pw" (any case for the email).
+function storyweaver({ loginEmail = 'Moi@Example.com', emptySlug = null } = {}) {
   const books = Array.from({ length: 30 }, (_, i) => ({ slug: `livre-${i}`, title: `Livre ${i}`, level: String((i % 4) + 1) }));
   return fakeFetch([
-    [`${sw}/api/v1/users/sign_in`, () => new Response(JSON.stringify({ ok: true, data: { email: loginEmail } }), {
-      headers: [['content-type', 'application/json'], ['set-cookie', '_session=abc; path=/; HttpOnly'], ['set-cookie', 'remember=no; path=/']],
-    })],
+    [`${SW}/node/api/v1/users/sign_in`, (url, init) => {
+      const { user } = JSON.parse(init.body);
+      if (user?.email?.toLowerCase() !== 'moi@example.com' || user.password !== 'secret pw') {
+        return Response.json({ error: 'Invalid email or password.' }, { status: 401 });
+      }
+      return new Response(JSON.stringify({ user: { id: 7, email: loginEmail, firstName: 'Moi', lastName: '' } }), {
+        headers: [['content-type', 'application/json'], ['set-cookie', '_session_id=abc; path=/; HttpOnly']],
+      });
+    }],
     [/books-search\?languages\[\]=French&sort=Most%20Read&per_page=24&page=(\d+)$/, (url) => {
       const page = Number(url.match(/page=(\d+)$/)[1]);
       return { data: books.slice((page - 1) * 24, page * 24), metadata: { page, perPage: 24, totalPages: 2 } };
     }],
-    [/\/node\/api\/v1\/stories\/(livre-\d+)\/translations_and_videos$/, (url) => {
-      const slug = url.match(/stories\/([^/]+)\//)[1];
-      return { data: { downloadLinks: [{ type: 'PDF', href: `/x/${slug}.pdf` }, { type: 'ePub', href: `/download/${slug}.epub` }] } };
-    }],
-    [/\/download\/(livre-\d+)\.epub$/, (url, init, headers) => {
-      if (!headers.get('cookie')?.includes('_session=abc')) return new Response('login required', { status: 401 });
-      const slug = url.match(/(livre-\d+)\.epub$/)[1];
-      return new Response(epub(`Livre ${slug}`, [body(5, 'Il pleut sur le chat.'), body(5)]));
+    [/\/api\/v1\/stories\/(livre-\d+)\/read$/, (url, init, headers) => {
+      if (!headers.get('cookie')?.includes('_session_id=abc')) return Response.json({ ok: false }, { status: 401 });
+      const slug = url.match(/stories\/([^/]+)\/read$/)[1];
+      const story = slug === emptySlug ? [] : [swPage('StoryPage', 2, `<p>${body(5, 'Il pleut sur le chat.')}</p><div class="page_number">2/3</div>`),
+        swPage('StoryPage', 3, `<p>${body(5)}</p><div class="page_number">3/3</div>`)];
+      return { ok: true, data: { slug, level: '1', authors: [{ name: 'Sak Untala', id: 1, slug: '1-sak' }], pages: [
+        swPage('FrontCoverPage', 1, `<p>Livre ${slug}</p><p>Author: Parismita</p><p>Translator: Sak Untala</p>`),
+        ...story,
+        swPage('BackCoverPage', 4, '<p>Pratham Books goes digital.</p>'),
+      ] } };
     }],
   ]);
 }
 
-test('storyweaver logs in, carries the session cookie and honours STORYWEAVER_LIMIT', async () => {
+const swEnv = (extra = {}) => ({ STORYWEAVER_EMAIL: 'moi@example.com', STORYWEAVER_PASSWORD: 'secret pw', ...extra });
+
+test('storyweaver signs in with JSON, reads each story with the session cookie and honours STORYWEAVER_LIMIT', async () => {
   const { impl, calls } = storyweaver();
-  const env = { STORYWEAVER_EMAIL: 'moi@example.com', STORYWEAVER_PASSWORD: 'secret pw', STORYWEAVER_LIMIT: '26' };
-  const out = await collect(storyweaverSource(ctxFor(impl, { env })));
+  const out = await collect(storyweaverSource(ctxFor(impl, { env: swEnv({ STORYWEAVER_LIMIT: '26' }) })));
   assert.equal(out.length, 26);
-  assert.deepEqual(new URLSearchParams(calls[0].body).get('api_v1_user[email]'), 'moi@example.com');
-  assert.equal(new URLSearchParams(calls[0].body).get('api_v1_user[password]'), 'secret pw');
-  assert.equal(new URLSearchParams(calls[0].body).get('api_v1_user[remember_me]'), 'false');
-  assert.equal(calls[0].method, 'POST');
+  const [login] = calls;
+  assert.equal(login.url, `${SW}/node/api/v1/users/sign_in`);
+  assert.equal(login.method, 'POST');
+  assert.equal(login.headers.get('content-type'), 'application/json');
+  assert.deepEqual(JSON.parse(login.body), { user: { email: 'moi@example.com', password: 'secret pw' } });
   assert.equal(calls.filter((c) => c.url.includes('books-search')).length, 2);
-  for (const c of calls.slice(1)) assert.match(c.headers.get('cookie') ?? '', /_session=abc/, c.url);
+  assert.equal(calls.filter((c) => c.url.endsWith('/read')).length, 26);
+  for (const c of calls.slice(1)) assert.match(c.headers.get('cookie') ?? '', /_session_id=abc/, c.url);
   const [first] = out;
   assert.equal(first.source, 'storyweaver');
   assert.equal(first.sourceId, 'livre-0');
   assert.equal(first.title, 'Livre 0');
+  assert.equal(first.bodyFr, `${body(5, 'Il pleut sur le chat.')}\n\n${body(5)}`);
+  assert.equal(first.credits, 'Texte : Parismita · Traduction : Sak Untala');
   assert.equal(first.sourceLevel, 'StoryWeaver 1');
   assert.equal(first.cefrLevel, 'A1');
   assert.equal(out[3].cefrLevel, 'B1');
   assert.equal(first.sourceUrl, 'https://storyweaver.org.in/en/stories/livre-0');
   assert.equal(first.licence, 'CC BY 4.0');
-  assert.ok(first.bodyFr.startsWith('Il pleut sur le chat.'));
   assert.ok(calls.every((c) => c.headers.get('user-agent') === USER_AGENT));
 });
 
-test('storyweaver defaults to 300 books', async () => {
-  const { impl, calls } = storyweaver();
-  const out = await collect(storyweaverSource(ctxFor(impl, { env: { STORYWEAVER_EMAIL: 'moi@example.com', STORYWEAVER_PASSWORD: 'pw' } })));
-  assert.equal(out.length, 30, 'every listed book, under the default limit');
+test('storyweaver defaults to 300 books and skips a story without text', async () => {
+  const logs = [];
+  const { impl, calls } = storyweaver({ emptySlug: 'livre-4' });
+  const out = await collect(storyweaverSource(ctxFor(impl, { env: swEnv(), log: (m) => logs.push(m) })));
+  assert.equal(out.length, 29, 'every listed book under the default limit, but the empty one');
+  assert.ok(!out.some((r) => r.sourceId === 'livre-4'));
+  assert.ok(logs.some((m) => m.includes('skipped livre-4')), logs.join('\n'));
   assert.equal(calls.filter((c) => c.url.includes('books-search')).length, 2, 'stops at totalPages');
 });
 
 test('storyweaver login failure has the exact message', async () => {
-  const { impl } = storyweaver({ loginEmail: 'someone-else@example.com' });
-  const env = { STORYWEAVER_EMAIL: 'moi@example.com', STORYWEAVER_PASSWORD: 'wrong' };
-  await assert.rejects(collect(storyweaverSource(ctxFor(impl, { env }))), { message: STORYWEAVER_LOGIN_FAILED });
+  for (const [env, options] of [[swEnv({ STORYWEAVER_PASSWORD: 'wrong' }), {}], [swEnv(), { loginEmail: 'someone-else@example.com' }]]) {
+    const { impl, calls } = storyweaver(options);
+    await assert.rejects(collect(storyweaverSource(ctxFor(impl, { env }))), { message: STORYWEAVER_LOGIN_FAILED });
+    assert.equal(calls.length, 1, 'nothing else is fetched');
+  }
   assert.equal(STORYWEAVER_LOGIN_FAILED, 'StoryWeaver: login failed — check STORYWEAVER_EMAIL / STORYWEAVER_PASSWORD in .env');
+});
+
+test('storyweaverSignIn: null for rejected credentials; its session sends the cookie to StoryWeaver only', async () => {
+  const { impl, calls } = storyweaver();
+  const http = withUserAgent(impl);
+  assert.equal(await storyweaverSignIn(http, 'moi@example.com', 'wrong'), null);
+  const request = await storyweaverSignIn(http, 'MOI@example.com', 'secret pw');
+  assert.equal(typeof request, 'function');
+  await request('/api/v1/stories/livre-1/read');
+  await request('https://example.org/elsewhere');
+  await request('https://storyweaver.org.in.example.org/x');
+  const [toSw, elsewhere, lookalike] = calls.slice(-3);
+  assert.match(toSw.headers.get('cookie') ?? '', /_session_id=abc/);
+  assert.equal(elsewhere.headers.get('cookie'), null);
+  assert.equal(lookalike.headers.get('cookie'), null);
 });
 
 test('wikisource fetches each classic through the parse API', async () => {
