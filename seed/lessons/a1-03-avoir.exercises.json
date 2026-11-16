@@ -434,19 +434,17 @@
         "note": "Avoir chaud means to be hot; a plural noun takes ont."
       },
       {
-        "prompt": "quel / tu / âge / as",
+        "prompt": "âge / quel / as-tu",
         "options": [
-          "quel",
-          "tu",
           "âge",
-          "as"
+          "quel",
+          "as-tu"
         ],
         "answer": [
-          "Tu as quel âge ?",
-          "Quel âge tu as ?"
+          "Quel âge as-tu ?"
         ],
         "en": "How old are you?",
-        "note": "Age uses avoir: tu as quel âge ?"
+        "note": "Age uses avoir: quel âge as-tu ?"
       }
     ]
   },
@@ -545,7 +543,8 @@
       {
         "prompt": "She is twenty years old.",
         "answer": [
-          "Elle a vingt ans."
+          "Elle a vingt ans.",
+          "Elle a 20 ans."
         ],
         "note": "Age uses avoir, not être: elle a vingt ans."
       },
@@ -601,7 +600,8 @@
       {
         "prompt": "There are two cats in the garden.",
         "answer": [
-          "Il y a deux chats dans le jardin."
+          "Il y a deux chats dans le jardin.",
+          "Il y a 2 chats dans le jardin."
         ],
         "note": "There are is il y a."
       },

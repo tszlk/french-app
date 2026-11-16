@@ -515,7 +515,9 @@
         "prompt": "We eat at home.",
         "answer": [
           "Nous mangeons à la maison.",
-          "On mange à la maison."
+          "On mange à la maison.",
+          "Nous mangeons chez nous.",
+          "On mange chez nous."
         ],
         "note": "-ger verbs keep an e before -ons: nous mangeons."
       },
@@ -544,7 +546,8 @@
         "answer": [
           "Je me lève à six heures.",
           "Je me lève à 6 heures.",
-          "Je me lève à 6 h."
+          "Je me lève à 6 h.",
+          "Je me lève à 6h."
         ],
         "note": "Se lever: je me lève, with è before the silent ending."
       },

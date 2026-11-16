@@ -122,7 +122,7 @@
           "plus"
         ],
         "en": "I don't like coffee. — Me neither.",
-        "note": "Moi non plus means me neither: it agrees with a negative."
+        "note": "Moi non plus means me neither; use it to answer a negative sentence."
       },
       {
         "prompt": "Vous ne travaillez ___ le dimanche ? (not)",
@@ -144,7 +144,7 @@
         "options": [
           "un",
           "de",
-          "le"
+          "des"
         ],
         "answer": [
           "de"
@@ -398,7 +398,8 @@
           "a"
         ],
         "answer": [
-          "Il n'y a personne ici."
+          "Il n'y a personne ici.",
+          "Ici il n'y a personne."
         ],
         "en": "There's nobody here.",
         "note": "Il y a becomes il n'y a; personne takes the place of pas."

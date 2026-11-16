@@ -355,7 +355,8 @@
           "mon"
         ],
         "answer": [
-          "C'est mon ami Paul."
+          "C'est mon ami Paul.",
+          "Paul c'est mon ami."
         ],
         "en": "This is my friend Paul.",
         "note": "C'est introduces someone: c'est mon ami Paul."
@@ -543,14 +544,16 @@
         "prompt": "This is Mrs Martin.",
         "answer": [
           "C'est madame Martin.",
-          "C'est Mme Martin."
+          "C'est Mme Martin.",
+          "Voici madame Martin.",
+          "Voici Mme Martin."
         ],
         "note": "Introduce someone with c'est."
       },
       {
-        "prompt": "My sister is a doctor.",
+        "prompt": "Paul is a doctor.",
         "answer": [
-          "Ma sœur est médecin."
+          "Paul est médecin."
         ],
         "note": "A singular noun takes est; no un/une before a job."
       },
