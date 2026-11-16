@@ -1,6 +1,6 @@
 # Carnet — learn French, one short session a day
 
-A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: 1,545 curated words and phrases, 30 grammar lessons with 496 fill-the-gap drills, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2, and an optional [reading library](#reading-library) adds nearly 1,900 texts from four free sources, plus stories the tutor writes for you.
+A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: 1,545 curated words and phrases, 30 grammar lessons with 496 fill-the-gap drills, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2, and an optional [reading library](#reading-library) adds about 1,600 texts from free sources (about 1,900 with a free StoryWeaver account), plus stories the tutor writes for you.
 
 It runs on your own computer: you start it from a terminal and use it in the browser at <http://localhost:3000>. Your progress is saved in your local PostgreSQL database. A local LLM (Qwen) helps with a few things, but the app works fully without it.
 
@@ -53,7 +53,7 @@ This fills the [Reading library](#reading-library) (`scripts/import-readings.js`
 
 - the **Lexique 3** list, if `npm run import` hasn't fetched it yet (about 25 MB). The library uses it to find each word's base form.
 - **Storybooks Canada**: 27 short stories licensed CC BY, with their English text and native recordings. Stories under CC BY-NC are skipped.
-- **StoryWeaver**: the 300 most-read French stories. This needs a free account at [storyweaver.org.in](https://storyweaver.org.in). The first run asks for your email and password in the terminal (the password is typed hidden) and saves them to `.env` as `STORYWEAVER_EMAIL` and `STORYWEAVER_PASSWORD`, so it asks only once. Press Enter at the email prompt to skip StoryWeaver.
+- **StoryWeaver**: the 300 most-read French stories. This needs a free account at [storyweaver.org.in](https://storyweaver.org.in). StoryWeaver's downloads aren't needed: the text is read from its online reader. The first run asks for your email and password in the terminal (typing the password is hidden) and logs in at once. If StoryWeaver turns them down, it says so and asks again, up to 3 times. Only a login that works is saved to `.env` (as `STORYWEAVER_EMAIL` and `STORYWEAVER_PASSWORD`), so it asks only once. Press Enter at the email prompt to skip StoryWeaver. Checked against the live site on 16 Nov 2026: the login, and the text and credits of the most-read stories.
 - **Vikidia**, the French children's encyclopedia, from its Kiwix offline file (about 100 MB, downloaded once). Reading the file takes about 2 minutes. The opening sections of the 1,500 most accessible articles are kept, those with the highest share of common words.
 - **60 classics** from Wikisource, in modern spelling: fables by La Fontaine, tales by Perrault, and short stories by Daudet and Maupassant. The list is in `seed/classics.json`.
 
@@ -72,7 +72,7 @@ Press **Start session** (or Enter) on the *Today* screen. The session runs these
 
 ### Reading library
 
-The **Reading** page (`#/reading`) is a library you can open any time, outside the session. Fill it with `npm run import:readings` (see [above](#optional-the-reading-library)). It sorts every text into five **bands** by the share of its words you already know. This is worked out from your own cards: a word counts as known once you have a card for it or for its base word, and names and numbers always count. As your deck grows, texts move into easier bands.
+The **Reading** page (`#/reading`) is a library you can open any time, outside the session. Fill it with `npm run import:readings` (see [above](#optional-the-reading-library)). Until then the page says *The library is empty until you run npm run import:readings in the terminal*, and **Write me a story** is off, since the word list that command downloads is needed to check a text's difficulty. The library sorts every text into five **bands** by the share of its words you already know. This is worked out from your own cards: a word counts as known once you have a card for it or for its base word, and names and numbers always count. As your deck grows, texts move into easier bands.
 
 | Band | Words you know |
 |---|---|
@@ -84,21 +84,21 @@ The **Reading** page (`#/reading`) is a library you can open any time, outside t
 
 Stretch is the default, and the app remembers your choice. Within a band, the texts that teach the most useful new words (frequent words that come back several times in the text) are listed first. Each row shows the length, the % of words you know, the number of new words and the source's own level, with ✓ once you've read it and 🎧 when it has a native recording. The **source filter** narrows the list to Stories, Articles, Classics or the tutor's texts.
 
-- **Write me a story** (with an optional topic): the tutor writes a new story for the band you picked. It builds the story on your known words and repeats 5–8 of your next new words. It can take a few minutes. If the story misses the band, it is kept anyway and labelled with the band it reached, e.g. "Came out as Hard (88%)".
+- **Write me a story** (with an optional topic): the tutor writes a new story for the band you picked. It builds the story on your known words and repeats 5–8 of your next new words. It can take a few minutes. If the story misses the band, it is kept anyway and listed under the band it reached. A short notice says so when the story opens, e.g. "Came out as Hard (88%)".
 - **Read an adapted version**: on a text more than one band harder than yours, this button appears under the title. The tutor rewrites the text for your band by elaborating: it explains and splits rather than cuts. For a long text only the opening (up to 400 words) is adapted, and the title gets "(début)". **Show original** goes back to the source.
 
 **While you read.** Tap a word, or highlight a phrase (up to 25 words), to see what it means *in that sentence*. The popup also shows the course's meanings when the course has the word, a 🔊 button, and **EN** for the whole sentence in English. Underlined words are new to you. Storybooks Canada stories have the native recording, with a speed control. Each text's credits (authors, source, licence) are under its title.
 
 **After "I've read it".**
 
-1. **Questions:** 3–5 multiple-choice questions on the text. On the harder bands some are in French: one on Stretch, half on Hard, all on Deep end. You can tap words in a French question like words in the text, and its **EN** button shows the question and answers in English. After each answer, the sentence that holds the answer is highlighted.
+1. **Questions:** 3–5 multiple-choice questions on the text. On the harder bands some are in French: one on Stretch, half (rounded up) on Hard, all on Deep end. You can tap words in a French question like words in the text, and its **EN** button shows the question and answers in English. After each answer, the sentence that holds the answer is highlighted.
 2. **Recap** of the words you looked up, each in its sentence. **Reveal** shows the meaning, then mark **Knew it** or **Didn't**. Every word is ticked except those you knew or already have. **Add to my cards** adds the ticked ones. The base word is added, not the form you met (*irai* → *aller*). These words come first among your new words, but still within your daily limit (`new_per_day`, 12 by default), so a long recap can't flood your deck.
 
-In the **daily session** the reading step works the same way. Once the session time is up, the questions and the recap get a **Skip** button.
+In the **daily session** the reading step works the same way, with three differences: it uses one of the 20 graded readings, its questions always use the Stretch mix (one in French), and it has no **Read an adapted version** or **Show original**. Once the session time is up, the questions and the recap get a **Skip** button.
 
 ### My words
 
-In a reading's recap, **Add to my cards** also saves words that the course doesn't have, with the meaning the tutor gave in context. A word looked up while the tutor was offline is saved without a meaning, and it can't become a card until it has one. The recap then links to **My words** (`#/my-words`, opens in a new tab so your session keeps its place). *Today* also links there while any saved word needs a meaning. My words lists every such word with a box for its meanings: type one or more, separated by commas (e.g. `frog, toad`), and press Enter or **Save**. The word then joins your new words.
+In a reading's recap, **Add to my cards** also saves words that the course doesn't have, with the meaning the tutor gave in context. A word the course has without a meaning (some imported words) takes the one from your look-up. A word looked up while the tutor was offline is saved without a meaning, and it can't become a card until it has one. The recap then links to **My words** (`#/my-words`, opens in a new tab so your session keeps its place). *Today* also links there while any saved word needs a meaning. My words lists every such word with a box for its meanings: type one or more, separated by commas (e.g. `frog, toad`), and press Enter or **Save**. The word then joins your new words.
 
 ### Why it works
 
@@ -253,11 +253,10 @@ For manual testing of the level banners there is a dev-only route, `POST /api/de
 
 ### Not yet verified
 
-Three parts of the app were only checked with fakes or offline, never end to end on real hardware or services:
+Two parts of the app were only checked with fakes or offline, never end to end on real hardware or services:
 
 - **The online LLM features:** judging sentence answers, **Why?**, role-play, meanings for imported words, the report summary, and the reading library's look-ups, questions, stories and adapted versions. The tests use a fake LLM, and the app was run with the tutor offline. Only the opt-in live tests above (one look-up and one story) have run against the real tutor.
 - **The microphone and real voices:** shadowing's recording and *Check what I said*, and the sound of real French voices. These were checked with stand-ins, not a real microphone or speaker.
-- **The StoryWeaver import:** it was tested only against a fake StoryWeaver server, never against the real logged-in StoryWeaver API. The first `npm run import:readings` with your account may need fixes. If StoryWeaver fails, the other sources still import.
 
 If one of them misbehaves, leave a 💬 note on that screen.
 
@@ -279,7 +278,7 @@ If one of them misbehaves, leave a 💬 note on that screen.
 - After changing `.env`, restart `npm start`.
 - The app keeps working offline (see [above](#4-the-llm-tutor-qwen)).
 
-**`StoryWeaver: login failed — check STORYWEAVER_EMAIL / STORYWEAVER_PASSWORD in .env`** during `npm run import:readings`: fix the email or password in `notepad .env`, or empty both lines to be asked again, then rerun. The other sources import anyway.
+**StoryWeaver login failed** during `npm run import:readings`: in a terminal, the importer says StoryWeaver turned the email and password down and lets you type them again (Enter skips StoryWeaver for this run). Run another way, it prints `StoryWeaver: skipped — login failed — check STORYWEAVER_EMAIL / STORYWEAVER_PASSWORD in .env`: fix them in `notepad .env`, or empty both lines to be asked again, then rerun. The other sources import anyway.
 
 **"Server offline" in the top bar**: the `npm start` window was closed or stopped. Start it again.
 

@@ -101,16 +101,20 @@ export async function saveWordForms(pool, { forms, freq }) {
 
 let cache = new WeakMap();
 
-// The lemmatizer of the word forms saved in `pool`, read on first use and kept in memory.
+// The lemmatizer of the word forms saved in `pool`, read on first use and kept in memory. An empty
+// one (before npm run import:readings) is not kept, so the import is seen without a restart.
 export function loadLemmatizer(pool) {
   if (!cache.has(pool)) {
     const lz = Promise.all([
       pool.query('select form, lemma from word_forms'),
       pool.query('select lemma, freq from lemma_freq'),
-    ]).then(([forms, freq]) => makeLemmatizer({
-      forms: new Map(forms.rows.map((r) => [r.form, r.lemma])),
-      freq: new Map(freq.rows.map((r) => [r.lemma, r.freq])),
-    }));
+    ]).then(([forms, freq]) => {
+      if (forms.rows.length === 0 && cache.get(pool) === lz) cache.delete(pool);
+      return makeLemmatizer({
+        forms: new Map(forms.rows.map((r) => [r.form, r.lemma])),
+        freq: new Map(freq.rows.map((r) => [r.lemma, r.freq])),
+      });
+    });
     lz.catch(() => cache.delete(pool));
     cache.set(pool, lz);
   }

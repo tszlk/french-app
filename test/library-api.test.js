@@ -123,7 +123,7 @@ test('a learner with no cards sees every text as deep end; other bands are empty
   assert.equal(deep.body.nearest, null);
 
   await clearReadings();
-  assert.deepEqual((await call('GET', '/api/library?band=easy')).body, { band: 'easy', readings: [], nearest: null });
+  assert.deepEqual((await call('GET', '/api/library?band=easy')).body, { band: 'easy', readings: [], nearest: null, imported: true });
 });
 
 test('nearest band ties go to the easier band', async () => {
@@ -202,6 +202,19 @@ test('rows report words, minutes (100 wpm, at least 1), newWords and read', asyn
     id: short, title: 'Le chien', source: 'llm', sourceLevel: null, words: 3, minutes: 1,
     pct: 0, band: 'deep', newWords: 3, read: true, hasAudio: false, adaptedFrom: long,
   });
+});
+
+test('imported says whether npm run import:readings has filled the word list', async () => {
+  await clearReadings();
+  assert.equal((await call('GET', '/api/library?band=easy')).body.imported, true);
+  await pool.query('truncate word_forms, lemma_freq');
+  try {
+    const { status, body } = await call('GET', '/api/library?band=easy');
+    assert.equal(status, 200);
+    assert.deepEqual(body, { band: 'easy', readings: [], nearest: null, imported: false });
+  } finally {
+    await saveWordForms(pool, LEXIQUE);
+  }
 });
 
 test('readings without lemmas are left out of the library', async () => {

@@ -144,23 +144,28 @@ export function readingRoutes({ pool, llm, config }) {
     res.status(201).json(itemDto(created));
   });
 
-  // Words the learner saved without a meaning; they cannot become cards until they get one.
+  // Words the learner saved or queued without a meaning; they cannot become cards until they get one.
   router.get('/items/unglossed', async (req, res) => {
     const { rows } = await pool.query(
       `select id, fr, cefr_level, source from items
-        where source = 'user' and cardinality(en) = 0
+        where cardinality(en) = 0 and (source = 'user' or queued_at is not null)
         order by id`,
     );
     res.json(rows.map((r) => ({ id: r.id, fr: r.fr, cefrLevel: r.cefr_level, source: r.source })));
   });
 
+  // User-added items, and queued course items still without a meaning.
   router.put('/items/:id', async (req, res) => {
     const en = req.body?.en;
     const error = glossError(en);
     if (error) return res.status(400).json({ error });
-    const { rows: [item] } = await pool.query('select source from items where id = $1', [req.id]);
+    const { rows: [item] } = await pool.query(
+      `select source, queued_at is not null and cardinality(en) = 0 as unglossed from items where id = $1`, [req.id],
+    );
     if (!item) return res.status(404).json({ error: 'item not found' });
-    if (item.source !== 'user') return res.status(400).json({ error: 'only user-added items can be edited' });
+    if (item.source !== 'user' && !item.unglossed) {
+      return res.status(400).json({ error: 'only user-added items and queued words without a meaning can be edited' });
+    }
     const { rows: [updated] } = await pool.query(
       'update items set en = $2 where id = $1 returning *',
       [req.id, en.map((g) => g.trim())],

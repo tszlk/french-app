@@ -232,6 +232,40 @@ test('a look-up without meaning is added with empty en and shows in GET /api/ite
   assert.deepEqual(unglossed.body, [{ id: created.id, fr: 'pomme', cefrLevel: 'A1', source: 'user' }]);
 });
 
+test('a queued course word without a meaning takes the look-up’s, and is then introduced', async () => {
+  const pomme = await addItem('pomme', { source: 'lexique', en: [], freqRank: 900 });
+  const id = await addReading('Le chat mange la pomme.');
+  const lookupId = await addLookup(id, { text: 'pomme', meaningEn: 'apple', dictionaryEn: ['apple', 'pome'], sentenceFr: 'Le chat mange la pomme.' });
+
+  const res = await add(id, [lookupId]);
+  assert.deepEqual(res.body, { added: 0, queued: 1, withoutMeaning: 0, alreadyCarded: 0, newPerDay: 12 });
+  const queued = await item(pomme.id);
+  assert.deepEqual([queued.en, queued.source], [['apple', 'pome'], 'lexique']);
+  assert.ok(queued.queued_at instanceof Date);
+  assert.deepEqual((await introduceItems(pool, NOV_11, TZ)).map((i) => i.fr), ['pomme']);
+});
+
+test('a queued course word left without a meaning is listed as unglossed and can be given one', async () => {
+  const pomme = await addItem('pomme', { source: 'lexique', en: [] });
+  const id = await addReading('Le chat mange la pomme.');
+  const lookupId = await addLookup(id, { text: 'pomme', sentenceFr: 'Le chat mange la pomme.' });
+
+  const res = await add(id, [lookupId]);
+  assert.deepEqual(res.body, { added: 0, queued: 1, withoutMeaning: 1, alreadyCarded: 0, newPerDay: 12 });
+  const unglossed = await call('GET', '/api/items/unglossed');
+  assert.deepEqual(unglossed.body, [{ id: pomme.id, fr: 'pomme', cefrLevel: 'A1', source: 'lexique' }]);
+  assert.deepEqual(await introduceItems(pool, NOV_11, TZ), [], 'no card without a meaning');
+
+  const put = await call('PUT', `/api/items/${pomme.id}`, { en: ['apple'] });
+  assert.equal(put.status, 200);
+  assert.deepEqual(put.body.en, ['apple']);
+  assert.deepEqual((await call('GET', '/api/items/unglossed')).body, []);
+  assert.deepEqual((await introduceItems(pool, NOV_11, TZ)).map((i) => i.fr), ['pomme']);
+
+  const curated = await addItem('chat');
+  assert.equal((await call('PUT', `/api/items/${curated.id}`, { en: ['cat'] })).status, 400, 'other course items stay read-only');
+});
+
 test('new_per_day still caps what introduceItems creates after a large recap', async () => {
   await pool.query(`update settings set value = '3' where key = 'new_per_day'`);
   const words = ['chat', 'chien', 'pomme', 'maison', 'arbre', 'livre'];

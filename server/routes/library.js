@@ -48,6 +48,10 @@ const TOPIC_ERROR = `topic must be a string of at most ${MAX_TOPIC} characters`;
 const MAX_REPLACED = 15;
 const MAX_ADAPTED_WORDS = 400;
 const OPENING_SUFFIX = ' (début)';
+const NOT_IMPORTED = 'Run npm run import:readings first: the word list it downloads is needed to check difficulty.';
+
+// The word list comes from npm run import:readings; without it every text would count as unknown.
+const wordListImported = async (db) => (await db.query('select exists (select 1 from word_forms) as imported')).rows[0].imported;
 
 const isBand = (band) => typeof band === 'string' && bandIndex(band) !== -1;
 
@@ -170,20 +174,25 @@ const ITEM_INSERT = `
   on conflict do nothing
   returning *`;
 
-// An example English is only filled beside the example it translates.
+// An example English is only filled beside the example it translates; en only when the item has none.
 const ITEM_QUEUE = `
   update items set queued_at = coalesce(queued_at, now()), example_fr = coalesce(example_fr, $2),
-                   example_en = case when example_fr is null then coalesce(example_en, $3) else example_en end
-   where id = $1`;
+                   example_en = case when example_fr is null then coalesce(example_en, $3) else example_en end,
+                   en = case when cardinality(en) = 0 then $4 else en end
+   where id = $1
+   returning cardinality(en) = 0 as unglossed`;
 
-// An existing item: reported when it has cards, else moved to the front of the new words.
+// An existing item: reported when it has cards, else moved to the front of the new words. One without
+// a meaning takes the look-up's, as it cannot become a card without one.
 async function queueItem(client, item, reading, row) {
   const { rows: [{ carded }] } = await client.query(
     'select exists (select 1 from cards where item_id = $1) as carded', [item.id],
   );
   if (carded) return { item, result: 'alreadyCarded' };
-  await client.query(ITEM_QUEUE, [item.id, row.sentence_fr, await lookupExampleEn(client, reading, row)]);
-  return { item, result: 'queued' };
+  const { rows: [{ unglossed }] } = await client.query(ITEM_QUEUE, [
+    item.id, row.sentence_fr, await lookupExampleEn(client, reading, row), recapGlosses(row),
+  ]);
+  return { item, result: 'queued', withoutMeaning: unglossed };
 }
 
 async function addLookupItem(client, reading, row) {
@@ -455,7 +464,10 @@ export function libraryRoutes({ pool, llm, config }) {
     listed.sort((a, b) => b.score - a.score || Number(a.row.read) - Number(b.row.read)
       || a.row.words - b.row.words || a.row.id - b.row.id);
 
-    res.json({ band, readings: listed.map((x) => x.row), nearest: listed.length ? null : nearestBand(counts, band) });
+    res.json({
+      band, readings: listed.map((x) => x.row), nearest: listed.length ? null : nearestBand(counts, band),
+      imported: await wordListImported(pool),
+    });
   });
 
   // Saved even when the tutor is offline; its meaning is filled on a later tap. `sentenceIndex` looks up
@@ -624,6 +636,7 @@ export function libraryRoutes({ pool, llm, config }) {
     if (topic !== undefined && topic !== null && (typeof topic !== 'string' || topic.length > MAX_TOPIC)) {
       return res.status(400).json({ error: TOPIC_ERROR });
     }
+    if (!(await wordListImported(pool))) return res.status(409).json({ error: NOT_IMPORTED });
 
     const context = await bandContext(band);
     const genre = await nextGenre(pool);
@@ -645,6 +658,7 @@ export function libraryRoutes({ pool, llm, config }) {
     if (!isBand(band)) return res.status(400).json({ error: BAND_ERROR });
     const { rows: [original] } = await pool.query('select * from readings where id = $1', [req.id]);
     if (!original) return res.status(404).json({ error: 'reading not found' });
+    if (!(await wordListImported(pool))) return res.status(409).json({ error: NOT_IMPORTED });
 
     const context = await bandContext(band);
     const findAdaptation = async (db) => (await db.query(

@@ -67,6 +67,9 @@ test('bandChip shows the band label and the rounded share of known words', () =>
   assert.equal(bandChip({ band: 'stretch', pct: 0.926 }), 'Stretch · 93% known');
   assert.equal(bandChip({ band: 'deep', pct: 0.5 }), 'Deep end · 50% known');
   assert.equal(bandChip({ band: null, pct: 0.5 }), null);
+  assert.equal(bandChip({ band: 'stretch', pct: 0.926, source: 'storybooks' }), 'Stretch · 93% known');
+  // A seeded reading underlines by the seed's words, which the card-based share would contradict.
+  assert.equal(bandChip({ band: 'stretch', pct: 0.926, source: 'curated' }), null);
 });
 
 test('creditParts: credits, the source linked to the original, the licence linked when it has a link', () => {

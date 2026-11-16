@@ -92,7 +92,9 @@ export function offersAdaptation(band, selected) {
   return at !== -1 && chosen !== -1 && at > chosen + 1;
 }
 
-export function bandChip({ band, pct }) {
+// None for a seeded reading: its underlines follow the seed's words, not the cards the share counts.
+export function bandChip({ band, pct, source }) {
+  if (source === 'curated') return null;
   const found = BANDS[bandIndex(band)];
   return found ? `${found.label} · ${Math.round(pct * 100)}% known` : null;
 }

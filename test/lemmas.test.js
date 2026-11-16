@@ -90,6 +90,13 @@ test('saveWordForms and loadLemmatizer round-trip through the database', async (
     assert.deepEqual(await saveWordForms(pool, parseLexiqueForms(TSV)), { forms: 7, lemmas: 8 }, 'a rerun replaces the rows');
     resetLemmatizer();
     assert.notEqual(await loadLemmatizer(pool), loaded);
+
+    // The server may start before npm run import:readings; an empty word list is not kept.
+    await pool.query('truncate word_forms, lemma_freq');
+    resetLemmatizer();
+    assert.notEqual((await loadLemmatizer(pool)).lemmaOf('allons'), 'aller');
+    await saveWordForms(pool, parseLexiqueForms(TSV));
+    assert.equal((await loadLemmatizer(pool)).lemmaOf('allons'), 'aller', 'read again once imported');
   } finally {
     resetLemmatizer();
     await pool.end();

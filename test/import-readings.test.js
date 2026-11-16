@@ -219,7 +219,8 @@ test('storybooks pairs French and English files by number, with level and audio'
   assert.equal(tall.sourceLevel, 'Storybooks 2');
   assert.equal(tall.cefrLevel, 'A1');
   assert.equal(tall.audioUrl, 'https://gitlab.com/global-asp/gsn-audio/-/raw/master/fr/0001/fr-0001_tall.mp3');
-  assert.equal(tall.sourceUrl, 'https://storybookscanada.ca/stories/fr/');
+  assert.equal(tall.sourceUrl, 'https://storybookscanada.ca/stories/fr/0001/');
+  assert.equal(third.sourceUrl, 'https://storybookscanada.ca/stories/fr/0003/');
   assert.equal(tall.licence, 'CC BY 4.0');
   assert.equal(tall.licenceUrl, 'https://creativecommons.org/licenses/by/4.0/');
   assert.match(tall.credits, /Cornelius Gulere/);

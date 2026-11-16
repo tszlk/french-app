@@ -265,7 +265,7 @@ export function storybooksSource(ctx) {
           title: story.title,
           bodyFr: story.text,
           bodyEn: english?.text || null,
-          sourceUrl: SBC_LISTING,
+          sourceUrl: `${SBC_LISTING}${number}/`,
           credits: story.credits,
           ...CC_BY,
           sourceLevel: level ? `Storybooks ${level}` : null,

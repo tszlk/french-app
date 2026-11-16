@@ -18,6 +18,7 @@ const FRENCH_BADGES = new Set(['Classique', 'Tuteur', 'Adapté']);
 const MAX_TOPIC = 80;
 const STORY_LABEL = 'Write me a story';
 const OFFLINE = 'The tutor is offline';
+const NOT_IMPORTED = 'Run npm run import:readings first: the word list it downloads is needed to check difficulty.';
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const percent = (pct) => `${Math.round(pct * 100)}%`;
@@ -69,12 +70,15 @@ export async function libraryView(root, { signal }) {
   const storyForm = el('form', { class: 'story-form' }, topic, write);
   const storyBox = el('div', { class: 'story-box' }, storyForm,
     el('p', { class: 'muted small' }, 'The tutor writes a new text for this band. It can take a few minutes.'));
+  // Before npm run import:readings there is nothing to list, and a story's band cannot be checked.
+  const imported = first.imported !== false;
   let online = false;
   let busy = false;
 
   const syncWrite = () => {
-    write.disabled = busy || !online;
-    if (online) write.removeAttribute('title');
+    write.disabled = busy || !online || !imported;
+    if (!imported) write.title = NOT_IMPORTED;
+    else if (online) write.removeAttribute('title');
     else write.title = OFFLINE;
   };
 
@@ -87,7 +91,7 @@ export async function libraryView(root, { signal }) {
 
   storyForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (busy || !online) return;
+    if (busy || !online || !imported) return;
     busy = true;
     topic.disabled = true;
     write.textContent = 'Writing your story…';
@@ -165,6 +169,17 @@ export async function libraryView(root, { signal }) {
     source = id;
     press(sourceButtons, SOURCES, source);
     load();
+  }
+
+  if (!imported) {
+    syncWrite();
+    storyBox.append(el('p', { class: 'muted small' }, NOT_IMPORTED));
+    root.replaceChildren(el('section', { class: 'page page-narrow' },
+      el('h1', { class: 'page-title' }, 'Reading'),
+      el('div', { class: 'panel library-empty' },
+        el('p', {}, 'The library is empty until you run ', el('code', {}, 'npm run import:readings'), ' in the terminal.'),
+        storyBox)));
+    return;
   }
 
   root.replaceChildren(el('section', { class: 'page page-narrow' },

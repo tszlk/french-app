@@ -237,7 +237,7 @@ async function unreadReading(pool, levels) {
   if (!started) return null;
   const { rows: [reading] } = await pool.query(
     `select id, cefr_level, title, body_fr, body_en from readings
-      where read_at is null and cefr_level = any($1::text[])
+      where read_at is null and cefr_level = any($1::text[]) and source = 'curated'
       order by cefr_level, id
       limit 1`,
     [levels],

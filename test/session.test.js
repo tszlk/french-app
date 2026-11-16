@@ -499,6 +499,31 @@ describe('buildSession', () => {
     assert.equal((await buildSession(pool, fakeLlm(), odd, CONFIG)).activity, 'shadow', 'no unread reading left');
   });
 
+  test('the session reading is a seeded one, never a library or tutor text', async () => {
+    const odd = [NOV_6, new Date(NOV_6.getTime() + DAY_MS)].find((d) => epochDay(d) % 2 === 1);
+    const { rows: [a2] } = await pool.query(
+      `insert into items (kind, fr, en, cefr_level, unit, pos, source) values ('word', 'marché', '{market}', 'A2', 1, 'noun', 'curated') returning id`,
+    );
+    await pool.query(`insert into cards (item_id, direction) values ($1, 'recog')`, [a2.id]);
+    const { rows: others } = await pool.query(
+      `insert into readings (source, source_id, cefr_level, title, body_fr)
+       values ('storybooks', '9001', 'A1', 'Livre', 'Le chat dort.'), ('llm', 'llm-session-test', 'A1', 'Tuteur', 'Il pleut.')
+       returning id`,
+    );
+    try {
+      const s = await buildSession(pool, fakeLlm(), odd, CONFIG);
+      assert.equal(s.activity, 'reading');
+      const { rows: [picked] } = await pool.query('select source, cefr_level from readings where id = $1', [s.reading.id]);
+      assert.deepEqual(picked, { source: 'curated', cefr_level: 'A2' });
+
+      await pool.query(`update readings set read_at = now() where source = 'curated'`);
+      const later = await buildSession(pool, fakeLlm(), odd, CONFIG);
+      assert.equal(later.reading, null, 'unread library and tutor texts are not picked');
+    } finally {
+      await pool.query('delete from readings where id = any($1::int[])', [others.map((r) => r.id)]);
+    }
+  });
+
   test('streak counts consecutive local days with reviews, ending today or yesterday', async () => {
     await introduceItems(pool, NOV_6, TZ);
     const card = await cardOf('merci', 'recog');

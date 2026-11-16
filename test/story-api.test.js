@@ -283,6 +283,22 @@ test('offline → 503 for story and adapt', async () => {
   assert.equal(await readingCount(), 1);
 });
 
+test('before the word list is imported, story and adapt are 409 and the tutor is not asked', async () => {
+  const original = await addOriginal();
+  const notImported = {
+    status: 409, body: { error: 'Run npm run import:readings first: the word list it downloads is needed to check difficulty.' },
+  };
+  await pool.query('truncate word_forms, lemma_freq');
+  try {
+    assert.deepEqual(await story({ band: 'stretch' }), notImported);
+    assert.deepEqual(await adapt(original, { band: 'stretch' }), notImported);
+    assert.equal(tutor.calls, 0);
+    assert.equal(await readingCount(), 1);
+  } finally {
+    await saveWordForms(pool, LEXIQUE);
+  }
+});
+
 test('adapt reuses an existing adaptation for the same band and links adapted_from', async () => {
   const original = await addOriginal();
   const reply = STRETCH();
