@@ -10,21 +10,27 @@ const TYPO_TYPES = new Set(['transform', 'fix', 'translate']);
 const TYPO_MIN_LETTERS = 5;
 const ENDING_LETTERS = 3;
 
+// An elided clitic (d', l', qu', jusqu'…) is a word of its own, so d'eau/l'eau differ in a short word.
+const typoWords = (text) => wordsOf(text).flatMap((w) => w.split(/(?<=\p{L}')/u)).filter(Boolean);
+const lettersOf = (word) => Array.from(word.replace(/[^\p{L}]/gu, ''));
+
 // checkAnswer's `typo` ignores accents and word endings, where French grammar lives
 // (mangé/manger, mangez/manger). It is forgiven only for a sentence type, when one
-// accent-counting edit sits in the stem of a single 5+ letter word.
+// accent-counting edit sits in the stem of a single word of 5+ letters.
 export function forgivesTypo(type, answer, matched) {
   if (!TYPO_TYPES.has(type)) return false;
-  const given = wordsOf(answer);
-  const target = wordsOf(matched);
+  const given = typoWords(answer);
+  const target = typoWords(matched);
   if (given.length !== target.length) return false;
   const differing = given.map((word, i) => [word, target[i]]).filter(([word, t]) => word !== t);
   if (differing.length !== 1) return false;
-  const [word, t] = differing[0].map((w) => Array.from(w));
-  if (word.length < TYPO_MIN_LETTERS) return false;
+  const [word, accepted] = differing[0];
+  if (levenshtein(word, accepted) !== 1) return false;
+  const [a, b] = [lettersOf(word), lettersOf(accepted)];
+  if (b.length < TYPO_MIN_LETTERS) return false;
   const ending = (w) => w.slice(-ENDING_LETTERS).join('');
   const stem = (w) => w.slice(0, -ENDING_LETTERS).join('');
-  return ending(word) === ending(t) && levenshtein(stem(word), stem(t)) === 1;
+  return ending(a) === ending(b) && levenshtein(stem(a), stem(b)) === 1;
 }
 
 const SYSTEM_PROMPT = "You mark a beginner's French grammar exercise. "

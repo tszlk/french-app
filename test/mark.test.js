@@ -74,6 +74,29 @@ test('a one-edit slip in a word ending is wrong/again with the diff, without the
   assert.ok(untouched(llm));
 });
 
+test('typo leniency measures letters only, on the accepted word', async () => {
+  const llm = fakeLlm({ reply: { correct: true } });
+  const lire = await mark('transform', { ...negate, answers: ['Je lis un livre.'] }, 'Je lis un lvre.', llm);
+  assert.deepEqual({ verdict: lire.verdict, rating: lire.rating }, { verdict: 'correct', rating: 'hard' });
+  const comma = await mark('transform', { ...negate, answers: ['Oui, la voiture, elle est rouge.'] }, 'Oui, la voeture, elle est rouge.', llm);
+  assert.deepEqual({ verdict: comma.verdict, rating: comma.rating }, { verdict: 'correct', rating: 'hard' });
+  const ending = await mark('transform', { ...negate, answers: ['Oui, nous parlons, puis nous mangeons.'] }, 'Oui, nous parlens, puis nous mangeons.', llm);
+  assert.deepEqual(spellingWrong(ending), SPELLING_WRONG);
+  assert.ok(untouched(llm));
+});
+
+test('a swapped elided clitic is never a forgiven typo', async () => {
+  const llm = fakeLlm({ reply: { correct: true } });
+  const cases = [
+    [["Je ne bois pas d'eau."], "Je ne bois pas l'eau."],
+    [["Je n'ai pas d'argent."], "Je n'ai pas l'argent."],
+  ];
+  for (const [answers, answer] of cases) {
+    assert.deepEqual(spellingWrong(await mark('transform', { ...negate, answers }, answer, llm)), SPELLING_WRONG, answer);
+  }
+  assert.ok(untouched(llm));
+});
+
 test('an accent slip that looks like a typo once accents are stripped is wrong', async () => {
   const llm = fakeLlm({ reply: { correct: true } });
   const ate = { ...negate, answers: ["J'ai mangé."] };
