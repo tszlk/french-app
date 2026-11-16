@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { defaultPracticeType } from '../exercises/practice.js';
 import { lessonExercises, lessonProgress } from '../exercises/store.js';
 
 export function lessonsRoutes({ pool, llm }) {
@@ -25,12 +26,14 @@ export function lessonsRoutes({ pool, llm }) {
       [req.params.slug],
     );
     if (!lesson) return res.status(404).json({ error: 'lesson not found' });
+    const exercises = await lessonExercises(pool, lesson.slug);
     res.json({
       slug: lesson.slug,
       title: lesson.title,
       level: lesson.cefr_level,
       bodyMd: lesson.body_md,
-      exercises: await lessonExercises(pool, lesson.slug),
+      exercises,
+      practiceType: defaultPracticeType(exercises),
       llmOnline: llm.cachedHealth(),
     });
   });

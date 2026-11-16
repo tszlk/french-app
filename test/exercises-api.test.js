@@ -5,6 +5,7 @@ import { getTestPool } from './helpers/db.js';
 import { fakeLlm } from './helpers/fake-llm.js';
 import { applySeed, loadSeed } from '../server/seed.js';
 import { createApp } from '../server/app.js';
+import { MAX_TEXT } from '../server/chat.js';
 
 const SEED = fileURLToPath(new URL('./fixtures/seed/', import.meta.url));
 const SLUG = 'a1-01-etre';
@@ -189,6 +190,14 @@ describe('POST /api/exercises/:id/check', () => {
     assert.equal((await call('POST', '/api/exercises/abc/check', { answers: [] })).status, 400);
     assert.equal(await attempts(), 1);
     assert.equal(await reviewLogs(), logs);
+  });
+
+  test('an answer longer than MAX_TEXT is 400', async () => {
+    const ex = await exercise(1);
+    const answers = rightAnswers(ex.items);
+    answers[0].answer = 'a'.repeat(MAX_TEXT + 1);
+    assert.equal((await check(ex.id, { answers })).status, 400);
+    assert.equal(await attempts(), 0);
   });
 
   test('items left out are marked wrong', async () => {
