@@ -1,0 +1,161 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "C'est ___ frère, Thomas. (my)",
+        "answer": [
+          "mon"
+        ],
+        "en": "This is my brother, Thomas.",
+        "note": ""
+      },
+      {
+        "prompt": "Voici ___ sœur. (my)",
+        "answer": [
+          "ma"
+        ],
+        "en": "Here's my sister.",
+        "note": ""
+      },
+      {
+        "prompt": "Je te présente ___ parents. (my)",
+        "answer": [
+          "mes"
+        ],
+        "en": "Let me introduce my parents.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est ___ amie Julie. (my)",
+        "answer": [
+          "mon"
+        ],
+        "en": "This is my friend Julie.",
+        "note": ""
+      },
+      {
+        "prompt": "Où est ___ sac ? (your, tu)",
+        "answer": [
+          "ton"
+        ],
+        "en": "Where's your bag?",
+        "note": ""
+      },
+      {
+        "prompt": "Comment s'appelle ___ copine ? (your, tu)",
+        "answer": [
+          "ta"
+        ],
+        "en": "What's your girlfriend's name?",
+        "note": ""
+      },
+      {
+        "prompt": "Tu as ___ clés ? (your, tu)",
+        "answer": [
+          "tes"
+        ],
+        "en": "Have you got your keys?",
+        "note": ""
+      },
+      {
+        "prompt": "Paul aime ___ maison. (his)",
+        "answer": [
+          "sa"
+        ],
+        "en": "Paul likes his house.",
+        "note": ""
+      },
+      {
+        "prompt": "Marie adore ___ chien. (her)",
+        "answer": [
+          "son"
+        ],
+        "en": "Marie loves her dog.",
+        "note": ""
+      },
+      {
+        "prompt": "Paul cherche ___ lunettes. (his)",
+        "answer": [
+          "ses"
+        ],
+        "en": "Paul is looking for his glasses.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle aime beaucoup ___ école. (her)",
+        "answer": [
+          "son"
+        ],
+        "en": "She really likes her school.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous aimons ___ quartier. (our)",
+        "answer": [
+          "notre"
+        ],
+        "en": "We like our neighbourhood.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce sont ___ enfants. (our)",
+        "answer": [
+          "nos"
+        ],
+        "en": "These are our children.",
+        "note": ""
+      },
+      {
+        "prompt": "Monsieur, c'est ___ valise ? (your, vous)",
+        "answer": [
+          "votre"
+        ],
+        "en": "Sir, is this your suitcase?",
+        "note": ""
+      },
+      {
+        "prompt": "Vous avez ___ billets ? (your, vous)",
+        "answer": [
+          "vos"
+        ],
+        "en": "Do you have your tickets?",
+        "note": ""
+      },
+      {
+        "prompt": "Ils vendent ___ voiture. (their)",
+        "answer": [
+          "leur"
+        ],
+        "en": "They're selling their car.",
+        "note": ""
+      },
+      {
+        "prompt": "Les enfants jouent avec ___ amis. (their)",
+        "answer": [
+          "leurs"
+        ],
+        "en": "The children are playing with their friends.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce sac est à ___. (me)",
+        "answer": [
+          "moi"
+        ],
+        "en": "This bag is mine.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est à qui ? — C'est à ___. (him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "Whose is it? — It's his.",
+        "note": ""
+      }
+    ]
+  }
+]

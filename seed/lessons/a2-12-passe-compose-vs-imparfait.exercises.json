@@ -1,0 +1,145 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Quand j'étais petit, je ___ des dessins animés tous les mercredis. (regarder; passé composé or imparfait?)",
+        "answer": [
+          "regardais"
+        ],
+        "en": "When I was little, I used to watch cartoons every Wednesday.",
+        "note": ""
+      },
+      {
+        "prompt": "Hier soir, nous ___ un film quand le portable a sonné. (regarder; passé composé or imparfait?)",
+        "answer": [
+          "regardions"
+        ],
+        "en": "Last night we were watching a film when the phone rang.",
+        "note": ""
+      },
+      {
+        "prompt": "Soudain, l'écran ___ noir. (devenir; passé composé or imparfait?)",
+        "answer": [
+          "est devenu"
+        ],
+        "en": "Suddenly the screen went black.",
+        "note": ""
+      },
+      {
+        "prompt": "Il ___ très froid, alors nous sommes restés à la maison. (faire; passé composé or imparfait?)",
+        "answer": [
+          "faisait"
+        ],
+        "en": "It was very cold, so we stayed at home.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce matin, Léa ___ ses mails, puis elle est partie. (lire; passé composé or imparfait?)",
+        "answer": [
+          "a lu"
+        ],
+        "en": "This morning Léa read her emails, then she left.",
+        "note": ""
+      },
+      {
+        "prompt": "Autrefois, mon grand-père ___ le journal tous les matins. (lire; passé composé or imparfait?)",
+        "answer": [
+          "lisait"
+        ],
+        "en": "In the old days, my grandfather used to read the newspaper every morning.",
+        "note": ""
+      },
+      {
+        "prompt": "Hier soir, nous ___ la série pendant trois heures. (regarder; passé composé or imparfait?)",
+        "answer": [
+          "avons regardé"
+        ],
+        "en": "Last night we watched the series for three hours.",
+        "note": ""
+      },
+      {
+        "prompt": "Je dormais quand tu ___. (appeler; passé composé or imparfait?)",
+        "answer": [
+          "as appelé"
+        ],
+        "en": "I was sleeping when you called.",
+        "note": ""
+      },
+      {
+        "prompt": "Quand nous sommes arrivés au stade, il ___ depuis une heure. (pleuvoir; passé composé or imparfait?)",
+        "answer": [
+          "pleuvait"
+        ],
+        "en": "When we arrived at the stadium, it had been raining for an hour.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ___ en Espagne l'été dernier. (partir; passé composé or imparfait?)",
+        "answer": [
+          "sont partis"
+        ],
+        "en": "They went to Spain last summer.",
+        "note": ""
+      },
+      {
+        "prompt": "À l'époque, les gens ___ des lettres. (écrire; passé composé or imparfait?)",
+        "answer": [
+          "écrivaient"
+        ],
+        "en": "Back then, people used to write letters.",
+        "note": ""
+      },
+      {
+        "prompt": "Un jour, Paul ___ son mot de passe. (oublier; passé composé or imparfait?)",
+        "answer": [
+          "a oublié"
+        ],
+        "en": "One day, Paul forgot his password.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ___ fatiguée, alors elle s'est couchée tôt. (être; passé composé or imparfait?)",
+        "answer": [
+          "était"
+        ],
+        "en": "She was tired, so she went to bed early.",
+        "note": ""
+      },
+      {
+        "prompt": "Pendant que je ___, l'ordinateur est tombé en panne. (travailler; passé composé or imparfait?)",
+        "answer": [
+          "travaillais"
+        ],
+        "en": "While I was working, the computer broke down.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ quel âge quand tu as eu ton premier portable ? (avoir; passé composé or imparfait?)",
+        "answer": [
+          "avais"
+        ],
+        "en": "How old were you when you got your first mobile phone?",
+        "note": ""
+      },
+      {
+        "prompt": "Hier, mes parents ___ une nouvelle télévision. (acheter; passé composé or imparfait?)",
+        "answer": [
+          "ont acheté"
+        ],
+        "en": "Yesterday my parents bought a new television.",
+        "note": ""
+      },
+      {
+        "prompt": "Petite, tu ___ tes devoirs avant le dîner ? (faire; passé composé or imparfait?)",
+        "answer": [
+          "faisais"
+        ],
+        "en": "When you were little, did you do your homework before dinner?",
+        "note": ""
+      }
+    ]
+  }
+]

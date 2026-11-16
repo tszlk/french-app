@@ -1,0 +1,137 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "J'___ deux frères. (avoir, present)",
+        "answer": [
+          "ai"
+        ],
+        "en": "I have two brothers.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ un stylo ? (avoir, present)",
+        "answer": [
+          "as"
+        ],
+        "en": "Do you have a pen?",
+        "note": ""
+      },
+      {
+        "prompt": "Il ___ vingt ans. (avoir, present)",
+        "answer": [
+          "a"
+        ],
+        "en": "He is twenty years old.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ___ une sœur. (avoir, present)",
+        "answer": [
+          "a"
+        ],
+        "en": "She has a sister.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ un chien. (avoir, present)",
+        "answer": [
+          "avons"
+        ],
+        "en": "We have a dog.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ des enfants ? (avoir, present)",
+        "answer": [
+          "avez"
+        ],
+        "en": "Do you have children?",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ___ une grande famille. (avoir, present)",
+        "answer": [
+          "ont"
+        ],
+        "en": "They have a big family.",
+        "note": ""
+      },
+      {
+        "prompt": "Mes parents ___ un chat. (avoir, present)",
+        "answer": [
+          "ont"
+        ],
+        "en": "My parents have a cat.",
+        "note": ""
+      },
+      {
+        "prompt": "J'___ faim ! (avoir, present)",
+        "answer": [
+          "ai"
+        ],
+        "en": "I'm hungry!",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ soif ? (avoir, present)",
+        "answer": [
+          "as"
+        ],
+        "en": "Are you thirsty?",
+        "note": ""
+      },
+      {
+        "prompt": "On ___ besoin d'un dictionnaire. (avoir, present)",
+        "answer": [
+          "a"
+        ],
+        "en": "We need a dictionary.",
+        "note": ""
+      },
+      {
+        "prompt": "Les enfants ___ froid. (avoir, present)",
+        "answer": [
+          "ont"
+        ],
+        "en": "The children are cold.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ raison, madame. (avoir, present)",
+        "answer": [
+          "avez"
+        ],
+        "en": "You're right, madam.",
+        "note": ""
+      },
+      {
+        "prompt": "Quel âge ___-tu ? (avoir, present)",
+        "answer": [
+          "as"
+        ],
+        "en": "How old are you?",
+        "note": ""
+      },
+      {
+        "prompt": "Mon frère et moi, nous ___ peur du chien. (avoir, present)",
+        "answer": [
+          "avons"
+        ],
+        "en": "My brother and I are afraid of the dog.",
+        "note": ""
+      },
+      {
+        "prompt": "Ma grand-mère ___ quatre-vingts ans. (avoir, present)",
+        "answer": [
+          "a"
+        ],
+        "en": "My grandmother is eighty.",
+        "note": ""
+      }
+    ]
+  }
+]

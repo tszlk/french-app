@@ -1,0 +1,137 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Qu'est-ce que tu ___ ce soir ? (faire, present)",
+        "answer": [
+          "fais"
+        ],
+        "en": "What are you doing tonight?",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ du sport le samedi. (faire, present)",
+        "answer": [
+          "fais"
+        ],
+        "en": "I do sport on Saturdays.",
+        "note": ""
+      },
+      {
+        "prompt": "Mon père ___ la cuisine. (faire, present)",
+        "answer": [
+          "fait"
+        ],
+        "en": "My father does the cooking.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ les courses au marché. (faire, present)",
+        "answer": [
+          "faisons"
+        ],
+        "en": "We do the shopping at the market.",
+        "note": ""
+      },
+      {
+        "prompt": "Qu'est-ce que vous ___ dans la vie ? (faire, present)",
+        "answer": [
+          "faites"
+        ],
+        "en": "What do you do for a living?",
+        "note": ""
+      },
+      {
+        "prompt": "Les enfants ___ du vélo dans le parc. (faire, present)",
+        "answer": [
+          "font"
+        ],
+        "en": "The children are cycling in the park.",
+        "note": ""
+      },
+      {
+        "prompt": "Aujourd'hui, il ___ beau. (faire, present)",
+        "answer": [
+          "fait"
+        ],
+        "en": "The weather is nice today.",
+        "note": ""
+      },
+      {
+        "prompt": "Quel temps ___-il ? (faire, present)",
+        "answer": [
+          "fait"
+        ],
+        "en": "What's the weather like?",
+        "note": ""
+      },
+      {
+        "prompt": "En hiver, il fait ___. (cold)",
+        "answer": [
+          "froid"
+        ],
+        "en": "In winter, it's cold.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ du yoga ? (faire, present)",
+        "answer": [
+          "faites"
+        ],
+        "en": "Do you do yoga?",
+        "note": ""
+      },
+      {
+        "prompt": "Quand il pleut, nous ne ___ pas de vélo. (faire, present)",
+        "answer": [
+          "faisons"
+        ],
+        "en": "When it rains, we don't go cycling.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle fait ___ tennis. (du / de la / de l' / des)",
+        "answer": [
+          "du"
+        ],
+        "en": "She plays tennis.",
+        "note": ""
+      },
+      {
+        "prompt": "Je fais ___ danse. (du / de la / de l' / des)",
+        "answer": [
+          "de la"
+        ],
+        "en": "I do dance.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ne font pas ___ sport. (negative)",
+        "answer": [
+          "de"
+        ],
+        "en": "They don't do any sport.",
+        "note": ""
+      },
+      {
+        "prompt": "On fait ___ promenade ? (a)",
+        "answer": [
+          "une"
+        ],
+        "en": "Shall we go for a walk?",
+        "note": ""
+      },
+      {
+        "prompt": "Il joue ___ guitare. (de + la)",
+        "answer": [
+          "de la"
+        ],
+        "en": "He plays the guitar.",
+        "note": ""
+      }
+    ]
+  }
+]

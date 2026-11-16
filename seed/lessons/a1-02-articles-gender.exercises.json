@@ -1,0 +1,137 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "___ livre est sur la table. (the)",
+        "answer": [
+          "le"
+        ],
+        "en": "The book is on the table.",
+        "note": ""
+      },
+      {
+        "prompt": "___ fenêtre est grande. (the)",
+        "answer": [
+          "la"
+        ],
+        "en": "The window is big.",
+        "note": ""
+      },
+      {
+        "prompt": "___ école est à Lyon. (the)",
+        "answer": [
+          "l'"
+        ],
+        "en": "The school is in Lyon.",
+        "note": ""
+      },
+      {
+        "prompt": "___ élèves sont dans la classe. (the)",
+        "answer": [
+          "les"
+        ],
+        "en": "The pupils are in the classroom.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est ___ stylo. (a)",
+        "answer": [
+          "un"
+        ],
+        "en": "It's a pen.",
+        "note": ""
+      },
+      {
+        "prompt": "J'ai ___ question. (a)",
+        "answer": [
+          "une"
+        ],
+        "en": "I have a question.",
+        "note": ""
+      },
+      {
+        "prompt": "Il y a ___ chaises dans la classe. (some)",
+        "answer": [
+          "des"
+        ],
+        "en": "There are some chairs in the classroom.",
+        "note": ""
+      },
+      {
+        "prompt": "___ ordinateur est sur le bureau. (the)",
+        "answer": [
+          "l'"
+        ],
+        "en": "The computer is on the desk.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu as ___ gomme ? (a)",
+        "answer": [
+          "une"
+        ],
+        "en": "Do you have a rubber?",
+        "note": ""
+      },
+      {
+        "prompt": "Regarde ___ tableau ! (the)",
+        "answer": [
+          "le"
+        ],
+        "en": "Look at the board!",
+        "note": ""
+      },
+      {
+        "prompt": "Il y a ___ livres sur la chaise. (some)",
+        "answer": [
+          "des"
+        ],
+        "en": "There are some books on the chair.",
+        "note": ""
+      },
+      {
+        "prompt": "J'aime ___ musique. (the)",
+        "answer": [
+          "la"
+        ],
+        "en": "I like music.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est ___ homme très gentil. (a)",
+        "answer": [
+          "un"
+        ],
+        "en": "He's a very kind man.",
+        "note": ""
+      },
+      {
+        "prompt": "___ porte est fermée. (the)",
+        "answer": [
+          "la"
+        ],
+        "en": "The door is closed.",
+        "note": ""
+      },
+      {
+        "prompt": "Voici ___ cahiers de Paul. (the)",
+        "answer": [
+          "les"
+        ],
+        "en": "Here are Paul's notebooks.",
+        "note": ""
+      },
+      {
+        "prompt": "Il y a ___ dictionnaire sur la table. (a)",
+        "answer": [
+          "un"
+        ],
+        "en": "There's a dictionary on the table.",
+        "note": ""
+      }
+    ]
+  }
+]

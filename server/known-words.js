@@ -9,7 +9,8 @@ export function tokens(text) {
 }
 
 // Every token of the seed text at `levels` (all levels when omitted): items' fr, alt_fr and
-// example_fr, and drill prompts and answers.
+// example_fr, and exercise items' prompts, answers and options. Translate prompts are English and
+// fix prompts hold a deliberate mistake, so those prompts are left out.
 export function knownWords(seed, levels = null) {
   const atLevel = (x) => levels === null || levels.includes(x.level);
   const known = new Set();
@@ -24,9 +25,13 @@ export function knownWords(seed, levels = null) {
     }
   }
   for (const lesson of (seed.lessons ?? []).filter(atLevel)) {
-    for (const drill of lesson.drills ?? []) {
-      add(drill.prompt);
-      (drill.answer ?? []).forEach(add);
+    for (const exercise of lesson.exercises ?? []) {
+      const frenchPrompt = exercise.type !== 'translate' && exercise.type !== 'fix';
+      for (const item of exercise.items ?? []) {
+        if (frenchPrompt) add(item.prompt);
+        (item.answer ?? []).forEach(add);
+        (item.options ?? []).forEach(add);
+      }
     }
   }
   return known;

@@ -1,0 +1,149 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Il est trois heures et ___. (3:15)",
+        "answer": [
+          "quart"
+        ],
+        "en": "It's a quarter past three.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est deux heures et ___. (2:30)",
+        "answer": [
+          "demie"
+        ],
+        "en": "It's half past two.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est cinq heures moins ___. (4:45)",
+        "answer": [
+          "le quart"
+        ],
+        "en": "It's a quarter to five.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est dix heures moins ___. (9:50)",
+        "answer": [
+          "dix"
+        ],
+        "en": "It's ten to ten.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est ___ heure. (1:00)",
+        "answer": [
+          "une"
+        ],
+        "en": "It's one o'clock.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est ___. (12:00, midday)",
+        "answer": [
+          "midi",
+          "douze heures"
+        ],
+        "en": "It's noon.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est ___. (12:00, midnight)",
+        "answer": [
+          "minuit",
+          "zéro heure"
+        ],
+        "en": "It's midnight.",
+        "note": ""
+      },
+      {
+        "prompt": "Le train part à dix-huit heures ___. (18:30)",
+        "answer": [
+          "trente"
+        ],
+        "en": "The train leaves at 18:30.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est huit heures ___ soir. (in the)",
+        "answer": [
+          "du"
+        ],
+        "en": "It's eight in the evening.",
+        "note": ""
+      },
+      {
+        "prompt": "___ heure part le train ? (at what)",
+        "answer": [
+          "à quelle"
+        ],
+        "en": "What time does the train leave?",
+        "note": ""
+      },
+      {
+        "prompt": "Le cours commence ___ neuf heures. (at)",
+        "answer": [
+          "à"
+        ],
+        "en": "The class starts at nine o'clock.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous sommes le ___ mai. (1st)",
+        "answer": [
+          "premier",
+          "1er"
+        ],
+        "en": "It's the first of May.",
+        "note": ""
+      },
+      {
+        "prompt": "Mon anniversaire est le ___ juillet. (14)",
+        "answer": [
+          "quatorze",
+          "14"
+        ],
+        "en": "My birthday is on the fourteenth of July.",
+        "note": ""
+      },
+      {
+        "prompt": "Je pars en vacances ___ août. (in)",
+        "answer": [
+          "en"
+        ],
+        "en": "I'm going on holiday in August.",
+        "note": ""
+      },
+      {
+        "prompt": "Il fait froid ___ hiver. (in)",
+        "answer": [
+          "en"
+        ],
+        "en": "It's cold in winter.",
+        "note": ""
+      },
+      {
+        "prompt": "On fait du vélo ___ printemps. (in)",
+        "answer": [
+          "au"
+        ],
+        "en": "We go cycling in the spring.",
+        "note": ""
+      },
+      {
+        "prompt": "Je travaille ___ lundi. (every Monday)",
+        "answer": [
+          "le"
+        ],
+        "en": "I work on Mondays.",
+        "note": ""
+      }
+    ]
+  }
+]

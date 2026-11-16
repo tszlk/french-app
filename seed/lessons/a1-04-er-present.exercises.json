@@ -1,0 +1,153 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Je ___ français. (parler, present)",
+        "answer": [
+          "parle"
+        ],
+        "en": "I speak French.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ à Paris ? (habiter, present)",
+        "answer": [
+          "habites"
+        ],
+        "en": "Do you live in Paris?",
+        "note": ""
+      },
+      {
+        "prompt": "Il ___ dans un bureau. (travailler, present)",
+        "answer": [
+          "travaille"
+        ],
+        "en": "He works in an office.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ à midi. (manger, present)",
+        "answer": [
+          "mangeons"
+        ],
+        "en": "We eat at noon.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ la télé ? (regarder, present)",
+        "answer": [
+          "regardez"
+        ],
+        "en": "Are you watching TV?",
+        "note": ""
+      },
+      {
+        "prompt": "Elles ___ de la musique. (écouter, present)",
+        "answer": [
+          "écoutent"
+        ],
+        "en": "They are listening to music.",
+        "note": ""
+      },
+      {
+        "prompt": "J'___ le chocolat. (aimer, present)",
+        "answer": [
+          "aime"
+        ],
+        "en": "I like chocolate.",
+        "note": ""
+      },
+      {
+        "prompt": "On ___ au football ? (jouer, present)",
+        "answer": [
+          "joue"
+        ],
+        "en": "Shall we play football?",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ à huit heures. (commencer, present)",
+        "answer": [
+          "commençons"
+        ],
+        "en": "We start at eight o'clock.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ le thé ou le café ? (préférer, present)",
+        "answer": [
+          "préfères"
+        ],
+        "en": "Do you prefer tea or coffee?",
+        "note": ""
+      },
+      {
+        "prompt": "Les enfants ___ dans le jardin. (jouer, present)",
+        "answer": [
+          "jouent"
+        ],
+        "en": "The children are playing in the garden.",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ mon téléphone. (chercher, present)",
+        "answer": [
+          "cherche"
+        ],
+        "en": "I'm looking for my phone.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ anglais ? (parler, present)",
+        "answer": [
+          "parlez"
+        ],
+        "en": "Do you speak English?",
+        "note": ""
+      },
+      {
+        "prompt": "Ma mère ___ le dîner. (préparer, present)",
+        "answer": [
+          "prépare"
+        ],
+        "en": "My mother is making dinner.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ le français. (étudier, present)",
+        "answer": [
+          "étudions"
+        ],
+        "en": "We are studying French.",
+        "note": ""
+      },
+      {
+        "prompt": "Je me ___ à sept heures. (se lever, present)",
+        "answer": [
+          "lève"
+        ],
+        "en": "I get up at seven o'clock.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ___ à la maison le dimanche. (rester, present)",
+        "answer": [
+          "restent"
+        ],
+        "en": "They stay at home on Sundays.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ à quelle heure ? (rentrer, present)",
+        "answer": [
+          "rentres"
+        ],
+        "en": "What time do you get home?",
+        "note": ""
+      }
+    ]
+  }
+]

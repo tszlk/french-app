@@ -1,0 +1,140 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "J'habite à Paris ___ deux ans. (for — still true)",
+        "answer": [
+          "depuis"
+        ],
+        "en": "I've lived in Paris for two years.",
+        "note": ""
+      },
+      {
+        "prompt": "Il est parti ___ une heure. (ago)",
+        "answer": [
+          "il y a"
+        ],
+        "en": "He left an hour ago.",
+        "note": ""
+      },
+      {
+        "prompt": "Hier, j'ai dormi ___ dix heures. (for — finished)",
+        "answer": [
+          "pendant",
+          "durant"
+        ],
+        "en": "Yesterday I slept for ten hours.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle apprend le français ___ janvier. (since)",
+        "answer": [
+          "depuis"
+        ],
+        "en": "She's been learning French since January.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous avons visité Rome ___ trois ans. (ago)",
+        "answer": [
+          "il y a"
+        ],
+        "en": "We visited Rome three years ago.",
+        "note": ""
+      },
+      {
+        "prompt": "___ combien de temps tu travailles ici ? (how long — still true)",
+        "answer": [
+          "Depuis"
+        ],
+        "en": "How long have you been working here?",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ont attendu le bus ___ vingt minutes. (for — finished)",
+        "answer": [
+          "pendant",
+          "durant"
+        ],
+        "en": "They waited for the bus for twenty minutes.",
+        "note": ""
+      },
+      {
+        "prompt": "Je ne l'ai pas vu ___ longtemps. (for — still true)",
+        "answer": [
+          "depuis"
+        ],
+        "en": "I haven't seen him for a long time.",
+        "note": ""
+      },
+      {
+        "prompt": "Le train part ___ cinq minutes. (in … from now)",
+        "answer": [
+          "dans"
+        ],
+        "en": "The train leaves in five minutes.",
+        "note": ""
+      },
+      {
+        "prompt": "Je l'ai rencontré ___ longtemps. (a long time ago)",
+        "answer": [
+          "il y a"
+        ],
+        "en": "I met him a long time ago.",
+        "note": ""
+      },
+      {
+        "prompt": "___ les vacances, j'ai lu trois livres. (during)",
+        "answer": [
+          "Pendant",
+          "Durant"
+        ],
+        "en": "During the holidays, I read three books.",
+        "note": ""
+      },
+      {
+        "prompt": "Il pleut ___ ce matin. (since)",
+        "answer": [
+          "depuis"
+        ],
+        "en": "It's been raining since this morning.",
+        "note": ""
+      },
+      {
+        "prompt": "Ça fait deux ans ___ j'habite ici. (that)",
+        "answer": [
+          "que"
+        ],
+        "en": "I've been living here for two years.",
+        "note": ""
+      },
+      {
+        "prompt": "J'ai commencé ce travail ___ un mois. (ago)",
+        "answer": [
+          "il y a"
+        ],
+        "en": "I started this job a month ago.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous partirons en vacances ___ une semaine. (in … from now)",
+        "answer": [
+          "dans"
+        ],
+        "en": "We'll go on holiday in a week.",
+        "note": ""
+      },
+      {
+        "prompt": "Je fais du sport ___ un an. (for — still true)",
+        "answer": [
+          "depuis"
+        ],
+        "en": "I've been doing sport for a year.",
+        "note": ""
+      }
+    ]
+  }
+]

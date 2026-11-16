@@ -20,8 +20,8 @@ const seed = {
     { level: 'B1', unit: 41, items: [{ fr: 'néanmoins' }] },
   ],
   lessons: [
-    { level: 'A2', drills: [{ prompt: 'Nous ___ partis. (être)', answer: ['sommes'] }] },
-    { level: 'B1', drills: [{ prompt: 'Il ___ venu. (être)', answer: ['serait'] }] },
+    { level: 'A2', exercises: [{ type: 'fill', items: [{ prompt: 'Nous ___ partis. (être)', answer: ['sommes'] }] }] },
+    { level: 'B1', exercises: [{ type: 'fill', items: [{ prompt: 'Il ___ venu. (être)', answer: ['serait'] }] }] },
   ],
   readings: [
     { file: 'readings/a2-01-ok.json', level: 'A2', title: 'Ok', body_fr: "Aujourd'hui, Paris : l'école." },

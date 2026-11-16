@@ -1,0 +1,145 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "___ à gauche après le pont. (tourner, imperative vous)",
+        "answer": [
+          "Tournez"
+        ],
+        "en": "Turn left after the bridge.",
+        "note": ""
+      },
+      {
+        "prompt": "___ tout droit jusqu'au carrefour. (continuer, imperative tu)",
+        "answer": [
+          "Continue"
+        ],
+        "en": "Keep going straight ahead to the crossroads.",
+        "note": ""
+      },
+      {
+        "prompt": "___ la rue au passage piéton. (traverser, imperative vous)",
+        "answer": [
+          "Traversez"
+        ],
+        "en": "Cross the street at the pedestrian crossing.",
+        "note": ""
+      },
+      {
+        "prompt": "___ la deuxième rue à droite. (prendre, imperative tu)",
+        "answer": [
+          "Prends"
+        ],
+        "en": "Take the second street on the right.",
+        "note": ""
+      },
+      {
+        "prompt": "___ le bus, c'est plus rapide ! (prendre, imperative nous)",
+        "answer": [
+          "Prenons"
+        ],
+        "en": "Let's take the bus, it's quicker!",
+        "note": ""
+      },
+      {
+        "prompt": "___ les panneaux pour la gare. (suivre, imperative vous)",
+        "answer": [
+          "Suivez"
+        ],
+        "en": "Follow the signs for the station.",
+        "note": ""
+      },
+      {
+        "prompt": "___ à la plage à pied ! (aller, imperative nous)",
+        "answer": [
+          "Allons"
+        ],
+        "en": "Let's walk to the beach!",
+        "note": ""
+      },
+      {
+        "prompt": "___ à droite au rond-point. (aller, imperative tu)",
+        "answer": [
+          "Va"
+        ],
+        "en": "Go right at the roundabout.",
+        "note": ""
+      },
+      {
+        "prompt": "___ à l'heure demain ! (être, imperative tu)",
+        "answer": [
+          "Sois"
+        ],
+        "en": "Be on time tomorrow!",
+        "note": ""
+      },
+      {
+        "prompt": "___ prêts à huit heures ! (être, imperative vous)",
+        "answer": [
+          "Soyez"
+        ],
+        "en": "Be ready at eight o'clock!",
+        "note": ""
+      },
+      {
+        "prompt": "N'___ pas peur, ce n'est pas loin. (avoir, imperative tu)",
+        "answer": [
+          "aie"
+        ],
+        "en": "Don't be afraid, it's not far.",
+        "note": ""
+      },
+      {
+        "prompt": "Ne ___ pas ici, c'est dangereux ! (traverser, imperative tu)",
+        "answer": [
+          "traverse"
+        ],
+        "en": "Don't cross here, it's dangerous!",
+        "note": ""
+      },
+      {
+        "prompt": "___-moi le chemin, s'il vous plaît. (montrer, imperative vous)",
+        "answer": [
+          "Montrez"
+        ],
+        "en": "Show me the way, please.",
+        "note": ""
+      },
+      {
+        "prompt": "___ ici cinq minutes. (attendre, imperative nous)",
+        "answer": [
+          "Attendons"
+        ],
+        "en": "Let's wait here for five minutes.",
+        "note": ""
+      },
+      {
+        "prompt": "___ le plan, c'est là ! (regarder, imperative tu)",
+        "answer": [
+          "Regarde"
+        ],
+        "en": "Look at the map, it's there!",
+        "note": ""
+      },
+      {
+        "prompt": "___ l'avenue jusqu'au bout. (descendre, imperative vous)",
+        "answer": [
+          "Descendez"
+        ],
+        "en": "Go down the avenue to the end.",
+        "note": ""
+      },
+      {
+        "prompt": "___ ta leçon avant de sortir. (finir, imperative tu)",
+        "answer": [
+          "Finis"
+        ],
+        "en": "Finish your lesson before going out.",
+        "note": ""
+      }
+    ]
+  }
+]

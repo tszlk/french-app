@@ -1,0 +1,129 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Tu habites à Paris ? Oui, ___ habite. (I … there)",
+        "answer": [
+          "j'y"
+        ],
+        "en": "Do you live in Paris? Yes, I live there.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous allez à la banque ? Oui, nous ___ allons. (there)",
+        "answer": [
+          "y"
+        ],
+        "en": "Are you going to the bank? Yes, we're going there.",
+        "note": ""
+      },
+      {
+        "prompt": "Le vélo est dans le garage ? Oui, il ___ est. (there)",
+        "answer": [
+          "y"
+        ],
+        "en": "Is the bike in the garage? Yes, it's in there.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu vas chez le propriétaire ? Non, je ___ vais pas. (there)",
+        "answer": [
+          "n'y"
+        ],
+        "en": "Are you going to the landlord's? No, I'm not going there.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu penses au loyer ? Oui, ___ pense. (I … about it)",
+        "answer": [
+          "j'y"
+        ],
+        "en": "Are you thinking about the rent? Yes, I'm thinking about it.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle travaille en ville ? Oui, elle ___ travaille. (there)",
+        "answer": [
+          "y"
+        ],
+        "en": "Does she work in town? Yes, she works there.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous êtes allés au studio ? Oui, nous ___ allés. (there; passé composé)",
+        "answer": [
+          "y sommes"
+        ],
+        "en": "Did you go to the studio flat? Yes, we went there.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils vont déménager à Lyon ? Oui, ils vont ___ déménager. (there)",
+        "answer": [
+          "y"
+        ],
+        "en": "Are they going to move to Lyon? Yes, they're going to move there.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu as répondu à l'annonce ? Oui, j'___ répondu. (to it; passé composé)",
+        "answer": [
+          "y ai"
+        ],
+        "en": "Did you answer the advert? Yes, I answered it.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu es déjà allé en Italie ? Non, je ___ suis jamais allé. (there)",
+        "answer": [
+          "n'y"
+        ],
+        "en": "Have you ever been to Italy? No, I've never been there.",
+        "note": ""
+      },
+      {
+        "prompt": "___-y, c'est au troisième étage. (aller, imperative tu)",
+        "answer": [
+          "Vas"
+        ],
+        "en": "Go ahead, it's on the third floor.",
+        "note": ""
+      },
+      {
+        "prompt": "Ta clé est sur la table ? Oui, elle ___ est. (there)",
+        "answer": [
+          "y"
+        ],
+        "en": "Is your key on the table? Yes, it's there.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu restes chez toi ce soir ? Oui, ___ reste. (I … there)",
+        "answer": [
+          "j'y"
+        ],
+        "en": "Are you staying at home tonight? Yes, I'm staying there.",
+        "note": ""
+      },
+      {
+        "prompt": "Tout le monde est prêt ? On ___ va ! (let's go)",
+        "answer": [
+          "y"
+        ],
+        "en": "Is everyone ready? Let's go!",
+        "note": ""
+      },
+      {
+        "prompt": "Les clés sont à la cave ? Non, elles ___ sont pas. (there)",
+        "answer": [
+          "n'y"
+        ],
+        "en": "Are the keys in the cellar? No, they're not there.",
+        "note": ""
+      }
+    ]
+  }
+]

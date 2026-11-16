@@ -19,10 +19,14 @@ const NOV_7_0030_HKT = new Date('2026-11-06T16:30:00Z'); // 00:30 HKT, 7 Nov
 const CARD_FIELDS = 'due, stability, difficulty, scheduled_days, learning_steps, reps, lapses, state, last_review';
 
 let pool;
+// The drill cards the fixture lesson gets when unit 1 opens: one per item of its exercises.
+let lessonDrills;
 
 before(async () => {
   pool = await getTestPool();
-  await applySeed(pool, await loadSeed(SEED));
+  const seed = await loadSeed(SEED);
+  await applySeed(pool, seed);
+  lessonDrills = seed.lessons[0].exercises.flatMap((e) => e.items).length;
 });
 
 after(async () => {
@@ -75,14 +79,14 @@ describe('introduceItems', () => {
     assert.equal(await count(
       `select count(*)::int as n from cards c join items i on i.id = c.item_id
         where c.direction = 'drill' and i.lesson_slug = 'a1-01-etre'`,
-    ), 10);
-    assert.equal(await count('select count(*)::int as n from cards'), 34);
+    ), lessonDrills);
+    assert.equal(await count('select count(*)::int as n from cards'), 24 + lessonDrills);
   });
 
   test('a second call the same local day introduces nothing', async () => {
     await introduceItems(pool, NOV_6, TZ);
     assert.deepEqual(await introduceItems(pool, new Date(NOV_6.getTime() + 6 * 60 * 60 * 1000), TZ), []);
-    assert.equal(await count('select count(*)::int as n from cards'), 34);
+    assert.equal(await count('select count(*)::int as n from cards'), 24 + lessonDrills);
   });
 
   test('00:30 HKT is the next local day, so new items come in', async () => {
@@ -91,7 +95,7 @@ describe('introduceItems', () => {
     const next = await introduceItems(pool, NOV_7_0030_HKT, TZ);
     assert.equal(next.length, 12);
     assert.ok(next.every((i) => i.unit === 2 || i.unit === 3));
-    assert.equal(await count(`select count(*)::int as n from cards where direction = 'drill'`), 10, 'no duplicate drill cards');
+    assert.equal(await count(`select count(*)::int as n from cards where direction = 'drill'`), lessonDrills, 'no duplicate drill cards');
   });
 
   test('prod cards are due 24 h after introduction, recog and drill cards now', async () => {
@@ -154,7 +158,7 @@ describe('introduceItems', () => {
   test('concurrent calls never exceed new_per_day or duplicate cards', async () => {
     const results = await Promise.all([introduceItems(pool, NOV_6, TZ), introduceItems(pool, NOV_6, TZ)]);
     assert.deepEqual(results.map((r) => r.length).sort(), [0, 12]);
-    assert.equal(await count('select count(*)::int as n from cards'), 34);
+    assert.equal(await count('select count(*)::int as n from cards'), 24 + lessonDrills);
   });
 });
 
@@ -304,7 +308,7 @@ describe('buildSession', () => {
     assert.match(s.lesson.bodyMd, /^# /);
 
     // New recog cards are taught in the new block; prod cards are due tomorrow; drills are due now.
-    assert.equal(s.reviews.length, 10);
+    assert.equal(s.reviews.length, lessonDrills);
     assert.ok(s.reviews.every((c) => c.direction === 'drill' && c.kind === 'grammar_drill'));
     const drill = s.reviews.find((c) => c.prompt === 'Je ___ étudiant. (être)');
     assert.deepEqual({ ...drill, cardId: undefined, itemId: undefined }, {
@@ -312,7 +316,7 @@ describe('buildSession', () => {
       answerLang: 'fr', audioUrl: null, exampleFr: null, exampleEn: null, exampleAudioUrl: null, gender: null, pos: 'drill',
       lessonSlug: 'a1-01-etre',
     });
-    assert.equal(s.stats.dueToday, 10);
+    assert.equal(s.stats.dueToday, lessonDrills);
     assert.equal(s.stats.streak, 0);
   });
 
@@ -377,9 +381,9 @@ describe('buildSession', () => {
     assert.equal(await count(`select count(*)::int as n from cards where direction = 'recog'`), 12, 'nothing new introduced');
     assert.equal(s.lesson.slug, 'a1-01-etre');
     assert.ok(s.reviews.every((c) => c.direction === 'drill'), 'no recog or prod card of a pending word');
-    assert.equal(s.reviews.length, 10, "the lesson's drills, after the lesson");
-    assert.equal(s.stats.dueToday, 10);
-    assert.ok(s.stats.forecast.every((d, i) => d.due === (i === 0 ? 10 : 0)), JSON.stringify(s.stats.forecast));
+    assert.equal(s.reviews.length, lessonDrills, "the lesson's drills, after the lesson");
+    assert.equal(s.stats.dueToday, lessonDrills);
+    assert.ok(s.stats.forecast.every((d, i) => d.due === (i === 0 ? lessonDrills : 0)), JSON.stringify(s.stats.forecast));
   });
 
   test("drills of an unseen lesson of a pending word's unit wait until that lesson is shown", async () => {
@@ -395,15 +399,15 @@ describe('buildSession', () => {
       const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
       assert.ok(s.newItems.some((i) => i.unit === 2));
       assert.equal(s.lesson.slug, 'a1-01-etre');
-      assert.equal(s.reviews.length, 10);
+      assert.equal(s.reviews.length, lessonDrills);
       assert.ok(!s.reviews.some((c) => c.lessonSlug === 'a1-02-test'));
-      assert.equal(s.stats.dueToday, 10);
+      assert.equal(s.stats.dueToday, lessonDrills);
 
       await pool.query(`update lessons set seen_at = now() where slug = 'a1-01-etre'`);
       const next = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
       assert.equal(next.lesson.slug, 'a1-02-test');
       assert.equal(next.reviews.filter((c) => c.lessonSlug === 'a1-02-test').length, 1);
-      assert.equal(next.stats.dueToday, 11);
+      assert.equal(next.stats.dueToday, lessonDrills + 1);
     } finally {
       await pool.query(`update settings set value = '12' where key = 'new_per_day'`);
       await pool.query(`delete from items where lesson_slug = 'a1-02-test'`);
@@ -569,9 +573,9 @@ describe('buildSession', () => {
   test("forecast leaves out the new block's recog cards and their prod cards, like the reviews", async () => {
     const s = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);
     assert.equal(s.stats.forecast.length, 7);
-    assert.equal(s.stats.forecast[0].due, 10, 'the 10 drills; the 12 new recog cards are taught, not reviewed');
+    assert.equal(s.stats.forecast[0].due, lessonDrills, "the lesson's drills; the 12 new recog cards are taught, not reviewed");
     assert.equal(s.stats.forecast[1].due, 0, 'prod cards wait until their recog card is tested');
-    assert.equal(s.stats.dueToday, 10);
+    assert.equal(s.stats.dueToday, lessonDrills);
 
     await pool.query(`update cards set reps = 1 where direction = 'recog'`);
     const tested = await buildSession(pool, fakeLlm(), NOV_6, CONFIG);

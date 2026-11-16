@@ -1,0 +1,137 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "J'habite dans un ___. (appartement + petit)",
+        "answer": [
+          "petit appartement"
+        ],
+        "en": "I live in a small flat.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous avons une ___. (maison + grand)",
+        "answer": [
+          "grande maison"
+        ],
+        "en": "We have a big house.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ont un ___. (canapé + confortable)",
+        "answer": [
+          "canapé confortable"
+        ],
+        "en": "They have a comfortable sofa.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ont une ___. (cuisine + moderne)",
+        "answer": [
+          "cuisine moderne"
+        ],
+        "en": "They have a modern kitchen.",
+        "note": ""
+      },
+      {
+        "prompt": "Il y a un ___ dans le salon. (tapis + rouge)",
+        "answer": [
+          "tapis rouge"
+        ],
+        "en": "There's a red rug in the living room.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle a une ___. (chambre + joli)",
+        "answer": [
+          "jolie chambre"
+        ],
+        "en": "She has a pretty bedroom.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils habitent dans un ___. (immeuble + vieux)",
+        "answer": [
+          "vieil immeuble"
+        ],
+        "en": "They live in an old building.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est un ___ ! (appartement + beau)",
+        "answer": [
+          "bel appartement"
+        ],
+        "en": "It's a beautiful flat!",
+        "note": ""
+      },
+      {
+        "prompt": "Nous avons un ___. (voisin + nouveau)",
+        "answer": [
+          "nouveau voisin"
+        ],
+        "en": "We have a new neighbour.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle a un ___. (ami + nouveau)",
+        "answer": [
+          "nouvel ami"
+        ],
+        "en": "She has a new friend.",
+        "note": ""
+      },
+      {
+        "prompt": "Je cherche un ___. (appartement + clair)",
+        "answer": [
+          "appartement clair"
+        ],
+        "en": "I'm looking for a bright flat.",
+        "note": ""
+      },
+      {
+        "prompt": "Mes parents ont un ___. (jardin + grand)",
+        "answer": [
+          "grand jardin"
+        ],
+        "en": "My parents have a big garden.",
+        "note": ""
+      },
+      {
+        "prompt": "Il y a une ___ sur la table. (lampe + blanc)",
+        "answer": [
+          "lampe blanche"
+        ],
+        "en": "There's a white lamp on the table.",
+        "note": ""
+      },
+      {
+        "prompt": "Quelle ___ ! (maison + beau)",
+        "answer": [
+          "belle maison"
+        ],
+        "en": "What a beautiful house!",
+        "note": ""
+      },
+      {
+        "prompt": "Ma grand-mère a un ___. (fauteuil + vieux)",
+        "answer": [
+          "vieux fauteuil"
+        ],
+        "en": "My grandmother has an old armchair.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est un ___. (quartier + calme)",
+        "answer": [
+          "quartier calme"
+        ],
+        "en": "It's a quiet neighbourhood.",
+        "note": ""
+      }
+    ]
+  }
+]

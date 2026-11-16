@@ -1,0 +1,50 @@
+[
+  { "type": "fill", "level": 1, "instruction": "Complete each sentence with avoir.",
+    "items": [
+      { "prompt": "J'___ un chat. (avoir)", "answer": ["ai"], "en": "I have a cat.", "note": "With je, avoir is ai, and je becomes j'." },
+      { "prompt": "Tu ___ un frère ? (avoir)", "answer": ["as"], "en": "Do you have a brother?", "note": "With tu, avoir is as." },
+      { "prompt": "Il ___ dix ans. (avoir)", "answer": ["a"], "en": "He is ten years old.", "note": "Age uses avoir: il a." },
+      { "prompt": "Nous ___ une maison. (avoir)", "answer": ["avons"], "en": "We have a house.", "note": "With nous, avoir is avons." },
+      { "prompt": "Vous ___ faim ? (avoir)", "answer": ["avez"], "en": "Are you hungry?", "note": "Hunger uses avoir: vous avez faim." },
+      { "prompt": "Ils ___ deux enfants. (avoir)", "answer": ["ont"], "en": "They have two children.", "note": "With ils and elles, avoir is ont." },
+      { "prompt": "Elle ___ froid. (avoir)", "answer": ["a"], "en": "She is cold.", "note": "Feeling cold uses avoir: elle a froid." },
+      { "prompt": "On ___ le temps. (avoir)", "answer": ["a"], "en": "We have time.", "note": "On takes the il form: a." },
+      { "prompt": "Elles ___ soif. (avoir)", "answer": ["ont"], "en": "They are thirsty.", "note": "Thirst uses avoir: elles ont soif." }
+    ] },
+  { "type": "choice", "level": 1, "instruction": "Choose the right form of avoir.",
+    "items": [
+      { "prompt": "J'___ faim.", "options": ["ai", "as", "a"], "answer": ["ai"], "note": "With je, avoir is ai." },
+      { "prompt": "Tu ___ un chien ?", "options": ["as", "a", "ai"], "answer": ["as"], "note": "With tu, avoir is as." },
+      { "prompt": "Nous ___ soif.", "options": ["avons", "avez", "ont"], "answer": ["avons"], "note": "With nous, avoir is avons." },
+      { "prompt": "Vous ___ une voiture ?", "options": ["avez", "avons", "ont"], "answer": ["avez"], "note": "With vous, avoir is avez." },
+      { "prompt": "Ils ___ chaud.", "options": ["ont", "sont", "a"], "answer": ["ont"], "note": "With ils, avoir is ont; sont is être." },
+      { "prompt": "Elle ___ vingt ans.", "options": ["a", "est", "as"], "answer": ["a"], "note": "Age uses avoir: elle a." }
+    ] },
+  { "type": "conjugate", "level": 2, "instruction": "Put avoir in the negative.",
+    "items": [
+      { "prompt": "Je (ne pas / avoir) ___ de chat.", "answer": ["n'ai pas"], "note": "Ne becomes n' before a vowel." },
+      { "prompt": "Tu (ne pas / avoir) ___ faim ?", "answer": ["n'as pas"], "note": "Ne becomes n' before a vowel." },
+      { "prompt": "Il (ne pas / avoir) ___ froid.", "answer": ["n'a pas"], "note": "Ne becomes n' before a vowel." },
+      { "prompt": "Nous (ne pas / avoir) ___ le temps.", "answer": ["n'avons pas"], "note": "Ne becomes n' before a vowel." },
+      { "prompt": "Vous (ne pas / avoir) ___ soif ?", "answer": ["n'avez pas"], "note": "Ne becomes n' before a vowel." },
+      { "prompt": "Elles (ne pas / avoir) ___ d'enfants.", "answer": ["n'ont pas"], "note": "Ne becomes n' before a vowel." }
+    ] },
+  { "type": "order", "level": 2, "instruction": "Put the words in order.",
+    "items": [
+      { "prompt": "chat / un / j'ai", "options": ["chat", "un", "j'ai"], "answer": ["J'ai un chat."], "note": "Subject, verb, then the object." },
+      { "prompt": "faim / as / tu", "options": ["faim", "as", "tu"], "answer": ["Tu as faim."], "note": "Subject, verb, then faim." },
+      { "prompt": "ans / il / dix / a", "options": ["ans", "il", "dix", "a"], "answer": ["Il a dix ans."], "note": "Age: il a, then the number and ans." },
+      { "prompt": "maison / avons / une / nous", "options": ["maison", "avons", "une", "nous"], "answer": ["Nous avons une maison."], "note": "Subject, verb, then the object." },
+      { "prompt": "soif / ont / elles", "options": ["soif", "ont", "elles"], "answer": ["Elles ont soif."], "note": "Subject, verb, then soif." },
+      { "prompt": "froid / avez / vous", "options": ["froid", "avez", "vous"], "answer": ["Vous avez froid."], "note": "Subject, verb, then froid." }
+    ] },
+  { "type": "translate", "level": 3, "instruction": "Translate into French.",
+    "items": [
+      { "prompt": "I have a cat.", "answer": ["J'ai un chat."], "note": "I have is j'ai." },
+      { "prompt": "Are you hungry?", "answer": ["Tu as faim ?", "Vous avez faim ?"], "note": "Hunger uses avoir: avoir faim." },
+      { "prompt": "He is ten years old.", "answer": ["Il a dix ans."], "note": "Age uses avoir: il a dix ans." },
+      { "prompt": "We have a house.", "answer": ["Nous avons une maison.", "On a une maison."], "note": "We have is nous avons, or on a." },
+      { "prompt": "They are thirsty.", "answer": ["Ils ont soif.", "Elles ont soif."], "note": "Thirst uses avoir: avoir soif." },
+      { "prompt": "She is cold.", "answer": ["Elle a froid."], "note": "Feeling cold uses avoir: avoir froid." }
+    ] }
+]

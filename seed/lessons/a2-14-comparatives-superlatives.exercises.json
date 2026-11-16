@@ -1,0 +1,149 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Ce pull est ___ cher que la veste. (more)",
+        "answer": [
+          "plus"
+        ],
+        "en": "This jumper is more expensive than the jacket.",
+        "note": ""
+      },
+      {
+        "prompt": "Le marché est ___ cher que le supermarché. (less)",
+        "answer": [
+          "moins"
+        ],
+        "en": "The market is less expensive than the supermarket.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce magasin est ___ grand que l'autre. (as … as)",
+        "answer": [
+          "aussi"
+        ],
+        "en": "This shop is as big as the other one.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce pain est ___ que l'autre. (bon → better)",
+        "answer": [
+          "meilleur"
+        ],
+        "en": "This bread is better than the other one.",
+        "note": ""
+      },
+      {
+        "prompt": "Ces chaussures sont ___ que les autres. (bon → better)",
+        "answer": [
+          "meilleures"
+        ],
+        "en": "These shoes are better than the others.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle chante ___ que moi. (bien → better)",
+        "answer": [
+          "mieux"
+        ],
+        "en": "She sings better than me.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est le magasin le ___ cher de la ville. (most)",
+        "answer": [
+          "plus"
+        ],
+        "en": "It's the most expensive shop in town.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est la ___ pâtisserie du quartier. (bon → best)",
+        "answer": [
+          "meilleure"
+        ],
+        "en": "It's the best cake shop in the neighbourhood.",
+        "note": ""
+      },
+      {
+        "prompt": "Ici, il y a ___ choix qu'au marché. (more)",
+        "answer": [
+          "plus de",
+          "davantage de"
+        ],
+        "en": "There's more choice here than at the market.",
+        "note": ""
+      },
+      {
+        "prompt": "J'ai acheté ___ pommes que toi. (fewer)",
+        "answer": [
+          "moins de"
+        ],
+        "en": "I bought fewer apples than you.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce produit est ___ que l'autre. (mauvais → worse)",
+        "answer": [
+          "pire",
+          "plus mauvais"
+        ],
+        "en": "This product is worse than the other one.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est la vendeuse la ___ gentille du magasin. (most)",
+        "answer": [
+          "plus"
+        ],
+        "en": "She's the nicest shop assistant in the shop.",
+        "note": ""
+      },
+      {
+        "prompt": "Paul travaille ___ que Marc. (more)",
+        "answer": [
+          "plus",
+          "davantage"
+        ],
+        "en": "Paul works more than Marc.",
+        "note": ""
+      },
+      {
+        "prompt": "Le marché n'est pas ___ cher que le supermarché. (as … as)",
+        "answer": [
+          "aussi",
+          "si"
+        ],
+        "en": "The market isn't as expensive as the supermarket.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est l'article le ___ cher du rayon. (least)",
+        "answer": [
+          "moins"
+        ],
+        "en": "It's the least expensive item in the department.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle parle français ___ que son frère. (bien → as well as)",
+        "answer": [
+          "aussi bien"
+        ],
+        "en": "She speaks French as well as her brother.",
+        "note": ""
+      },
+      {
+        "prompt": "C'est le ___ restaurant de la ville. (bon → best)",
+        "answer": [
+          "meilleur"
+        ],
+        "en": "It's the best restaurant in town.",
+        "note": ""
+      }
+    ]
+  }
+]

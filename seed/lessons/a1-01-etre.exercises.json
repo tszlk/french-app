@@ -1,0 +1,121 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Je ___ étudiant. (être, present)",
+        "answer": [
+          "suis"
+        ],
+        "en": "I am a student.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ français ? (être, present)",
+        "answer": [
+          "es"
+        ],
+        "en": "Are you French?",
+        "note": ""
+      },
+      {
+        "prompt": "Il ___ à Paris. (être, present)",
+        "answer": [
+          "est"
+        ],
+        "en": "He is in Paris.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ___ très gentille. (être, present)",
+        "answer": [
+          "est"
+        ],
+        "en": "She is very kind.",
+        "note": ""
+      },
+      {
+        "prompt": "On ___ à la maison. (être, present)",
+        "answer": [
+          "est"
+        ],
+        "en": "We're at home.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ amis. (être, present)",
+        "answer": [
+          "sommes"
+        ],
+        "en": "We are friends.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ madame Martin ? (être, present)",
+        "answer": [
+          "êtes"
+        ],
+        "en": "Are you Mrs Martin?",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ___ au café. (être, present)",
+        "answer": [
+          "sont"
+        ],
+        "en": "They are at the café.",
+        "note": ""
+      },
+      {
+        "prompt": "Marie et Léa ___ sœurs. (être, present)",
+        "answer": [
+          "sont"
+        ],
+        "en": "Marie and Léa are sisters.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ en retard ! (être, present)",
+        "answer": [
+          "es"
+        ],
+        "en": "You're late!",
+        "note": ""
+      },
+      {
+        "prompt": "Paul et moi, nous ___ canadiens. (être, present)",
+        "answer": [
+          "sommes"
+        ],
+        "en": "Paul and I are Canadian.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ de Lyon ? (être, present)",
+        "answer": [
+          "êtes"
+        ],
+        "en": "Are you from Lyon?",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ désolé. (être, present)",
+        "answer": [
+          "suis"
+        ],
+        "en": "I'm sorry.",
+        "note": ""
+      },
+      {
+        "prompt": "C'___ mon ami Paul. (être, present)",
+        "answer": [
+          "est"
+        ],
+        "en": "This is my friend Paul.",
+        "note": ""
+      }
+    ]
+  }
+]

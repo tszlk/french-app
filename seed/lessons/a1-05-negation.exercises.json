@@ -1,0 +1,137 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Je ne parle ___ allemand. (not)",
+        "answer": [
+          "pas"
+        ],
+        "en": "I don't speak German.",
+        "note": ""
+      },
+      {
+        "prompt": "Il ne mange ___ de viande. (never)",
+        "answer": [
+          "jamais"
+        ],
+        "en": "He never eats meat.",
+        "note": ""
+      },
+      {
+        "prompt": "Je n'habite ___ à Paris. (no longer)",
+        "answer": [
+          "plus"
+        ],
+        "en": "I don't live in Paris any more.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ne comprend ___. (nothing)",
+        "answer": [
+          "rien"
+        ],
+        "en": "She doesn't understand anything.",
+        "note": ""
+      },
+      {
+        "prompt": "Il n'y a ___ dans la classe. (nobody)",
+        "answer": [
+          "personne"
+        ],
+        "en": "There's nobody in the classroom.",
+        "note": ""
+      },
+      {
+        "prompt": "Je n'ai pas ___ voiture. (une)",
+        "answer": [
+          "de"
+        ],
+        "en": "I don't have a car.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous n'avons pas ___ enfants. (des)",
+        "answer": [
+          "d'"
+        ],
+        "en": "We don't have any children.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ne boivent pas ___ lait. (du)",
+        "answer": [
+          "de"
+        ],
+        "en": "They don't drink milk.",
+        "note": ""
+      },
+      {
+        "prompt": "Ce n'est pas ___ stylo. (un)",
+        "answer": [
+          "un"
+        ],
+        "en": "It's not a pen.",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ suis pas fatigué. (not)",
+        "answer": [
+          "ne"
+        ],
+        "en": "I'm not tired.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ___ est pas française. (not)",
+        "answer": [
+          "n'"
+        ],
+        "en": "She isn't French.",
+        "note": ""
+      },
+      {
+        "prompt": "Je ne suis pas ___ content. (at all)",
+        "answer": [
+          "du tout"
+        ],
+        "en": "I'm not happy at all.",
+        "note": ""
+      },
+      {
+        "prompt": "Il n'est pas ___ là. (yet)",
+        "answer": [
+          "encore"
+        ],
+        "en": "He isn't here yet.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ne regardent ___ la télé. (never)",
+        "answer": [
+          "jamais"
+        ],
+        "en": "They never watch TV.",
+        "note": ""
+      },
+      {
+        "prompt": "Je n'aime pas le café. — Moi non ___. (neither)",
+        "answer": [
+          "plus"
+        ],
+        "en": "I don't like coffee. — Me neither.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ne travaillez ___ le dimanche ? (not)",
+        "answer": [
+          "pas"
+        ],
+        "en": "Don't you work on Sundays?",
+        "note": ""
+      }
+    ]
+  }
+]

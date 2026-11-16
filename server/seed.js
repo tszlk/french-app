@@ -1,11 +1,18 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { EXERCISE_TYPES, itemShapeErrors } from './exercises/shape.js';
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 export const ITEM_KINDS = ['word', 'phrase'];
 export const POS = ['noun', 'verb', 'adj', 'adv', 'pron', 'det', 'prep', 'conj', 'interj', 'num', 'expr'];
 export const MIN_DRILLS = 10;
-export const BLANK = '___';
+const EXERCISE_LEVELS = [1, 2, 3];
+const MIN_EXERCISES = 5;
+const MAX_EXERCISES = 6;
+const MIN_TYPES = 4;
+const MIN_ITEMS = 6;
+const MAX_ITEMS = 10;
+const TYPES_WITH_OPTIONS = ['choice', 'order'];
 
 const LEVEL_DIR = /^[abc][12]$/i;
 const UNIT_FILE = /^unit-.+\.json$/;
@@ -93,7 +100,7 @@ async function loadLessons(dir) {
       order: toInt(meta.order) ?? 0,
       title: meta.title,
       body_md: body,
-      drills: await readJson(path.join(lessonsDir, `${slug}.drills.json`), []),
+      exercises: await readJson(path.join(lessonsDir, `${slug}.exercises.json`), []),
     });
   }
   return lessons;
@@ -209,25 +216,56 @@ function validateLessons(errors, seed) {
     if (!Number.isInteger(lesson.order)) errors.push(`${where}: frontmatter order must be an integer`);
     if (!nonEmpty(lesson.body_md)) errors.push(`${where}: body is empty`);
 
-    const drills = Array.isArray(lesson.drills) ? lesson.drills : [];
-    if (drills.length < MIN_DRILLS) {
-      errors.push(`${where}: needs at least ${MIN_DRILLS} drills in ${lesson.slug}.drills.json (has ${drills.length})`);
-    }
     if (!promptsByLevel.has(lesson.level)) promptsByLevel.set(lesson.level, new Map());
-    const seen = promptsByLevel.get(lesson.level);
-    drills.forEach((drill, i) => {
-      const at = `${where}: drill ${i + 1}`;
-      if (!isStringList(drill?.answer) || drill.answer.length === 0) errors.push(`${at}: answer must list at least one answer`);
-      if (!nonEmpty(drill?.en)) errors.push(`${at}: en is required`);
-      if (!nonEmpty(drill?.prompt) || !drill.prompt.includes(BLANK)) {
-        errors.push(`${at}: prompt must contain ${BLANK}`);
-      } else if (seen.has(drill.prompt)) {
-        errors.push(`${at}: duplicate prompt ${label(drill.prompt)} in ${lesson.level}, already in ${seen.get(drill.prompt)}`);
+    validateExercises(errors, where, lesson, promptsByLevel.get(lesson.level));
+  }
+}
+
+// `seen` maps the prompts of the lesson's CEFR level to where they first appear.
+function validateExercises(errors, where, lesson, seen) {
+  const exercises = Array.isArray(lesson.exercises) ? lesson.exercises : [];
+  if (exercises.length < MIN_EXERCISES || exercises.length > MAX_EXERCISES) {
+    errors.push(`${where}: needs ${MIN_EXERCISES}–${MAX_EXERCISES} exercises in ${lesson.slug}.exercises.json (has ${exercises.length})`);
+  }
+  const [first] = exercises;
+  if (first && (first.type !== 'fill' || first.level !== 1)) {
+    errors.push(`${where}: Exercice 1 must be fill at level 1 (got ${label(first.type)} at level ${label(first.level)})`);
+  }
+  const types = new Set(exercises.map((e) => e?.type).filter((t) => EXERCISE_TYPES.includes(t)));
+  if (exercises.length && types.size < MIN_TYPES) {
+    errors.push(`${where}: needs at least ${MIN_TYPES} types of exercise (has ${types.size}: ${[...types].join(', ')})`);
+  }
+
+  let lastLevel = 0;
+  exercises.forEach((exercise, i) => {
+    const at = `${where}: Exercice ${i + 1}`;
+    const typeKnown = EXERCISE_TYPES.includes(exercise?.type);
+    if (!typeKnown) errors.push(`${at}: type must be one of ${EXERCISE_TYPES.join(', ')} (got ${label(exercise?.type)})`);
+    if (!EXERCISE_LEVELS.includes(exercise?.level)) {
+      errors.push(`${at}: level must be one of ${EXERCISE_LEVELS.join(', ')} (got ${label(exercise?.level)})`);
+    } else {
+      if (exercise.level < lastLevel) errors.push(`${at}: level must not go down (${lastLevel} before it, ${exercise.level} here)`);
+      lastLevel = exercise.level;
+    }
+    if (!nonEmpty(exercise?.instruction)) errors.push(`${at}: instruction is required`);
+
+    const items = Array.isArray(exercise?.items) ? exercise.items : [];
+    if (i === 0 && items.length < MIN_DRILLS) errors.push(`${at}: needs at least ${MIN_DRILLS} items (has ${items.length})`);
+    if (i > 0 && (items.length < MIN_ITEMS || items.length > MAX_ITEMS)) {
+      errors.push(`${at}: needs ${MIN_ITEMS}–${MAX_ITEMS} items (has ${items.length})`);
+    }
+    items.forEach((item, j) => {
+      const atItem = `${at} item ${j + 1}`;
+      if (typeKnown) for (const error of itemShapeErrors(exercise.type, item)) errors.push(`${atItem}: ${error}`);
+      if (item?.en !== undefined && !nonEmpty(item.en)) errors.push(`${atItem}: en must be text when given`);
+      if (!nonEmpty(item?.prompt)) return;
+      if (seen.has(item.prompt)) {
+        errors.push(`${atItem}: duplicate prompt ${label(item.prompt)} in ${lesson.level}, already in ${seen.get(item.prompt)}`);
       } else {
-        seen.set(drill.prompt, where);
+        seen.set(item.prompt, atItem);
       }
     });
-  }
+  });
 }
 
 function validatePairs(errors, seed) {
@@ -303,8 +341,8 @@ export function validateSeed(seed) {
 // (audio_url, and examples the seed leaves out) are kept.
 const UPSERT_ITEM = `
   insert into items (kind, fr, alt_fr, en, prompt, lesson_slug, cefr_level, unit, freq_rank, pos, gender,
-                     example_fr, example_en, source)
-  values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, 'curated')
+                     example_fr, example_en, source, exercise_id, options, note)
+  values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, 'curated', $14, $15, $16)
   on conflict (fr, kind, cefr_level, (coalesce(pos, '')), (coalesce(prompt, ''))) do update set
     alt_fr = excluded.alt_fr,
     en = excluded.en,
@@ -313,7 +351,17 @@ const UPSERT_ITEM = `
     freq_rank = excluded.freq_rank,
     gender = excluded.gender,
     example_fr = coalesce(excluded.example_fr, items.example_fr),
-    example_en = coalesce(excluded.example_en, items.example_en)
+    example_en = coalesce(excluded.example_en, items.example_en),
+    exercise_id = excluded.exercise_id,
+    options = excluded.options,
+    note = excluded.note
+  returning id`;
+
+const UPSERT_EXERCISE = `
+  insert into exercises (lesson_slug, position, type, level, instruction)
+  values ($1, $2, $3, $4, $5)
+  on conflict (lesson_slug, position) do update set
+    type = excluded.type, level = excluded.level, instruction = excluded.instruction
   returning id`;
 
 const UPSERT_LESSON = `
@@ -334,9 +382,11 @@ const UPSERT_READING = `
   on conflict (cefr_level, title) where source = 'curated' do update set body_fr = excluded.body_fr, body_en = excluded.body_en`;
 
 // Removes curated content the seed no longer has, unless the learner's progress refers to it:
-// items with cards, lessons whose items remain, pair sets with trials and readings already read.
+// items with cards, exercises with carded items, lessons whose items remain, pair sets with trials
+// and readings already read.
 async function pruneSeed(client, seed, itemIds) {
   const rowCount = async (sql, params) => (await client.query(sql, params)).rowCount;
+  const exerciseKeys = seed.lessons.flatMap((l) => l.exercises.map((_, i) => [l.slug, i + 1]));
   return {
     items: await rowCount(
       `delete from items i
@@ -344,6 +394,13 @@ async function pruneSeed(client, seed, itemIds) {
           and not (i.id = any($1::int[]))
           and not exists (select 1 from cards c where c.item_id = i.id)`,
       [itemIds],
+    ),
+    // Before lessons: a pruned lesson's exercises would otherwise go by cascade, uncounted.
+    exercises: await rowCount(
+      `delete from exercises e
+        where (e.lesson_slug, e.position) not in (select * from unnest($1::text[], $2::int[]))
+          and not exists (select 1 from items i join cards c on c.item_id = i.id where i.exercise_id = e.id)`,
+      [exerciseKeys.map(([slug]) => slug), exerciseKeys.map(([, position]) => position)],
     ),
     lessons: await rowCount(
       `delete from lessons l
@@ -367,7 +424,7 @@ async function pruneSeed(client, seed, itemIds) {
 }
 
 export async function applySeed(pool, seed) {
-  const counts = { items: 0, lessons: 0, pairs: 0, readings: 0 };
+  const counts = { items: 0, lessons: 0, exercises: 0, pairs: 0, readings: 0 };
   const itemIds = [];
   const client = await pool.connect();
   try {
@@ -381,17 +438,26 @@ export async function applySeed(pool, seed) {
         await upsertItem([
           item.kind, item.fr, item.alt_fr ?? [], item.en, null, null, unit.level, unit.unit,
           item.freq_rank ?? null, item.pos, item.gender ?? null, item.example_fr ?? null, item.example_en ?? null,
+          null, null, null,
         ]);
       }
     }
     for (const lesson of seed.lessons) {
       await client.query(UPSERT_LESSON, [lesson.slug, lesson.level, lesson.unit, lesson.order, lesson.title, lesson.body_md]);
       counts.lessons++;
-      for (const drill of lesson.drills) {
-        await upsertItem([
-          'grammar_drill', drill.answer[0], drill.answer.slice(1), [drill.en], drill.prompt, lesson.slug,
-          lesson.level, lesson.unit, null, 'drill', null, null, null,
-        ]);
+      for (const [i, exercise] of lesson.exercises.entries()) {
+        const { rows: [{ id: exerciseId }] } = await client.query(
+          UPSERT_EXERCISE, [lesson.slug, i + 1, exercise.type, exercise.level, exercise.instruction],
+        );
+        counts.exercises++;
+        const withOptions = TYPES_WITH_OPTIONS.includes(exercise.type);
+        for (const item of exercise.items) {
+          await upsertItem([
+            'grammar_drill', item.answer[0], item.answer.slice(1), item.en ? [item.en] : [], item.prompt, lesson.slug,
+            lesson.level, lesson.unit, null, 'drill', null, null, null,
+            exerciseId, withOptions ? item.options : null, item.note,
+          ]);
+        }
       }
     }
     for (const set of seed.pairs) {

@@ -1,0 +1,145 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Je ___ le travail à six heures. (finir, present)",
+        "answer": [
+          "finis"
+        ],
+        "en": "I finish work at six o'clock.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ quelle couleur ? (choisir, present)",
+        "answer": [
+          "choisis"
+        ],
+        "en": "Which colour are you choosing?",
+        "note": ""
+      },
+      {
+        "prompt": "Le film ___ à dix heures. (finir, present)",
+        "answer": [
+          "finit"
+        ],
+        "en": "The film finishes at ten o'clock.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ un cadeau pour maman. (choisir, present)",
+        "answer": [
+          "choisissons"
+        ],
+        "en": "We're choosing a present for Mum.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ à quelle heure ? (finir, present)",
+        "answer": [
+          "finissez"
+        ],
+        "en": "What time do you finish?",
+        "note": ""
+      },
+      {
+        "prompt": "Les cours ___ en juin. (finir, present)",
+        "answer": [
+          "finissent"
+        ],
+        "en": "Classes end in June.",
+        "note": ""
+      },
+      {
+        "prompt": "J'___ le bus devant l'école. (attendre, present)",
+        "answer": [
+          "attends"
+        ],
+        "en": "I'm waiting for the bus outside the school.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ ta voiture ? (vendre, present)",
+        "answer": [
+          "vends"
+        ],
+        "en": "Are you selling your car?",
+        "note": ""
+      },
+      {
+        "prompt": "Il ___ des fruits au marché. (vendre, present)",
+        "answer": [
+          "vend"
+        ],
+        "en": "He sells fruit at the market.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ nos amis devant la gare. (attendre, present)",
+        "answer": [
+          "attendons"
+        ],
+        "en": "We're waiting for our friends outside the station.",
+        "note": ""
+      },
+      {
+        "prompt": "Vous ___ les livres demain ? (rendre, present)",
+        "answer": [
+          "rendez"
+        ],
+        "en": "Are you giving the books back tomorrow?",
+        "note": ""
+      },
+      {
+        "prompt": "Il ___ souvent son téléphone. (perdre, present)",
+        "answer": [
+          "perd"
+        ],
+        "en": "He often loses his phone.",
+        "note": ""
+      },
+      {
+        "prompt": "Ils ne ___ pas au téléphone. (répondre, present)",
+        "answer": [
+          "répondent"
+        ],
+        "en": "They're not answering the phone.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ la musique ? (entendre, present)",
+        "answer": [
+          "entends"
+        ],
+        "en": "Can you hear the music?",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ demain matin. (partir, present)",
+        "answer": [
+          "pars"
+        ],
+        "en": "I'm leaving tomorrow morning.",
+        "note": ""
+      },
+      {
+        "prompt": "Le bébé ___ bien. (dormir, present)",
+        "answer": [
+          "dort"
+        ],
+        "en": "The baby is sleeping well.",
+        "note": ""
+      },
+      {
+        "prompt": "Nous ___ ce soir. (sortir, present)",
+        "answer": [
+          "sortons"
+        ],
+        "en": "We're going out tonight.",
+        "note": ""
+      }
+    ]
+  }
+]

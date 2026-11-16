@@ -1,0 +1,145 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence.",
+    "items": [
+      {
+        "prompt": "Je parle à ma mère. → Je ___ parle. (to her)",
+        "answer": [
+          "lui"
+        ],
+        "en": "I'm talking to her.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu téléphones à tes parents ? → Tu ___ téléphones ? (to them)",
+        "answer": [
+          "leur"
+        ],
+        "en": "Are you phoning them?",
+        "note": ""
+      },
+      {
+        "prompt": "Ce film ___ plaît beaucoup. (to me)",
+        "answer": [
+          "me"
+        ],
+        "en": "I really like this film.",
+        "note": ""
+      },
+      {
+        "prompt": "Tu ___ manques beaucoup. (I miss you)",
+        "answer": [
+          "me"
+        ],
+        "en": "I miss you a lot.",
+        "note": ""
+      },
+      {
+        "prompt": "Paul est parti, il ___ manque. (we miss him)",
+        "answer": [
+          "nous"
+        ],
+        "en": "Paul has gone, we miss him.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ___ a souri. (to him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "She smiled at him.",
+        "note": ""
+      },
+      {
+        "prompt": "Je vais ___ écrire demain. (to them)",
+        "answer": [
+          "leur"
+        ],
+        "en": "I'm going to write to them tomorrow.",
+        "note": ""
+      },
+      {
+        "prompt": "Il ne ___ répond pas. (to me)",
+        "answer": [
+          "me"
+        ],
+        "en": "He isn't answering me.",
+        "note": ""
+      },
+      {
+        "prompt": "Votre visite ___ fait très plaisir. (to us)",
+        "answer": [
+          "nous"
+        ],
+        "en": "Your visit makes us very happy.",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ ai dit bonjour. (to him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "I said hello to him.",
+        "note": ""
+      },
+      {
+        "prompt": "Qu'est-ce qui ___ arrive ? (to you, informal)",
+        "answer": [
+          "t'"
+        ],
+        "en": "What's the matter with you?",
+        "note": ""
+      },
+      {
+        "prompt": "Je ___ donne mon numéro. (to you, formal)",
+        "answer": [
+          "vous"
+        ],
+        "en": "I'll give you my number.",
+        "note": ""
+      },
+      {
+        "prompt": "Elle ___ a demandé pourquoi. (to them)",
+        "answer": [
+          "leur"
+        ],
+        "en": "She asked them why.",
+        "note": ""
+      },
+      {
+        "prompt": "Est-ce que ce cadeau ___ plaît ? (to you, informal)",
+        "answer": [
+          "te"
+        ],
+        "en": "Do you like this present?",
+        "note": ""
+      },
+      {
+        "prompt": "Ne ___ parle pas comme ça ! (to him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "Don't talk to him like that!",
+        "note": ""
+      },
+      {
+        "prompt": "Tu as écrit à Julie ? Oui, je ___ ai écrit. (to her)",
+        "answer": [
+          "lui"
+        ],
+        "en": "Did you write to Julie? Yes, I wrote to her.",
+        "note": ""
+      },
+      {
+        "prompt": "Mes grands-parents ___ manquent. (I miss them)",
+        "answer": [
+          "me"
+        ],
+        "en": "I miss my grandparents.",
+        "note": ""
+      }
+    ]
+  }
+]

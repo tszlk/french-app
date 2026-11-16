@@ -78,12 +78,11 @@ describe('lessons', () => {
     assert.equal(body.level, 'A1');
     assert.equal(typeof body.title, 'string');
     assert.ok(body.bodyMd.length > 0);
-    assert.ok(body.drills.length >= 10);
-    for (const drill of body.drills) {
-      assert.match(drill.prompt, /___/);
-      assert.ok(drill.answers.length >= 1);
-      assert.equal(typeof drill.en, 'string');
-    }
+    // Until the route returns exercises, drills holds the items of every exercise.
+    assert.ok(body.drills.every((drill) => drill.prompt && drill.answers.length >= 1));
+    const fills = body.drills.filter((drill) => drill.prompt.includes('___'));
+    assert.ok(fills.length >= 10);
+    for (const drill of fills) assert.equal(typeof drill.en, 'string');
   });
 
   test('an unknown lesson is 404', async () => {
