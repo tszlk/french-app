@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence about the time, the day or the date.",
     "items": [
       {
         "prompt": "Il est trois heures et ___. (3:15)",
@@ -10,7 +10,7 @@
           "quart"
         ],
         "en": "It's a quarter past three.",
-        "note": ""
+        "note": "Quarter past is et quart: trois heures et quart."
       },
       {
         "prompt": "Il est deux heures et ___. (2:30)",
@@ -18,7 +18,7 @@
           "demie"
         ],
         "en": "It's half past two.",
-        "note": ""
+        "note": "Half past is et demie, with -e because heure is feminine."
       },
       {
         "prompt": "Il est cinq heures moins ___. (4:45)",
@@ -26,7 +26,7 @@
           "le quart"
         ],
         "en": "It's a quarter to five.",
-        "note": ""
+        "note": "Quarter to is the next hour, then moins le quart."
       },
       {
         "prompt": "Il est dix heures moins ___. (9:50)",
@@ -34,7 +34,7 @@
           "dix"
         ],
         "en": "It's ten to ten.",
-        "note": ""
+        "note": "Minutes to the hour: the next hour, then moins and the minutes."
       },
       {
         "prompt": "Il est ___ heure. (1:00)",
@@ -42,7 +42,7 @@
           "une"
         ],
         "en": "It's one o'clock.",
-        "note": ""
+        "note": "One o'clock is une heure: heure is feminine and singular."
       },
       {
         "prompt": "Il est ___. (12:00, midday)",
@@ -51,7 +51,7 @@
           "douze heures"
         ],
         "en": "It's noon.",
-        "note": ""
+        "note": "Twelve noon is midi."
       },
       {
         "prompt": "Il est ___. (12:00, midnight)",
@@ -60,7 +60,7 @@
           "zéro heure"
         ],
         "en": "It's midnight.",
-        "note": ""
+        "note": "Twelve midnight is minuit."
       },
       {
         "prompt": "Le train part à dix-huit heures ___. (18:30)",
@@ -68,7 +68,7 @@
           "trente"
         ],
         "en": "The train leaves at 18:30.",
-        "note": ""
+        "note": "Timetables use the 24-hour clock with the minutes: dix-huit heures trente."
       },
       {
         "prompt": "Il est huit heures ___ soir. (in the)",
@@ -76,7 +76,7 @@
           "du"
         ],
         "en": "It's eight in the evening.",
-        "note": ""
+        "note": "In conversation, add du matin, de l'après-midi or du soir."
       },
       {
         "prompt": "___ heure part le train ? (at what)",
@@ -84,7 +84,7 @@
           "à quelle"
         ],
         "en": "What time does the train leave?",
-        "note": ""
+        "note": "At what time is à quelle heure."
       },
       {
         "prompt": "Le cours commence ___ neuf heures. (at)",
@@ -92,7 +92,7 @@
           "à"
         ],
         "en": "The class starts at nine o'clock.",
-        "note": ""
+        "note": "At a time is à: à neuf heures."
       },
       {
         "prompt": "Nous sommes le ___ mai. (1st)",
@@ -101,7 +101,7 @@
           "1er"
         ],
         "en": "It's the first of May.",
-        "note": ""
+        "note": "The 1st is le premier; every other date uses the plain number."
       },
       {
         "prompt": "Mon anniversaire est le ___ juillet. (14)",
@@ -110,7 +110,7 @@
           "14"
         ],
         "en": "My birthday is on the fourteenth of July.",
-        "note": ""
+        "note": "Dates are le + number + month: le quatorze juillet."
       },
       {
         "prompt": "Je pars en vacances ___ août. (in)",
@@ -118,7 +118,7 @@
           "en"
         ],
         "en": "I'm going on holiday in August.",
-        "note": ""
+        "note": "Months take en: en août."
       },
       {
         "prompt": "Il fait froid ___ hiver. (in)",
@@ -126,7 +126,7 @@
           "en"
         ],
         "en": "It's cold in winter.",
-        "note": ""
+        "note": "Seasons take en: en été, en automne, en hiver."
       },
       {
         "prompt": "On fait du vélo ___ printemps. (in)",
@@ -134,7 +134,7 @@
           "au"
         ],
         "en": "We go cycling in the spring.",
-        "note": ""
+        "note": "Spring is the exception: au printemps."
       },
       {
         "prompt": "Je travaille ___ lundi. (every Monday)",
@@ -142,7 +142,505 @@
           "le"
         ],
         "en": "I work on Mondays.",
-        "note": ""
+        "note": "Le + day means every week: le lundi means on Mondays."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Mon anniversaire est ___ mars.",
+        "options": [
+          "en",
+          "le",
+          "au"
+        ],
+        "answer": [
+          "en"
+        ],
+        "en": "My birthday is in March.",
+        "note": "Months take en: en mars."
+      },
+      {
+        "prompt": "Il fait chaud ___ été.",
+        "options": [
+          "au",
+          "en",
+          "à l'"
+        ],
+        "answer": [
+          "en"
+        ],
+        "en": "It's hot in summer.",
+        "note": "Seasons take en: en été, en automne, en hiver."
+      },
+      {
+        "prompt": "Nous partons ___ automne.",
+        "options": [
+          "au",
+          "en"
+        ],
+        "answer": [
+          "en"
+        ],
+        "en": "We're leaving in the autumn.",
+        "note": "Seasons take en, except au printemps."
+      },
+      {
+        "prompt": "___ samedi, je fais du sport. (every Saturday)",
+        "options": [
+          "en",
+          "le",
+          "au"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "On Saturdays I do sport.",
+        "note": "Le + day means every week: le samedi means on Saturdays."
+      },
+      {
+        "prompt": "Nous sommes le ___ janvier.",
+        "options": [
+          "un",
+          "une",
+          "premier"
+        ],
+        "answer": [
+          "premier"
+        ],
+        "en": "It's the first of January.",
+        "note": "The 1st is le premier; every other date uses the plain number."
+      },
+      {
+        "prompt": "Il est huit heures ___ matin.",
+        "options": [
+          "le",
+          "du",
+          "de la"
+        ],
+        "answer": [
+          "du"
+        ],
+        "en": "It's eight in the morning.",
+        "note": "In conversation, add du matin, de l'après-midi or du soir."
+      },
+      {
+        "prompt": "Il est quatre heures ___ après-midi.",
+        "options": [
+          "du",
+          "de la",
+          "de l'"
+        ],
+        "answer": [
+          "de l'"
+        ],
+        "en": "It's four in the afternoon.",
+        "note": "In the afternoon is de l'après-midi."
+      },
+      {
+        "prompt": "Il est six heures et ___.",
+        "options": [
+          "demi",
+          "demie",
+          "demis"
+        ],
+        "answer": [
+          "demie"
+        ],
+        "en": "It's half past six.",
+        "note": "Half past is et demie, with -e because heure is feminine."
+      },
+      {
+        "prompt": "Le magasin ferme ___ sept heures.",
+        "options": [
+          "en",
+          "au",
+          "à"
+        ],
+        "answer": [
+          "à"
+        ],
+        "en": "The shop closes at seven o'clock.",
+        "note": "At a time is à: à sept heures."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Write the time in words, using et quart, et demie or moins.",
+    "items": [
+      {
+        "prompt": "Il est 7h15.",
+        "answer": [
+          "Il est sept heures et quart."
+        ],
+        "en": "It's a quarter past seven.",
+        "note": "Quarter past is et quart."
+      },
+      {
+        "prompt": "Il est 4h30.",
+        "answer": [
+          "Il est quatre heures et demie."
+        ],
+        "en": "It's half past four.",
+        "note": "Half past is et demie, with -e because heure is feminine."
+      },
+      {
+        "prompt": "Il est 10h45.",
+        "answer": [
+          "Il est onze heures moins le quart."
+        ],
+        "en": "It's a quarter to eleven.",
+        "note": "Quarter to is the next hour, then moins le quart."
+      },
+      {
+        "prompt": "Il est 5h50.",
+        "answer": [
+          "Il est six heures moins dix."
+        ],
+        "en": "It's ten to six.",
+        "note": "Minutes to the hour: the next hour, then moins and the minutes."
+      },
+      {
+        "prompt": "Il est 1h30.",
+        "answer": [
+          "Il est une heure et demie."
+        ],
+        "en": "It's half past one.",
+        "note": "One o'clock is une heure, with no -s; half past is et demie."
+      },
+      {
+        "prompt": "Il est 12h15.",
+        "answer": [
+          "Il est midi et quart."
+        ],
+        "en": "It's a quarter past twelve.",
+        "note": "Twelve noon is midi, so 12:15 is midi et quart."
+      },
+      {
+        "prompt": "Il est 11h50.",
+        "answer": [
+          "Il est midi moins dix."
+        ],
+        "en": "It's ten to twelve.",
+        "note": "Minutes to the hour: the next hour, here midi, then moins dix."
+      },
+      {
+        "prompt": "Il est 6h40.",
+        "answer": [
+          "Il est sept heures moins vingt."
+        ],
+        "en": "It's twenty to seven.",
+        "note": "Minutes to the hour: the next hour, then moins and the minutes."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "quelle / à / commence / le / film / heure",
+        "options": [
+          "quelle",
+          "à",
+          "commence",
+          "le",
+          "film",
+          "heure"
+        ],
+        "answer": [
+          "À quelle heure commence le film ?",
+          "Le film commence à quelle heure ?",
+          "À quelle heure le film commence ?"
+        ],
+        "en": "What time does the film start?",
+        "note": "At what time is à quelle heure."
+      },
+      {
+        "prompt": "est / il / moins / quart / le / deux / heures",
+        "options": [
+          "est",
+          "il",
+          "moins",
+          "quart",
+          "le",
+          "deux",
+          "heures"
+        ],
+        "answer": [
+          "Il est deux heures moins le quart."
+        ],
+        "en": "It's a quarter to two.",
+        "note": "Quarter to is the next hour, then moins le quart."
+      },
+      {
+        "prompt": "premier / mariage / le / juin / est / le",
+        "options": [
+          "premier",
+          "mariage",
+          "le",
+          "juin",
+          "est",
+          "le"
+        ],
+        "answer": [
+          "Le mariage est le premier juin."
+        ],
+        "en": "The wedding is on the first of June.",
+        "note": "The 1st is le premier: le premier juin."
+      },
+      {
+        "prompt": "travaille / je / le / ne / pas / dimanche",
+        "options": [
+          "travaille",
+          "je",
+          "le",
+          "ne",
+          "pas",
+          "dimanche"
+        ],
+        "answer": [
+          "Je ne travaille pas le dimanche.",
+          "Le dimanche je ne travaille pas."
+        ],
+        "en": "I don't work on Sundays.",
+        "note": "Le + day means every week: le dimanche means on Sundays."
+      },
+      {
+        "prompt": "au / printemps / fait / beau / il",
+        "options": [
+          "au",
+          "printemps",
+          "fait",
+          "beau",
+          "il"
+        ],
+        "answer": [
+          "Il fait beau au printemps.",
+          "Au printemps il fait beau."
+        ],
+        "en": "The weather is nice in spring.",
+        "note": "Spring is the exception: au printemps."
+      },
+      {
+        "prompt": "matin / du / sept / heures / il / est",
+        "options": [
+          "matin",
+          "du",
+          "sept",
+          "heures",
+          "il",
+          "est"
+        ],
+        "answer": [
+          "Il est sept heures du matin."
+        ],
+        "en": "It's seven in the morning.",
+        "note": "In conversation, add du matin, de l'après-midi or du soir."
+      },
+      {
+        "prompt": "sommes / nous / le / décembre / vingt-cinq",
+        "options": [
+          "sommes",
+          "nous",
+          "le",
+          "décembre",
+          "vingt-cinq"
+        ],
+        "answer": [
+          "Nous sommes le vingt-cinq décembre."
+        ],
+        "en": "It's the twenty-fifth of December.",
+        "note": "Dates are le + number + month: le vingt-cinq décembre."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with the time or the date. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le concert est le un octobre.",
+        "answer": [
+          "Le concert est le premier octobre.",
+          "Le concert est le 1er octobre."
+        ],
+        "en": "The concert is on the first of October.",
+        "note": "The 1st is le premier, not le un."
+      },
+      {
+        "prompt": "Il est trois heures et demi.",
+        "answer": [
+          "Il est trois heures et demie."
+        ],
+        "en": "It's half past three.",
+        "note": "Half past is et demie, with -e because heure is feminine."
+      },
+      {
+        "prompt": "On part à juillet.",
+        "answer": [
+          "On part en juillet."
+        ],
+        "en": "We're leaving in July.",
+        "note": "Months take en: en juillet."
+      },
+      {
+        "prompt": "On fait du ski au hiver.",
+        "answer": [
+          "On fait du ski en hiver."
+        ],
+        "en": "We go skiing in winter.",
+        "note": "Seasons take en; only printemps takes au."
+      },
+      {
+        "prompt": "Les arbres sont verts en printemps.",
+        "answer": [
+          "Les arbres sont verts au printemps."
+        ],
+        "en": "The trees are green in spring.",
+        "note": "Spring is the exception: au printemps."
+      },
+      {
+        "prompt": "Il est neuf heures moins quart.",
+        "answer": [
+          "Il est neuf heures moins le quart."
+        ],
+        "en": "It's a quarter to nine.",
+        "note": "Quarter to is moins le quart, with le."
+      },
+      {
+        "prompt": "Il est onze heures de soir.",
+        "answer": [
+          "Il est onze heures du soir."
+        ],
+        "en": "It's eleven in the evening.",
+        "note": "In the evening is du soir: de + le becomes du."
+      },
+      {
+        "prompt": "Il est deux heure.",
+        "answer": [
+          "Il est deux heures."
+        ],
+        "en": "It's two o'clock.",
+        "note": "From two o'clock on, heure takes an -s: deux heures."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Write numbers in words or in digits.",
+    "items": [
+      {
+        "prompt": "It's half past ten.",
+        "answer": [
+          "Il est dix heures et demie.",
+          "Il est dix heures trente.",
+          "Il est 10 heures et demie.",
+          "Il est 10 heures 30.",
+          "Il est 10 heures trente.",
+          "Il est 10h30.",
+          "Il est 10 h 30.",
+          "Il est vingt-deux heures trente.",
+          "Il est 22 heures 30.",
+          "Il est 22h30.",
+          "Il est 22 h 30."
+        ],
+        "note": "Half past is et demie, with -e because heure is feminine."
+      },
+      {
+        "prompt": "What time is it?",
+        "answer": [
+          "Quelle heure est-il ?",
+          "Il est quelle heure ?",
+          "Quelle heure il est ?",
+          "Quelle heure est-ce qu'il est ?"
+        ],
+        "note": "Ask the time with quelle heure: quelle heure est-il ?"
+      },
+      {
+        "prompt": "The party starts at eight in the evening.",
+        "answer": [
+          "La fête commence à huit heures du soir.",
+          "La fête commence à vingt heures.",
+          "La fête commence à 8 heures du soir.",
+          "La fête commence à 8h du soir.",
+          "La fête commence à 20 heures.",
+          "La fête commence à 20h.",
+          "La fête commence à 20 h."
+        ],
+        "note": "At a time is à; in conversation add du soir: à huit heures du soir."
+      },
+      {
+        "prompt": "The exam is on the 21st of June.",
+        "answer": [
+          "L'examen est le vingt et un juin.",
+          "L'examen est le vingt-et-un juin.",
+          "L'examen est le 21 juin."
+        ],
+        "note": "Dates are le + number + month, with no word for on or of."
+      },
+      {
+        "prompt": "We work on Tuesdays.",
+        "answer": [
+          "Nous travaillons le mardi.",
+          "On travaille le mardi.",
+          "Le mardi, nous travaillons.",
+          "Le mardi nous travaillons.",
+          "Le mardi, on travaille.",
+          "Le mardi on travaille."
+        ],
+        "note": "Le + day means every week: le mardi means on Tuesdays."
+      },
+      {
+        "prompt": "In autumn, it rains a lot.",
+        "answer": [
+          "En automne, il pleut beaucoup.",
+          "En automne il pleut beaucoup.",
+          "Il pleut beaucoup en automne."
+        ],
+        "note": "Seasons take en, except au printemps: en automne."
+      },
+      {
+        "prompt": "It's a quarter to eight.",
+        "answer": [
+          "Il est huit heures moins le quart.",
+          "Il est sept heures quarante-cinq.",
+          "Il est 8 heures moins le quart.",
+          "Il est 7 heures 45.",
+          "Il est 7 heures quarante-cinq.",
+          "Il est 7h45.",
+          "Il est 7 h 45.",
+          "Il est dix-neuf heures quarante-cinq.",
+          "Il est 19 heures 45.",
+          "Il est 19h45.",
+          "Il est 19 h 45."
+        ],
+        "note": "Quarter to is the next hour, then moins le quart."
+      },
+      {
+        "prompt": "Today is Wednesday.",
+        "answer": [
+          "Aujourd'hui, c'est mercredi.",
+          "Aujourd'hui c'est mercredi.",
+          "C'est mercredi aujourd'hui.",
+          "C'est mercredi, aujourd'hui.",
+          "Nous sommes mercredi.",
+          "On est mercredi.",
+          "Aujourd'hui, nous sommes mercredi.",
+          "Aujourd'hui nous sommes mercredi.",
+          "Aujourd'hui, on est mercredi.",
+          "Aujourd'hui on est mercredi."
+        ],
+        "note": "Days are written without a capital letter, and need no article for this week."
       }
     ]
   }

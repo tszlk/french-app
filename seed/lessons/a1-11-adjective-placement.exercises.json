@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Put the noun and the adjective in the right order, and make the adjective agree.",
     "items": [
       {
         "prompt": "J'habite dans un ___. (appartement + petit)",
@@ -10,7 +10,7 @@
           "petit appartement"
         ],
         "en": "I live in a small flat.",
-        "note": ""
+        "note": "Petit is a size adjective (BAGS), so it goes before the noun."
       },
       {
         "prompt": "Nous avons une ___. (maison + grand)",
@@ -18,7 +18,7 @@
           "grande maison"
         ],
         "en": "We have a big house.",
-        "note": ""
+        "note": "Grand is a size adjective (BAGS), so it goes before the noun."
       },
       {
         "prompt": "Ils ont un ___. (canapé + confortable)",
@@ -26,7 +26,7 @@
           "canapé confortable"
         ],
         "en": "They have a comfortable sofa.",
-        "note": ""
+        "note": "Most adjectives, especially longer ones, go after the noun."
       },
       {
         "prompt": "Ils ont une ___. (cuisine + moderne)",
@@ -34,7 +34,7 @@
           "cuisine moderne"
         ],
         "en": "They have a modern kitchen.",
-        "note": ""
+        "note": "Most adjectives go after the noun: une cuisine moderne."
       },
       {
         "prompt": "Il y a un ___ dans le salon. (tapis + rouge)",
@@ -42,7 +42,7 @@
           "tapis rouge"
         ],
         "en": "There's a red rug in the living room.",
-        "note": ""
+        "note": "Colours always go after the noun."
       },
       {
         "prompt": "Elle a une ___. (chambre + joli)",
@@ -50,7 +50,7 @@
           "jolie chambre"
         ],
         "en": "She has a pretty bedroom.",
-        "note": ""
+        "note": "Joli is a beauty adjective (BAGS), so it goes before the noun."
       },
       {
         "prompt": "Ils habitent dans un ___. (immeuble + vieux)",
@@ -58,7 +58,7 @@
           "vieil immeuble"
         ],
         "en": "They live in an old building.",
-        "note": ""
+        "note": "Before a masculine noun starting with a vowel, vieux becomes vieil."
       },
       {
         "prompt": "C'est un ___ ! (appartement + beau)",
@@ -66,7 +66,7 @@
           "bel appartement"
         ],
         "en": "It's a beautiful flat!",
-        "note": ""
+        "note": "Before a masculine noun starting with a vowel, beau becomes bel."
       },
       {
         "prompt": "Nous avons un ___. (voisin + nouveau)",
@@ -74,7 +74,7 @@
           "nouveau voisin"
         ],
         "en": "We have a new neighbour.",
-        "note": ""
+        "note": "Nouveau is an age adjective (BAGS), so it goes before the noun."
       },
       {
         "prompt": "Elle a un ___. (ami + nouveau)",
@@ -82,7 +82,7 @@
           "nouvel ami"
         ],
         "en": "She has a new friend.",
-        "note": ""
+        "note": "Before a masculine noun starting with a vowel, nouveau becomes nouvel."
       },
       {
         "prompt": "Je cherche un ___. (appartement + clair)",
@@ -90,7 +90,7 @@
           "appartement clair"
         ],
         "en": "I'm looking for a bright flat.",
-        "note": ""
+        "note": "Most adjectives go after the noun: un appartement clair."
       },
       {
         "prompt": "Mes parents ont un ___. (jardin + grand)",
@@ -98,7 +98,7 @@
           "grand jardin"
         ],
         "en": "My parents have a big garden.",
-        "note": ""
+        "note": "Grand is a size adjective (BAGS), so it goes before the noun."
       },
       {
         "prompt": "Il y a une ___ sur la table. (lampe + blanc)",
@@ -106,7 +106,7 @@
           "lampe blanche"
         ],
         "en": "There's a white lamp on the table.",
-        "note": ""
+        "note": "Colours go after the noun; blanc becomes blanche in the feminine."
       },
       {
         "prompt": "Quelle ___ ! (maison + beau)",
@@ -114,7 +114,7 @@
           "belle maison"
         ],
         "en": "What a beautiful house!",
-        "note": ""
+        "note": "Beau goes before the noun; its feminine is belle."
       },
       {
         "prompt": "Ma grand-mère a un ___. (fauteuil + vieux)",
@@ -122,7 +122,7 @@
           "vieux fauteuil"
         ],
         "en": "My grandmother has an old armchair.",
-        "note": ""
+        "note": "Vieux is an age adjective (BAGS); before a consonant it stays vieux."
       },
       {
         "prompt": "C'est un ___. (quartier + calme)",
@@ -130,7 +130,463 @@
           "quartier calme"
         ],
         "en": "It's a quiet neighbourhood.",
-        "note": ""
+        "note": "Most adjectives go after the noun: un quartier calme."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right order or the right form.",
+    "items": [
+      {
+        "prompt": "Il a un ___.",
+        "options": [
+          "noir chat",
+          "chat noir"
+        ],
+        "answer": [
+          "chat noir"
+        ],
+        "en": "He has a black cat.",
+        "note": "Colours always go after the noun."
+      },
+      {
+        "prompt": "Elle habite dans une ___.",
+        "options": [
+          "petite rue",
+          "rue petite"
+        ],
+        "answer": [
+          "petite rue"
+        ],
+        "en": "She lives in a small street.",
+        "note": "Petit is a size adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "Nous cherchons un ___.",
+        "options": [
+          "hôtel bon",
+          "bon hôtel"
+        ],
+        "answer": [
+          "bon hôtel"
+        ],
+        "en": "We're looking for a good hotel.",
+        "note": "Bon is a good/bad adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "Elle regarde un ___.",
+        "options": [
+          "film intéressant",
+          "intéressant film"
+        ],
+        "answer": [
+          "film intéressant"
+        ],
+        "en": "She's watching an interesting film.",
+        "note": "Longer adjectives usually go after the noun."
+      },
+      {
+        "prompt": "C'est un ___ homme.",
+        "options": [
+          "beau",
+          "bel",
+          "belle"
+        ],
+        "answer": [
+          "bel"
+        ],
+        "en": "He's a handsome man.",
+        "note": "Before a masculine noun starting with a vowel or silent h, beau becomes bel."
+      },
+      {
+        "prompt": "J'ai un ___ ordinateur.",
+        "options": [
+          "nouveau",
+          "nouvelle",
+          "nouvel"
+        ],
+        "answer": [
+          "nouvel"
+        ],
+        "en": "I have a new computer.",
+        "note": "Before a masculine noun starting with a vowel, nouveau becomes nouvel."
+      },
+      {
+        "prompt": "Ils habitent dans un ___ quartier.",
+        "options": [
+          "vieil",
+          "vieux",
+          "vieille"
+        ],
+        "answer": [
+          "vieux"
+        ],
+        "en": "They live in an old neighbourhood.",
+        "note": "Before a consonant, vieux keeps its normal form: un vieux quartier."
+      },
+      {
+        "prompt": "Elle a une ___.",
+        "options": [
+          "française voiture",
+          "voiture française"
+        ],
+        "answer": [
+          "voiture française"
+        ],
+        "en": "She has a French car.",
+        "note": "Nationalities always go after the noun."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Add the adjective in brackets in the right place, and make it agree.",
+    "items": [
+      {
+        "prompt": "Il a un chien. (gros)",
+        "answer": [
+          "Il a un gros chien."
+        ],
+        "en": "He has a big dog.",
+        "note": "Gros is a size adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "J'ai une valise. (bleu)",
+        "answer": [
+          "J'ai une valise bleue."
+        ],
+        "en": "I have a blue suitcase.",
+        "note": "Colours go after the noun and agree: une valise bleue."
+      },
+      {
+        "prompt": "C'est une étudiante. (nouveau)",
+        "answer": [
+          "C'est une nouvelle étudiante."
+        ],
+        "en": "She's a new student.",
+        "note": "Nouveau goes before the noun; with a feminine noun it is always nouvelle."
+      },
+      {
+        "prompt": "Il aime la cuisine. (chinois)",
+        "answer": [
+          "Il aime la cuisine chinoise."
+        ],
+        "en": "He likes Chinese food.",
+        "note": "Nationalities go after the noun and agree: la cuisine chinoise."
+      },
+      {
+        "prompt": "Il y a un arbre devant la maison. (vieux)",
+        "answer": [
+          "Il y a un vieil arbre devant la maison."
+        ],
+        "en": "There's an old tree in front of the house.",
+        "note": "Before a masculine noun starting with a vowel, vieux becomes vieil."
+      },
+      {
+        "prompt": "C'est un livre. (bon)",
+        "answer": [
+          "C'est un bon livre."
+        ],
+        "en": "It's a good book.",
+        "note": "Bon is a good/bad adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "Elle a une jupe. (joli)",
+        "answer": [
+          "Elle a une jolie jupe."
+        ],
+        "en": "She has a pretty skirt.",
+        "note": "Joli is a beauty adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "C'est un oiseau. (beau)",
+        "answer": [
+          "C'est un bel oiseau."
+        ],
+        "en": "It's a beautiful bird.",
+        "note": "Before a masculine noun starting with a vowel, beau becomes bel."
+      },
+      {
+        "prompt": "C'est une maison. (petit + blanc)",
+        "answer": [
+          "C'est une petite maison blanche."
+        ],
+        "en": "It's a small white house.",
+        "note": "BAGS adjectives go before the noun and colours after: une petite maison blanche."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "rouge / a / un / Marie / vélo",
+        "options": [
+          "rouge",
+          "a",
+          "un",
+          "Marie",
+          "vélo"
+        ],
+        "answer": [
+          "Marie a un vélo rouge."
+        ],
+        "en": "Marie has a red bike.",
+        "note": "Colours always go after the noun."
+      },
+      {
+        "prompt": "petit / un / dans / habitons / nous / village",
+        "options": [
+          "petit",
+          "un",
+          "dans",
+          "habitons",
+          "nous",
+          "village"
+        ],
+        "answer": [
+          "Nous habitons dans un petit village."
+        ],
+        "en": "We live in a small village.",
+        "note": "Petit is a size adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "anglaise / une / c'est / chanson / jolie",
+        "options": [
+          "anglaise",
+          "une",
+          "c'est",
+          "chanson",
+          "jolie"
+        ],
+        "answer": [
+          "C'est une jolie chanson anglaise."
+        ],
+        "en": "It's a pretty English song.",
+        "note": "BAGS adjectives go before the noun, nationalities after."
+      },
+      {
+        "prompt": "suisse / montre / a / une / Paul / nouvelle",
+        "options": [
+          "suisse",
+          "montre",
+          "a",
+          "une",
+          "Paul",
+          "nouvelle"
+        ],
+        "answer": [
+          "Paul a une nouvelle montre suisse."
+        ],
+        "en": "Paul has a new Swiss watch.",
+        "note": "BAGS adjectives go before the noun, nationalities after."
+      },
+      {
+        "prompt": "mauvaise / idée / une / c'est",
+        "options": [
+          "mauvaise",
+          "idée",
+          "une",
+          "c'est"
+        ],
+        "answer": [
+          "C'est une mauvaise idée."
+        ],
+        "en": "It's a bad idea.",
+        "note": "Mauvais is a good/bad adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "noir / grand / Lucas / sac / un / a",
+        "options": [
+          "noir",
+          "grand",
+          "Lucas",
+          "sac",
+          "un",
+          "a"
+        ],
+        "answer": [
+          "Lucas a un grand sac noir."
+        ],
+        "en": "Lucas has a big black bag.",
+        "note": "Size adjectives go before the noun, colours after: un grand sac noir."
+      },
+      {
+        "prompt": "jeune / est / un / homme / Pierre / sympathique",
+        "options": [
+          "jeune",
+          "est",
+          "un",
+          "homme",
+          "Pierre",
+          "sympathique"
+        ],
+        "answer": [
+          "Pierre est un jeune homme sympathique."
+        ],
+        "en": "Pierre is a nice young man.",
+        "note": "Jeune is an age adjective (BAGS), so it goes before the noun; sympathique goes after."
+      },
+      {
+        "prompt": "vieil / un / c'est / ami",
+        "options": [
+          "vieil",
+          "un",
+          "c'est",
+          "ami"
+        ],
+        "answer": [
+          "C'est un vieil ami."
+        ],
+        "en": "He's an old friend.",
+        "note": "Before a masculine noun starting with a vowel, vieux becomes vieil."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with an adjective. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "C'est un restaurant bon.",
+        "answer": [
+          "C'est un bon restaurant."
+        ],
+        "en": "It's a good restaurant.",
+        "note": "Bon is a BAGS adjective, so it goes before the noun."
+      },
+      {
+        "prompt": "Nous avons un nouveau appartement.",
+        "answer": [
+          "Nous avons un nouvel appartement."
+        ],
+        "en": "We have a new flat.",
+        "note": "Before a masculine noun starting with a vowel, nouveau becomes nouvel."
+      },
+      {
+        "prompt": "C'est une femme jeune.",
+        "answer": [
+          "C'est une jeune femme."
+        ],
+        "en": "She's a young woman.",
+        "note": "Jeune is an age adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "Il habite dans une vieil maison.",
+        "answer": [
+          "Il habite dans une vieille maison."
+        ],
+        "en": "He lives in an old house.",
+        "note": "Vieil is only for masculine nouns; with a feminine noun use vieille."
+      },
+      {
+        "prompt": "Elle a un chat petit.",
+        "answer": [
+          "Elle a un petit chat."
+        ],
+        "en": "She has a small cat.",
+        "note": "Petit is a size adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "J'aime les américains films.",
+        "answer": [
+          "J'aime les films américains."
+        ],
+        "en": "I like American films.",
+        "note": "Nationalities always go after the noun."
+      },
+      {
+        "prompt": "Ils ont une table grande.",
+        "answer": [
+          "Ils ont une grande table."
+        ],
+        "en": "They have a big table.",
+        "note": "Grand is a size adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "C'est un vieux homme.",
+        "answer": [
+          "C'est un vieil homme."
+        ],
+        "en": "He's an old man.",
+        "note": "Before a masculine noun starting with a vowel or silent h, vieux becomes vieil."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Watch where each adjective goes.",
+    "items": [
+      {
+        "prompt": "I have a small car.",
+        "answer": [
+          "J'ai une petite voiture."
+        ],
+        "note": "Petit is a size adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "It's a beautiful city.",
+        "answer": [
+          "C'est une belle ville."
+        ],
+        "note": "Beau goes before the noun; its feminine is belle."
+      },
+      {
+        "prompt": "We have a yellow kitchen.",
+        "answer": [
+          "Nous avons une cuisine jaune.",
+          "On a une cuisine jaune."
+        ],
+        "note": "Colours always go after the noun."
+      },
+      {
+        "prompt": "There's a Japanese restaurant in the street.",
+        "answer": [
+          "Il y a un restaurant japonais dans la rue."
+        ],
+        "note": "Nationalities always go after the noun."
+      },
+      {
+        "prompt": "It's a big modern hospital.",
+        "answer": [
+          "C'est un grand hôpital moderne."
+        ],
+        "note": "Grand goes before the noun and moderne after: un grand hôpital moderne."
+      },
+      {
+        "prompt": "It's an old hotel.",
+        "answer": [
+          "C'est un vieil hôtel."
+        ],
+        "note": "Before a masculine noun starting with a vowel or silent h, vieux becomes vieil."
+      },
+      {
+        "prompt": "She has a pretty blue dress.",
+        "answer": [
+          "Elle a une jolie robe bleue."
+        ],
+        "note": "Joli goes before the noun, colours after: une jolie robe bleue."
+      },
+      {
+        "prompt": "It's a good film.",
+        "answer": [
+          "C'est un bon film."
+        ],
+        "note": "Bon is a good/bad adjective (BAGS), so it goes before the noun."
+      },
+      {
+        "prompt": "I'm looking for a big flat.",
+        "answer": [
+          "Je cherche un grand appartement."
+        ],
+        "note": "Grand is a size adjective (BAGS), so it goes before the noun."
       }
     ]
   }

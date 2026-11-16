@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the verb in the present tense.",
     "items": [
       {
         "prompt": "Je ___ le travail à six heures. (finir, present)",
@@ -10,7 +10,7 @@
           "finis"
         ],
         "en": "I finish work at six o'clock.",
-        "note": ""
+        "note": "With je, -ir verbs like finir end in -is: je finis."
       },
       {
         "prompt": "Tu ___ quelle couleur ? (choisir, present)",
@@ -18,7 +18,7 @@
           "choisis"
         ],
         "en": "Which colour are you choosing?",
-        "note": ""
+        "note": "With tu, -ir verbs like choisir end in -is: tu choisis."
       },
       {
         "prompt": "Le film ___ à dix heures. (finir, present)",
@@ -26,7 +26,7 @@
           "finit"
         ],
         "en": "The film finishes at ten o'clock.",
-        "note": ""
+        "note": "With il or elle, -ir verbs like finir end in -it."
       },
       {
         "prompt": "Nous ___ un cadeau pour maman. (choisir, present)",
@@ -34,7 +34,7 @@
           "choisissons"
         ],
         "en": "We're choosing a present for Mum.",
-        "note": ""
+        "note": "In the plural, -ir verbs like choisir add -iss-: nous choisissons."
       },
       {
         "prompt": "Vous ___ à quelle heure ? (finir, present)",
@@ -42,7 +42,7 @@
           "finissez"
         ],
         "en": "What time do you finish?",
-        "note": ""
+        "note": "With vous, -ir verbs like finir end in -issez."
       },
       {
         "prompt": "Les cours ___ en juin. (finir, present)",
@@ -50,7 +50,7 @@
           "finissent"
         ],
         "en": "Classes end in June.",
-        "note": ""
+        "note": "With ils or elles, -ir verbs like finir end in -issent."
       },
       {
         "prompt": "J'___ le bus devant l'école. (attendre, present)",
@@ -58,7 +58,7 @@
           "attends"
         ],
         "en": "I'm waiting for the bus outside the school.",
-        "note": ""
+        "note": "With je, -re verbs like attendre end in -s: j'attends."
       },
       {
         "prompt": "Tu ___ ta voiture ? (vendre, present)",
@@ -66,7 +66,7 @@
           "vends"
         ],
         "en": "Are you selling your car?",
-        "note": ""
+        "note": "With tu, -re verbs like vendre end in -s: tu vends."
       },
       {
         "prompt": "Il ___ des fruits au marché. (vendre, present)",
@@ -74,7 +74,7 @@
           "vend"
         ],
         "en": "He sells fruit at the market.",
-        "note": ""
+        "note": "With il or elle, -re verbs have no ending: il vend."
       },
       {
         "prompt": "Nous ___ nos amis devant la gare. (attendre, present)",
@@ -82,7 +82,7 @@
           "attendons"
         ],
         "en": "We're waiting for our friends outside the station.",
-        "note": ""
+        "note": "With nous, -re verbs end in -ons: nous attendons."
       },
       {
         "prompt": "Vous ___ les livres demain ? (rendre, present)",
@@ -90,7 +90,7 @@
           "rendez"
         ],
         "en": "Are you giving the books back tomorrow?",
-        "note": ""
+        "note": "With vous, -re verbs end in -ez: vous rendez."
       },
       {
         "prompt": "Il ___ souvent son téléphone. (perdre, present)",
@@ -98,7 +98,7 @@
           "perd"
         ],
         "en": "He often loses his phone.",
-        "note": ""
+        "note": "With il or elle, -re verbs have no ending: il perd."
       },
       {
         "prompt": "Ils ne ___ pas au téléphone. (répondre, present)",
@@ -106,7 +106,7 @@
           "répondent"
         ],
         "en": "They're not answering the phone.",
-        "note": ""
+        "note": "With ils or elles, -re verbs end in -ent: ils répondent."
       },
       {
         "prompt": "Tu ___ la musique ? (entendre, present)",
@@ -114,7 +114,7 @@
           "entends"
         ],
         "en": "Can you hear the music?",
-        "note": ""
+        "note": "With tu, -re verbs like entendre end in -s: tu entends."
       },
       {
         "prompt": "Je ___ demain matin. (partir, present)",
@@ -122,7 +122,7 @@
           "pars"
         ],
         "en": "I'm leaving tomorrow morning.",
-        "note": ""
+        "note": "Partir drops its t in the singular and has no -iss-: je pars."
       },
       {
         "prompt": "Le bébé ___ bien. (dormir, present)",
@@ -130,7 +130,7 @@
           "dort"
         ],
         "en": "The baby is sleeping well.",
-        "note": ""
+        "note": "Dormir drops its m in the singular: il dort."
       },
       {
         "prompt": "Nous ___ ce soir. (sortir, present)",
@@ -138,7 +138,441 @@
           "sortons"
         ],
         "en": "We're going out tonight.",
-        "note": ""
+        "note": "Sortir has no -iss- in the plural: nous sortons."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form of the verb.",
+    "items": [
+      {
+        "prompt": "Elle ___ toujours ses devoirs.",
+        "options": [
+          "finis",
+          "finit",
+          "finissent"
+        ],
+        "answer": [
+          "finit"
+        ],
+        "en": "She always finishes her homework.",
+        "note": "With il or elle, -ir verbs like finir end in -it."
+      },
+      {
+        "prompt": "Vous ___ quel dessert ?",
+        "options": [
+          "choisissez",
+          "choisez",
+          "choisis"
+        ],
+        "answer": [
+          "choisissez"
+        ],
+        "en": "Which dessert are you choosing?",
+        "note": "With vous, -ir verbs like choisir end in -issez."
+      },
+      {
+        "prompt": "Mes parents ___ leur appartement.",
+        "options": [
+          "vend",
+          "vendent",
+          "vendons"
+        ],
+        "answer": [
+          "vendent"
+        ],
+        "en": "My parents are selling their flat.",
+        "note": "With ils or elles, -re verbs end in -ent: ils vendent."
+      },
+      {
+        "prompt": "Il ___ le bus.",
+        "options": [
+          "attends",
+          "attend",
+          "attendent"
+        ],
+        "answer": [
+          "attend"
+        ],
+        "en": "He's waiting for the bus.",
+        "note": "With il or elle, -re verbs have no ending: il attend."
+      },
+      {
+        "prompt": "Tu ___ bien dans ton lit ?",
+        "options": [
+          "dors",
+          "dort",
+          "dormes"
+        ],
+        "answer": [
+          "dors"
+        ],
+        "en": "Do you sleep well in your bed?",
+        "note": "Dormir drops its m in the singular; with tu it ends in -s: tu dors."
+      },
+      {
+        "prompt": "Nous ___ à huit heures.",
+        "options": [
+          "partissons",
+          "partons",
+          "partez"
+        ],
+        "answer": [
+          "partons"
+        ],
+        "en": "We're leaving at eight o'clock.",
+        "note": "Partir has no -iss-: nous partons."
+      },
+      {
+        "prompt": "Elle ___ au professeur.",
+        "options": [
+          "réponds",
+          "répond",
+          "répondent"
+        ],
+        "answer": [
+          "répond"
+        ],
+        "en": "She answers the teacher.",
+        "note": "With il or elle, -re verbs have no ending: elle répond."
+      },
+      {
+        "prompt": "Je ___ souvent mes clés.",
+        "options": [
+          "perd",
+          "perds",
+          "perdons"
+        ],
+        "answer": [
+          "perds"
+        ],
+        "en": "I often lose my keys.",
+        "note": "With je, -re verbs end in -s: je perds."
+      },
+      {
+        "prompt": "Vous ___ souvent le samedi ?",
+        "options": [
+          "sortissez",
+          "sortes",
+          "sortez"
+        ],
+        "answer": [
+          "sortez"
+        ],
+        "en": "Do you often go out on Saturdays?",
+        "note": "Sortir has no -iss-: vous sortez."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the present tense.",
+    "items": [
+      {
+        "prompt": "Je (remplir) ___ la bouteille d'eau.",
+        "answer": [
+          "remplis"
+        ],
+        "en": "I'm filling the water bottle.",
+        "note": "Remplir is like finir: with je it ends in -is."
+      },
+      {
+        "prompt": "Les élèves (réussir) ___ l'examen.",
+        "answer": [
+          "réussissent"
+        ],
+        "en": "The pupils pass the exam.",
+        "note": "Réussir is like finir: with ils it ends in -issent."
+      },
+      {
+        "prompt": "Tu (rendre) ___ le livre à la bibliothèque ?",
+        "answer": [
+          "rends"
+        ],
+        "en": "Are you taking the book back to the library?",
+        "note": "With tu, -re verbs end in -s: tu rends."
+      },
+      {
+        "prompt": "Nous (ne pas / entendre) ___ le bruit.",
+        "answer": [
+          "n'entendons pas"
+        ],
+        "en": "We can't hear the noise.",
+        "note": "With nous, -re verbs end in -ons; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Elle (partir) ___ en vacances demain.",
+        "answer": [
+          "part"
+        ],
+        "en": "She's going on holiday tomorrow.",
+        "note": "Partir has no -iss-; with il or elle it ends in -t: elle part."
+      },
+      {
+        "prompt": "Les enfants (dormir) ___ dans leur chambre.",
+        "answer": [
+          "dorment"
+        ],
+        "en": "The children are sleeping in their bedroom.",
+        "note": "Dormir keeps its m in the plural: ils dorment."
+      },
+      {
+        "prompt": "Mes amis (sortir) ___ ce week-end.",
+        "answer": [
+          "sortent"
+        ],
+        "en": "My friends are going out this weekend.",
+        "note": "Sortir has no -iss-: ils sortent."
+      },
+      {
+        "prompt": "Il (choisir) ___ un gâteau au chocolat.",
+        "answer": [
+          "choisit"
+        ],
+        "en": "He's choosing a chocolate cake.",
+        "note": "With il or elle, -ir verbs like choisir end in -it."
+      },
+      {
+        "prompt": "Je (ne pas / répondre) ___ aux messages.",
+        "answer": [
+          "ne réponds pas"
+        ],
+        "en": "I'm not answering messages.",
+        "note": "With je, -re verbs end in -s; ne and pas go around the verb."
+      },
+      {
+        "prompt": "On (attendre) ___ le train.",
+        "answer": [
+          "attend"
+        ],
+        "en": "We're waiting for the train.",
+        "note": "On takes the il form: -re verbs have no ending: on attend."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the subject in brackets.",
+    "items": [
+      {
+        "prompt": "Je finis le livre. (nous)",
+        "answer": [
+          "Nous finissons le livre."
+        ],
+        "en": "We're finishing the book.",
+        "note": "In the plural, -ir verbs like finir add -iss-: nous finissons."
+      },
+      {
+        "prompt": "Le magasin vend des fleurs. (les magasins)",
+        "answer": [
+          "Les magasins vendent des fleurs."
+        ],
+        "en": "The shops sell flowers.",
+        "note": "With ils or elles, -re verbs end in -ent: ils vendent."
+      },
+      {
+        "prompt": "Tu réussis toujours. (vous)",
+        "answer": [
+          "Vous réussissez toujours."
+        ],
+        "en": "You always succeed.",
+        "note": "Réussir is like finir: with vous it ends in -issez."
+      },
+      {
+        "prompt": "Elle attend le métro. (elles)",
+        "answer": [
+          "Elles attendent le métro."
+        ],
+        "en": "They're waiting for the metro.",
+        "note": "With ils or elles, -re verbs end in -ent: elles attendent."
+      },
+      {
+        "prompt": "Je dors beaucoup. (nous)",
+        "answer": [
+          "Nous dormons beaucoup."
+        ],
+        "en": "We sleep a lot.",
+        "note": "Dormir keeps its m in the plural: nous dormons."
+      },
+      {
+        "prompt": "Il part ce soir. (ils)",
+        "answer": [
+          "Ils partent ce soir."
+        ],
+        "en": "They're leaving tonight.",
+        "note": "Partir keeps its t in the plural and has no -iss-: ils partent."
+      },
+      {
+        "prompt": "Elle perd toujours. (elles)",
+        "answer": [
+          "Elles perdent toujours."
+        ],
+        "en": "They always lose.",
+        "note": "With ils or elles, -re verbs end in -ent: elles perdent."
+      },
+      {
+        "prompt": "Je sors avec Paul. (nous)",
+        "answer": [
+          "Nous sortons avec Paul."
+        ],
+        "en": "We're going out with Paul.",
+        "note": "Sortir keeps its t in the plural: nous sortons."
+      },
+      {
+        "prompt": "Tu entends les oiseaux ? (vous)",
+        "answer": [
+          "Vous entendez les oiseaux ?"
+        ],
+        "en": "Can you hear the birds?",
+        "note": "With vous, -re verbs end in -ez: vous entendez."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one verb mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous finons le repas.",
+        "answer": [
+          "Nous finissons le repas."
+        ],
+        "en": "We're finishing the meal.",
+        "note": "In the plural, -ir verbs like finir add -iss-: nous finissons."
+      },
+      {
+        "prompt": "Il vendt des légumes.",
+        "answer": [
+          "Il vend des légumes."
+        ],
+        "en": "He sells vegetables.",
+        "note": "With il or elle, -re verbs have no ending: il vend."
+      },
+      {
+        "prompt": "Vous partissez quand ?",
+        "answer": [
+          "Vous partez quand ?"
+        ],
+        "en": "When are you leaving?",
+        "note": "Partir has no -iss-: vous partez."
+      },
+      {
+        "prompt": "Le chat dors sur le lit.",
+        "answer": [
+          "Le chat dort sur le lit."
+        ],
+        "en": "The cat is sleeping on the bed.",
+        "note": "With il or elle, dormir ends in -t: il dort."
+      },
+      {
+        "prompt": "Tu attend ta sœur ?",
+        "answer": [
+          "Tu attends ta sœur ?"
+        ],
+        "en": "Are you waiting for your sister?",
+        "note": "With tu, -re verbs end in -s: tu attends."
+      },
+      {
+        "prompt": "Elles choisient une robe.",
+        "answer": [
+          "Elles choisissent une robe."
+        ],
+        "en": "They're choosing a dress.",
+        "note": "With ils or elles, -ir verbs like choisir end in -issent."
+      },
+      {
+        "prompt": "Je sort le chien.",
+        "answer": [
+          "Je sors le chien."
+        ],
+        "en": "I'm taking the dog out.",
+        "note": "With je, sortir drops its t and ends in -s: je sors."
+      },
+      {
+        "prompt": "Tu remplit le verre.",
+        "answer": [
+          "Tu remplis le verre."
+        ],
+        "en": "You're filling the glass.",
+        "note": "With tu, -ir verbs like remplir end in -is: tu remplis."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I'm waiting for my brother.",
+        "answer": [
+          "J'attends mon frère."
+        ],
+        "note": "Attendre means to wait for, with no word for for: j'attends mon frère."
+      },
+      {
+        "prompt": "We always choose the same restaurant.",
+        "answer": [
+          "Nous choisissons toujours le même restaurant.",
+          "On choisit toujours le même restaurant."
+        ],
+        "note": "With nous, -ir verbs like choisir end in -issons; on takes -it."
+      },
+      {
+        "prompt": "They sell bread.",
+        "answer": [
+          "Ils vendent du pain.",
+          "Elles vendent du pain."
+        ],
+        "note": "With ils or elles, -re verbs end in -ent: ils vendent."
+      },
+      {
+        "prompt": "Are you leaving tomorrow?",
+        "answer": [
+          "Tu pars demain ?",
+          "Est-ce que tu pars demain ?",
+          "Pars-tu demain ?",
+          "Vous partez demain ?",
+          "Est-ce que vous partez demain ?",
+          "Partez-vous demain ?"
+        ],
+        "note": "Partir drops its t with tu (tu pars) and has no -iss- (vous partez)."
+      },
+      {
+        "prompt": "She doesn't hear the phone.",
+        "answer": [
+          "Elle n'entend pas le téléphone."
+        ],
+        "note": "With il or elle, -re verbs have no ending: elle entend."
+      },
+      {
+        "prompt": "He's giving the book back to Marie.",
+        "answer": [
+          "Il rend le livre à Marie."
+        ],
+        "note": "Rendre means to give back; with il it has no ending: il rend."
+      },
+      {
+        "prompt": "I'm answering the question.",
+        "answer": [
+          "Je réponds à la question."
+        ],
+        "note": "With je, -re verbs end in -s; répondre takes à: je réponds à."
+      },
+      {
+        "prompt": "They're going out with friends.",
+        "answer": [
+          "Ils sortent avec des amis.",
+          "Elles sortent avec des amis.",
+          "Ils sortent avec des amies.",
+          "Elles sortent avec des amies."
+        ],
+        "note": "Sortir keeps its t in the plural: ils sortent."
       }
     ]
   }

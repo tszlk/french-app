@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with à, en, au, aux, chez or the right form of de.",
     "items": [
       {
         "prompt": "J'habite ___ Paris. (city)",
@@ -10,7 +10,7 @@
           "à"
         ],
         "en": "I live in Paris.",
-        "note": ""
+        "note": "Use à before a city, for both in and to."
       },
       {
         "prompt": "Elle travaille ___ Londres. (city)",
@@ -18,7 +18,7 @@
           "à"
         ],
         "en": "She works in London.",
-        "note": ""
+        "note": "Use à before a city, for both in and to."
       },
       {
         "prompt": "Nous allons ___ France. (country)",
@@ -26,7 +26,7 @@
           "en"
         ],
         "en": "We're going to France.",
-        "note": ""
+        "note": "Feminine countries take en: en France."
       },
       {
         "prompt": "Ils habitent ___ Espagne. (country)",
@@ -34,7 +34,7 @@
           "en"
         ],
         "en": "They live in Spain.",
-        "note": ""
+        "note": "Feminine countries, most ending in -e, take en."
       },
       {
         "prompt": "Mon oncle habite ___ Canada. (country)",
@@ -42,7 +42,7 @@
           "au"
         ],
         "en": "My uncle lives in Canada.",
-        "note": ""
+        "note": "Masculine countries starting with a consonant take au."
       },
       {
         "prompt": "Tu vas ___ Japon cet été ? (country)",
@@ -50,7 +50,7 @@
           "au"
         ],
         "en": "Are you going to Japan this summer?",
-        "note": ""
+        "note": "Masculine countries starting with a consonant take au."
       },
       {
         "prompt": "Ma cousine habite ___ États-Unis. (country)",
@@ -58,7 +58,7 @@
           "aux"
         ],
         "en": "My cousin lives in the United States.",
-        "note": ""
+        "note": "Plural countries take aux."
       },
       {
         "prompt": "Je vais ___ cinéma ce soir. (à + le)",
@@ -66,7 +66,7 @@
           "au"
         ],
         "en": "I'm going to the cinema tonight.",
-        "note": ""
+        "note": "À + le always becomes au."
       },
       {
         "prompt": "Il va ___ gare. (à + la)",
@@ -74,7 +74,7 @@
           "à la"
         ],
         "en": "He's going to the station.",
-        "note": ""
+        "note": "À + la doesn't change: à la gare."
       },
       {
         "prompt": "Les enfants sont ___ école. (à + l')",
@@ -82,7 +82,7 @@
           "à l'"
         ],
         "en": "The children are at school.",
-        "note": ""
+        "note": "À + l' doesn't change: à l'école."
       },
       {
         "prompt": "Je vais ___ toilettes. (à + les)",
@@ -90,7 +90,7 @@
           "aux"
         ],
         "en": "I'm going to the toilet.",
-        "note": ""
+        "note": "À + les always becomes aux."
       },
       {
         "prompt": "On va ___ parc ? (à + le)",
@@ -98,7 +98,7 @@
           "au"
         ],
         "en": "Shall we go to the park?",
-        "note": ""
+        "note": "À + le always becomes au."
       },
       {
         "prompt": "Ma mère est ___ hôpital. (à + l')",
@@ -106,7 +106,7 @@
           "à l'"
         ],
         "en": "My mother is in hospital.",
-        "note": ""
+        "note": "Before a vowel or silent h, use à l': à l'hôpital."
       },
       {
         "prompt": "Nous allons ___ banque. (à + la)",
@@ -114,7 +114,7 @@
           "à la"
         ],
         "en": "We're going to the bank.",
-        "note": ""
+        "note": "À + la doesn't change: à la banque."
       },
       {
         "prompt": "Ce soir, on mange ___ moi. (at my place)",
@@ -122,7 +122,7 @@
           "chez"
         ],
         "en": "Tonight we're eating at my place.",
-        "note": ""
+        "note": "Chez means at or to someone's place: chez moi."
       },
       {
         "prompt": "Je vais ___ le médecin. (to the doctor's)",
@@ -130,7 +130,7 @@
           "chez"
         ],
         "en": "I'm going to the doctor's.",
-        "note": ""
+        "note": "Use chez with a person, not à: chez le médecin."
       },
       {
         "prompt": "Je viens ___ Canada. (from)",
@@ -138,7 +138,7 @@
           "du"
         ],
         "en": "I come from Canada.",
-        "note": ""
+        "note": "Coming from, de + le becomes du: du Canada."
       },
       {
         "prompt": "Elle vient ___ Italie. (from)",
@@ -146,7 +146,488 @@
           "d'"
         ],
         "en": "She comes from Italy.",
-        "note": ""
+        "note": "Countries that take en take de with no article, d' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right preposition.",
+    "items": [
+      {
+        "prompt": "Mon frère habite ___ Belgique.",
+        "options": [
+          "à",
+          "en",
+          "au"
+        ],
+        "answer": [
+          "en"
+        ],
+        "en": "My brother lives in Belgium.",
+        "note": "Feminine countries, most ending in -e, take en."
+      },
+      {
+        "prompt": "Ils vont ___ Brésil.",
+        "options": [
+          "en",
+          "au",
+          "à"
+        ],
+        "answer": [
+          "au"
+        ],
+        "en": "They're going to Brazil.",
+        "note": "Masculine countries starting with a consonant take au."
+      },
+      {
+        "prompt": "J'habite ___ Pays-Bas.",
+        "options": [
+          "au",
+          "aux",
+          "en"
+        ],
+        "answer": [
+          "aux"
+        ],
+        "en": "I live in the Netherlands.",
+        "note": "Plural countries take aux."
+      },
+      {
+        "prompt": "Nous allons ___ Marseille.",
+        "options": [
+          "à",
+          "en",
+          "au"
+        ],
+        "answer": [
+          "à"
+        ],
+        "en": "We're going to Marseille.",
+        "note": "Use à before a city."
+      },
+      {
+        "prompt": "On va ___ Mexique cet été.",
+        "options": [
+          "en",
+          "au"
+        ],
+        "answer": [
+          "au"
+        ],
+        "en": "We're going to Mexico this summer.",
+        "note": "Le Mexique is masculine, even though it ends in -e, so au."
+      },
+      {
+        "prompt": "Je vais ___ piscine.",
+        "options": [
+          "au",
+          "à la",
+          "à l'"
+        ],
+        "answer": [
+          "à la"
+        ],
+        "en": "I'm going to the swimming pool.",
+        "note": "À + la doesn't change: à la piscine."
+      },
+      {
+        "prompt": "Elle est ___ bureau.",
+        "options": [
+          "au",
+          "à la",
+          "à l'"
+        ],
+        "answer": [
+          "au"
+        ],
+        "en": "She's at the office.",
+        "note": "À + le always becomes au: au bureau."
+      },
+      {
+        "prompt": "Nous dînons ___ hôtel.",
+        "options": [
+          "au",
+          "à la",
+          "à l'"
+        ],
+        "answer": [
+          "à l'"
+        ],
+        "en": "We're having dinner at the hotel.",
+        "note": "Before a vowel or silent h, use à l': à l'hôtel."
+      },
+      {
+        "prompt": "Les enfants sont ___ leurs grands-parents.",
+        "options": [
+          "chez",
+          "aux",
+          "en"
+        ],
+        "answer": [
+          "chez"
+        ],
+        "en": "The children are at their grandparents'.",
+        "note": "Chez means at or to someone's place."
+      },
+      {
+        "prompt": "Il vient ___ Sénégal.",
+        "options": [
+          "de",
+          "du",
+          "des"
+        ],
+        "answer": [
+          "du"
+        ],
+        "en": "He comes from Senegal.",
+        "note": "Coming from a masculine country, de + le becomes du."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Change going to (aller) into coming from (venir de).",
+    "items": [
+      {
+        "prompt": "Je vais au Portugal.",
+        "answer": [
+          "Je viens du Portugal."
+        ],
+        "en": "I come from Portugal.",
+        "note": "Au becomes du: de + le makes du."
+      },
+      {
+        "prompt": "Elle va en Allemagne.",
+        "answer": [
+          "Elle vient d'Allemagne."
+        ],
+        "en": "She comes from Germany.",
+        "note": "En becomes de with no article, d' before a vowel."
+      },
+      {
+        "prompt": "Il va aux États-Unis.",
+        "answer": [
+          "Il vient des États-Unis."
+        ],
+        "en": "He comes from the United States.",
+        "note": "Aux becomes des: de + les makes des."
+      },
+      {
+        "prompt": "Je vais à Rome.",
+        "answer": [
+          "Je viens de Rome."
+        ],
+        "en": "I come from Rome.",
+        "note": "Before a city, à becomes de."
+      },
+      {
+        "prompt": "Elle va au cinéma.",
+        "answer": [
+          "Elle vient du cinéma."
+        ],
+        "en": "She's coming from the cinema.",
+        "note": "Au becomes du: de + le makes du."
+      },
+      {
+        "prompt": "Il va à la pharmacie.",
+        "answer": [
+          "Il vient de la pharmacie."
+        ],
+        "en": "He's coming from the chemist's.",
+        "note": "À la becomes de la: la doesn't join with de."
+      },
+      {
+        "prompt": "Je vais à l'aéroport.",
+        "answer": [
+          "Je viens de l'aéroport."
+        ],
+        "en": "I'm coming from the airport.",
+        "note": "À l' becomes de l': l' doesn't join with de."
+      },
+      {
+        "prompt": "Elle va en Iran.",
+        "answer": [
+          "Elle vient d'Iran."
+        ],
+        "en": "She comes from Iran.",
+        "note": "En becomes de with no article, d' before a vowel."
+      },
+      {
+        "prompt": "Il va au Chili.",
+        "answer": [
+          "Il vient du Chili."
+        ],
+        "en": "He comes from Chile.",
+        "note": "Au becomes du: de + le makes du."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "en / vacances / nous / Grèce / allons / en",
+        "options": [
+          "en",
+          "vacances",
+          "nous",
+          "Grèce",
+          "allons",
+          "en"
+        ],
+        "answer": [
+          "Nous allons en vacances en Grèce.",
+          "Nous allons en Grèce en vacances."
+        ],
+        "en": "We're going on holiday to Greece.",
+        "note": "Feminine countries take en: en Grèce."
+      },
+      {
+        "prompt": "Japon / ma / habite / au / tante",
+        "options": [
+          "Japon",
+          "ma",
+          "habite",
+          "au",
+          "tante"
+        ],
+        "answer": [
+          "Ma tante habite au Japon."
+        ],
+        "en": "My aunt lives in Japan.",
+        "note": "Masculine countries starting with a consonant take au."
+      },
+      {
+        "prompt": "États-Unis / travaille / aux / mon / père",
+        "options": [
+          "États-Unis",
+          "travaille",
+          "aux",
+          "mon",
+          "père"
+        ],
+        "answer": [
+          "Mon père travaille aux États-Unis."
+        ],
+        "en": "My father works in the United States.",
+        "note": "Plural countries take aux."
+      },
+      {
+        "prompt": "chez / dînons / nous / Marie",
+        "options": [
+          "chez",
+          "dînons",
+          "nous",
+          "Marie"
+        ],
+        "answer": [
+          "Nous dînons chez Marie."
+        ],
+        "en": "We're having dinner at Marie's.",
+        "note": "Chez means at or to someone's place: chez Marie."
+      },
+      {
+        "prompt": "à / l'université / va / elle",
+        "options": [
+          "à",
+          "l'université",
+          "va",
+          "elle"
+        ],
+        "answer": [
+          "Elle va à l'université."
+        ],
+        "en": "She goes to university.",
+        "note": "Before a vowel, use à l': à l'université."
+      },
+      {
+        "prompt": "de / Londres / vient / Peter",
+        "options": [
+          "de",
+          "Londres",
+          "vient",
+          "Peter"
+        ],
+        "answer": [
+          "Peter vient de Londres."
+        ],
+        "en": "Peter comes from London.",
+        "note": "Coming from a city: de + the city."
+      },
+      {
+        "prompt": "au / musée / va / on",
+        "options": [
+          "au",
+          "musée",
+          "va",
+          "on"
+        ],
+        "answer": [
+          "On va au musée ?"
+        ],
+        "en": "Shall we go to the museum?",
+        "note": "À + le always becomes au: au musée."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a preposition. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'habite en Lyon.",
+        "answer": [
+          "J'habite à Lyon."
+        ],
+        "en": "I live in Lyon.",
+        "note": "Use à before a city, not en."
+      },
+      {
+        "prompt": "Ils travaillent à Suisse.",
+        "answer": [
+          "Ils travaillent en Suisse."
+        ],
+        "en": "They work in Switzerland.",
+        "note": "Feminine countries take en, not à."
+      },
+      {
+        "prompt": "Elle habite en Portugal.",
+        "answer": [
+          "Elle habite au Portugal."
+        ],
+        "en": "She lives in Portugal.",
+        "note": "Masculine countries starting with a consonant take au."
+      },
+      {
+        "prompt": "Je vais à le marché.",
+        "answer": [
+          "Je vais au marché."
+        ],
+        "en": "I'm going to the market.",
+        "note": "À + le always becomes au."
+      },
+      {
+        "prompt": "Nous allons à les États-Unis.",
+        "answer": [
+          "Nous allons aux États-Unis."
+        ],
+        "en": "We're going to the United States.",
+        "note": "À + les always becomes aux."
+      },
+      {
+        "prompt": "Il vient de Danemark.",
+        "answer": [
+          "Il vient du Danemark."
+        ],
+        "en": "He comes from Denmark.",
+        "note": "Coming from a masculine country, de + le becomes du."
+      },
+      {
+        "prompt": "Ce week-end, je suis à mes parents.",
+        "answer": [
+          "Ce week-end, je suis chez mes parents.",
+          "Ce week-end je suis chez mes parents."
+        ],
+        "en": "This weekend I'm at my parents' place.",
+        "note": "At someone's place is chez, not à."
+      },
+      {
+        "prompt": "Il va au école.",
+        "answer": [
+          "Il va à l'école."
+        ],
+        "en": "He goes to school.",
+        "note": "Before a vowel, use à l', not au."
+      },
+      {
+        "prompt": "Je viens de Espagne.",
+        "answer": [
+          "Je viens d'Espagne."
+        ],
+        "en": "I come from Spain.",
+        "note": "De becomes d' before a vowel: d'Espagne."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "My sister lives in Berlin.",
+        "answer": [
+          "Ma sœur habite à Berlin.",
+          "Ma sœur habite Berlin.",
+          "Ma sœur vit à Berlin."
+        ],
+        "note": "Use à before a city."
+      },
+      {
+        "prompt": "We're going to Morocco.",
+        "answer": [
+          "Nous allons au Maroc.",
+          "On va au Maroc."
+        ],
+        "note": "Masculine countries starting with a consonant take au."
+      },
+      {
+        "prompt": "My parents live in Italy.",
+        "answer": [
+          "Mes parents habitent en Italie.",
+          "Mes parents vivent en Italie."
+        ],
+        "note": "Feminine countries take en: en Italie."
+      },
+      {
+        "prompt": "I'm going to the post office.",
+        "answer": [
+          "Je vais à la poste."
+        ],
+        "note": "À + la doesn't change: à la poste."
+      },
+      {
+        "prompt": "Are you going to the beach?",
+        "answer": [
+          "Tu vas à la plage ?",
+          "Est-ce que tu vas à la plage ?",
+          "Vas-tu à la plage ?",
+          "Vous allez à la plage ?",
+          "Est-ce que vous allez à la plage ?",
+          "Allez-vous à la plage ?"
+        ],
+        "note": "À + la doesn't change: à la plage."
+      },
+      {
+        "prompt": "She's at the hairdresser's.",
+        "answer": [
+          "Elle est chez le coiffeur.",
+          "Elle est chez la coiffeuse."
+        ],
+        "note": "Use chez with a person: chez le coiffeur."
+      },
+      {
+        "prompt": "He comes from Japan.",
+        "answer": [
+          "Il vient du Japon."
+        ],
+        "note": "Coming from a masculine country, de + le becomes du."
+      },
+      {
+        "prompt": "We're at home.",
+        "answer": [
+          "Nous sommes chez nous.",
+          "On est chez nous.",
+          "Nous sommes à la maison.",
+          "On est à la maison."
+        ],
+        "note": "At home is chez nous (at our place) or à la maison."
       }
     ]
   }

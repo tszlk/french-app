@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the right possessive, or the right word after à.",
     "items": [
       {
         "prompt": "C'est ___ frère, Thomas. (my)",
@@ -10,7 +10,7 @@
           "mon"
         ],
         "en": "This is my brother, Thomas.",
-        "note": ""
+        "note": "Frère is masculine, so my is mon."
       },
       {
         "prompt": "Voici ___ sœur. (my)",
@@ -18,7 +18,7 @@
           "ma"
         ],
         "en": "Here's my sister.",
-        "note": ""
+        "note": "Sœur is feminine, so my is ma."
       },
       {
         "prompt": "Je te présente ___ parents. (my)",
@@ -26,7 +26,7 @@
           "mes"
         ],
         "en": "Let me introduce my parents.",
-        "note": ""
+        "note": "Before a plural noun, my is mes."
       },
       {
         "prompt": "C'est ___ amie Julie. (my)",
@@ -34,7 +34,7 @@
           "mon"
         ],
         "en": "This is my friend Julie.",
-        "note": ""
+        "note": "Before a feminine noun starting with a vowel, use mon, not ma: mon amie."
       },
       {
         "prompt": "Où est ___ sac ? (your, tu)",
@@ -42,7 +42,7 @@
           "ton"
         ],
         "en": "Where's your bag?",
-        "note": ""
+        "note": "Sac is masculine, so your (tu) is ton."
       },
       {
         "prompt": "Comment s'appelle ___ copine ? (your, tu)",
@@ -50,7 +50,7 @@
           "ta"
         ],
         "en": "What's your girlfriend's name?",
-        "note": ""
+        "note": "Copine is feminine, so your (tu) is ta."
       },
       {
         "prompt": "Tu as ___ clés ? (your, tu)",
@@ -58,7 +58,7 @@
           "tes"
         ],
         "en": "Have you got your keys?",
-        "note": ""
+        "note": "Before a plural noun, your (tu) is tes."
       },
       {
         "prompt": "Paul aime ___ maison. (his)",
@@ -66,7 +66,7 @@
           "sa"
         ],
         "en": "Paul likes his house.",
-        "note": ""
+        "note": "The possessive agrees with the thing owned: maison is feminine, so sa, even for his."
       },
       {
         "prompt": "Marie adore ___ chien. (her)",
@@ -74,7 +74,7 @@
           "son"
         ],
         "en": "Marie loves her dog.",
-        "note": ""
+        "note": "Chien is masculine, so son, even when the owner is a woman."
       },
       {
         "prompt": "Paul cherche ___ lunettes. (his)",
@@ -82,7 +82,7 @@
           "ses"
         ],
         "en": "Paul is looking for his glasses.",
-        "note": ""
+        "note": "Before a plural noun, his or her is ses."
       },
       {
         "prompt": "Elle aime beaucoup ___ école. (her)",
@@ -90,7 +90,7 @@
           "son"
         ],
         "en": "She really likes her school.",
-        "note": ""
+        "note": "Before a feminine noun starting with a vowel, use son, not sa: son école."
       },
       {
         "prompt": "Nous aimons ___ quartier. (our)",
@@ -98,7 +98,7 @@
           "notre"
         ],
         "en": "We like our neighbourhood.",
-        "note": ""
+        "note": "Before a singular noun, our is notre."
       },
       {
         "prompt": "Ce sont ___ enfants. (our)",
@@ -106,7 +106,7 @@
           "nos"
         ],
         "en": "These are our children.",
-        "note": ""
+        "note": "Before a plural noun, our is nos."
       },
       {
         "prompt": "Monsieur, c'est ___ valise ? (your, vous)",
@@ -114,7 +114,7 @@
           "votre"
         ],
         "en": "Sir, is this your suitcase?",
-        "note": ""
+        "note": "Before a singular noun, your (vous) is votre."
       },
       {
         "prompt": "Vous avez ___ billets ? (your, vous)",
@@ -122,7 +122,7 @@
           "vos"
         ],
         "en": "Do you have your tickets?",
-        "note": ""
+        "note": "Before a plural noun, your (vous) is vos."
       },
       {
         "prompt": "Ils vendent ___ voiture. (their)",
@@ -130,7 +130,7 @@
           "leur"
         ],
         "en": "They're selling their car.",
-        "note": ""
+        "note": "Before a singular noun, their is leur."
       },
       {
         "prompt": "Les enfants jouent avec ___ amis. (their)",
@@ -138,7 +138,7 @@
           "leurs"
         ],
         "en": "The children are playing with their friends.",
-        "note": ""
+        "note": "Before a plural noun, their is leurs."
       },
       {
         "prompt": "Ce sac est à ___. (me)",
@@ -146,7 +146,7 @@
           "moi"
         ],
         "en": "This bag is mine.",
-        "note": ""
+        "note": "Mine is à moi: c'est à moi, à toi, à lui, à elle."
       },
       {
         "prompt": "C'est à qui ? — C'est à ___. (him)",
@@ -154,7 +154,466 @@
           "lui"
         ],
         "en": "Whose is it? — It's his.",
-        "note": ""
+        "note": "His is à lui; hers is à elle."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right possessive, or the right word after à.",
+    "items": [
+      {
+        "prompt": "Voici ___ maison.",
+        "options": [
+          "mon",
+          "ma",
+          "mes"
+        ],
+        "answer": [
+          "ma"
+        ],
+        "en": "Here's my house.",
+        "note": "Maison is feminine, so my is ma."
+      },
+      {
+        "prompt": "Tu aimes ___ travail ?",
+        "options": [
+          "ta",
+          "ton",
+          "tes"
+        ],
+        "answer": [
+          "ton"
+        ],
+        "en": "Do you like your job?",
+        "note": "Travail is masculine, so your (tu) is ton."
+      },
+      {
+        "prompt": "Elle téléphone à ___ amie.",
+        "options": [
+          "sa",
+          "son",
+          "ses"
+        ],
+        "answer": [
+          "son"
+        ],
+        "en": "She's phoning her friend.",
+        "note": "Before a feminine noun starting with a vowel, use son, not sa."
+      },
+      {
+        "prompt": "Nous aimons ___ ville.",
+        "options": [
+          "nos",
+          "notre"
+        ],
+        "answer": [
+          "notre"
+        ],
+        "en": "We love our town.",
+        "note": "Before a singular noun, our is notre."
+      },
+      {
+        "prompt": "Vous aimez ___ professeurs ?",
+        "options": [
+          "votre",
+          "vos"
+        ],
+        "answer": [
+          "vos"
+        ],
+        "en": "Do you like your teachers?",
+        "note": "Before a plural noun, your (vous) is vos."
+      },
+      {
+        "prompt": "Ils adorent ___ chats.",
+        "options": [
+          "leur",
+          "leurs"
+        ],
+        "answer": [
+          "leurs"
+        ],
+        "en": "They love their cats.",
+        "note": "Before a plural noun, their is leurs."
+      },
+      {
+        "prompt": "Julie parle à ___ père.",
+        "options": [
+          "sa",
+          "son"
+        ],
+        "answer": [
+          "son"
+        ],
+        "en": "Julie is talking to her father.",
+        "note": "Père is masculine, so son, even when the owner is a woman."
+      },
+      {
+        "prompt": "Ce stylo est à ___.",
+        "options": [
+          "il",
+          "lui",
+          "son"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "This pen is his.",
+        "note": "After à, use lui for his and elle for hers."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with son, sa, ses, leur or leurs instead of de + the owner.",
+    "items": [
+      {
+        "prompt": "C'est la voiture de Paul.",
+        "answer": [
+          "C'est sa voiture."
+        ],
+        "en": "It's his car.",
+        "note": "Voiture is feminine, so sa, even though Paul is a man."
+      },
+      {
+        "prompt": "C'est le vélo de Léa.",
+        "answer": [
+          "C'est son vélo."
+        ],
+        "en": "It's her bike.",
+        "note": "Vélo is masculine, so son, even though Léa is a woman."
+      },
+      {
+        "prompt": "Ce sont les livres de Thomas.",
+        "answer": [
+          "Ce sont ses livres."
+        ],
+        "en": "They're his books.",
+        "note": "Before a plural noun, his or her is ses."
+      },
+      {
+        "prompt": "C'est le jardin de mes grands-parents.",
+        "answer": [
+          "C'est leur jardin."
+        ],
+        "en": "It's their garden.",
+        "note": "Several owners and one thing: their is leur."
+      },
+      {
+        "prompt": "Ce sont les amis de Pierre et Anne.",
+        "answer": [
+          "Ce sont leurs amis."
+        ],
+        "en": "They're their friends.",
+        "note": "Several owners and several things: their is leurs."
+      },
+      {
+        "prompt": "C'est l'amie de Sophie.",
+        "answer": [
+          "C'est son amie."
+        ],
+        "en": "She's her friend.",
+        "note": "Before a feminine noun starting with a vowel, use son, not sa."
+      },
+      {
+        "prompt": "C'est l'ordinateur de mon frère.",
+        "answer": [
+          "C'est son ordinateur."
+        ],
+        "en": "It's his computer.",
+        "note": "Ordinateur is masculine, so his is son."
+      },
+      {
+        "prompt": "C'est la chambre de Lucas.",
+        "answer": [
+          "C'est sa chambre."
+        ],
+        "en": "It's his bedroom.",
+        "note": "Chambre is feminine, so sa, even though Lucas is a boy."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "sont / chaussures / où / mes",
+        "options": [
+          "sont",
+          "chaussures",
+          "où",
+          "mes"
+        ],
+        "answer": [
+          "Où sont mes chaussures ?",
+          "Mes chaussures sont où ?"
+        ],
+        "en": "Where are my shoes?",
+        "note": "Before a plural noun, my is mes."
+      },
+      {
+        "prompt": "petit / est / appartement / notre / très",
+        "options": [
+          "petit",
+          "est",
+          "appartement",
+          "notre",
+          "très"
+        ],
+        "answer": [
+          "Notre appartement est très petit."
+        ],
+        "en": "Our flat is very small.",
+        "note": "Before a singular noun, our is notre."
+      },
+      {
+        "prompt": "chat / Marie / le / de / c'est",
+        "options": [
+          "chat",
+          "Marie",
+          "le",
+          "de",
+          "c'est"
+        ],
+        "answer": [
+          "C'est le chat de Marie."
+        ],
+        "en": "It's Marie's cat.",
+        "note": "French has no 's: use de: le chat de Marie."
+      },
+      {
+        "prompt": "ses / avec / Léa / amis / parle",
+        "options": [
+          "ses",
+          "avec",
+          "Léa",
+          "amis",
+          "parle"
+        ],
+        "answer": [
+          "Léa parle avec ses amis."
+        ],
+        "en": "Léa is talking with her friends.",
+        "note": "Before a plural noun, his or her is ses."
+      },
+      {
+        "prompt": "leurs / Tom / et / Emma / vélos / cherchent",
+        "options": [
+          "leurs",
+          "Tom",
+          "et",
+          "Emma",
+          "vélos",
+          "cherchent"
+        ],
+        "answer": [
+          "Tom et Emma cherchent leurs vélos.",
+          "Emma et Tom cherchent leurs vélos."
+        ],
+        "en": "Tom and Emma are looking for their bikes.",
+        "note": "Several owners and several things: their is leurs."
+      },
+      {
+        "prompt": "mon / s'appelle / amie / Nadia",
+        "options": [
+          "mon",
+          "s'appelle",
+          "amie",
+          "Nadia"
+        ],
+        "answer": [
+          "Mon amie s'appelle Nadia."
+        ],
+        "en": "My friend is called Nadia.",
+        "note": "Before a feminine noun starting with a vowel, use mon, not ma."
+      },
+      {
+        "prompt": "pas / à / ce / n'est / toi",
+        "options": [
+          "pas",
+          "à",
+          "ce",
+          "n'est",
+          "toi"
+        ],
+        "answer": [
+          "Ce n'est pas à toi."
+        ],
+        "en": "It's not yours.",
+        "note": "Yours (tu) is à toi: c'est à toi."
+      },
+      {
+        "prompt": "nos / nous / avec / voisins / dînons",
+        "options": [
+          "nos",
+          "nous",
+          "avec",
+          "voisins",
+          "dînons"
+        ],
+        "answer": [
+          "Nous dînons avec nos voisins."
+        ],
+        "en": "We're having dinner with our neighbours.",
+        "note": "Before a plural noun, our is nos."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a possessive. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Marc lave son voiture.",
+        "answer": [
+          "Marc lave sa voiture."
+        ],
+        "en": "Marc is washing his car.",
+        "note": "The possessive agrees with the thing owned: voiture is feminine, so sa."
+      },
+      {
+        "prompt": "Anne cherche sa téléphone.",
+        "answer": [
+          "Anne cherche son téléphone."
+        ],
+        "en": "Anne is looking for her phone.",
+        "note": "Téléphone is masculine, so son, even when the owner is a woman."
+      },
+      {
+        "prompt": "Quelle est ta adresse ?",
+        "answer": [
+          "Quelle est ton adresse ?"
+        ],
+        "en": "What's your address?",
+        "note": "Before a feminine noun starting with a vowel, use ton, not ta."
+      },
+      {
+        "prompt": "Ils aiment leur enfants.",
+        "answer": [
+          "Ils aiment leurs enfants.",
+          "Ils aiment leur enfant."
+        ],
+        "en": "They love their children.",
+        "note": "Before a plural noun, their is leurs."
+      },
+      {
+        "prompt": "Nous habitons avec notre parents.",
+        "answer": [
+          "Nous habitons avec nos parents."
+        ],
+        "en": "We live with our parents.",
+        "note": "Before a plural noun, our is nos."
+      },
+      {
+        "prompt": "Vous avez votre photos ?",
+        "answer": [
+          "Vous avez vos photos ?",
+          "Vous avez votre photo ?"
+        ],
+        "en": "Have you got your photos?",
+        "note": "Before a plural noun, your (vous) is vos."
+      },
+      {
+        "prompt": "Mes sœur s'appelle Chloé.",
+        "answer": [
+          "Ma sœur s'appelle Chloé."
+        ],
+        "en": "My sister is called Chloé.",
+        "note": "Sœur is feminine singular, so my is ma."
+      },
+      {
+        "prompt": "Ce livre est à il.",
+        "answer": [
+          "Ce livre est à lui."
+        ],
+        "en": "This book is his.",
+        "note": "After à, use lui for his, not il."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "My mother is French.",
+        "answer": [
+          "Ma mère est française."
+        ],
+        "note": "Mère is feminine, so my is ma."
+      },
+      {
+        "prompt": "Where is your car?",
+        "answer": [
+          "Où est ta voiture ?",
+          "Où est votre voiture ?",
+          "Ta voiture est où ?",
+          "Votre voiture est où ?"
+        ],
+        "note": "Voiture is feminine: ta with tu, votre with vous."
+      },
+      {
+        "prompt": "Thomas is phoning his sister.",
+        "answer": [
+          "Thomas téléphone à sa sœur.",
+          "Thomas appelle sa sœur."
+        ],
+        "note": "The possessive agrees with sœur, which is feminine, so sa."
+      },
+      {
+        "prompt": "Their house is big.",
+        "answer": [
+          "Leur maison est grande."
+        ],
+        "note": "Before a singular noun, their is leur."
+      },
+      {
+        "prompt": "Our neighbours are nice.",
+        "answer": [
+          "Nos voisins sont sympas.",
+          "Nos voisins sont sympathiques.",
+          "Nos voisins sont gentils.",
+          "Nos voisines sont sympas.",
+          "Nos voisines sont sympathiques.",
+          "Nos voisines sont gentilles."
+        ],
+        "note": "Before a plural noun, our is nos."
+      },
+      {
+        "prompt": "Is this your bag?",
+        "answer": [
+          "C'est ton sac ?",
+          "Est-ce que c'est ton sac ?",
+          "Est-ce ton sac ?",
+          "C'est votre sac ?",
+          "Est-ce que c'est votre sac ?",
+          "Est-ce votre sac ?"
+        ],
+        "note": "Sac is masculine: ton with tu, votre with vous."
+      },
+      {
+        "prompt": "It's mine.",
+        "answer": [
+          "C'est à moi.",
+          "C'est le mien.",
+          "C'est la mienne."
+        ],
+        "note": "Mine is à moi: c'est à moi."
+      },
+      {
+        "prompt": "It's Julie's phone.",
+        "answer": [
+          "C'est le téléphone de Julie.",
+          "C'est le portable de Julie."
+        ],
+        "note": "French has no 's: use de: le téléphone de Julie."
       }
     ]
   }
