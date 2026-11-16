@@ -864,9 +864,100 @@ input:focus, textarea:focus { border-color: var(--pen); outline: 2px solid var(-
 .lesson-unit { font: 0.8rem/1 var(--font-mono); color: var(--ink-soft); }
 .lesson-title { font: 1.1rem/1.3 var(--font-fr); }
 
-.drills { max-width: 46rem; margin: 2rem auto 0; }
-.drill-list { padding-left: 1.5rem; display: grid; gap: 0.5rem; font: 1.1rem/1.45 var(--font-fr); }
-.drill-answer { margin-left: 0.5rem; color: var(--ok); }
+.lesson-badges { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.35rem; }
+
+/* graded exercises */
+
+.exercises { max-width: 46rem; margin: 2rem auto 0; }
+.exercise { margin-bottom: 1.25rem; }
+.exercise-title { font: 600 1.25rem/1.3 var(--font-fr); margin: 0; }
+.exercise-instruction { margin: 0 0 0.25rem; font-weight: 500; }
+.exercise-best { margin: 0 0 0.25rem; }
+.exercise-list { padding-left: 1.25rem; margin: 0.75rem 0 0; display: grid; gap: 1rem; }
+.exercise-item::marker { color: var(--ink-soft); font-size: 0.9rem; }
+.exercise-item p { margin: 0.2rem 0; }
+.exercise-q { display: flex; align-items: baseline; gap: 0.5rem; }
+.exercise-prompt { flex: 1; font: 1.15rem/1.45 var(--font-fr); overflow-wrap: anywhere; }
+.exercise-prompt[lang="en"] { font-family: var(--font-ui); font-size: 1.05rem; }
+.exercise-mark { font-weight: 700; margin-left: auto; }
+.exercise-item[data-status="correct"] .exercise-mark { color: var(--ok); }
+.exercise-item[data-status="wrong"] .exercise-mark { color: var(--margin); }
+.exercise-item[data-status="self"] .exercise-mark,
+.exercise-item[data-status="unsure"] .exercise-mark { color: var(--pen); }
+.exercise-en { margin-top: 0 !important; }
+.exercise-input { font: 1.1rem/1.3 var(--font-fr) !important; color: var(--pen) !important; margin-top: 0.3rem; }
+.exercise-input:disabled { opacity: 0.75; }
+.exercise-choices { margin-top: 0.3rem; }
+.exercise-choices .chip { font-family: var(--font-fr); font-size: 1rem; }
+.chip:disabled { cursor: default; }
+.chip:disabled:not([aria-pressed="true"]) { opacity: 0.55; }
+.exercise-feedback:not(:empty) {
+  margin-top: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  border-left: 3px solid var(--rule-strong);
+  border-radius: 4px;
+  background: var(--sheet);
+}
+.exercise-item[data-status="correct"] .exercise-feedback { border-left-color: var(--ok); background: var(--ok-soft); }
+.exercise-item[data-status="wrong"] .exercise-feedback { border-left-color: var(--margin); background: var(--miss-soft); }
+.exercise-item[data-status="self"] .exercise-feedback,
+.exercise-item[data-status="unsure"] .exercise-feedback { border-left-color: var(--pen); background: var(--pen-soft); }
+.exercise-feedback .expected strong, .exercise-feedback .yours .diff { font: 1.1rem/1.4 var(--font-fr); }
+.exercise-note { font-style: italic; }
+.exercise-self { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.4rem; }
+.exercise-self .btn { min-height: 2.2rem; padding: 0.3rem 0.8rem; }
+.exercise-score:empty { display: none; }
+
+.tiles { display: grid; gap: 0.5rem; margin-top: 0.3rem; }
+.tile-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.6rem;
+  padding: 0.3rem 0.5rem;
+  border-bottom: 2px solid var(--pen);
+}
+.tile-pool { display: flex; flex-wrap: wrap; gap: 0.35rem; min-height: 2.2rem; }
+.tile {
+  font: 1.05rem/1.2 var(--font-fr);
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  background: var(--sheet);
+  color: var(--ink);
+  cursor: pointer;
+}
+.tile:hover:not(:disabled) { border-color: var(--pen); }
+.tile-placed { border-color: var(--pen); background: var(--pen-soft); color: var(--pen); }
+.tile:disabled { cursor: default; }
+
+.practice { margin-top: 2rem; }
+.practice-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.practice-controls select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--sheet);
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  padding: 0.5rem 0.6rem;
+  min-height: 2.6rem;
+}
+.practice-status:not(:empty) { margin-top: 0.75rem; }
+.practice-out:not(:empty) { margin-top: 1rem; }
+.practice-error { color: var(--margin); }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* a drill card's instruction reads as a sentence, not a label */
+.eyebrow-instruction { text-transform: none; letter-spacing: 0.01em; font-size: 0.95rem; }
 
 /* ---------- placement check ---------- */
 

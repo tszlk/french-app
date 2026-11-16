@@ -1,6 +1,6 @@
 # Carnet — learn French, one short session a day
 
-A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: 1,545 curated words and phrases, 30 grammar lessons with 496 fill-the-gap drills, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2, and an optional [reading library](#reading-library) adds about 1,600 texts from free sources (about 1,900 with a free StoryWeaver account), plus stories the tutor writes for you.
+A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: 1,545 curated words and phrases, 30 grammar lessons with graded, textbook-style exercises, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2, and an optional [reading library](#reading-library) adds about 1,600 texts from free sources (about 1,900 with a free StoryWeaver account), plus stories the tutor writes for you.
 
 It runs on your own computer: you start it from a terminal and use it in the browser at <http://localhost:3000>. Your progress is saved in your local PostgreSQL database. A local LLM (Qwen) helps with a few things, but the app works fully without it.
 
@@ -68,7 +68,18 @@ Two settings in `.env` change how much is imported:
 
 ## 3. How a daily session works
 
-Press **Start session** (or Enter) on the *Today* screen. The session runs these steps in order and skips any with nothing to do. If a unit brings a new grammar point, you first get a **short lesson** (one or two screens). Next come **new words** in a small themed block (12 a day by default): you see each word, hear it, see an example, and are tested at once. Then come your **reviews** for the day, scheduled by the FSRS algorithm. Reviews mix French→English recognition, English→French typing and grammar fill-the-gap drills. You always answer *before* you see the solution. A first miss gives you a hint and one more try; a second miss shows the answer. Then you do about 3 minutes of **ear training**: you hear a word and pick it from look-alikes such as *vent / vont / vin*. The session ends with either **shadowing** (listen, record yourself, compare) or, once you have started A2, a **graded reading** with the same word popup, questions and recap as the [Reading library](#reading-library). These alternate from day to day. A timer tracks the session length (25 min by default). When time is up, the app finishes the current card and moves on to ear training. A **Role-play** page (separate from the session) lets you chat in French with the tutor when the LLM is online.
+Press **Start session** (or Enter) on the *Today* screen. The session runs these steps in order and skips any with nothing to do. If a unit brings a new grammar point, you first get a **short lesson** (one or two screens). Next come **new words** in a small themed block (12 a day by default): you see each word, hear it, see an example, and are tested at once. Then come your **reviews** for the day, scheduled by the FSRS algorithm. Reviews mix French→English recognition, English→French typing and grammar items from the [lesson exercises](#lessons-and-exercises). You always answer *before* you see the solution. A first miss gives you a hint and one more try; a second miss shows the answer. Then you do about 3 minutes of **ear training**: you hear a word and pick it from look-alikes such as *vent / vont / vin*. The session ends with either **shadowing** (listen, record yourself, compare) or, once you have started A2, a **graded reading** with the same word popup, questions and recap as the [Reading library](#reading-library). These alternate from day to day. A timer tracks the session length (25 min by default). When time is up, the app finishes the current card and moves on to ear training. A **Role-play** page (separate from the session) lets you chat in French with the tutor when the LLM is online.
+
+### Lessons and exercises
+
+The **Lessons** page (`#/lessons`) lists the 30 grammar lessons, each with its progress, e.g. *4/6 exercises* (exercises you have finished at least once). Under each lesson's text come **5–6 exercises**, from easy to hard, like a school textbook's: *Exercice 1 · ★ · Fill in the blank* up to ★★★. The seven types are fill in the blank, multiple choice, conjugate, transform, spot and fix the mistake, put the words in order (tap the word tiles in order; tap a placed tile to take it back) and translate into French. Each item shows its English when that doesn't give the answer away.
+
+- **Check** marks the whole exercise at once and gives a score such as *6/8*; the lesson keeps your best. In a typed answer, `Enter` moves to the next item and, on the last one, checks. Accents count: *mange* and *mangé* are different words in grammar. A wrong item shows what you wrote with the mistakes marked, the answer and the rule in one sentence. A sentence answer that matches none of the accepted ones goes to the tutor; if the tutor is offline, you see the answer and mark yourself with **I was right** / **I was wrong**.
+- **Retry wrong ones** clears only the wrong items so you can try them again. It is for practice: your score stays. **Start again** clears the whole exercise, and its next Check counts as a new score.
+- **Check feeds your reviews.** Each item you check becomes a review card (or, if it is already due, gets reviewed), so the rules come back in your daily reviews, mixed across lessons. Cards made this way don't count against your daily new words, and checking the same exercise twice in a day doesn't count twice. In a review, a grammar card shows its exercise's instruction, and multiple-choice items list their options.
+- **More practice**, after the last exercise, asks the tutor for 6 fresh items of the type you pick (by default your weakest one). They are checked before you see them and marked like the others, under *Tutor practice — not saved*: nothing goes into your scores or cards. It reads *Tutor offline* when the LLM is offline.
+
+For authors: `npm run check:exercises` asks the tutor to answer every curated item without the key and lists each one where its answer differs, to fix the item or add an accepted answer. It changes no files.
 
 ### Reading library
 
@@ -121,7 +132,8 @@ Each mechanic follows the research summarised in the [design spec](docs/superpow
 
 **What it does:**
 
-- judges typed sentence answers that don't match the expected answer word for word;
+- judges typed sentence answers that don't match the expected answer word for word, in reviews and lesson exercises;
+- writes **More practice** exercises on a lesson;
 - explains mistakes with the **Why?** button;
 - runs the **Role-play** chat, correcting your messages lightly;
 - writes English meanings for imported words (`npm run import`);
@@ -149,6 +161,7 @@ The app checks both servers and uses the first one that answers; Settings shows 
 
 - If a sentence answer can't be checked automatically, the app shows you the answer and you rate yourself: **Again** (1) or **Good** (2).
 - The **Why?** button is hidden.
+- In lesson exercises, sentence answers the rules can't settle are yours to mark (**I was right** / **I was wrong**), and **More practice** reads *Tutor offline*.
 - The **Role-play** page is disabled and explains why.
 - Imported words wait for their meanings, and so do words you add from a reading (give them one in [My words](#my-words)).
 - In a reading, the text, its audio and the English that came with it still work. A word popup shows a saved meaning, else the course's meanings, else "Meaning needs the tutor". The look-up is saved anyway and gets its meaning on a later tap, once the tutor is back. Questions are skipped when none were saved for that text. **Write me a story** and **Read an adapted version** are disabled.
@@ -173,6 +186,7 @@ Shadowing records your voice with the microphone. The browser asks for permissio
 | Any card | `Shift+Space` (`Ctrl+Shift+Space` while typing) or `S` when not typing | play slowly |
 | Self-rating | `1` / `2` | Again / Good |
 | New word, lesson | `Enter` | next |
+| Lesson exercise | `Enter` in an answer box | next item; on the last one, Check |
 | Ear training | `1`–`9` | choose a word |
 | Ear training | `Space` / `Enter` | play again / continue |
 | Shadowing | `Space` | play the model (normal, then slow) |

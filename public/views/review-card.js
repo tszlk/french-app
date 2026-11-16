@@ -2,6 +2,7 @@ import { api, ApiError } from '../api.js';
 import { nextVoiceIndex, play, playExample, stopAudio } from '../audio.js';
 import { diffHtml, hasMistakes } from '../lib/diff.js';
 import { childSignal, el, onKeys, toast } from '../lib/dom.js';
+import { reviewOptionsLine } from '../lib/exercises.js';
 import { isSpace, shouldHandleKey } from '../lib/keys.js';
 
 export const ACCENTS = ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'î', 'ï', 'ô', 'ù', 'û', 'œ'];
@@ -19,11 +20,15 @@ const PLACEHOLDER = {
 
 export const kbd = (key) => el('kbd', {}, key);
 
+// Exercise types whose answer is a whole sentence, not the prompt with its gap filled.
+const WHOLE_ANSWER_TYPES = new Set(['transform', 'fix', 'order', 'translate']);
+
 // The French to play for this card, or null while playing it would give the answer away.
 function frenchFor(card, expected) {
   if (card.direction === 'recog') return { fr: card.prompt, audioUrl: card.audioUrl };
   if (!expected) return null;
   if (card.direction === 'prod') return { fr: expected, audioUrl: card.audioUrl };
+  if (WHOLE_ANSWER_TYPES.has(card.exerciseType)) return { fr: expected, audioUrl: null };
   return { fr: card.prompt.replace('___', expected).replace(/\s*\([^)]*\)\s*$/, ''), audioUrl: null };
 }
 
@@ -78,7 +83,10 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     let result = null;
     let continueBtn = null;
 
-    const prompt = el('h2', { class: 'prompt', lang: card.direction === 'prod' ? 'en' : 'fr' }, promptContent(card));
+    const promptLang = card.direction === 'prod' || card.exerciseType === 'translate' ? 'en' : 'fr';
+    const prompt = el('h2', { class: 'prompt', lang: promptLang }, promptContent(card));
+    const optionsLine = reviewOptionsLine(card);
+    const eyebrow = card.direction === 'drill' ? card.instruction ?? EYEBROW.drill : EYEBROW[card.direction] ?? card.direction;
     const input = el('input', {
       class: 'answer-input', type: 'text', lang: card.answerLang, autocomplete: 'off', autocapitalize: 'off',
       spellcheck: 'false', 'aria-label': 'Your answer', placeholder: PLACEHOLDER[card.answerLang],
@@ -98,9 +106,10 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     const actions = el('div', { class: 'card-actions' });
     const article = el('article', { class: `sheet card card-${card.direction}`, tabindex: '-1' },
       el('header', { class: 'card-head' },
-        el('span', { class: 'eyebrow' }, EYEBROW[card.direction] ?? card.direction),
+        el('span', { class: card.instruction && card.direction === 'drill' ? 'eyebrow eyebrow-instruction' : 'eyebrow' }, eyebrow),
         card.direction === 'recog' && card.pos ? el('span', { class: 'tag' }, card.pos) : null),
       prompt,
+      optionsLine ? el('p', { class: 'cue', lang: 'fr' }, optionsLine) : null,
       audioRow,
       el('div', { class: 'answer-row' }, input, checkBtn),
       accents,

@@ -3,6 +3,7 @@ import { childSignal, el, onKeys, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
 import { renderMarkdown } from '../lib/markdown.js';
 import { enableTapToHear } from '../lib/speakable.js';
+import { exerciseSection, practiceSection } from './exercises.js';
 import { setFeedbackContext } from './feedback.js';
 import { kbd } from './review-card.js';
 
@@ -70,25 +71,23 @@ export async function lessonListView(root) {
           el('a', { href: `#/lesson/${encodeURIComponent(l.slug)}` },
             el('span', { class: 'lesson-unit' }, l.unit ? `Unit ${l.unit}` : '—'),
             el('span', { class: 'lesson-title' }, l.title),
-            el('span', { class: l.seen ? 'badge badge-done' : 'badge' }, l.seen ? 'Read' : 'New')))))))));
+            el('span', { class: 'lesson-badges' },
+              l.exercisesTotal > 0
+                ? el('span', { class: l.exercisesDone === l.exercisesTotal ? 'badge badge-done' : 'badge' },
+                  `${l.exercisesDone}/${l.exercisesTotal} exercises`)
+                : null,
+              el('span', { class: l.seen ? 'badge badge-done' : 'badge' }, l.seen ? 'Read' : 'New'))))))))));
 }
 
 // ---------- #/lesson/:slug ----------
 
-function drillList(drills) {
-  if (drills.length === 0) return null;
-  return el('section', { class: 'drills' },
-    el('h2', { class: 'section-title' }, 'Practice'),
-    el('p', { class: 'muted small' }, 'These drills also come up in your reviews. Try each one in your head, then reveal.'),
-    el('ol', { class: 'drill-list' }, drills.map((d) => {
-      const answer = el('span', { class: 'drill-answer', hidden: true },
-        el('strong', { lang: 'fr' }, d.answers.join(' / ')), d.en ? ` — ${d.en}` : '');
-      const reveal = el('button', {
-        type: 'button', class: 'btn-inline',
-        onclick: () => { answer.hidden = false; reveal.remove(); },
-      }, 'Reveal');
-      return el('li', {}, el('span', { lang: 'fr' }, d.prompt), ' ', reveal, answer);
-    })));
+function exerciseList(lesson) {
+  if (lesson.exercises.length === 0) return null;
+  return el('section', { class: 'exercises' },
+    el('h2', { class: 'section-title' }, 'Exercises'),
+    el('p', { class: 'muted small' }, 'Answer every item, then press Check. Your answers also come up in your reviews.'),
+    lesson.exercises.map((exercise) => exerciseSection(exercise)),
+    practiceSection(lesson));
 }
 
 export async function lessonView(root, { params: [slug] }) {
@@ -105,5 +104,5 @@ export async function lessonView(root, { params: [slug] }) {
   root.replaceChildren(el('section', { class: 'page' },
     el('p', { class: 'crumbs' }, el('a', { href: '#/lessons' }, '← All lessons')),
     lessonSheet(lesson, mark),
-    drillList(lesson.drills)));
+    exerciseList(lesson)));
 }
