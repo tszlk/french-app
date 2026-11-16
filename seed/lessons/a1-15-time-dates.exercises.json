@@ -551,6 +551,7 @@
           "Il est 10 h 30.",
           "Il est vingt-deux heures trente.",
           "Il est 22 heures 30.",
+          "Il est 22 heures trente.",
           "Il est 22h30.",
           "Il est 22 h 30."
         ],
@@ -561,8 +562,7 @@
         "answer": [
           "Quelle heure est-il ?",
           "Il est quelle heure ?",
-          "Quelle heure il est ?",
-          "Quelle heure est-ce qu'il est ?"
+          "Quelle heure il est ?"
         ],
         "note": "Ask the time with quelle heure: quelle heure est-il ?"
       },
@@ -573,6 +573,7 @@
           "La fête commence à vingt heures.",
           "La fête commence à 8 heures du soir.",
           "La fête commence à 8h du soir.",
+          "La fête commence à 8 h du soir.",
           "La fête commence à 20 heures.",
           "La fête commence à 20h.",
           "La fête commence à 20 h."
@@ -621,6 +622,7 @@
           "Il est 7 h 45.",
           "Il est dix-neuf heures quarante-cinq.",
           "Il est 19 heures 45.",
+          "Il est 19 heures quarante-cinq.",
           "Il est 19h45.",
           "Il est 19 h 45."
         ],

@@ -496,8 +496,7 @@
       {
         "prompt": "Ils aiment leur enfants.",
         "answer": [
-          "Ils aiment leurs enfants.",
-          "Ils aiment leur enfant."
+          "Ils aiment leurs enfants."
         ],
         "en": "They love their children.",
         "note": "Before a plural noun, their is leurs."
@@ -513,8 +512,7 @@
       {
         "prompt": "Vous avez votre photos ?",
         "answer": [
-          "Vous avez vos photos ?",
-          "Vous avez votre photo ?"
+          "Vous avez vos photos ?"
         ],
         "en": "Have you got your photos?",
         "note": "Before a plural noun, your (vous) is vos."
@@ -555,7 +553,9 @@
           "Où est ta voiture ?",
           "Où est votre voiture ?",
           "Ta voiture est où ?",
-          "Votre voiture est où ?"
+          "Votre voiture est où ?",
+          "Où est-ce que ta voiture est ?",
+          "Où est-ce que votre voiture est ?"
         ],
         "note": "Voiture is feminine: ta with tu, votre with vous."
       },
@@ -613,7 +613,7 @@
           "C'est le téléphone de Julie.",
           "C'est le portable de Julie."
         ],
-        "note": "French has no 's: use de: le téléphone de Julie."
+        "note": "French has no 's, so use de: le téléphone de Julie."
       }
     ]
   }

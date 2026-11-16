@@ -483,7 +483,8 @@
       {
         "prompt": "J'habite en Lyon.",
         "answer": [
-          "J'habite à Lyon."
+          "J'habite à Lyon.",
+          "J'habite Lyon."
         ],
         "en": "I live in Lyon.",
         "note": "Use à before a city, not en."
