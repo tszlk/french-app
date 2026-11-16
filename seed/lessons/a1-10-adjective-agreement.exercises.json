@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the adjective in brackets. Make it agree with its noun.",
     "items": [
       {
         "prompt": "Elle porte une robe ___. (vert)",
@@ -10,7 +10,7 @@
           "verte"
         ],
         "en": "She's wearing a green dress.",
-        "note": ""
+        "note": "Add -e for a feminine noun: robe is feminine, so verte."
       },
       {
         "prompt": "J'ai deux chemises ___. (blanc)",
@@ -18,7 +18,7 @@
           "blanches"
         ],
         "en": "I have two white shirts.",
-        "note": ""
+        "note": "Blanc becomes blanche in the feminine; add -s for the plural."
       },
       {
         "prompt": "Mes chaussures sont ___. (noir)",
@@ -26,7 +26,7 @@
           "noires"
         ],
         "en": "My shoes are black.",
-        "note": ""
+        "note": "Feminine plural: add -e and -s: noires."
       },
       {
         "prompt": "Il a les yeux ___. (bleu)",
@@ -34,7 +34,7 @@
           "bleus"
         ],
         "en": "He has blue eyes.",
-        "note": ""
+        "note": "Masculine plural: add -s: bleus."
       },
       {
         "prompt": "Ma sœur est ___. (petit)",
@@ -42,7 +42,7 @@
           "petite"
         ],
         "en": "My sister is small.",
-        "note": ""
+        "note": "Feminine: add -e: petite."
       },
       {
         "prompt": "Ses cheveux sont ___. (long)",
@@ -50,7 +50,7 @@
           "longs"
         ],
         "en": "His hair is long.",
-        "note": ""
+        "note": "Cheveux is masculine plural: add -s: longs."
       },
       {
         "prompt": "Elle a une jupe ___. (long)",
@@ -58,7 +58,7 @@
           "longue"
         ],
         "en": "She has a long skirt.",
-        "note": ""
+        "note": "Long becomes longue in the feminine."
       },
       {
         "prompt": "Cette veste est très ___. (cher)",
@@ -66,7 +66,7 @@
           "chère"
         ],
         "en": "This jacket is very expensive.",
-        "note": ""
+        "note": "-er becomes -ère in the feminine: chère."
       },
       {
         "prompt": "Ma tante est très ___. (gentil)",
@@ -74,7 +74,7 @@
           "gentille"
         ],
         "en": "My aunt is very kind.",
-        "note": ""
+        "note": "Gentil doubles the l in the feminine: gentille."
       },
       {
         "prompt": "C'est une ___ idée. (bon)",
@@ -82,7 +82,7 @@
           "bonne"
         ],
         "en": "It's a good idea.",
-        "note": ""
+        "note": "Bon doubles the n in the feminine: bonne."
       },
       {
         "prompt": "Les chaussettes sont ___. (gris)",
@@ -90,7 +90,7 @@
           "grises"
         ],
         "en": "The socks are grey.",
-        "note": ""
+        "note": "Feminine plural: add -e and -s: grises."
       },
       {
         "prompt": "J'ai deux pulls ___. (gris)",
@@ -98,7 +98,7 @@
           "gris"
         ],
         "en": "I have two grey jumpers.",
-        "note": ""
+        "note": "An adjective ending in -s doesn't change in the masculine plural."
       },
       {
         "prompt": "Elle a des chaussures ___. (marron)",
@@ -106,7 +106,7 @@
           "marron"
         ],
         "en": "She has brown shoes.",
-        "note": ""
+        "note": "Marron never changes: des chaussures marron."
       },
       {
         "prompt": "Mes parents sont ___. (heureux)",
@@ -114,7 +114,7 @@
           "heureux"
         ],
         "en": "My parents are happy.",
-        "note": ""
+        "note": "An adjective ending in -x doesn't change in the masculine plural."
       },
       {
         "prompt": "Mes amies sont ___. (heureux)",
@@ -122,7 +122,7 @@
           "heureuses"
         ],
         "en": "My (female) friends are happy.",
-        "note": ""
+        "note": "-eux becomes -euse in the feminine; add -s for the plural."
       },
       {
         "prompt": "Elle porte une ___ robe. (beau)",
@@ -130,7 +130,7 @@
           "belle"
         ],
         "en": "She's wearing a beautiful dress.",
-        "note": ""
+        "note": "Beau becomes belle in the feminine."
       },
       {
         "prompt": "Les tomates sont ___. (rouge)",
@@ -138,7 +138,7 @@
           "rouges"
         ],
         "en": "The tomatoes are red.",
-        "note": ""
+        "note": "Rouge already ends in -e; just add -s for the plural."
       },
       {
         "prompt": "C'est ma chanson ___. (préféré)",
@@ -146,7 +146,364 @@
           "préférée"
         ],
         "en": "It's my favourite song.",
-        "note": ""
+        "note": "Add -e for a feminine noun: chanson is feminine, so préférée."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form of the adjective.",
+    "items": [
+      {
+        "prompt": "J'ai une voiture ___.",
+        "options": [
+          "noir",
+          "noire",
+          "noires"
+        ],
+        "answer": [
+          "noire"
+        ],
+        "en": "I have a black car.",
+        "note": "Voiture is feminine singular: add -e: noire."
+      },
+      {
+        "prompt": "Mes frères sont ___.",
+        "options": [
+          "grand",
+          "grands",
+          "grandes"
+        ],
+        "answer": [
+          "grands"
+        ],
+        "en": "My brothers are tall.",
+        "note": "Frères is masculine plural: add -s: grands."
+      },
+      {
+        "prompt": "Les filles sont ___.",
+        "options": [
+          "content",
+          "contents",
+          "contentes"
+        ],
+        "answer": [
+          "contentes"
+        ],
+        "en": "The girls are happy.",
+        "note": "Filles is feminine plural: add -e and -s: contentes."
+      },
+      {
+        "prompt": "Paul et Marie sont ___.",
+        "options": [
+          "fatigués",
+          "fatiguées"
+        ],
+        "answer": [
+          "fatigués"
+        ],
+        "en": "Paul and Marie are tired.",
+        "note": "A mixed group takes the masculine plural: fatigués."
+      },
+      {
+        "prompt": "Elle est très ___.",
+        "options": [
+          "sérieux",
+          "sérieuse",
+          "sérieuses"
+        ],
+        "answer": [
+          "sérieuse"
+        ],
+        "en": "She's very serious.",
+        "note": "-eux becomes -euse in the feminine: sérieuse."
+      },
+      {
+        "prompt": "Il a les yeux ___.",
+        "options": [
+          "marron",
+          "marrons"
+        ],
+        "answer": [
+          "marron"
+        ],
+        "en": "He has brown eyes.",
+        "note": "Marron never changes: les yeux marron."
+      },
+      {
+        "prompt": "C'est une ___ amie.",
+        "options": [
+          "vieux",
+          "vieille"
+        ],
+        "answer": [
+          "vieille"
+        ],
+        "en": "She's an old friend.",
+        "note": "Vieux becomes vieille in the feminine."
+      },
+      {
+        "prompt": "C'est la ___ fois.",
+        "options": [
+          "premier",
+          "première"
+        ],
+        "answer": [
+          "première"
+        ],
+        "en": "It's the first time.",
+        "note": "-er becomes -ère in the feminine: première."
+      },
+      {
+        "prompt": "La soupe est ___.",
+        "options": [
+          "chaud",
+          "chaude",
+          "chauds"
+        ],
+        "answer": [
+          "chaude"
+        ],
+        "en": "The soup is hot.",
+        "note": "Soupe is feminine: add -e: chaude."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the noun in brackets. Make the adjective agree.",
+    "items": [
+      {
+        "prompt": "Le pantalon est vert. (la robe)",
+        "answer": [
+          "La robe est verte."
+        ],
+        "en": "The dress is green.",
+        "note": "Add -e for a feminine noun: verte."
+      },
+      {
+        "prompt": "Mon frère est petit. (ma sœur)",
+        "answer": [
+          "Ma sœur est petite."
+        ],
+        "en": "My sister is small.",
+        "note": "Add -e for a feminine noun: petite."
+      },
+      {
+        "prompt": "Le livre est cher. (la voiture)",
+        "answer": [
+          "La voiture est chère."
+        ],
+        "en": "The car is expensive.",
+        "note": "-er becomes -ère in the feminine: chère."
+      },
+      {
+        "prompt": "Le garçon est heureux. (la fille)",
+        "answer": [
+          "La fille est heureuse."
+        ],
+        "en": "The girl is happy.",
+        "note": "-eux becomes -euse in the feminine: heureuse."
+      },
+      {
+        "prompt": "Le chat est blanc. (la maison)",
+        "answer": [
+          "La maison est blanche."
+        ],
+        "en": "The house is white.",
+        "note": "Blanc becomes blanche in the feminine."
+      },
+      {
+        "prompt": "Mon oncle est gentil. (mes tantes)",
+        "answer": [
+          "Mes tantes sont gentilles."
+        ],
+        "en": "My aunts are kind.",
+        "note": "Gentil doubles the l in the feminine; add -s for the plural: gentilles."
+      },
+      {
+        "prompt": "Le pull est gris. (les pulls)",
+        "answer": [
+          "Les pulls sont gris."
+        ],
+        "en": "The jumpers are grey.",
+        "note": "An adjective ending in -s doesn't change in the masculine plural."
+      },
+      {
+        "prompt": "Le film est long. (les histoires)",
+        "answer": [
+          "Les histoires sont longues."
+        ],
+        "en": "The stories are long.",
+        "note": "Long becomes longue in the feminine; add -s for the plural."
+      },
+      {
+        "prompt": "Le chapeau est beau. (la ville)",
+        "answer": [
+          "La ville est belle."
+        ],
+        "en": "The town is beautiful.",
+        "note": "Beau becomes belle in the feminine."
+      },
+      {
+        "prompt": "Le gâteau est bon. (les tartes)",
+        "answer": [
+          "Les tartes sont bonnes."
+        ],
+        "en": "The tarts are good.",
+        "note": "Bon doubles the n in the feminine; add -s for the plural: bonnes."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one agreement mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ma mère est grand.",
+        "answer": [
+          "Ma mère est grande."
+        ],
+        "en": "My mother is tall.",
+        "note": "Add -e for a feminine noun: grande."
+      },
+      {
+        "prompt": "Les fleurs sont blancs.",
+        "answer": [
+          "Les fleurs sont blanches."
+        ],
+        "en": "The flowers are white.",
+        "note": "Fleurs is feminine plural: blanc becomes blanches."
+      },
+      {
+        "prompt": "J'ai une nouveau voiture.",
+        "answer": [
+          "J'ai une nouvelle voiture."
+        ],
+        "en": "I have a new car.",
+        "note": "Nouveau becomes nouvelle in the feminine."
+      },
+      {
+        "prompt": "Paul et Léa sont contentes.",
+        "answer": [
+          "Paul et Léa sont contents."
+        ],
+        "en": "Paul and Léa are happy.",
+        "note": "A mixed group takes the masculine plural: contents."
+      },
+      {
+        "prompt": "Elle porte des chaussures marrons.",
+        "answer": [
+          "Elle porte des chaussures marron."
+        ],
+        "en": "She's wearing brown shoes.",
+        "note": "Marron never changes: des chaussures marron."
+      },
+      {
+        "prompt": "Ma grand-mère est très vieux.",
+        "answer": [
+          "Ma grand-mère est très vieille."
+        ],
+        "en": "My grandmother is very old.",
+        "note": "Vieux becomes vieille in the feminine."
+      },
+      {
+        "prompt": "Elle est gentile.",
+        "answer": [
+          "Elle est gentille."
+        ],
+        "en": "She's kind.",
+        "note": "Gentil doubles the l in the feminine: gentille."
+      },
+      {
+        "prompt": "Mes chaussettes sont gris.",
+        "answer": [
+          "Mes chaussettes sont grises."
+        ],
+        "en": "My socks are grey.",
+        "note": "Feminine plural: add -e and -s: grises."
+      },
+      {
+        "prompt": "Mes amis sont heureuxs.",
+        "answer": [
+          "Mes amis sont heureux."
+        ],
+        "en": "My friends are happy.",
+        "note": "An adjective ending in -x doesn't change in the masculine plural."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Make each adjective agree.",
+    "items": [
+      {
+        "prompt": "The shirt is white.",
+        "answer": [
+          "La chemise est blanche."
+        ],
+        "note": "Blanc becomes blanche in the feminine."
+      },
+      {
+        "prompt": "The girls are tall.",
+        "answer": [
+          "Les filles sont grandes."
+        ],
+        "note": "Feminine plural: add -e and -s: grandes."
+      },
+      {
+        "prompt": "The house is beautiful.",
+        "answer": [
+          "La maison est belle."
+        ],
+        "note": "Beau becomes belle in the feminine."
+      },
+      {
+        "prompt": "The shoes are expensive.",
+        "answer": [
+          "Les chaussures sont chères."
+        ],
+        "note": "-er becomes -ère in the feminine; add -s for the plural: chères."
+      },
+      {
+        "prompt": "She is happy.",
+        "answer": [
+          "Elle est heureuse.",
+          "Elle est contente."
+        ],
+        "note": "Feminine: heureux becomes heureuse, content becomes contente."
+      },
+      {
+        "prompt": "Paul and Marie are tired.",
+        "answer": [
+          "Paul et Marie sont fatigués."
+        ],
+        "note": "A mixed group takes the masculine plural: fatigués."
+      },
+      {
+        "prompt": "The bags are grey.",
+        "answer": [
+          "Les sacs sont gris."
+        ],
+        "note": "An adjective ending in -s doesn't change in the masculine plural."
+      },
+      {
+        "prompt": "The jacket is long.",
+        "answer": [
+          "La veste est longue."
+        ],
+        "note": "Long becomes longue in the feminine."
+      },
+      {
+        "prompt": "The idea is good.",
+        "answer": [
+          "L'idée est bonne."
+        ],
+        "note": "Bon doubles the n in the feminine: bonne."
       }
     ]
   }

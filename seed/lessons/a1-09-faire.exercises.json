@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with faire in the present, or the missing word.",
     "items": [
       {
         "prompt": "Qu'est-ce que tu ___ ce soir ? (faire, present)",
@@ -10,7 +10,7 @@
           "fais"
         ],
         "en": "What are you doing tonight?",
-        "note": ""
+        "note": "With tu, faire is fais."
       },
       {
         "prompt": "Je ___ du sport le samedi. (faire, present)",
@@ -18,7 +18,7 @@
           "fais"
         ],
         "en": "I do sport on Saturdays.",
-        "note": ""
+        "note": "With je, faire is fais."
       },
       {
         "prompt": "Mon père ___ la cuisine. (faire, present)",
@@ -26,7 +26,7 @@
           "fait"
         ],
         "en": "My father does the cooking.",
-        "note": ""
+        "note": "A singular noun takes the il form: fait. Faire la cuisine means to cook."
       },
       {
         "prompt": "Nous ___ les courses au marché. (faire, present)",
@@ -34,7 +34,7 @@
           "faisons"
         ],
         "en": "We do the shopping at the market.",
-        "note": ""
+        "note": "With nous, faire is faisons."
       },
       {
         "prompt": "Qu'est-ce que vous ___ dans la vie ? (faire, present)",
@@ -42,7 +42,7 @@
           "faites"
         ],
         "en": "What do you do for a living?",
-        "note": ""
+        "note": "With vous, faire is faites, never faisez."
       },
       {
         "prompt": "Les enfants ___ du vélo dans le parc. (faire, present)",
@@ -50,7 +50,7 @@
           "font"
         ],
         "en": "The children are cycling in the park.",
-        "note": ""
+        "note": "A plural noun takes the ils form: font."
       },
       {
         "prompt": "Aujourd'hui, il ___ beau. (faire, present)",
@@ -58,7 +58,7 @@
           "fait"
         ],
         "en": "The weather is nice today.",
-        "note": ""
+        "note": "Weather uses il fait: il fait beau."
       },
       {
         "prompt": "Quel temps ___-il ? (faire, present)",
@@ -66,7 +66,7 @@
           "fait"
         ],
         "en": "What's the weather like?",
-        "note": ""
+        "note": "Quel temps fait-il ? asks what the weather is like."
       },
       {
         "prompt": "En hiver, il fait ___. (cold)",
@@ -74,7 +74,7 @@
           "froid"
         ],
         "en": "In winter, it's cold.",
-        "note": ""
+        "note": "Weather uses il fait: il fait froid means it's cold."
       },
       {
         "prompt": "Vous ___ du yoga ? (faire, present)",
@@ -82,7 +82,7 @@
           "faites"
         ],
         "en": "Do you do yoga?",
-        "note": ""
+        "note": "With vous, faire is faites, never faisez."
       },
       {
         "prompt": "Quand il pleut, nous ne ___ pas de vélo. (faire, present)",
@@ -90,7 +90,7 @@
           "faisons"
         ],
         "en": "When it rains, we don't go cycling.",
-        "note": ""
+        "note": "With nous, faire is faisons; ne ... pas goes around it."
       },
       {
         "prompt": "Elle fait ___ tennis. (du / de la / de l' / des)",
@@ -98,7 +98,7 @@
           "du"
         ],
         "en": "She plays tennis.",
-        "note": ""
+        "note": "Faire du + a masculine activity: faire du tennis."
       },
       {
         "prompt": "Je fais ___ danse. (du / de la / de l' / des)",
@@ -106,7 +106,7 @@
           "de la"
         ],
         "en": "I do dance.",
-        "note": ""
+        "note": "Faire de la + a feminine activity: faire de la danse."
       },
       {
         "prompt": "Ils ne font pas ___ sport. (negative)",
@@ -114,7 +114,7 @@
           "de"
         ],
         "en": "They don't do any sport.",
-        "note": ""
+        "note": "After a negative, du, de la and de l' become de."
       },
       {
         "prompt": "On fait ___ promenade ? (a)",
@@ -122,7 +122,7 @@
           "une"
         ],
         "en": "Shall we go for a walk?",
-        "note": ""
+        "note": "Faire une promenade means to go for a walk."
       },
       {
         "prompt": "Il joue ___ guitare. (de + la)",
@@ -130,7 +130,462 @@
           "de la"
         ],
         "en": "He plays the guitar.",
-        "note": ""
+        "note": "Instruments take jouer de: jouer de la guitare."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Vous ___ du sport ?",
+        "options": [
+          "faites",
+          "faisez",
+          "font"
+        ],
+        "answer": [
+          "faites"
+        ],
+        "en": "Do you do sport?",
+        "note": "With vous, faire is faites, never faisez."
+      },
+      {
+        "prompt": "Ils ___ les courses.",
+        "options": [
+          "font",
+          "faisent",
+          "fait"
+        ],
+        "answer": [
+          "font"
+        ],
+        "en": "They do the shopping.",
+        "note": "With ils and elles, faire is font."
+      },
+      {
+        "prompt": "Nous ___ une promenade.",
+        "options": [
+          "faisons",
+          "faites",
+          "font"
+        ],
+        "answer": [
+          "faisons"
+        ],
+        "en": "We're going for a walk.",
+        "note": "With nous, faire is faisons."
+      },
+      {
+        "prompt": "En hiver, il ___ souvent à la montagne.",
+        "options": [
+          "neige",
+          "fait neige"
+        ],
+        "answer": [
+          "neige"
+        ],
+        "en": "In winter it often snows in the mountains.",
+        "note": "Snow has its own verb: il neige, without fait."
+      },
+      {
+        "prompt": "Elle fait ___ guitare.",
+        "options": [
+          "du",
+          "de la",
+          "des"
+        ],
+        "answer": [
+          "de la"
+        ],
+        "en": "She plays the guitar.",
+        "note": "Guitare is feminine: faire de la guitare."
+      },
+      {
+        "prompt": "Je fais ___ escalade.",
+        "options": [
+          "de l'",
+          "de la",
+          "du"
+        ],
+        "answer": [
+          "de l'"
+        ],
+        "en": "I go climbing.",
+        "note": "Before a vowel, use de l': faire de l'escalade."
+      },
+      {
+        "prompt": "Tu ne fais pas ___ vélo ?",
+        "options": [
+          "de",
+          "du"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "Don't you cycle?",
+        "note": "After a negative, du becomes de: pas de vélo."
+      },
+      {
+        "prompt": "Il joue ___ tennis.",
+        "options": [
+          "au",
+          "du",
+          "de la"
+        ],
+        "answer": [
+          "au"
+        ],
+        "en": "He plays tennis.",
+        "note": "Games and sports take jouer à: jouer au tennis."
+      },
+      {
+        "prompt": "Elle joue ___ piano.",
+        "options": [
+          "du",
+          "au"
+        ],
+        "answer": [
+          "du"
+        ],
+        "en": "She plays the piano.",
+        "note": "Instruments take jouer de: jouer du piano."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write faire in the present tense.",
+    "items": [
+      {
+        "prompt": "Paul et moi, nous (faire) ___ du vélo.",
+        "answer": [
+          "faisons"
+        ],
+        "en": "Paul and I go cycling.",
+        "note": "Paul and I is nous, so faire is faisons."
+      },
+      {
+        "prompt": "Vous (faire) ___ la cuisine ce soir ?",
+        "answer": [
+          "faites"
+        ],
+        "en": "Are you cooking tonight?",
+        "note": "With vous, faire is faites, never faisez."
+      },
+      {
+        "prompt": "Mes sœurs (faire) ___ de la danse.",
+        "answer": [
+          "font"
+        ],
+        "en": "My sisters do dance.",
+        "note": "A plural noun takes the ils form: font."
+      },
+      {
+        "prompt": "Tu (faire) ___ tes devoirs ?",
+        "answer": [
+          "fais"
+        ],
+        "en": "Are you doing your homework?",
+        "note": "With tu, faire is fais."
+      },
+      {
+        "prompt": "Ma mère (faire) ___ un gâteau.",
+        "answer": [
+          "fait"
+        ],
+        "en": "My mother is making a cake.",
+        "note": "A singular noun takes the il form: fait."
+      },
+      {
+        "prompt": "Je (ne pas / faire) ___ de sport.",
+        "answer": [
+          "ne fais pas"
+        ],
+        "en": "I don't do any sport.",
+        "note": "With je, faire is fais; ne ... pas goes around it."
+      },
+      {
+        "prompt": "On (faire) ___ une promenade ?",
+        "answer": [
+          "fait"
+        ],
+        "en": "Shall we go for a walk?",
+        "note": "On takes the il form: on fait."
+      },
+      {
+        "prompt": "Vous (ne pas / faire) ___ de piano ?",
+        "answer": [
+          "ne faites pas"
+        ],
+        "en": "Don't you play the piano?",
+        "note": "With vous, faire is faites; ne ... pas goes around it."
+      },
+      {
+        "prompt": "Les enfants (ne pas / faire) ___ de bruit.",
+        "answer": [
+          "ne font pas"
+        ],
+        "en": "The children aren't making any noise.",
+        "note": "A plural noun takes font; ne ... pas goes around it."
+      },
+      {
+        "prompt": "Quel temps (faire) ___-il à Londres ?",
+        "answer": [
+          "fait"
+        ],
+        "en": "What's the weather like in London?",
+        "note": "Weather uses il fait: quel temps fait-il ?"
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make each sentence negative with ne ... pas.",
+    "items": [
+      {
+        "prompt": "Je fais du sport.",
+        "answer": [
+          "Je ne fais pas de sport."
+        ],
+        "en": "I don't do any sport.",
+        "note": "After a negative, du becomes de: pas de sport."
+      },
+      {
+        "prompt": "Nous faisons de la natation.",
+        "answer": [
+          "Nous ne faisons pas de natation."
+        ],
+        "en": "We don't go swimming.",
+        "note": "After a negative, de la becomes de: pas de natation."
+      },
+      {
+        "prompt": "Il fait de l'escalade.",
+        "answer": [
+          "Il ne fait pas d'escalade."
+        ],
+        "en": "He doesn't go climbing.",
+        "note": "After a negative, de l' becomes d' before a vowel: pas d'escalade."
+      },
+      {
+        "prompt": "Elles font du piano.",
+        "answer": [
+          "Elles ne font pas de piano."
+        ],
+        "en": "They don't play the piano.",
+        "note": "After a negative, du becomes de: pas de piano."
+      },
+      {
+        "prompt": "Tu fais la cuisine.",
+        "answer": [
+          "Tu ne fais pas la cuisine."
+        ],
+        "en": "You don't do the cooking.",
+        "note": "La doesn't change after a negative: tu ne fais pas la cuisine."
+      },
+      {
+        "prompt": "Vous faites les courses.",
+        "answer": [
+          "Vous ne faites pas les courses."
+        ],
+        "en": "You don't do the shopping.",
+        "note": "Les doesn't change after a negative: pas les courses."
+      },
+      {
+        "prompt": "Il fait beau.",
+        "answer": [
+          "Il ne fait pas beau."
+        ],
+        "en": "The weather isn't nice.",
+        "note": "Ne ... pas goes around fait: il ne fait pas beau."
+      },
+      {
+        "prompt": "On fait une promenade.",
+        "answer": [
+          "On ne fait pas de promenade."
+        ],
+        "en": "We're not going for a walk.",
+        "note": "After a negative, une becomes de: pas de promenade."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Qu'est-ce que vous faisez ce soir ?",
+        "answer": [
+          "Qu'est-ce que vous faites ce soir ?"
+        ],
+        "en": "What are you doing tonight?",
+        "note": "With vous, faire is faites, never faisez."
+      },
+      {
+        "prompt": "Ils faisent du ski.",
+        "answer": [
+          "Ils font du ski."
+        ],
+        "en": "They go skiing.",
+        "note": "With ils and elles, faire is font."
+      },
+      {
+        "prompt": "Il est froid ce matin.",
+        "answer": [
+          "Il fait froid ce matin."
+        ],
+        "en": "It's cold this morning.",
+        "note": "Weather uses il fait: il fait froid."
+      },
+      {
+        "prompt": "Je fais du danse.",
+        "answer": [
+          "Je fais de la danse."
+        ],
+        "en": "I do dance.",
+        "note": "Danse is feminine: faire de la danse."
+      },
+      {
+        "prompt": "Nous faisons du athlétisme.",
+        "answer": [
+          "Nous faisons de l'athlétisme."
+        ],
+        "en": "We do athletics.",
+        "note": "Before a vowel or silent h, use de l': de l'athlétisme."
+      },
+      {
+        "prompt": "Il ne fait pas du sport.",
+        "answer": [
+          "Il ne fait pas de sport."
+        ],
+        "en": "He doesn't do any sport.",
+        "note": "After a negative, du becomes de: pas de sport."
+      },
+      {
+        "prompt": "Il fait pleut.",
+        "answer": [
+          "Il pleut."
+        ],
+        "en": "It's raining.",
+        "note": "Rain has its own verb: il pleut, without fait."
+      },
+      {
+        "prompt": "Tu joues du tennis ?",
+        "answer": [
+          "Tu joues au tennis ?",
+          "Tu fais du tennis ?"
+        ],
+        "en": "Do you play tennis?",
+        "note": "Games and sports take jouer à: jouer au tennis."
+      },
+      {
+        "prompt": "Il joue au violon.",
+        "answer": [
+          "Il joue du violon.",
+          "Il fait du violon."
+        ],
+        "en": "He plays the violin.",
+        "note": "Instruments take jouer de: jouer du violon."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "What's the weather like today?",
+        "answer": [
+          "Quel temps fait-il aujourd'hui ?",
+          "Quel temps est-ce qu'il fait aujourd'hui ?",
+          "Il fait quel temps aujourd'hui ?",
+          "Quel temps il fait aujourd'hui ?",
+          "Aujourd'hui, quel temps fait-il ?"
+        ],
+        "note": "Weather uses faire: quel temps fait-il ?"
+      },
+      {
+        "prompt": "It's very hot today.",
+        "answer": [
+          "Il fait très chaud aujourd'hui.",
+          "Aujourd'hui, il fait très chaud."
+        ],
+        "note": "Weather uses il fait: il fait chaud."
+      },
+      {
+        "prompt": "We do the shopping on Saturdays.",
+        "answer": [
+          "Nous faisons les courses le samedi.",
+          "On fait les courses le samedi."
+        ],
+        "note": "To do the shopping is faire les courses; with nous, faisons."
+      },
+      {
+        "prompt": "Paul does a lot of sport.",
+        "answer": [
+          "Paul fait beaucoup de sport."
+        ],
+        "note": "After beaucoup, use de: faire beaucoup de sport."
+      },
+      {
+        "prompt": "Do you play the guitar?",
+        "answer": [
+          "Tu joues de la guitare ?",
+          "Est-ce que tu joues de la guitare ?",
+          "Joues-tu de la guitare ?",
+          "Tu fais de la guitare ?",
+          "Est-ce que tu fais de la guitare ?",
+          "Fais-tu de la guitare ?",
+          "Vous jouez de la guitare ?",
+          "Est-ce que vous jouez de la guitare ?",
+          "Jouez-vous de la guitare ?",
+          "Vous faites de la guitare ?",
+          "Est-ce que vous faites de la guitare ?",
+          "Faites-vous de la guitare ?"
+        ],
+        "note": "Instruments take jouer de or faire de: de la guitare."
+      },
+      {
+        "prompt": "I don't go cycling.",
+        "answer": [
+          "Je ne fais pas de vélo."
+        ],
+        "note": "After a negative, du becomes de: pas de vélo."
+      },
+      {
+        "prompt": "It's raining and it's cold.",
+        "answer": [
+          "Il pleut et il fait froid."
+        ],
+        "note": "Rain has its own verb, il pleut; cold is il fait froid."
+      },
+      {
+        "prompt": "What are you doing?",
+        "answer": [
+          "Qu'est-ce que tu fais ?",
+          "Tu fais quoi ?",
+          "Que fais-tu ?",
+          "Qu'est-ce que vous faites ?",
+          "Vous faites quoi ?",
+          "Que faites-vous ?"
+        ],
+        "note": "With tu, faire is fais; with vous, faites."
+      },
+      {
+        "prompt": "We're going for a walk.",
+        "answer": [
+          "Nous faisons une promenade.",
+          "On fait une promenade.",
+          "Nous allons faire une promenade.",
+          "On va faire une promenade."
+        ],
+        "note": "To go for a walk is faire une promenade."
       }
     ]
   }

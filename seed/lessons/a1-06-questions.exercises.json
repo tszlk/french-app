@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each question or answer with the missing word.",
     "items": [
       {
         "prompt": "___ tu parles anglais ? (question marker)",
@@ -10,7 +10,7 @@
           "est-ce que"
         ],
         "en": "Do you speak English?",
-        "note": ""
+        "note": "Est-ce que before a sentence turns it into a yes/no question."
       },
       {
         "prompt": "___ habites-tu ? (where)",
@@ -18,7 +18,7 @@
           "où"
         ],
         "en": "Where do you live?",
-        "note": ""
+        "note": "Où means where; with inversion the verb comes before tu: où habites-tu ?"
       },
       {
         "prompt": "___ est-ce ? — C'est mon frère. (who)",
@@ -26,7 +26,7 @@
           "qui"
         ],
         "en": "Who is it? — It's my brother.",
-        "note": ""
+        "note": "Qui means who: qui est-ce ?"
       },
       {
         "prompt": "Tu arrives ___ ? (when)",
@@ -34,7 +34,7 @@
           "quand"
         ],
         "en": "When are you arriving?",
-        "note": ""
+        "note": "Quand means when; in everyday speech it can go at the end."
       },
       {
         "prompt": "___ tu ne manges pas ? (why)",
@@ -42,7 +42,7 @@
           "pourquoi"
         ],
         "en": "Why aren't you eating?",
-        "note": ""
+        "note": "Pourquoi means why; answer it with parce que."
       },
       {
         "prompt": "Je reste ici ___ je suis fatigué. (because)",
@@ -50,7 +50,7 @@
           "parce que"
         ],
         "en": "I'm staying here because I'm tired.",
-        "note": ""
+        "note": "Parce que means because; it answers pourquoi."
       },
       {
         "prompt": "___ coûte ce livre ? (how much)",
@@ -58,7 +58,7 @@
           "combien"
         ],
         "en": "How much does this book cost?",
-        "note": ""
+        "note": "Combien means how much or how many."
       },
       {
         "prompt": "___ âge as-tu ? (what)",
@@ -66,7 +66,7 @@
           "quel"
         ],
         "en": "How old are you?",
-        "note": ""
+        "note": "Quel agrees with its noun: âge is masculine singular, so quel."
       },
       {
         "prompt": "___ heure est-il ? (what)",
@@ -74,7 +74,7 @@
           "quelle"
         ],
         "en": "What time is it?",
-        "note": ""
+        "note": "Quel agrees with its noun: heure is feminine singular, so quelle."
       },
       {
         "prompt": "___ tu manges ? (what, with est-ce que)",
@@ -82,7 +82,7 @@
           "qu'est-ce que"
         ],
         "en": "What are you eating?",
-        "note": ""
+        "note": "What at the start of a question is qu'est-ce que."
       },
       {
         "prompt": "Tu fais ___ ce soir ? (what)",
@@ -90,7 +90,7 @@
           "quoi"
         ],
         "en": "What are you doing tonight?",
-        "note": ""
+        "note": "What at the end of a question is quoi."
       },
       {
         "prompt": "___ allez-vous ? — Très bien, merci. (how)",
@@ -98,7 +98,7 @@
           "comment"
         ],
         "en": "How are you? — Very well, thank you.",
-        "note": ""
+        "note": "Comment means how: comment allez-vous ?"
       },
       {
         "prompt": "Tu n'as pas soif ? — ___, j'ai soif ! (yes)",
@@ -106,7 +106,7 @@
           "si"
         ],
         "en": "Aren't you thirsty? — Yes, I am!",
-        "note": ""
+        "note": "Answer yes to a negative question with si, not oui."
       },
       {
         "prompt": "Habite-___ à Paris ? (il, inversion)",
@@ -115,7 +115,7 @@
           "-t-il"
         ],
         "en": "Does he live in Paris?",
-        "note": ""
+        "note": "With inversion, add -t- between two vowels: habite-t-il ?"
       },
       {
         "prompt": "___ films tu préfères ? (which)",
@@ -123,7 +123,7 @@
           "quels"
         ],
         "en": "Which films do you prefer?",
-        "note": ""
+        "note": "Quel agrees with its noun: films is masculine plural, so quels."
       },
       {
         "prompt": "___ est-ce que vous travaillez ? (where)",
@@ -131,7 +131,505 @@
           "où"
         ],
         "en": "Where do you work?",
-        "note": ""
+        "note": "A question word goes first, then est-ce que: où est-ce que vous travaillez ?"
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "___ ville est-ce que tu préfères ?",
+        "options": [
+          "Quel",
+          "Quelle",
+          "Quels"
+        ],
+        "answer": [
+          "Quelle"
+        ],
+        "en": "Which city do you prefer?",
+        "note": "Quel agrees with its noun: ville is feminine singular, so quelle."
+      },
+      {
+        "prompt": "Est-ce ___ elle parle français ?",
+        "options": [
+          "que",
+          "qu'"
+        ],
+        "answer": [
+          "qu'"
+        ],
+        "en": "Does she speak French?",
+        "note": "Est-ce que becomes est-ce qu' before a vowel."
+      },
+      {
+        "prompt": "Tu regardes ___ ?",
+        "options": [
+          "quoi",
+          "que",
+          "quel"
+        ],
+        "answer": [
+          "quoi"
+        ],
+        "en": "What are you watching?",
+        "note": "What at the end of a question is quoi."
+      },
+      {
+        "prompt": "___ tu cherches ?",
+        "options": [
+          "Qu'est-ce que",
+          "Quoi",
+          "Quel"
+        ],
+        "answer": [
+          "Qu'est-ce que"
+        ],
+        "en": "What are you looking for?",
+        "note": "What at the start of a question is qu'est-ce que."
+      },
+      {
+        "prompt": "Tu n'aimes pas le chocolat ? — ___, j'adore le chocolat !",
+        "options": [
+          "Oui",
+          "Si"
+        ],
+        "answer": [
+          "Si"
+        ],
+        "en": "Don't you like chocolate? — Yes, I love chocolate!",
+        "note": "Answer yes to a negative question with si, not oui."
+      },
+      {
+        "prompt": "Parle-___ espagnol ?",
+        "options": [
+          "il",
+          "t-il"
+        ],
+        "answer": [
+          "t-il"
+        ],
+        "en": "Does he speak Spanish?",
+        "note": "With inversion, add -t- between two vowels: parle-t-il ?"
+      },
+      {
+        "prompt": "___ langues parles-tu ?",
+        "options": [
+          "Quel",
+          "Quelle",
+          "Quels",
+          "Quelles"
+        ],
+        "answer": [
+          "Quelles"
+        ],
+        "en": "Which languages do you speak?",
+        "note": "Quel agrees with its noun: langues is feminine plural, so quelles."
+      },
+      {
+        "prompt": "___ est-ce que tu restes à la maison ? — Parce que je suis malade.",
+        "options": [
+          "Pourquoi",
+          "Quand",
+          "Où"
+        ],
+        "answer": [
+          "Pourquoi"
+        ],
+        "en": "Why are you staying at home? — Because I'm ill.",
+        "note": "Pourquoi means why; the answer starts with parce que."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each question with est-ce que. Put any question word first.",
+    "items": [
+      {
+        "prompt": "Tu aimes le café ?",
+        "answer": [
+          "Est-ce que tu aimes le café ?"
+        ],
+        "en": "Do you like coffee?",
+        "note": "Put est-ce que before the sentence; the word order doesn't change."
+      },
+      {
+        "prompt": "Il habite à Lyon ?",
+        "answer": [
+          "Est-ce qu'il habite à Lyon ?"
+        ],
+        "en": "Does he live in Lyon?",
+        "note": "Est-ce que becomes est-ce qu' before a vowel: est-ce qu'il."
+      },
+      {
+        "prompt": "Vous avez des enfants ?",
+        "answer": [
+          "Est-ce que vous avez des enfants ?"
+        ],
+        "en": "Do you have children?",
+        "note": "Put est-ce que before the sentence; the word order doesn't change."
+      },
+      {
+        "prompt": "Elles sont françaises ?",
+        "answer": [
+          "Est-ce qu'elles sont françaises ?"
+        ],
+        "en": "Are they French?",
+        "note": "Est-ce que becomes est-ce qu' before a vowel: est-ce qu'elles."
+      },
+      {
+        "prompt": "Tu habites où ?",
+        "answer": [
+          "Où est-ce que tu habites ?"
+        ],
+        "en": "Where do you live?",
+        "note": "The question word goes first, then est-ce que and the sentence."
+      },
+      {
+        "prompt": "Vous arrivez quand ?",
+        "answer": [
+          "Quand est-ce que vous arrivez ?"
+        ],
+        "en": "When are you arriving?",
+        "note": "The question word goes first, then est-ce que and the sentence."
+      },
+      {
+        "prompt": "Tu manges quoi ?",
+        "answer": [
+          "Qu'est-ce que tu manges ?"
+        ],
+        "en": "What are you eating?",
+        "note": "Quoi at the end becomes qu'est-ce que at the start."
+      },
+      {
+        "prompt": "Il travaille où ?",
+        "answer": [
+          "Où est-ce qu'il travaille ?"
+        ],
+        "en": "Where does he work?",
+        "note": "The question word goes first, then est-ce qu' before a vowel."
+      },
+      {
+        "prompt": "Ça coûte combien ?",
+        "answer": [
+          "Combien est-ce que ça coûte ?"
+        ],
+        "en": "How much does it cost?",
+        "note": "The question word goes first, then est-ce que and the sentence."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a question.",
+    "items": [
+      {
+        "prompt": "Paris / habite-t-elle / à",
+        "options": [
+          "Paris",
+          "habite-t-elle",
+          "à"
+        ],
+        "answer": [
+          "Habite-t-elle à Paris ?"
+        ],
+        "en": "Does she live in Paris?",
+        "note": "With inversion, add -t- between two vowels: habite-t-elle ?"
+      },
+      {
+        "prompt": "chien / un / a-t-il",
+        "options": [
+          "chien",
+          "un",
+          "a-t-il"
+        ],
+        "answer": [
+          "A-t-il un chien ?"
+        ],
+        "en": "Does he have a dog?",
+        "note": "With inversion, add -t- between two vowels: a-t-il ?"
+      },
+      {
+        "prompt": "aimes-tu / films / quels",
+        "options": [
+          "aimes-tu",
+          "films",
+          "quels"
+        ],
+        "answer": [
+          "Quels films aimes-tu ?"
+        ],
+        "en": "Which films do you like?",
+        "note": "Quel and its noun come first, then the inverted verb and subject."
+      },
+      {
+        "prompt": "soir / où / mangeons-nous / ce",
+        "options": [
+          "soir",
+          "où",
+          "mangeons-nous",
+          "ce"
+        ],
+        "answer": [
+          "Où mangeons-nous ce soir ?",
+          "Ce soir où mangeons-nous ?"
+        ],
+        "en": "Where are we eating tonight?",
+        "note": "The question word comes first, then the inverted verb: où mangeons-nous ?"
+      },
+      {
+        "prompt": "anglais / parle-t-elle / pourquoi",
+        "options": [
+          "anglais",
+          "parle-t-elle",
+          "pourquoi"
+        ],
+        "answer": [
+          "Pourquoi parle-t-elle anglais ?"
+        ],
+        "en": "Why does she speak English?",
+        "note": "Pourquoi comes first; with inversion, add -t- between two vowels."
+      },
+      {
+        "prompt": "coûte / le / combien / billet",
+        "options": [
+          "coûte",
+          "le",
+          "combien",
+          "billet"
+        ],
+        "answer": [
+          "Combien coûte le billet ?",
+          "Le billet coûte combien ?"
+        ],
+        "en": "How much is the ticket?",
+        "note": "Combien means how much: combien coûte le billet ?"
+      },
+      {
+        "prompt": "travailles / est-ce / tu / où / que",
+        "options": [
+          "travailles",
+          "est-ce",
+          "tu",
+          "où",
+          "que"
+        ],
+        "answer": [
+          "Où est-ce que tu travailles ?"
+        ],
+        "en": "Where do you work?",
+        "note": "The question word goes first, then est-ce que and the sentence."
+      },
+      {
+        "prompt": "vous / que / regardez / qu'est-ce",
+        "options": [
+          "vous",
+          "que",
+          "regardez",
+          "qu'est-ce"
+        ],
+        "answer": [
+          "Qu'est-ce que vous regardez ?"
+        ],
+        "en": "What are you watching?",
+        "note": "What at the start of a question is qu'est-ce que."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Parle-il français ?",
+        "answer": [
+          "Parle-t-il français ?"
+        ],
+        "en": "Does he speak French?",
+        "note": "With inversion, add -t- between two vowels: parle-t-il ?"
+      },
+      {
+        "prompt": "Est-ce que il travaille ici ?",
+        "answer": [
+          "Est-ce qu'il travaille ici ?"
+        ],
+        "en": "Does he work here?",
+        "note": "Est-ce que becomes est-ce qu' before a vowel."
+      },
+      {
+        "prompt": "Quel voiture est-ce que tu préfères ?",
+        "answer": [
+          "Quelle voiture est-ce que tu préfères ?"
+        ],
+        "en": "Which car do you prefer?",
+        "note": "Quel agrees with its noun: voiture is feminine, so quelle."
+      },
+      {
+        "prompt": "Vous n'aimez pas le thé ? — Oui, j'aime le thé.",
+        "answer": [
+          "Vous n'aimez pas le thé ? — Si, j'aime le thé."
+        ],
+        "en": "Don't you like tea? — Yes, I like tea.",
+        "note": "Answer yes to a negative question with si, not oui."
+      },
+      {
+        "prompt": "Vous préparez qu'est-ce que ?",
+        "answer": [
+          "Vous préparez quoi ?",
+          "Qu'est-ce que vous préparez ?"
+        ],
+        "en": "What are you making?",
+        "note": "What is qu'est-ce que at the start of a question, quoi at the end."
+      },
+      {
+        "prompt": "Pourquoi est-ce que travailles-tu le dimanche ?",
+        "answer": [
+          "Pourquoi est-ce que tu travailles le dimanche ?",
+          "Pourquoi travailles-tu le dimanche ?"
+        ],
+        "en": "Why do you work on Sundays?",
+        "note": "After est-ce que, keep the normal order: subject, then verb."
+      },
+      {
+        "prompt": "Je reste à la maison pourquoi je suis malade.",
+        "answer": [
+          "Je reste à la maison parce que je suis malade."
+        ],
+        "en": "I'm staying at home because I'm ill.",
+        "note": "Because is parce que; pourquoi means why."
+      },
+      {
+        "prompt": "Quels questions avez-vous ?",
+        "answer": [
+          "Quelles questions avez-vous ?"
+        ],
+        "en": "What questions do you have?",
+        "note": "Quel agrees with its noun: questions is feminine plural, so quelles."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "Do you speak English?",
+        "answer": [
+          "Tu parles anglais ?",
+          "Est-ce que tu parles anglais ?",
+          "Parles-tu anglais ?",
+          "Vous parlez anglais ?",
+          "Est-ce que vous parlez anglais ?",
+          "Parlez-vous anglais ?",
+          "Tu parles l'anglais ?",
+          "Est-ce que tu parles l'anglais ?",
+          "Parles-tu l'anglais ?",
+          "Vous parlez l'anglais ?",
+          "Est-ce que vous parlez l'anglais ?",
+          "Parlez-vous l'anglais ?"
+        ],
+        "note": "Three ways to ask: rising voice, est-ce que, or inversion (parles-tu ?)."
+      },
+      {
+        "prompt": "Does she work on Saturdays?",
+        "answer": [
+          "Elle travaille le samedi ?",
+          "Est-ce qu'elle travaille le samedi ?",
+          "Travaille-t-elle le samedi ?"
+        ],
+        "note": "Est-ce qu' before a vowel; with inversion, add -t-: travaille-t-elle ?"
+      },
+      {
+        "prompt": "Where do you live?",
+        "answer": [
+          "Où habites-tu ?",
+          "Tu habites où ?",
+          "Où est-ce que tu habites ?",
+          "Où tu habites ?",
+          "Où habitez-vous ?",
+          "Vous habitez où ?",
+          "Où est-ce que vous habitez ?",
+          "Où vous habitez ?"
+        ],
+        "note": "Où means where: où habites-tu ?, tu habites où ? or où est-ce que tu habites ?"
+      },
+      {
+        "prompt": "What are you studying?",
+        "answer": [
+          "Qu'est-ce que tu étudies ?",
+          "Tu étudies quoi ?",
+          "Qu'étudies-tu ?",
+          "Qu'est-ce que vous étudiez ?",
+          "Vous étudiez quoi ?",
+          "Qu'étudiez-vous ?"
+        ],
+        "note": "What is qu'est-ce que at the start of a question, quoi at the end."
+      },
+      {
+        "prompt": "Why is she crying?",
+        "answer": [
+          "Pourquoi est-ce qu'elle pleure ?",
+          "Pourquoi elle pleure ?",
+          "Pourquoi pleure-t-elle ?",
+          "Elle pleure pourquoi ?"
+        ],
+        "note": "Pourquoi means why; with inversion, add -t-: pleure-t-elle ?"
+      },
+      {
+        "prompt": "Which colour do you prefer?",
+        "answer": [
+          "Quelle couleur préfères-tu ?",
+          "Quelle couleur est-ce que tu préfères ?",
+          "Tu préfères quelle couleur ?",
+          "Quelle couleur tu préfères ?",
+          "Quelle couleur préférez-vous ?",
+          "Quelle couleur est-ce que vous préférez ?",
+          "Vous préférez quelle couleur ?",
+          "Quelle couleur vous préférez ?"
+        ],
+        "note": "Quel agrees with its noun: couleur is feminine, so quelle."
+      },
+      {
+        "prompt": "Do they have a car?",
+        "answer": [
+          "Ils ont une voiture ?",
+          "Est-ce qu'ils ont une voiture ?",
+          "Ont-ils une voiture ?",
+          "Elles ont une voiture ?",
+          "Est-ce qu'elles ont une voiture ?",
+          "Ont-elles une voiture ?"
+        ],
+        "note": "Ont ends in t, so the inversion needs no extra -t-: ont-ils ?"
+      },
+      {
+        "prompt": "Who is it?",
+        "answer": [
+          "Qui est-ce ?",
+          "C'est qui ?",
+          "Qui c'est ?"
+        ],
+        "note": "Qui means who: qui est-ce ?"
+      },
+      {
+        "prompt": "When do you work?",
+        "answer": [
+          "Quand travailles-tu ?",
+          "Tu travailles quand ?",
+          "Quand est-ce que tu travailles ?",
+          "Quand tu travailles ?",
+          "Quand travaillez-vous ?",
+          "Vous travaillez quand ?",
+          "Quand est-ce que vous travaillez ?",
+          "Quand vous travaillez ?"
+        ],
+        "note": "Quand means when: quand travailles-tu ? or quand est-ce que tu travailles ?"
       }
     ]
   }

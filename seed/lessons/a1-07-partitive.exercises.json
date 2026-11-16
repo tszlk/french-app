@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with du, de la, de l', des, de, d', le or les.",
     "items": [
       {
         "prompt": "Je voudrais ___ pain, s'il vous plaît. (some)",
@@ -10,7 +10,7 @@
           "du"
         ],
         "en": "I'd like some bread, please.",
-        "note": ""
+        "note": "Use du before a masculine noun for some: du pain."
       },
       {
         "prompt": "Tu veux ___ salade ? (some)",
@@ -18,7 +18,7 @@
           "de la"
         ],
         "en": "Do you want some salad?",
-        "note": ""
+        "note": "Use de la before a feminine noun: de la salade."
       },
       {
         "prompt": "Je bois ___ eau. (some)",
@@ -26,7 +26,7 @@
           "de l'"
         ],
         "en": "I drink water.",
-        "note": ""
+        "note": "Use de l' before a vowel or silent h: de l'eau."
       },
       {
         "prompt": "Il y a ___ tomates dans la salade. (some)",
@@ -34,7 +34,7 @@
           "des"
         ],
         "en": "There are tomatoes in the salad.",
-        "note": ""
+        "note": "Use des before a plural noun: des tomates."
       },
       {
         "prompt": "Nous mangeons ___ poulet ce soir. (some)",
@@ -42,7 +42,7 @@
           "du"
         ],
         "en": "We're having chicken tonight.",
-        "note": ""
+        "note": "Use du before a masculine noun: du poulet."
       },
       {
         "prompt": "Elle prend ___ lait dans son café. (some)",
@@ -50,7 +50,7 @@
           "du"
         ],
         "en": "She takes milk in her coffee.",
-        "note": ""
+        "note": "Use du before a masculine noun: du lait."
       },
       {
         "prompt": "Vous voulez ___ viande ? (some)",
@@ -58,7 +58,7 @@
           "de la"
         ],
         "en": "Would you like some meat?",
-        "note": ""
+        "note": "Use de la before a feminine noun: de la viande."
       },
       {
         "prompt": "Je ne mange pas ___ viande. (negative)",
@@ -66,7 +66,7 @@
           "de"
         ],
         "en": "I don't eat meat.",
-        "note": ""
+        "note": "After a negative, du, de la and des become de."
       },
       {
         "prompt": "Il n'y a plus ___ pain. (negative)",
@@ -74,7 +74,7 @@
           "de"
         ],
         "en": "There's no more bread.",
-        "note": ""
+        "note": "After ne ... plus, du becomes de: plus de pain."
       },
       {
         "prompt": "Tu ne bois pas ___ eau ? (negative)",
@@ -82,7 +82,7 @@
           "d'"
         ],
         "en": "Don't you drink water?",
-        "note": ""
+        "note": "After a negative, de l' becomes d' before a vowel: pas d'eau."
       },
       {
         "prompt": "J'aime ___ fromage. (in general)",
@@ -90,7 +90,7 @@
           "le"
         ],
         "en": "I like cheese.",
-        "note": ""
+        "note": "After aimer, use le, la, les: you mean cheese in general."
       },
       {
         "prompt": "Elle adore ___ pâtes. (in general)",
@@ -98,7 +98,7 @@
           "les"
         ],
         "en": "She loves pasta.",
-        "note": ""
+        "note": "After adorer, use le, la, les: you mean pasta in general."
       },
       {
         "prompt": "Je voudrais un kilo ___ pommes. (quantity)",
@@ -106,7 +106,7 @@
           "de"
         ],
         "en": "I'd like a kilo of apples.",
-        "note": ""
+        "note": "After a quantity, use de: un kilo de pommes."
       },
       {
         "prompt": "Il boit beaucoup ___ café. (quantity)",
@@ -114,7 +114,7 @@
           "de"
         ],
         "en": "He drinks a lot of coffee.",
-        "note": ""
+        "note": "After beaucoup, use de: beaucoup de café."
       },
       {
         "prompt": "Un verre ___ vin, s'il vous plaît. (quantity)",
@@ -122,7 +122,7 @@
           "de"
         ],
         "en": "A glass of wine, please.",
-        "note": ""
+        "note": "After a quantity, use de: un verre de vin."
       },
       {
         "prompt": "On achète ___ œufs pour le gâteau. (some)",
@@ -130,7 +130,7 @@
           "des"
         ],
         "en": "We're buying eggs for the cake.",
-        "note": ""
+        "note": "Use des before a plural noun: des œufs."
       },
       {
         "prompt": "Mangez ___ fruits ! (some)",
@@ -138,7 +138,473 @@
           "des"
         ],
         "en": "Eat some fruit!",
-        "note": ""
+        "note": "Use des before a plural noun: des fruits."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right article.",
+    "items": [
+      {
+        "prompt": "Je mange ___ fromage.",
+        "options": [
+          "du",
+          "de la",
+          "des"
+        ],
+        "answer": [
+          "du"
+        ],
+        "en": "I'm eating cheese.",
+        "note": "Fromage is masculine, so some cheese is du fromage."
+      },
+      {
+        "prompt": "Il y a ___ argent sur la table.",
+        "options": [
+          "du",
+          "de la",
+          "de l'"
+        ],
+        "answer": [
+          "de l'"
+        ],
+        "en": "There's some money on the table.",
+        "note": "Use de l' before a vowel or silent h: de l'argent."
+      },
+      {
+        "prompt": "Je ne mange pas ___ fromage.",
+        "options": [
+          "du",
+          "de",
+          "des"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "I don't eat cheese.",
+        "note": "After a negative, du becomes de: pas de fromage."
+      },
+      {
+        "prompt": "J'adore ___ chocolat.",
+        "options": [
+          "le",
+          "du"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "I love chocolate.",
+        "note": "After adorer, use le, la, les: chocolate in general."
+      },
+      {
+        "prompt": "Je voudrais un verre ___ lait.",
+        "options": [
+          "de",
+          "du",
+          "des"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "I'd like a glass of milk.",
+        "note": "After a quantity, use de: un verre de lait."
+      },
+      {
+        "prompt": "Nous mangeons ___ pâtes.",
+        "options": [
+          "du",
+          "de la",
+          "des"
+        ],
+        "answer": [
+          "des"
+        ],
+        "en": "We're eating pasta.",
+        "note": "Pâtes is plural, so use des."
+      },
+      {
+        "prompt": "Il n'y a pas ___ eau.",
+        "options": [
+          "d'",
+          "de l'",
+          "de"
+        ],
+        "answer": [
+          "d'"
+        ],
+        "en": "There's no water.",
+        "note": "After a negative, de l' becomes d' before a vowel: pas d'eau."
+      },
+      {
+        "prompt": "Elle déteste ___ viande.",
+        "options": [
+          "la",
+          "de la",
+          "de"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "She hates meat.",
+        "note": "After détester, use le, la, les: meat in general."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make each sentence negative with ne ... pas. Watch the article.",
+    "items": [
+      {
+        "prompt": "Je mange du pain.",
+        "answer": [
+          "Je ne mange pas de pain."
+        ],
+        "en": "I don't eat bread.",
+        "note": "After a negative, du becomes de: pas de pain."
+      },
+      {
+        "prompt": "Il y a de la salade.",
+        "answer": [
+          "Il n'y a pas de salade."
+        ],
+        "en": "There's no salad.",
+        "note": "After a negative, de la becomes de: pas de salade."
+      },
+      {
+        "prompt": "Nous avons des œufs.",
+        "answer": [
+          "Nous n'avons pas d'œufs."
+        ],
+        "en": "We don't have any eggs.",
+        "note": "After a negative, des becomes de, or d' before a vowel."
+      },
+      {
+        "prompt": "Elle boit de l'eau.",
+        "answer": [
+          "Elle ne boit pas d'eau."
+        ],
+        "en": "She doesn't drink water.",
+        "note": "After a negative, de l' becomes d': pas d'eau."
+      },
+      {
+        "prompt": "Tu manges de la viande.",
+        "answer": [
+          "Tu ne manges pas de viande."
+        ],
+        "en": "You don't eat meat.",
+        "note": "After a negative, de la becomes de: pas de viande."
+      },
+      {
+        "prompt": "J'aime le fromage.",
+        "answer": [
+          "Je n'aime pas le fromage."
+        ],
+        "en": "I don't like cheese.",
+        "note": "With aimer, le stays le in a negative sentence."
+      },
+      {
+        "prompt": "On a du lait.",
+        "answer": [
+          "On n'a pas de lait."
+        ],
+        "en": "We don't have any milk.",
+        "note": "After a negative, du becomes de: pas de lait."
+      },
+      {
+        "prompt": "Ils mangent des fruits.",
+        "answer": [
+          "Ils ne mangent pas de fruits."
+        ],
+        "en": "They don't eat fruit.",
+        "note": "After a negative, des becomes de: pas de fruits."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "beaucoup / de / il / mange / fromage",
+        "options": [
+          "beaucoup",
+          "de",
+          "il",
+          "mange",
+          "fromage"
+        ],
+        "answer": [
+          "Il mange beaucoup de fromage."
+        ],
+        "en": "He eats a lot of cheese.",
+        "note": "After beaucoup, use de: beaucoup de fromage."
+      },
+      {
+        "prompt": "veux / un / tu / peu / de / sucre",
+        "options": [
+          "veux",
+          "un",
+          "tu",
+          "peu",
+          "de",
+          "sucre"
+        ],
+        "answer": [
+          "Tu veux un peu de sucre ?"
+        ],
+        "en": "Do you want a bit of sugar?",
+        "note": "After a quantity, use de: un peu de sucre."
+      },
+      {
+        "prompt": "a / l'eau / du / il / pain / y / et / de",
+        "options": [
+          "a",
+          "l'eau",
+          "du",
+          "il",
+          "pain",
+          "y",
+          "et",
+          "de"
+        ],
+        "answer": [
+          "Il y a du pain et de l'eau.",
+          "Il y a de l'eau et du pain."
+        ],
+        "en": "There's bread and water.",
+        "note": "Du before a masculine noun, de l' before a vowel."
+      },
+      {
+        "prompt": "pommes / un / de / kilo / j'achète",
+        "options": [
+          "pommes",
+          "un",
+          "de",
+          "kilo",
+          "j'achète"
+        ],
+        "answer": [
+          "J'achète un kilo de pommes."
+        ],
+        "en": "I'm buying a kilo of apples.",
+        "note": "After a quantity, use de: un kilo de pommes."
+      },
+      {
+        "prompt": "verre / un / d'eau / voudrais / je",
+        "options": [
+          "verre",
+          "un",
+          "d'eau",
+          "voudrais",
+          "je"
+        ],
+        "answer": [
+          "Je voudrais un verre d'eau."
+        ],
+        "en": "I'd like a glass of water.",
+        "note": "After a quantity, use de, or d' before a vowel: un verre d'eau."
+      },
+      {
+        "prompt": "de / n'y / il / a / plus / lait",
+        "options": [
+          "de",
+          "n'y",
+          "il",
+          "a",
+          "plus",
+          "lait"
+        ],
+        "answer": [
+          "Il n'y a plus de lait."
+        ],
+        "en": "There's no more milk.",
+        "note": "After ne ... plus, du becomes de: plus de lait."
+      },
+      {
+        "prompt": "des / mangeons / légumes / nous",
+        "options": [
+          "des",
+          "mangeons",
+          "légumes",
+          "nous"
+        ],
+        "answer": [
+          "Nous mangeons des légumes."
+        ],
+        "en": "We eat vegetables.",
+        "note": "Use des before a plural noun: des légumes."
+      },
+      {
+        "prompt": "les / déteste / tomates / je",
+        "options": [
+          "les",
+          "déteste",
+          "tomates",
+          "je"
+        ],
+        "answer": [
+          "Je déteste les tomates."
+        ],
+        "en": "I hate tomatoes.",
+        "note": "After détester, use le, la, les: tomatoes in general."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je mange pain le matin.",
+        "answer": [
+          "Je mange du pain le matin."
+        ],
+        "en": "I eat bread in the morning.",
+        "note": "French never drops the article: je mange du pain."
+      },
+      {
+        "prompt": "Il ne boit pas du café.",
+        "answer": [
+          "Il ne boit pas de café."
+        ],
+        "en": "He doesn't drink coffee.",
+        "note": "After a negative, du becomes de: pas de café."
+      },
+      {
+        "prompt": "J'aime du fromage.",
+        "answer": [
+          "J'aime le fromage."
+        ],
+        "en": "I like cheese.",
+        "note": "After aimer, use le, la, les: things in general."
+      },
+      {
+        "prompt": "Elle mange beaucoup des fruits.",
+        "answer": [
+          "Elle mange beaucoup de fruits."
+        ],
+        "en": "She eats a lot of fruit.",
+        "note": "After a quantity, use de: beaucoup de fruits."
+      },
+      {
+        "prompt": "Il y a de la eau dans la bouteille.",
+        "answer": [
+          "Il y a de l'eau dans la bouteille."
+        ],
+        "en": "There's water in the bottle.",
+        "note": "Before a vowel, use de l': de l'eau."
+      },
+      {
+        "prompt": "Je voudrais du salade.",
+        "answer": [
+          "Je voudrais de la salade."
+        ],
+        "en": "I'd like some salad.",
+        "note": "Salade is feminine, so use de la."
+      },
+      {
+        "prompt": "Il n'y a plus de eau.",
+        "answer": [
+          "Il n'y a plus d'eau."
+        ],
+        "en": "There's no more water.",
+        "note": "De becomes d' before a vowel: plus d'eau."
+      },
+      {
+        "prompt": "Elle déteste des légumes.",
+        "answer": [
+          "Elle déteste les légumes."
+        ],
+        "en": "She hates vegetables.",
+        "note": "After détester, use le, la, les: things in general."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I eat bread every morning.",
+        "answer": [
+          "Je mange du pain tous les matins.",
+          "Je mange du pain chaque matin.",
+          "Tous les matins, je mange du pain.",
+          "Chaque matin, je mange du pain."
+        ],
+        "note": "French never drops the article: du pain."
+      },
+      {
+        "prompt": "There's no more milk.",
+        "answer": [
+          "Il n'y a plus de lait."
+        ],
+        "note": "After ne ... plus, du becomes de: plus de lait."
+      },
+      {
+        "prompt": "We're eating fish tonight.",
+        "answer": [
+          "Nous mangeons du poisson ce soir.",
+          "On mange du poisson ce soir.",
+          "Ce soir, nous mangeons du poisson.",
+          "Ce soir, on mange du poisson.",
+          "Ce soir nous mangeons du poisson.",
+          "Ce soir on mange du poisson."
+        ],
+        "note": "Use du before a masculine noun: du poisson."
+      },
+      {
+        "prompt": "She doesn't eat meat.",
+        "answer": [
+          "Elle ne mange pas de viande."
+        ],
+        "note": "After a negative, de la becomes de: pas de viande."
+      },
+      {
+        "prompt": "I love chocolate.",
+        "answer": [
+          "J'adore le chocolat.",
+          "J'aime le chocolat."
+        ],
+        "note": "After adorer and aimer, use le, la, les: chocolate in general."
+      },
+      {
+        "prompt": "A glass of water, please.",
+        "answer": [
+          "Un verre d'eau, s'il vous plaît.",
+          "Un verre d'eau, s'il te plaît."
+        ],
+        "note": "After a quantity, use de, or d' before a vowel: un verre d'eau."
+      },
+      {
+        "prompt": "They eat a lot of vegetables.",
+        "answer": [
+          "Ils mangent beaucoup de légumes.",
+          "Elles mangent beaucoup de légumes."
+        ],
+        "note": "After beaucoup, use de: beaucoup de légumes."
+      },
+      {
+        "prompt": "Is there any bread?",
+        "answer": [
+          "Il y a du pain ?",
+          "Est-ce qu'il y a du pain ?",
+          "Y a-t-il du pain ?"
+        ],
+        "note": "Any in a question is du, de la or des: du pain."
+      },
+      {
+        "prompt": "I don't like fish.",
+        "answer": [
+          "Je n'aime pas le poisson."
+        ],
+        "note": "With aimer, le stays le in a negative sentence."
       }
     ]
   }
