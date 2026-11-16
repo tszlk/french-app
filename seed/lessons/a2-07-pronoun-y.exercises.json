@@ -486,7 +486,19 @@
           "Y vis-tu toujours ?",
           "Vous y vivez toujours ?",
           "Est-ce que vous y vivez toujours ?",
-          "Y vivez-vous toujours ?"
+          "Y vivez-vous toujours ?",
+          "Tu y habites encore ?",
+          "Est-ce que tu y habites encore ?",
+          "Y habites-tu encore ?",
+          "Vous y habitez encore ?",
+          "Est-ce que vous y habitez encore ?",
+          "Y habitez-vous encore ?",
+          "Tu y vis encore ?",
+          "Est-ce que tu y vis encore ?",
+          "Y vis-tu encore ?",
+          "Vous y vivez encore ?",
+          "Est-ce que vous y vivez encore ?",
+          "Y vivez-vous encore ?"
         ],
         "note": "Y goes before the verb, even in an inverted question: y habites-tu."
       },
@@ -506,7 +518,13 @@
           "Y vas-tu demain ?",
           "Vous y allez demain ?",
           "Est-ce que vous y allez demain ?",
-          "Y allez-vous demain ?"
+          "Y allez-vous demain ?",
+          "Tu vas y aller demain ?",
+          "Est-ce que tu vas y aller demain ?",
+          "Vas-tu y aller demain ?",
+          "Vous allez y aller demain ?",
+          "Est-ce que vous allez y aller demain ?",
+          "Allez-vous y aller demain ?"
         ],
         "note": "Y goes before the verb: tu y vas, vous y allez."
       },
@@ -525,20 +543,18 @@
         "note": "Y replaces à + a thing; ne becomes n' before y."
       },
       {
-        "prompt": "We went there last year.",
+        "prompt": "We spent our holidays there last year.",
         "answer": [
-          "Nous y sommes allés l'année dernière.",
-          "Nous y sommes allées l'année dernière.",
-          "On y est allés l'année dernière.",
-          "On y est allées l'année dernière.",
-          "On y est allé l'année dernière.",
-          "Nous y sommes allés l'an dernier.",
-          "Nous y sommes allées l'an dernier.",
-          "On y est allés l'an dernier.",
-          "On y est allées l'an dernier.",
-          "On y est allé l'an dernier."
+          "Nous y avons passé nos vacances l'année dernière.",
+          "On y a passé nos vacances l'année dernière.",
+          "Nous y avons passé nos vacances l'an dernier.",
+          "On y a passé nos vacances l'an dernier.",
+          "L'année dernière, nous y avons passé nos vacances.",
+          "L'année dernière, on y a passé nos vacances.",
+          "L'an dernier, nous y avons passé nos vacances.",
+          "L'an dernier, on y a passé nos vacances."
         ],
-        "note": "In the passé composé, y goes before the auxiliary: nous y sommes allés."
+        "note": "In the passé composé, y goes before the auxiliary: nous y avons passé."
       },
       {
         "prompt": "Can we go there on foot?",

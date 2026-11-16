@@ -299,7 +299,7 @@
           "n'ai pas reçu"
         ],
         "en": "I haven't had any news since Christmas.",
-        "note": "With a negative, depuis takes the passé composé: je n'ai pas reçu."
+        "note": "With a negative, depuis often takes the passé composé: je n'ai pas reçu."
       },
       {
         "prompt": "Le bébé (naître) ___ il y a deux semaines.",
@@ -374,7 +374,8 @@
         "answer": [
           "Depuis combien de temps vous êtes en France ?",
           "Depuis combien de temps êtes-vous en France ?",
-          "Depuis combien de temps est-ce que vous êtes en France ?"
+          "Depuis combien de temps est-ce que vous êtes en France ?",
+          "Vous êtes en France depuis combien de temps ?"
         ],
         "en": "How long have you been in France?",
         "note": "Ça fait combien de temps que = depuis combien de temps, with the present."
@@ -432,7 +433,8 @@
         "prompt": "Ce matin, j'ai couru depuis une heure.",
         "answer": [
           "Ce matin, j'ai couru pendant une heure.",
-          "Ce matin, j'ai couru durant une heure."
+          "Ce matin, j'ai couru durant une heure.",
+          "Ce matin, j'ai couru une heure."
         ],
         "en": "This morning I ran for an hour.",
         "note": "For a finished period, use pendant, not depuis."
@@ -478,25 +480,39 @@
           "Ça fait trois ans que j'apprends le piano.",
           "Ça fait 3 ans que j'apprends le piano.",
           "Ça fait trois ans que j'apprends à jouer du piano.",
-          "Ça fait 3 ans que j'apprends à jouer du piano."
+          "Ça fait 3 ans que j'apprends à jouer du piano.",
+          "Je fais du piano depuis trois ans.",
+          "Je fais du piano depuis 3 ans.",
+          "Ça fait trois ans que je fais du piano.",
+          "Ça fait 3 ans que je fais du piano.",
+          "Cela fait trois ans que j'apprends le piano.",
+          "Cela fait 3 ans que j'apprends le piano.",
+          "Cela fait trois ans que j'apprends à jouer du piano.",
+          "Cela fait 3 ans que j'apprends à jouer du piano.",
+          "Cela fait trois ans que je fais du piano.",
+          "Cela fait 3 ans que je fais du piano."
         ],
         "note": "Have been learning = present + depuis: j'apprends depuis trois ans."
       },
       {
-        "prompt": "She left ten minutes ago.",
+        "prompt": "She called ten minutes ago.",
         "answer": [
-          "Elle est partie il y a dix minutes.",
-          "Elle est partie il y a 10 minutes."
+          "Elle a appelé il y a dix minutes.",
+          "Elle a appelé il y a 10 minutes.",
+          "Elle a téléphoné il y a dix minutes.",
+          "Elle a téléphoné il y a 10 minutes."
         ],
-        "note": "Ago is il y a, with a past tense: elle est partie il y a."
+        "note": "Ago is il y a, with a past tense: elle a appelé il y a dix minutes."
       },
       {
-        "prompt": "We'll leave in an hour.",
+        "prompt": "We'll eat in an hour.",
         "answer": [
-          "Nous partirons dans une heure.",
-          "On partira dans une heure.",
-          "Nous partons dans une heure.",
-          "On part dans une heure."
+          "Nous mangerons dans une heure.",
+          "On mangera dans une heure.",
+          "Nous mangeons dans une heure.",
+          "On mange dans une heure.",
+          "Nous allons manger dans une heure.",
+          "On va manger dans une heure."
         ],
         "note": "In (from now) is dans: dans une heure."
       },
@@ -516,7 +532,9 @@
           "Il neige depuis deux jours.",
           "Il neige depuis 2 jours.",
           "Ça fait deux jours qu'il neige.",
-          "Ça fait 2 jours qu'il neige."
+          "Ça fait 2 jours qu'il neige.",
+          "Cela fait deux jours qu'il neige.",
+          "Cela fait 2 jours qu'il neige."
         ],
         "note": "Has been snowing = present + depuis: il neige depuis deux jours."
       },
@@ -536,7 +554,11 @@
           "Le magasin ouvre dans dix minutes.",
           "Le magasin ouvre dans 10 minutes.",
           "La boutique ouvre dans dix minutes.",
-          "La boutique ouvre dans 10 minutes."
+          "La boutique ouvre dans 10 minutes.",
+          "Le magasin va ouvrir dans dix minutes.",
+          "Le magasin va ouvrir dans 10 minutes.",
+          "La boutique va ouvrir dans dix minutes.",
+          "La boutique va ouvrir dans 10 minutes."
         ],
         "note": "In (from now) is dans: dans dix minutes."
       },

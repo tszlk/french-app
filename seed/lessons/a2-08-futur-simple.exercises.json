@@ -525,7 +525,9 @@
         "prompt": "I'll call my mother on Sunday.",
         "answer": [
           "J'appellerai ma mère dimanche.",
-          "Dimanche, j'appellerai ma mère."
+          "Dimanche, j'appellerai ma mère.",
+          "Je téléphonerai à ma mère dimanche.",
+          "Dimanche, je téléphonerai à ma mère."
         ],
         "note": "Appeler doubles the l in the future: j'appellerai."
       },
