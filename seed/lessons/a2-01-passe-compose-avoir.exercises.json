@@ -517,16 +517,16 @@
         "note": "Voir has an irregular participle: vu."
       },
       {
-        "prompt": "Did you finish your work?",
+        "prompt": "Did you sleep well?",
         "answer": [
-          "Tu as fini ton travail ?",
-          "Est-ce que tu as fini ton travail ?",
-          "As-tu fini ton travail ?",
-          "Vous avez fini votre travail ?",
-          "Est-ce que vous avez fini votre travail ?",
-          "Avez-vous fini votre travail ?"
+          "Tu as bien dormi ?",
+          "Est-ce que tu as bien dormi ?",
+          "As-tu bien dormi ?",
+          "Vous avez bien dormi ?",
+          "Est-ce que vous avez bien dormi ?",
+          "Avez-vous bien dormi ?"
         ],
-        "note": "-ir verbs like finir make the participle in -i: fini."
+        "note": "Dormir makes the participle in -i; bien goes between avoir and the participle."
       },
       {
         "prompt": "She didn't drink her coffee.",

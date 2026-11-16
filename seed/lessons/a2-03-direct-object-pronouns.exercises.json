@@ -248,7 +248,7 @@
   {
     "type": "transform",
     "level": 2,
-    "instruction": "Replace the object with le, la, l', les, nous or vous, in the right place.",
+    "instruction": "Replace the object with le, la, l' or les, in the right place.",
     "items": [
       {
         "prompt": "Je regarde la télé.",
@@ -527,11 +527,11 @@
     "instruction": "Translate into French. Use an object pronoun.",
     "items": [
       {
-        "prompt": "I know him.",
+        "prompt": "I'm looking for him.",
         "answer": [
-          "Je le connais."
+          "Je le cherche."
         ],
-        "note": "Him is le, before the verb: je le connais."
+        "note": "Him is le, before the verb: je le cherche."
       },
       {
         "prompt": "Do you love me?",

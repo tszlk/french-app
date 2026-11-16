@@ -234,17 +234,17 @@
         "note": "A reflexive verb keeps its pronoun after the verb: asseyez-vous with vous."
       },
       {
-        "prompt": "___ la rue ici, c'est dangereux.",
+        "prompt": "___ sur la pelouse.",
         "options": [
-          "Ne pas traversez",
-          "Ne traversez pas",
-          "Traversez ne pas"
+          "Ne marchez pas",
+          "Ne pas marchez",
+          "Marchez ne pas"
         ],
         "answer": [
-          "Ne traversez pas"
+          "Ne marchez pas"
         ],
-        "en": "Don't cross the street here, it's dangerous.",
-        "note": "Ne ... pas goes around the verb: ne traversez pas."
+        "en": "Don't walk on the grass.",
+        "note": "Ne ... pas goes around the imperative: ne marchez pas."
       },
       {
         "prompt": "___-y, c'est facile !",
@@ -489,10 +489,9 @@
         "note": "The imperative has no subject pronoun: suivez-moi."
       },
       {
-        "prompt": "Me excusez, je cherche la gare.",
+        "prompt": "M'excusez, je cherche la gare.",
         "answer": [
-          "Excusez-moi, je cherche la gare.",
-          "Excusez-moi je cherche la gare."
+          "Excusez-moi, je cherche la gare."
         ],
         "en": "Excuse me, I'm looking for the station.",
         "note": "In a positive order, the pronoun follows the verb, and me becomes moi."
@@ -500,8 +499,7 @@
       {
         "prompt": "Va-y, c'est ton tour !",
         "answer": [
-          "Vas-y, c'est ton tour !",
-          "Vas-y c'est ton tour !"
+          "Vas-y, c'est ton tour !"
         ],
         "en": "Go on, it's your turn!",
         "note": "Before y, the tu form gets its s back: vas-y."
@@ -525,8 +523,7 @@
       {
         "prompt": "Assieds-tu ici, Paul.",
         "answer": [
-          "Assieds-toi ici, Paul.",
-          "Assieds-toi ici Paul."
+          "Assieds-toi ici, Paul."
         ],
         "en": "Sit here, Paul.",
         "note": "After the verb in a positive order, te becomes toi: assieds-toi."
@@ -582,13 +579,13 @@
         "note": "In a positive order, the pronoun follows the verb with a hyphen, and me becomes moi."
       },
       {
-        "prompt": "Don't forget your passport.",
+        "prompt": "Don't lose your ticket.",
         "answer": [
-          "N'oublie pas ton passeport.",
-          "N'oubliez pas votre passeport.",
-          "N'oubliez pas vos passeports."
+          "Ne perds pas ton billet.",
+          "Ne perdez pas votre billet.",
+          "Ne perdez pas vos billets."
         ],
-        "note": "Ne ... pas goes around the verb; -er verbs drop the -s with tu."
+        "note": "Ne ... pas goes around the verb; perdre keeps the -s with tu: ne perds pas."
       },
       {
         "prompt": "Be careful!",
