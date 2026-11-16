@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the present tense of avoir.",
     "items": [
       {
         "prompt": "J'___ deux frères. (avoir, present)",
@@ -10,7 +10,7 @@
           "ai"
         ],
         "en": "I have two brothers.",
-        "note": ""
+        "note": "Je becomes j' before a vowel: j'ai."
       },
       {
         "prompt": "Tu ___ un stylo ? (avoir, present)",
@@ -18,7 +18,7 @@
           "as"
         ],
         "en": "Do you have a pen?",
-        "note": ""
+        "note": "With tu, avoir is as."
       },
       {
         "prompt": "Il ___ vingt ans. (avoir, present)",
@@ -26,7 +26,7 @@
           "a"
         ],
         "en": "He is twenty years old.",
-        "note": ""
+        "note": "Age uses avoir, not être: il a vingt ans."
       },
       {
         "prompt": "Elle ___ une sœur. (avoir, present)",
@@ -34,7 +34,7 @@
           "a"
         ],
         "en": "She has a sister.",
-        "note": ""
+        "note": "With il, elle and on, avoir is a."
       },
       {
         "prompt": "Nous ___ un chien. (avoir, present)",
@@ -42,7 +42,7 @@
           "avons"
         ],
         "en": "We have a dog.",
-        "note": ""
+        "note": "With nous, avoir is avons."
       },
       {
         "prompt": "Vous ___ des enfants ? (avoir, present)",
@@ -50,7 +50,7 @@
           "avez"
         ],
         "en": "Do you have children?",
-        "note": ""
+        "note": "With vous, avoir is avez."
       },
       {
         "prompt": "Ils ___ une grande famille. (avoir, present)",
@@ -58,7 +58,7 @@
           "ont"
         ],
         "en": "They have a big family.",
-        "note": ""
+        "note": "With ils and elles, avoir is ont."
       },
       {
         "prompt": "Mes parents ___ un chat. (avoir, present)",
@@ -66,7 +66,7 @@
           "ont"
         ],
         "en": "My parents have a cat.",
-        "note": ""
+        "note": "A plural noun takes the ils form: ont."
       },
       {
         "prompt": "J'___ faim ! (avoir, present)",
@@ -74,7 +74,7 @@
           "ai"
         ],
         "en": "I'm hungry!",
-        "note": ""
+        "note": "Hunger uses avoir: avoir faim means to be hungry."
       },
       {
         "prompt": "Tu ___ soif ? (avoir, present)",
@@ -82,7 +82,7 @@
           "as"
         ],
         "en": "Are you thirsty?",
-        "note": ""
+        "note": "Thirst uses avoir: avoir soif means to be thirsty."
       },
       {
         "prompt": "On ___ besoin d'un dictionnaire. (avoir, present)",
@@ -90,7 +90,7 @@
           "a"
         ],
         "en": "We need a dictionary.",
-        "note": ""
+        "note": "On takes the il form: on a. Avoir besoin de means to need."
       },
       {
         "prompt": "Les enfants ___ froid. (avoir, present)",
@@ -98,7 +98,7 @@
           "ont"
         ],
         "en": "The children are cold.",
-        "note": ""
+        "note": "Avoir froid means to be cold; a plural noun takes ont."
       },
       {
         "prompt": "Vous ___ raison, madame. (avoir, present)",
@@ -106,7 +106,7 @@
           "avez"
         ],
         "en": "You're right, madam.",
-        "note": ""
+        "note": "Avoir raison means to be right; with vous, avoir is avez."
       },
       {
         "prompt": "Quel âge ___-tu ? (avoir, present)",
@@ -114,7 +114,7 @@
           "as"
         ],
         "en": "How old are you?",
-        "note": ""
+        "note": "Age uses avoir: quel âge as-tu ?"
       },
       {
         "prompt": "Mon frère et moi, nous ___ peur du chien. (avoir, present)",
@@ -122,7 +122,7 @@
           "avons"
         ],
         "en": "My brother and I are afraid of the dog.",
-        "note": ""
+        "note": "Avoir peur de means to be afraid of; with nous, avoir is avons."
       },
       {
         "prompt": "Ma grand-mère ___ quatre-vingts ans. (avoir, present)",
@@ -130,7 +130,488 @@
           "a"
         ],
         "en": "My grandmother is eighty.",
-        "note": ""
+        "note": "Age uses avoir: elle a quatre-vingts ans."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose avoir or être.",
+    "items": [
+      {
+        "prompt": "Paul ___ dix ans.",
+        "options": [
+          "est",
+          "a"
+        ],
+        "answer": [
+          "a"
+        ],
+        "en": "Paul is ten.",
+        "note": "Age uses avoir, not être."
+      },
+      {
+        "prompt": "Nous ___ chaud.",
+        "options": [
+          "sommes",
+          "avons"
+        ],
+        "answer": [
+          "avons"
+        ],
+        "en": "We're hot.",
+        "note": "Avoir chaud means to be hot."
+      },
+      {
+        "prompt": "Ils ___ contents.",
+        "options": [
+          "sont",
+          "ont"
+        ],
+        "answer": [
+          "sont"
+        ],
+        "en": "They're happy.",
+        "note": "Content is an adjective, so use être: ils sont."
+      },
+      {
+        "prompt": "Ils ___ deux enfants.",
+        "options": [
+          "sont",
+          "ont"
+        ],
+        "answer": [
+          "ont"
+        ],
+        "en": "They have two children.",
+        "note": "Ils ont means they have; ils sont means they are."
+      },
+      {
+        "prompt": "Tu ___ peur ?",
+        "options": [
+          "es",
+          "as"
+        ],
+        "answer": [
+          "as"
+        ],
+        "en": "Are you afraid?",
+        "note": "Avoir peur means to be afraid."
+      },
+      {
+        "prompt": "Vous ___ tort.",
+        "options": [
+          "avez",
+          "êtes"
+        ],
+        "answer": [
+          "avez"
+        ],
+        "en": "You're wrong.",
+        "note": "Avoir tort means to be wrong."
+      },
+      {
+        "prompt": "Elle ___ fatiguée.",
+        "options": [
+          "a",
+          "est"
+        ],
+        "answer": [
+          "est"
+        ],
+        "en": "She's tired.",
+        "note": "Fatigué is an adjective, so use être: elle est fatiguée."
+      },
+      {
+        "prompt": "Les élèves ___ faim.",
+        "options": [
+          "ont",
+          "sont"
+        ],
+        "answer": [
+          "ont"
+        ],
+        "en": "The pupils are hungry.",
+        "note": "Avoir faim means to be hungry."
+      },
+      {
+        "prompt": "___ des élèves dans la classe.",
+        "options": [
+          "Ils sont",
+          "Il y a"
+        ],
+        "answer": [
+          "Il y a"
+        ],
+        "en": "There are pupils in the classroom.",
+        "note": "There is and there are are il y a."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write avoir in the present tense.",
+    "items": [
+      {
+        "prompt": "Ma sœur (avoir) ___ chaud.",
+        "answer": [
+          "a"
+        ],
+        "en": "My sister is hot.",
+        "note": "A singular noun takes the il form: a."
+      },
+      {
+        "prompt": "Toi et moi, nous (avoir) ___ raison.",
+        "answer": [
+          "avons"
+        ],
+        "en": "You and I are right.",
+        "note": "You and I is nous, so avoir is avons."
+      },
+      {
+        "prompt": "Léa et Marie (avoir) ___ peur des chiens.",
+        "answer": [
+          "ont"
+        ],
+        "en": "Léa and Marie are afraid of dogs.",
+        "note": "Two people are elles, so avoir is ont."
+      },
+      {
+        "prompt": "Monsieur Martin (avoir) ___ soixante ans.",
+        "answer": [
+          "a"
+        ],
+        "en": "Mr Martin is sixty.",
+        "note": "Age uses avoir; a singular noun takes a."
+      },
+      {
+        "prompt": "Vous (avoir) ___ froid ?",
+        "answer": [
+          "avez"
+        ],
+        "en": "Are you cold?",
+        "note": "With vous, avoir is avez."
+      },
+      {
+        "prompt": "Tu (avoir) ___ tort.",
+        "answer": [
+          "as"
+        ],
+        "en": "You're wrong.",
+        "note": "With tu, avoir is as."
+      },
+      {
+        "prompt": "On (avoir) ___ soif.",
+        "answer": [
+          "a"
+        ],
+        "en": "We're thirsty.",
+        "note": "On takes the il form: on a."
+      },
+      {
+        "prompt": "Mes amis (avoir) ___ une voiture.",
+        "answer": [
+          "ont"
+        ],
+        "en": "My friends have a car.",
+        "note": "A plural noun takes the ils form: ont."
+      },
+      {
+        "prompt": "Paul et toi, vous (avoir) ___ faim ?",
+        "answer": [
+          "avez"
+        ],
+        "en": "Are you and Paul hungry?",
+        "note": "Paul and you is vous, so avoir is avez."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "ans / j'ai / vingt",
+        "options": [
+          "ans",
+          "j'ai",
+          "vingt"
+        ],
+        "answer": [
+          "J'ai vingt ans."
+        ],
+        "en": "I'm twenty.",
+        "note": "Age uses avoir: j'ai vingt ans."
+      },
+      {
+        "prompt": "faim / avons / nous",
+        "options": [
+          "faim",
+          "avons",
+          "nous"
+        ],
+        "answer": [
+          "Nous avons faim."
+        ],
+        "en": "We're hungry.",
+        "note": "Avoir faim means to be hungry."
+      },
+      {
+        "prompt": "chat / il / dans / a / un / y / classe / la",
+        "options": [
+          "chat",
+          "il",
+          "dans",
+          "a",
+          "un",
+          "y",
+          "classe",
+          "la"
+        ],
+        "answer": [
+          "Il y a un chat dans la classe.",
+          "Dans la classe il y a un chat."
+        ],
+        "en": "There's a cat in the classroom.",
+        "note": "There is is il y a."
+      },
+      {
+        "prompt": "besoin / d'un / elle / dictionnaire / a",
+        "options": [
+          "besoin",
+          "d'un",
+          "elle",
+          "dictionnaire",
+          "a"
+        ],
+        "answer": [
+          "Elle a besoin d'un dictionnaire."
+        ],
+        "en": "She needs a dictionary.",
+        "note": "To need is avoir besoin de."
+      },
+      {
+        "prompt": "raison / vous / avez",
+        "options": [
+          "raison",
+          "vous",
+          "avez"
+        ],
+        "answer": [
+          "Vous avez raison."
+        ],
+        "en": "You're right.",
+        "note": "Avoir raison means to be right."
+      },
+      {
+        "prompt": "peur / as / tu",
+        "options": [
+          "peur",
+          "as",
+          "tu"
+        ],
+        "answer": [
+          "Tu as peur ?"
+        ],
+        "en": "Are you afraid?",
+        "note": "Avoir peur means to be afraid."
+      },
+      {
+        "prompt": "chaud / ont / filles / les",
+        "options": [
+          "chaud",
+          "ont",
+          "filles",
+          "les"
+        ],
+        "answer": [
+          "Les filles ont chaud."
+        ],
+        "en": "The girls are hot.",
+        "note": "Avoir chaud means to be hot; a plural noun takes ont."
+      },
+      {
+        "prompt": "quel / tu / âge / as",
+        "options": [
+          "quel",
+          "tu",
+          "âge",
+          "as"
+        ],
+        "answer": [
+          "Tu as quel âge ?",
+          "Quel âge tu as ?"
+        ],
+        "en": "How old are you?",
+        "note": "Age uses avoir: tu as quel âge ?"
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je ai faim.",
+        "answer": [
+          "J'ai faim."
+        ],
+        "en": "I'm hungry.",
+        "note": "Je becomes j' before a vowel: never je ai."
+      },
+      {
+        "prompt": "Je suis vingt ans.",
+        "answer": [
+          "J'ai vingt ans."
+        ],
+        "en": "I'm twenty.",
+        "note": "Age uses avoir, not être."
+      },
+      {
+        "prompt": "Nous sommes froid.",
+        "answer": [
+          "Nous avons froid."
+        ],
+        "en": "We're cold.",
+        "note": "Avoir froid means to be cold."
+      },
+      {
+        "prompt": "Ils sont besoin d'aide.",
+        "answer": [
+          "Ils ont besoin d'aide."
+        ],
+        "en": "They need help.",
+        "note": "To need is avoir besoin de: ils ont besoin."
+      },
+      {
+        "prompt": "Tu es raison.",
+        "answer": [
+          "Tu as raison."
+        ],
+        "en": "You're right.",
+        "note": "Avoir raison means to be right."
+      },
+      {
+        "prompt": "Vous avons soif ?",
+        "answer": [
+          "Vous avez soif ?"
+        ],
+        "en": "Are you thirsty?",
+        "note": "With vous, avoir is avez."
+      },
+      {
+        "prompt": "Elle est peur du chien.",
+        "answer": [
+          "Elle a peur du chien."
+        ],
+        "en": "She's afraid of the dog.",
+        "note": "Avoir peur de means to be afraid of."
+      },
+      {
+        "prompt": "Quel âge es-tu ?",
+        "answer": [
+          "Quel âge as-tu ?"
+        ],
+        "en": "How old are you?",
+        "note": "Age uses avoir: quel âge as-tu ?"
+      },
+      {
+        "prompt": "On avons chaud.",
+        "answer": [
+          "On a chaud.",
+          "Nous avons chaud."
+        ],
+        "en": "We're hot.",
+        "note": "On takes the il form: on a."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I'm hungry.",
+        "answer": [
+          "J'ai faim."
+        ],
+        "note": "Hunger uses avoir: j'ai faim."
+      },
+      {
+        "prompt": "She is twenty years old.",
+        "answer": [
+          "Elle a vingt ans."
+        ],
+        "note": "Age uses avoir, not être: elle a vingt ans."
+      },
+      {
+        "prompt": "How old are you?",
+        "answer": [
+          "Quel âge as-tu ?",
+          "Tu as quel âge ?",
+          "Quel âge tu as ?",
+          "Quel âge est-ce que tu as ?",
+          "Quel âge avez-vous ?",
+          "Vous avez quel âge ?",
+          "Quel âge vous avez ?",
+          "Quel âge est-ce que vous avez ?"
+        ],
+        "note": "Age uses avoir: quel âge as-tu, or quel âge avez-vous."
+      },
+      {
+        "prompt": "We're cold.",
+        "answer": [
+          "Nous avons froid.",
+          "On a froid."
+        ],
+        "note": "Avoir froid means to be cold."
+      },
+      {
+        "prompt": "Are you thirsty?",
+        "answer": [
+          "Tu as soif ?",
+          "Est-ce que tu as soif ?",
+          "As-tu soif ?",
+          "Vous avez soif ?",
+          "Est-ce que vous avez soif ?",
+          "Avez-vous soif ?"
+        ],
+        "note": "Avoir soif means to be thirsty."
+      },
+      {
+        "prompt": "They have a dog.",
+        "answer": [
+          "Ils ont un chien.",
+          "Elles ont un chien."
+        ],
+        "note": "They have is ils ont, or elles ont."
+      },
+      {
+        "prompt": "I need a pen.",
+        "answer": [
+          "J'ai besoin d'un stylo."
+        ],
+        "note": "To need is avoir besoin de: j'ai besoin d'un stylo."
+      },
+      {
+        "prompt": "There are two cats in the garden.",
+        "answer": [
+          "Il y a deux chats dans le jardin."
+        ],
+        "note": "There are is il y a."
+      },
+      {
+        "prompt": "You're right.",
+        "answer": [
+          "Tu as raison.",
+          "Vous avez raison."
+        ],
+        "note": "Avoir raison means to be right."
       }
     ]
   }

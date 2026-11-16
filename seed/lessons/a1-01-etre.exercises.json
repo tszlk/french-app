@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the present tense of être.",
     "items": [
       {
         "prompt": "Je ___ étudiant. (être, present)",
@@ -10,7 +10,7 @@
           "suis"
         ],
         "en": "I am a student.",
-        "note": ""
+        "note": "With je, être is suis."
       },
       {
         "prompt": "Tu ___ français ? (être, present)",
@@ -18,7 +18,7 @@
           "es"
         ],
         "en": "Are you French?",
-        "note": ""
+        "note": "With tu, être is es."
       },
       {
         "prompt": "Il ___ à Paris. (être, present)",
@@ -26,7 +26,7 @@
           "est"
         ],
         "en": "He is in Paris.",
-        "note": ""
+        "note": "With il, elle and on, être is est."
       },
       {
         "prompt": "Elle ___ très gentille. (être, present)",
@@ -34,7 +34,7 @@
           "est"
         ],
         "en": "She is very kind.",
-        "note": ""
+        "note": "With il, elle and on, être is est."
       },
       {
         "prompt": "On ___ à la maison. (être, present)",
@@ -42,7 +42,7 @@
           "est"
         ],
         "en": "We're at home.",
-        "note": ""
+        "note": "On often means we, but it takes the il form: on est."
       },
       {
         "prompt": "Nous ___ amis. (être, present)",
@@ -50,7 +50,7 @@
           "sommes"
         ],
         "en": "We are friends.",
-        "note": ""
+        "note": "With nous, être is sommes."
       },
       {
         "prompt": "Vous ___ madame Martin ? (être, present)",
@@ -58,7 +58,7 @@
           "êtes"
         ],
         "en": "Are you Mrs Martin?",
-        "note": ""
+        "note": "With vous, être is êtes; vous is polite for one person."
       },
       {
         "prompt": "Ils ___ au café. (être, present)",
@@ -66,7 +66,7 @@
           "sont"
         ],
         "en": "They are at the café.",
-        "note": ""
+        "note": "With ils and elles, être is sont."
       },
       {
         "prompt": "Marie et Léa ___ sœurs. (être, present)",
@@ -74,7 +74,7 @@
           "sont"
         ],
         "en": "Marie and Léa are sisters.",
-        "note": ""
+        "note": "Two women are elles, so être is sont."
       },
       {
         "prompt": "Tu ___ en retard ! (être, present)",
@@ -82,7 +82,7 @@
           "es"
         ],
         "en": "You're late!",
-        "note": ""
+        "note": "With tu, être is es."
       },
       {
         "prompt": "Paul et moi, nous ___ canadiens. (être, present)",
@@ -90,7 +90,7 @@
           "sommes"
         ],
         "en": "Paul and I are Canadian.",
-        "note": ""
+        "note": "Paul and I is nous, so être is sommes."
       },
       {
         "prompt": "Vous ___ de Lyon ? (être, present)",
@@ -98,7 +98,7 @@
           "êtes"
         ],
         "en": "Are you from Lyon?",
-        "note": ""
+        "note": "With vous, être is êtes."
       },
       {
         "prompt": "Je ___ désolé. (être, present)",
@@ -106,7 +106,7 @@
           "suis"
         ],
         "en": "I'm sorry.",
-        "note": ""
+        "note": "With je, être is suis."
       },
       {
         "prompt": "C'___ mon ami Paul. (être, present)",
@@ -114,7 +114,453 @@
           "est"
         ],
         "en": "This is my friend Paul.",
-        "note": ""
+        "note": "Ce + est becomes c'est, used to introduce someone."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form of être.",
+    "items": [
+      {
+        "prompt": "Nous ___ fatigués.",
+        "options": [
+          "sommes",
+          "êtes",
+          "sont"
+        ],
+        "answer": [
+          "sommes"
+        ],
+        "en": "We're tired.",
+        "note": "With nous, être is sommes."
+      },
+      {
+        "prompt": "Elle ___ professeur.",
+        "options": [
+          "es",
+          "est",
+          "sont"
+        ],
+        "answer": [
+          "est"
+        ],
+        "en": "She's a teacher.",
+        "note": "With il, elle and on, être is est."
+      },
+      {
+        "prompt": "Vous ___ au café ?",
+        "options": [
+          "sommes",
+          "est",
+          "êtes"
+        ],
+        "answer": [
+          "êtes"
+        ],
+        "en": "Are you at the café?",
+        "note": "With vous, être is êtes."
+      },
+      {
+        "prompt": "Je ___ Marie.",
+        "options": [
+          "suis",
+          "es",
+          "est"
+        ],
+        "answer": [
+          "suis"
+        ],
+        "en": "I'm Marie.",
+        "note": "With je, être is suis."
+      },
+      {
+        "prompt": "Tu ___ anglais ?",
+        "options": [
+          "est",
+          "es",
+          "êtes"
+        ],
+        "answer": [
+          "es"
+        ],
+        "en": "Are you English?",
+        "note": "With tu, être is es; est is for il, elle and on."
+      },
+      {
+        "prompt": "Les enfants ___ à l'école.",
+        "options": [
+          "ont",
+          "sont",
+          "est"
+        ],
+        "answer": [
+          "sont"
+        ],
+        "en": "The children are at school.",
+        "note": "A plural noun takes the ils form: sont. Ils ont means they have."
+      },
+      {
+        "prompt": "On ___ en vacances.",
+        "options": [
+          "sommes",
+          "sont",
+          "est"
+        ],
+        "answer": [
+          "est"
+        ],
+        "en": "We're on holiday.",
+        "note": "On takes the il form, est, even when it means we."
+      },
+      {
+        "prompt": "Pierre et Paul ___ frères.",
+        "options": [
+          "sont",
+          "sommes",
+          "êtes"
+        ],
+        "answer": [
+          "sont"
+        ],
+        "en": "Pierre and Paul are brothers.",
+        "note": "Two men are ils, so être is sont."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write être in the present tense.",
+    "items": [
+      {
+        "prompt": "Ma sœur et moi, nous (être) ___ à la maison.",
+        "answer": [
+          "sommes"
+        ],
+        "en": "My sister and I are at home.",
+        "note": "My sister and I is nous, so être is sommes."
+      },
+      {
+        "prompt": "Le professeur (être) ___ dans la classe.",
+        "answer": [
+          "est"
+        ],
+        "en": "The teacher is in the classroom.",
+        "note": "A singular noun takes the il form: est."
+      },
+      {
+        "prompt": "Les filles (être) ___ contentes.",
+        "answer": [
+          "sont"
+        ],
+        "en": "The girls are happy.",
+        "note": "A plural noun takes the ils form: sont."
+      },
+      {
+        "prompt": "Léa (être) ___ médecin.",
+        "answer": [
+          "est"
+        ],
+        "en": "Léa is a doctor.",
+        "note": "Léa is elle, so être is est; no un/une before a job."
+      },
+      {
+        "prompt": "Je (être) ___ anglaise.",
+        "answer": [
+          "suis"
+        ],
+        "en": "I'm English.",
+        "note": "With je, être is suis."
+      },
+      {
+        "prompt": "Thomas et Julie (être) ___ au cinéma.",
+        "answer": [
+          "sont"
+        ],
+        "en": "Thomas and Julie are at the cinema.",
+        "note": "A mixed group is ils, so être is sont."
+      },
+      {
+        "prompt": "Monsieur, vous (être) ___ français ?",
+        "answer": [
+          "êtes"
+        ],
+        "en": "Sir, are you French?",
+        "note": "Vous is polite for one person; être is êtes."
+      },
+      {
+        "prompt": "Tu (être) ___ à Londres ?",
+        "answer": [
+          "es"
+        ],
+        "en": "Are you in London?",
+        "note": "With tu, être is es."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "professeur / elle / est",
+        "options": [
+          "professeur",
+          "elle",
+          "est"
+        ],
+        "answer": [
+          "Elle est professeur."
+        ],
+        "en": "She's a teacher.",
+        "note": "Subject, then être, then the job, without un/une."
+      },
+      {
+        "prompt": "café / sommes / au / nous",
+        "options": [
+          "café",
+          "sommes",
+          "au",
+          "nous"
+        ],
+        "answer": [
+          "Nous sommes au café."
+        ],
+        "en": "We're at the café.",
+        "note": "With nous, être is sommes."
+      },
+      {
+        "prompt": "de / êtes / Lyon / vous",
+        "options": [
+          "de",
+          "êtes",
+          "Lyon",
+          "vous"
+        ],
+        "answer": [
+          "Vous êtes de Lyon."
+        ],
+        "en": "You're from Lyon.",
+        "note": "With vous, être is êtes."
+      },
+      {
+        "prompt": "ami / c'est / Paul / mon",
+        "options": [
+          "ami",
+          "c'est",
+          "Paul",
+          "mon"
+        ],
+        "answer": [
+          "C'est mon ami Paul."
+        ],
+        "en": "This is my friend Paul.",
+        "note": "C'est introduces someone: c'est mon ami Paul."
+      },
+      {
+        "prompt": "très / fatigués / nous / sommes",
+        "options": [
+          "très",
+          "fatigués",
+          "nous",
+          "sommes"
+        ],
+        "answer": [
+          "Nous sommes très fatigués."
+        ],
+        "en": "We're very tired.",
+        "note": "With nous, être is sommes."
+      },
+      {
+        "prompt": "retard / ils / en / sont",
+        "options": [
+          "retard",
+          "ils",
+          "en",
+          "sont"
+        ],
+        "answer": [
+          "Ils sont en retard."
+        ],
+        "en": "They're late.",
+        "note": "With ils and elles, être is sont."
+      },
+      {
+        "prompt": "à / es / Paris / tu",
+        "options": [
+          "à",
+          "es",
+          "Paris",
+          "tu"
+        ],
+        "answer": [
+          "Tu es à Paris ?"
+        ],
+        "en": "Are you in Paris?",
+        "note": "With tu, être is es."
+      },
+      {
+        "prompt": "maison / est / la / on / à",
+        "options": [
+          "maison",
+          "est",
+          "la",
+          "on",
+          "à"
+        ],
+        "answer": [
+          "On est à la maison."
+        ],
+        "en": "We're at home.",
+        "note": "On takes the il form: on est."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je suis un professeur.",
+        "answer": [
+          "Je suis professeur."
+        ],
+        "en": "I'm a teacher.",
+        "note": "After être, no un/une before a job."
+      },
+      {
+        "prompt": "Nous sont à Paris.",
+        "answer": [
+          "Nous sommes à Paris."
+        ],
+        "en": "We're in Paris.",
+        "note": "With nous, être is sommes."
+      },
+      {
+        "prompt": "Vous es en retard.",
+        "answer": [
+          "Vous êtes en retard."
+        ],
+        "en": "You're late.",
+        "note": "With vous, être is êtes."
+      },
+      {
+        "prompt": "Ils ont fatigués.",
+        "answer": [
+          "Ils sont fatigués."
+        ],
+        "en": "They're tired.",
+        "note": "Ils sont means they are; ils ont means they have."
+      },
+      {
+        "prompt": "Tu est anglais ?",
+        "answer": [
+          "Tu es anglais ?"
+        ],
+        "en": "Are you English?",
+        "note": "With tu, être is es; est is for il, elle and on."
+      },
+      {
+        "prompt": "Ce est mon amie Léa.",
+        "answer": [
+          "C'est mon amie Léa."
+        ],
+        "en": "This is my friend Léa.",
+        "note": "Ce + est always becomes c'est."
+      },
+      {
+        "prompt": "On sommes au café.",
+        "answer": [
+          "On est au café.",
+          "Nous sommes au café."
+        ],
+        "en": "We're at the café.",
+        "note": "On takes the il form: on est."
+      },
+      {
+        "prompt": "Marie et Léa est françaises.",
+        "answer": [
+          "Marie et Léa sont françaises."
+        ],
+        "en": "Marie and Léa are French.",
+        "note": "Two people are elles or ils, so être is sont."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I'm French.",
+        "answer": [
+          "Je suis français.",
+          "Je suis française."
+        ],
+        "note": "I am is je suis; no un/une before a nationality."
+      },
+      {
+        "prompt": "We're in Paris.",
+        "answer": [
+          "Nous sommes à Paris.",
+          "On est à Paris."
+        ],
+        "note": "We are is nous sommes, or on est in speech."
+      },
+      {
+        "prompt": "Are you at the café?",
+        "answer": [
+          "Tu es au café ?",
+          "Est-ce que tu es au café ?",
+          "Es-tu au café ?",
+          "Vous êtes au café ?",
+          "Est-ce que vous êtes au café ?",
+          "Êtes-vous au café ?"
+        ],
+        "note": "You are is tu es, or vous êtes."
+      },
+      {
+        "prompt": "He is English.",
+        "answer": [
+          "Il est anglais."
+        ],
+        "note": "He is is il est; no un/une before a nationality."
+      },
+      {
+        "prompt": "They are late.",
+        "answer": [
+          "Ils sont en retard.",
+          "Elles sont en retard."
+        ],
+        "note": "They are is ils sont, or elles sont for women."
+      },
+      {
+        "prompt": "This is Mrs Martin.",
+        "answer": [
+          "C'est madame Martin.",
+          "C'est Mme Martin."
+        ],
+        "note": "Introduce someone with c'est."
+      },
+      {
+        "prompt": "My sister is a doctor.",
+        "answer": [
+          "Ma sœur est médecin."
+        ],
+        "note": "A singular noun takes est; no un/une before a job."
+      },
+      {
+        "prompt": "I'm tired.",
+        "answer": [
+          "Je suis fatigué.",
+          "Je suis fatiguée."
+        ],
+        "note": "I am is je suis."
       }
     ]
   }

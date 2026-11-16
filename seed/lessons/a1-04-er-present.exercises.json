@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the present tense of the verb in brackets.",
     "items": [
       {
         "prompt": "Je ___ français. (parler, present)",
@@ -10,7 +10,7 @@
           "parle"
         ],
         "en": "I speak French.",
-        "note": ""
+        "note": "With je, -er verbs end in -e: je parle."
       },
       {
         "prompt": "Tu ___ à Paris ? (habiter, present)",
@@ -18,7 +18,7 @@
           "habites"
         ],
         "en": "Do you live in Paris?",
-        "note": ""
+        "note": "With tu, -er verbs end in -es: tu habites."
       },
       {
         "prompt": "Il ___ dans un bureau. (travailler, present)",
@@ -26,7 +26,7 @@
           "travaille"
         ],
         "en": "He works in an office.",
-        "note": ""
+        "note": "With il, elle and on, -er verbs end in -e."
       },
       {
         "prompt": "Nous ___ à midi. (manger, present)",
@@ -34,7 +34,7 @@
           "mangeons"
         ],
         "en": "We eat at noon.",
-        "note": ""
+        "note": "-ger verbs keep an e before -ons: nous mangeons."
       },
       {
         "prompt": "Vous ___ la télé ? (regarder, present)",
@@ -42,7 +42,7 @@
           "regardez"
         ],
         "en": "Are you watching TV?",
-        "note": ""
+        "note": "With vous, -er verbs end in -ez."
       },
       {
         "prompt": "Elles ___ de la musique. (écouter, present)",
@@ -50,7 +50,7 @@
           "écoutent"
         ],
         "en": "They are listening to music.",
-        "note": ""
+        "note": "With ils and elles, -er verbs end in silent -ent."
       },
       {
         "prompt": "J'___ le chocolat. (aimer, present)",
@@ -58,7 +58,7 @@
           "aime"
         ],
         "en": "I like chocolate.",
-        "note": ""
+        "note": "Je becomes j' before a vowel, and the verb ends in -e: j'aime."
       },
       {
         "prompt": "On ___ au football ? (jouer, present)",
@@ -66,7 +66,7 @@
           "joue"
         ],
         "en": "Shall we play football?",
-        "note": ""
+        "note": "On takes the il form: on joue."
       },
       {
         "prompt": "Nous ___ à huit heures. (commencer, present)",
@@ -74,7 +74,7 @@
           "commençons"
         ],
         "en": "We start at eight o'clock.",
-        "note": ""
+        "note": "-cer verbs take ç before -ons: nous commençons."
       },
       {
         "prompt": "Tu ___ le thé ou le café ? (préférer, present)",
@@ -82,7 +82,7 @@
           "préfères"
         ],
         "en": "Do you prefer tea or coffee?",
-        "note": ""
+        "note": "Préférer changes é to è when the ending is silent: tu préfères."
       },
       {
         "prompt": "Les enfants ___ dans le jardin. (jouer, present)",
@@ -90,7 +90,7 @@
           "jouent"
         ],
         "en": "The children are playing in the garden.",
-        "note": ""
+        "note": "A plural noun takes the ils form: -ent."
       },
       {
         "prompt": "Je ___ mon téléphone. (chercher, present)",
@@ -98,7 +98,7 @@
           "cherche"
         ],
         "en": "I'm looking for my phone.",
-        "note": ""
+        "note": "With je, -er verbs end in -e: je cherche."
       },
       {
         "prompt": "Vous ___ anglais ? (parler, present)",
@@ -106,7 +106,7 @@
           "parlez"
         ],
         "en": "Do you speak English?",
-        "note": ""
+        "note": "With vous, -er verbs end in -ez."
       },
       {
         "prompt": "Ma mère ___ le dîner. (préparer, present)",
@@ -114,7 +114,7 @@
           "prépare"
         ],
         "en": "My mother is making dinner.",
-        "note": ""
+        "note": "A singular noun takes the il form: -e."
       },
       {
         "prompt": "Nous ___ le français. (étudier, present)",
@@ -122,7 +122,7 @@
           "étudions"
         ],
         "en": "We are studying French.",
-        "note": ""
+        "note": "With nous, add -ons to the stem: étudi- + -ons."
       },
       {
         "prompt": "Je me ___ à sept heures. (se lever, present)",
@@ -130,7 +130,7 @@
           "lève"
         ],
         "en": "I get up at seven o'clock.",
-        "note": ""
+        "note": "Lever takes è when the ending is silent: je me lève."
       },
       {
         "prompt": "Ils ___ à la maison le dimanche. (rester, present)",
@@ -138,7 +138,7 @@
           "restent"
         ],
         "en": "They stay at home on Sundays.",
-        "note": ""
+        "note": "With ils and elles, -er verbs end in silent -ent."
       },
       {
         "prompt": "Tu ___ à quelle heure ? (rentrer, present)",
@@ -146,7 +146,437 @@
           "rentres"
         ],
         "en": "What time do you get home?",
-        "note": ""
+        "note": "With tu, -er verbs end in -es: tu rentres."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form of the verb.",
+    "items": [
+      {
+        "prompt": "Nous ___ au restaurant.",
+        "options": [
+          "mangons",
+          "mangeons",
+          "mangent"
+        ],
+        "answer": [
+          "mangeons"
+        ],
+        "en": "We eat at the restaurant.",
+        "note": "-ger verbs keep an e before -ons: nous mangeons."
+      },
+      {
+        "prompt": "Vous ___ la radio ?",
+        "options": [
+          "écoutons",
+          "écoutent",
+          "écoutez"
+        ],
+        "answer": [
+          "écoutez"
+        ],
+        "en": "Are you listening to the radio?",
+        "note": "With vous, -er verbs end in -ez."
+      },
+      {
+        "prompt": "Ils ___ beaucoup.",
+        "options": [
+          "travaillent",
+          "travaillez",
+          "travaillons"
+        ],
+        "answer": [
+          "travaillent"
+        ],
+        "en": "They work a lot.",
+        "note": "With ils and elles, -er verbs end in silent -ent."
+      },
+      {
+        "prompt": "Tu ___ la musique ?",
+        "options": [
+          "aime",
+          "aimes",
+          "aimez"
+        ],
+        "answer": [
+          "aimes"
+        ],
+        "en": "Do you like music?",
+        "note": "With tu, -er verbs end in -es: tu aimes."
+      },
+      {
+        "prompt": "Je ___ le thé.",
+        "options": [
+          "préfère",
+          "préfére",
+          "préférons"
+        ],
+        "answer": [
+          "préfère"
+        ],
+        "en": "I prefer tea.",
+        "note": "Préférer changes é to è when the ending is silent: je préfère."
+      },
+      {
+        "prompt": "Nous ___ à neuf heures.",
+        "options": [
+          "commencons",
+          "commençons",
+          "commencez"
+        ],
+        "answer": [
+          "commençons"
+        ],
+        "en": "We start at nine o'clock.",
+        "note": "-cer verbs take ç before -ons: nous commençons."
+      },
+      {
+        "prompt": "Elle ___ à Lyon.",
+        "options": [
+          "habite",
+          "habites",
+          "habitent"
+        ],
+        "answer": [
+          "habite"
+        ],
+        "en": "She lives in Lyon.",
+        "note": "With il, elle and on, -er verbs end in -e."
+      },
+      {
+        "prompt": "Vous vous ___ tôt ?",
+        "options": [
+          "lèvez",
+          "levez",
+          "lèvent"
+        ],
+        "answer": [
+          "levez"
+        ],
+        "en": "Do you get up early?",
+        "note": "Lever keeps e when the ending is heard: vous vous levez."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the present tense. Include the reflexive pronoun where there is one.",
+    "items": [
+      {
+        "prompt": "Nous (voyager) ___ en été.",
+        "answer": [
+          "voyageons"
+        ],
+        "en": "We travel in summer.",
+        "note": "-ger verbs keep an e before -ons: nous voyageons."
+      },
+      {
+        "prompt": "Vous (préférer) ___ le cinéma ou le théâtre ?",
+        "answer": [
+          "préférez"
+        ],
+        "en": "Do you prefer the cinema or the theatre?",
+        "note": "Préférer keeps é when the ending is heard: vous préférez."
+      },
+      {
+        "prompt": "Ils (préférer) ___ la mer.",
+        "answer": [
+          "préfèrent"
+        ],
+        "en": "They prefer the sea.",
+        "note": "Préférer changes é to è when the ending is silent: ils préfèrent."
+      },
+      {
+        "prompt": "Tu (se lever) ___ à quelle heure ?",
+        "answer": [
+          "te lèves"
+        ],
+        "en": "What time do you get up?",
+        "note": "Tu takes te, and lever takes è before a silent ending: tu te lèves."
+      },
+      {
+        "prompt": "Nous (se lever) ___ à six heures.",
+        "answer": [
+          "nous levons"
+        ],
+        "en": "We get up at six o'clock.",
+        "note": "Nous takes nous, and lever keeps e before -ons: nous nous levons."
+      },
+      {
+        "prompt": "Je (s'habiller) ___ vite.",
+        "answer": [
+          "m'habille"
+        ],
+        "en": "I get dressed quickly.",
+        "note": "Me becomes m' before a vowel or silent h: je m'habille."
+      },
+      {
+        "prompt": "Elles (danser) ___ bien.",
+        "answer": [
+          "dansent"
+        ],
+        "en": "They dance well.",
+        "note": "With ils and elles, -er verbs end in silent -ent."
+      },
+      {
+        "prompt": "On (regarder) ___ un film ?",
+        "answer": [
+          "regarde"
+        ],
+        "en": "Shall we watch a film?",
+        "note": "On takes the il form: on regarde."
+      },
+      {
+        "prompt": "Vous (manger) ___ à quelle heure ?",
+        "answer": [
+          "mangez"
+        ],
+        "en": "What time do you eat?",
+        "note": "-ger verbs add an e only before -ons: vous mangez."
+      },
+      {
+        "prompt": "Mes amis (étudier) ___ à Paris.",
+        "answer": [
+          "étudient"
+        ],
+        "en": "My friends study in Paris.",
+        "note": "A plural noun takes the ils form: étudi- + -ent."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Change the subject to the one in brackets, and change the verb to match.",
+    "items": [
+      {
+        "prompt": "Je mange une pomme. (nous)",
+        "answer": [
+          "Nous mangeons une pomme."
+        ],
+        "en": "We're eating an apple.",
+        "note": "-ger verbs keep an e before -ons: nous mangeons."
+      },
+      {
+        "prompt": "Il commence à huit heures. (nous)",
+        "answer": [
+          "Nous commençons à huit heures."
+        ],
+        "en": "We start at eight o'clock.",
+        "note": "-cer verbs take ç before -ons: nous commençons."
+      },
+      {
+        "prompt": "Nous préférons le café. (elle)",
+        "answer": [
+          "Elle préfère le café."
+        ],
+        "en": "She prefers coffee.",
+        "note": "Préférer changes é to è when the ending is silent: elle préfère."
+      },
+      {
+        "prompt": "J'habite à Lyon. (vous)",
+        "answer": [
+          "Vous habitez à Lyon."
+        ],
+        "en": "You live in Lyon.",
+        "note": "With vous, -er verbs end in -ez."
+      },
+      {
+        "prompt": "Tu te lèves tôt. (ils)",
+        "answer": [
+          "Ils se lèvent tôt."
+        ],
+        "en": "They get up early.",
+        "note": "Ils takes se, and the verb ends in silent -ent: ils se lèvent."
+      },
+      {
+        "prompt": "Elle parle anglais. (tu)",
+        "answer": [
+          "Tu parles anglais."
+        ],
+        "en": "You speak English.",
+        "note": "With tu, -er verbs end in -es."
+      },
+      {
+        "prompt": "Vous aimez le sport. (je)",
+        "answer": [
+          "J'aime le sport."
+        ],
+        "en": "I like sport.",
+        "note": "Je becomes j' before a vowel: j'aime."
+      },
+      {
+        "prompt": "Nous nous habillons. (je)",
+        "answer": [
+          "Je m'habille."
+        ],
+        "en": "I'm getting dressed.",
+        "note": "Je takes me, which becomes m' before a silent h: je m'habille."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous mangons une pizza.",
+        "answer": [
+          "Nous mangeons une pizza."
+        ],
+        "en": "We're eating a pizza.",
+        "note": "-ger verbs keep an e before -ons: nous mangeons."
+      },
+      {
+        "prompt": "Ils préférent la plage.",
+        "answer": [
+          "Ils préfèrent la plage."
+        ],
+        "en": "They prefer the beach.",
+        "note": "Préférer changes é to è when the ending is silent: ils préfèrent."
+      },
+      {
+        "prompt": "Je habite à Marseille.",
+        "answer": [
+          "J'habite à Marseille."
+        ],
+        "en": "I live in Marseille.",
+        "note": "Je becomes j' before a vowel or silent h: j'habite."
+      },
+      {
+        "prompt": "Tu parle français ?",
+        "answer": [
+          "Tu parles français ?"
+        ],
+        "en": "Do you speak French?",
+        "note": "With tu, -er verbs end in -es: tu parles."
+      },
+      {
+        "prompt": "Elles travaillez le samedi.",
+        "answer": [
+          "Elles travaillent le samedi."
+        ],
+        "en": "They work on Saturdays.",
+        "note": "With ils and elles, -er verbs end in -ent."
+      },
+      {
+        "prompt": "Nous commencons la leçon.",
+        "answer": [
+          "Nous commençons la leçon."
+        ],
+        "en": "We're starting the lesson.",
+        "note": "-cer verbs take ç before -ons: nous commençons."
+      },
+      {
+        "prompt": "Je lève à sept heures.",
+        "answer": [
+          "Je me lève à sept heures."
+        ],
+        "en": "I get up at seven o'clock.",
+        "note": "Se lever needs a pronoun that matches the subject: je me lève."
+      },
+      {
+        "prompt": "Vous vous lèvez tard.",
+        "answer": [
+          "Vous vous levez tard."
+        ],
+        "en": "You get up late.",
+        "note": "Lever keeps e when the ending is heard: vous vous levez."
+      },
+      {
+        "prompt": "Je me habille dans ma chambre.",
+        "answer": [
+          "Je m'habille dans ma chambre."
+        ],
+        "en": "I get dressed in my bedroom.",
+        "note": "Me becomes m' before a vowel or silent h: je m'habille."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I live in Paris.",
+        "answer": [
+          "J'habite à Paris.",
+          "J'habite Paris."
+        ],
+        "note": "Je becomes j' before a silent h: j'habite."
+      },
+      {
+        "prompt": "We eat at home.",
+        "answer": [
+          "Nous mangeons à la maison.",
+          "On mange à la maison."
+        ],
+        "note": "-ger verbs keep an e before -ons: nous mangeons."
+      },
+      {
+        "prompt": "Do you like sport?",
+        "answer": [
+          "Tu aimes le sport ?",
+          "Est-ce que tu aimes le sport ?",
+          "Aimes-tu le sport ?",
+          "Vous aimez le sport ?",
+          "Est-ce que vous aimez le sport ?",
+          "Aimez-vous le sport ?"
+        ],
+        "note": "Tu aimes or vous aimez; use le for things in general."
+      },
+      {
+        "prompt": "They prefer tea.",
+        "answer": [
+          "Ils préfèrent le thé.",
+          "Elles préfèrent le thé."
+        ],
+        "note": "Préférer changes é to è when the ending is silent: ils préfèrent."
+      },
+      {
+        "prompt": "I get up at six o'clock.",
+        "answer": [
+          "Je me lève à six heures.",
+          "Je me lève à 6 heures.",
+          "Je me lève à 6 h."
+        ],
+        "note": "Se lever: je me lève, with è before the silent ending."
+      },
+      {
+        "prompt": "We're starting the lesson.",
+        "answer": [
+          "Nous commençons la leçon.",
+          "On commence la leçon."
+        ],
+        "note": "-cer verbs take ç before -ons: nous commençons."
+      },
+      {
+        "prompt": "She's watching a film.",
+        "answer": [
+          "Elle regarde un film."
+        ],
+        "note": "One French form covers she watches and she's watching: elle regarde."
+      },
+      {
+        "prompt": "You work a lot.",
+        "answer": [
+          "Tu travailles beaucoup.",
+          "Vous travaillez beaucoup."
+        ],
+        "note": "Tu travailles, or vous travaillez."
+      },
+      {
+        "prompt": "I'm getting dressed.",
+        "answer": [
+          "Je m'habille."
+        ],
+        "note": "Me becomes m' before a silent h: je m'habille."
       }
     ]
   }

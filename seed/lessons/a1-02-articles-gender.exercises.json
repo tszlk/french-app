@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with le, la, l', les, un, une or des.",
     "items": [
       {
         "prompt": "___ livre est sur la table. (the)",
@@ -10,7 +10,7 @@
           "le"
         ],
         "en": "The book is on the table.",
-        "note": ""
+        "note": "Livre is masculine: le livre."
       },
       {
         "prompt": "___ fenêtre est grande. (the)",
@@ -18,7 +18,7 @@
           "la"
         ],
         "en": "The window is big.",
-        "note": ""
+        "note": "Fenêtre is feminine: la fenêtre."
       },
       {
         "prompt": "___ école est à Lyon. (the)",
@@ -26,7 +26,7 @@
           "l'"
         ],
         "en": "The school is in Lyon.",
-        "note": ""
+        "note": "Le and la become l' before a vowel: l'école (feminine)."
       },
       {
         "prompt": "___ élèves sont dans la classe. (the)",
@@ -34,7 +34,7 @@
           "les"
         ],
         "en": "The pupils are in the classroom.",
-        "note": ""
+        "note": "Les is the plural of le, la and l'."
       },
       {
         "prompt": "C'est ___ stylo. (a)",
@@ -42,7 +42,7 @@
           "un"
         ],
         "en": "It's a pen.",
-        "note": ""
+        "note": "Stylo is masculine: un stylo."
       },
       {
         "prompt": "J'ai ___ question. (a)",
@@ -50,7 +50,7 @@
           "une"
         ],
         "en": "I have a question.",
-        "note": ""
+        "note": "Nouns ending in -tion are feminine: une question."
       },
       {
         "prompt": "Il y a ___ chaises dans la classe. (some)",
@@ -58,7 +58,7 @@
           "des"
         ],
         "en": "There are some chairs in the classroom.",
-        "note": ""
+        "note": "Des is the plural of un and une; French never drops it."
       },
       {
         "prompt": "___ ordinateur est sur le bureau. (the)",
@@ -66,7 +66,7 @@
           "l'"
         ],
         "en": "The computer is on the desk.",
-        "note": ""
+        "note": "Le becomes l' before a vowel: l'ordinateur (masculine)."
       },
       {
         "prompt": "Tu as ___ gomme ? (a)",
@@ -74,7 +74,7 @@
           "une"
         ],
         "en": "Do you have a rubber?",
-        "note": ""
+        "note": "Gomme is feminine: une gomme."
       },
       {
         "prompt": "Regarde ___ tableau ! (the)",
@@ -82,7 +82,7 @@
           "le"
         ],
         "en": "Look at the board!",
-        "note": ""
+        "note": "Nouns ending in -eau are usually masculine: le tableau."
       },
       {
         "prompt": "Il y a ___ livres sur la chaise. (some)",
@@ -90,7 +90,7 @@
           "des"
         ],
         "en": "There are some books on the chair.",
-        "note": ""
+        "note": "Des is the plural of un and une; French never drops it."
       },
       {
         "prompt": "J'aime ___ musique. (the)",
@@ -98,7 +98,7 @@
           "la"
         ],
         "en": "I like music.",
-        "note": ""
+        "note": "Use le, la, les for things in general: j'aime la musique."
       },
       {
         "prompt": "C'est ___ homme très gentil. (a)",
@@ -106,7 +106,7 @@
           "un"
         ],
         "en": "He's a very kind man.",
-        "note": ""
+        "note": "Homme is masculine; un and une never shorten before a vowel."
       },
       {
         "prompt": "___ porte est fermée. (the)",
@@ -114,7 +114,7 @@
           "la"
         ],
         "en": "The door is closed.",
-        "note": ""
+        "note": "Porte is feminine: la porte."
       },
       {
         "prompt": "Voici ___ cahiers de Paul. (the)",
@@ -122,7 +122,7 @@
           "les"
         ],
         "en": "Here are Paul's notebooks.",
-        "note": ""
+        "note": "Les is the plural 'the', for masculine and feminine nouns."
       },
       {
         "prompt": "Il y a ___ dictionnaire sur la table. (a)",
@@ -130,7 +130,336 @@
           "un"
         ],
         "en": "There's a dictionary on the table.",
-        "note": ""
+        "note": "Dictionnaire is masculine: un dictionnaire."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right article or noun.",
+    "items": [
+      {
+        "prompt": "C'est ___ télévision.",
+        "options": [
+          "un",
+          "une",
+          "des"
+        ],
+        "answer": [
+          "une"
+        ],
+        "en": "It's a television.",
+        "note": "Nouns ending in -sion are feminine: une télévision."
+      },
+      {
+        "prompt": "___ eau est froide.",
+        "options": [
+          "Le",
+          "La",
+          "L'"
+        ],
+        "answer": [
+          "L'"
+        ],
+        "en": "The water is cold.",
+        "note": "Eau is feminine, but la becomes l' before a vowel: l'eau."
+      },
+      {
+        "prompt": "J'aime ___ été.",
+        "options": [
+          "le",
+          "la",
+          "l'"
+        ],
+        "answer": [
+          "l'"
+        ],
+        "en": "I like summer.",
+        "note": "Été is masculine, but le becomes l' before a vowel: l'été."
+      },
+      {
+        "prompt": "Attends ___ moment !",
+        "options": [
+          "un",
+          "une"
+        ],
+        "answer": [
+          "un"
+        ],
+        "en": "Wait a moment!",
+        "note": "Nouns ending in -ment are usually masculine: un moment."
+      },
+      {
+        "prompt": "___ homme est dans le jardin.",
+        "options": [
+          "Le",
+          "La",
+          "L'"
+        ],
+        "answer": [
+          "L'"
+        ],
+        "en": "The man is in the garden.",
+        "note": "Le becomes l' before a silent h: l'homme."
+      },
+      {
+        "prompt": "C'est ___ étudiante.",
+        "options": [
+          "un",
+          "une"
+        ],
+        "answer": [
+          "une"
+        ],
+        "en": "She's a student.",
+        "note": "People usually follow their sex: une étudiante."
+      },
+      {
+        "prompt": "Il y a ___ enfants dans le jardin.",
+        "options": [
+          "un",
+          "des",
+          "le"
+        ],
+        "answer": [
+          "des"
+        ],
+        "en": "There are children in the garden.",
+        "note": "Des is the plural of un and une; French never drops it."
+      },
+      {
+        "prompt": "J'aime ___ chats.",
+        "options": [
+          "des",
+          "le",
+          "les"
+        ],
+        "answer": [
+          "les"
+        ],
+        "en": "I like cats.",
+        "note": "Use le, la, les for things in general: j'aime les chats."
+      },
+      {
+        "prompt": "Il y a deux ___ dans la classe.",
+        "options": [
+          "tableau",
+          "tableaus",
+          "tableaux"
+        ],
+        "answer": [
+          "tableaux"
+        ],
+        "en": "There are two boards in the classroom.",
+        "note": "Nouns ending in -eau add -x in the plural: les tableaux."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make the noun plural, and change its article too.",
+    "items": [
+      {
+        "prompt": "J'ai un livre.",
+        "answer": [
+          "J'ai des livres."
+        ],
+        "en": "I have some books.",
+        "note": "Un becomes des in the plural; add a silent -s to the noun."
+      },
+      {
+        "prompt": "Il y a une chaise ici.",
+        "answer": [
+          "Il y a des chaises ici."
+        ],
+        "en": "There are some chairs here.",
+        "note": "Une becomes des in the plural; add a silent -s to the noun."
+      },
+      {
+        "prompt": "Regarde la photo !",
+        "answer": [
+          "Regarde les photos !"
+        ],
+        "en": "Look at the photos!",
+        "note": "La becomes les in the plural; add a silent -s to the noun."
+      },
+      {
+        "prompt": "Voici un tableau.",
+        "answer": [
+          "Voici des tableaux."
+        ],
+        "en": "Here are some boards.",
+        "note": "Nouns ending in -eau add -x in the plural; un becomes des."
+      },
+      {
+        "prompt": "Voici l'école.",
+        "answer": [
+          "Voici les écoles."
+        ],
+        "en": "Here are the schools.",
+        "note": "L' becomes les in the plural; add a silent -s to the noun."
+      },
+      {
+        "prompt": "J'ai une question.",
+        "answer": [
+          "J'ai des questions."
+        ],
+        "en": "I have some questions.",
+        "note": "Une becomes des in the plural; add a silent -s to the noun."
+      },
+      {
+        "prompt": "Il y a un bureau ici.",
+        "answer": [
+          "Il y a des bureaux ici."
+        ],
+        "en": "There are some desks here.",
+        "note": "Nouns ending in -eau add -x in the plural; un becomes des."
+      },
+      {
+        "prompt": "Regarde l'homme !",
+        "answer": [
+          "Regarde les hommes !"
+        ],
+        "en": "Look at the men!",
+        "note": "L' becomes les in the plural; add a silent -s to the noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le école est grande.",
+        "answer": [
+          "L'école est grande."
+        ],
+        "en": "The school is big.",
+        "note": "Le and la become l' before a vowel."
+      },
+      {
+        "prompt": "J'ai un question.",
+        "answer": [
+          "J'ai une question."
+        ],
+        "en": "I have a question.",
+        "note": "Nouns ending in -tion are feminine: une question."
+      },
+      {
+        "prompt": "Il y a stylos sur la table.",
+        "answer": [
+          "Il y a des stylos sur la table."
+        ],
+        "en": "There are pens on the table.",
+        "note": "French never drops des, even when English drops 'some'."
+      },
+      {
+        "prompt": "Il y a deux bureaus ici.",
+        "answer": [
+          "Il y a deux bureaux ici."
+        ],
+        "en": "There are two desks here.",
+        "note": "Nouns ending in -eau add -x in the plural: bureaux."
+      },
+      {
+        "prompt": "Le eau est froide.",
+        "answer": [
+          "L'eau est froide."
+        ],
+        "en": "The water is cold.",
+        "note": "Eau is feminine, and la becomes l' before a vowel: l'eau."
+      },
+      {
+        "prompt": "Le télévision est dans le salon.",
+        "answer": [
+          "La télévision est dans le salon."
+        ],
+        "en": "The television is in the living room.",
+        "note": "Nouns ending in -sion are feminine: la télévision."
+      },
+      {
+        "prompt": "J'aime le musique.",
+        "answer": [
+          "J'aime la musique."
+        ],
+        "en": "I like music.",
+        "note": "Musique is feminine: la musique."
+      },
+      {
+        "prompt": "Le santé est importante.",
+        "answer": [
+          "La santé est importante."
+        ],
+        "en": "Health is important.",
+        "note": "Most nouns ending in -té are feminine: la santé."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "There are pens on the table.",
+        "answer": [
+          "Il y a des stylos sur la table."
+        ],
+        "note": "French never drops des, even when English has no 'some'."
+      },
+      {
+        "prompt": "I like coffee.",
+        "answer": [
+          "J'aime le café."
+        ],
+        "note": "Use le, la, les for things in general."
+      },
+      {
+        "prompt": "The water is cold.",
+        "answer": [
+          "L'eau est froide."
+        ],
+        "note": "Eau is feminine, and la becomes l' before a vowel."
+      },
+      {
+        "prompt": "Here is the school.",
+        "answer": [
+          "Voici l'école.",
+          "Voilà l'école."
+        ],
+        "note": "École is feminine; la becomes l' before a vowel."
+      },
+      {
+        "prompt": "The offices are in Paris.",
+        "answer": [
+          "Les bureaux sont à Paris."
+        ],
+        "note": "Nouns ending in -eau add -x in the plural: les bureaux."
+      },
+      {
+        "prompt": "There's a man in the garden.",
+        "answer": [
+          "Il y a un homme dans le jardin."
+        ],
+        "note": "Homme is masculine: un homme."
+      },
+      {
+        "prompt": "I like summer.",
+        "answer": [
+          "J'aime l'été."
+        ],
+        "note": "Été is masculine, but le becomes l' before a vowel."
+      },
+      {
+        "prompt": "The television is in the living room.",
+        "answer": [
+          "La télévision est dans le salon.",
+          "La télé est dans le salon."
+        ],
+        "note": "Nouns ending in -sion are feminine: la télévision."
       }
     ]
   }

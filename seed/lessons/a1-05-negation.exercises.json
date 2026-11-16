@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each negative sentence with the missing word.",
     "items": [
       {
         "prompt": "Je ne parle ___ allemand. (not)",
@@ -10,7 +10,7 @@
           "pas"
         ],
         "en": "I don't speak German.",
-        "note": ""
+        "note": "Ne goes before the verb and pas after it."
       },
       {
         "prompt": "Il ne mange ___ de viande. (never)",
@@ -18,7 +18,7 @@
           "jamais"
         ],
         "en": "He never eats meat.",
-        "note": ""
+        "note": "Ne ... jamais means never; jamais takes the place of pas."
       },
       {
         "prompt": "Je n'habite ___ à Paris. (no longer)",
@@ -26,7 +26,7 @@
           "plus"
         ],
         "en": "I don't live in Paris any more.",
-        "note": ""
+        "note": "Ne ... plus means no longer, not any more."
       },
       {
         "prompt": "Elle ne comprend ___. (nothing)",
@@ -34,7 +34,7 @@
           "rien"
         ],
         "en": "She doesn't understand anything.",
-        "note": ""
+        "note": "Ne ... rien means nothing, not anything."
       },
       {
         "prompt": "Il n'y a ___ dans la classe. (nobody)",
@@ -42,7 +42,7 @@
           "personne"
         ],
         "en": "There's nobody in the classroom.",
-        "note": ""
+        "note": "Ne ... personne means nobody, not anybody."
       },
       {
         "prompt": "Je n'ai pas ___ voiture. (une)",
@@ -50,7 +50,7 @@
           "de"
         ],
         "en": "I don't have a car.",
-        "note": ""
+        "note": "After a negative, un, une and des become de."
       },
       {
         "prompt": "Nous n'avons pas ___ enfants. (des)",
@@ -58,7 +58,7 @@
           "d'"
         ],
         "en": "We don't have any children.",
-        "note": ""
+        "note": "After a negative, des becomes de, or d' before a vowel."
       },
       {
         "prompt": "Ils ne boivent pas ___ lait. (du)",
@@ -66,7 +66,7 @@
           "de"
         ],
         "en": "They don't drink milk.",
-        "note": ""
+        "note": "After a negative, du, de la and de l' become de."
       },
       {
         "prompt": "Ce n'est pas ___ stylo. (un)",
@@ -74,7 +74,7 @@
           "un"
         ],
         "en": "It's not a pen.",
-        "note": ""
+        "note": "After être, un and une don't change: ce n'est pas un stylo."
       },
       {
         "prompt": "Je ___ suis pas fatigué. (not)",
@@ -82,7 +82,7 @@
           "ne"
         ],
         "en": "I'm not tired.",
-        "note": ""
+        "note": "Ne goes before the verb and pas after it."
       },
       {
         "prompt": "Elle ___ est pas française. (not)",
@@ -90,7 +90,7 @@
           "n'"
         ],
         "en": "She isn't French.",
-        "note": ""
+        "note": "Ne becomes n' before a vowel: elle n'est pas."
       },
       {
         "prompt": "Je ne suis pas ___ content. (at all)",
@@ -98,7 +98,7 @@
           "du tout"
         ],
         "en": "I'm not happy at all.",
-        "note": ""
+        "note": "Pas du tout means not at all."
       },
       {
         "prompt": "Il n'est pas ___ là. (yet)",
@@ -106,7 +106,7 @@
           "encore"
         ],
         "en": "He isn't here yet.",
-        "note": ""
+        "note": "Pas encore means not yet."
       },
       {
         "prompt": "Ils ne regardent ___ la télé. (never)",
@@ -114,7 +114,7 @@
           "jamais"
         ],
         "en": "They never watch TV.",
-        "note": ""
+        "note": "Ne ... jamais means never; jamais takes the place of pas."
       },
       {
         "prompt": "Je n'aime pas le café. — Moi non ___. (neither)",
@@ -122,7 +122,7 @@
           "plus"
         ],
         "en": "I don't like coffee. — Me neither.",
-        "note": ""
+        "note": "Moi non plus means me neither: it agrees with a negative."
       },
       {
         "prompt": "Vous ne travaillez ___ le dimanche ? (not)",
@@ -130,7 +130,481 @@
           "pas"
         ],
         "en": "Don't you work on Sundays?",
-        "note": ""
+        "note": "Ne goes before the verb and pas after it."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Je n'ai pas ___ chien.",
+        "options": [
+          "un",
+          "de",
+          "le"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "I don't have a dog.",
+        "note": "After a negative, un, une and des become de."
+      },
+      {
+        "prompt": "Ce n'est pas ___ chat.",
+        "options": [
+          "de",
+          "un",
+          "du"
+        ],
+        "answer": [
+          "un"
+        ],
+        "en": "It isn't a cat.",
+        "note": "After être, un and une don't change: ce n'est pas un chat."
+      },
+      {
+        "prompt": "Je n'aime pas ___ café.",
+        "options": [
+          "de",
+          "du",
+          "le"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "I don't like coffee.",
+        "note": "Le, la and les don't change after a negative."
+      },
+      {
+        "prompt": "Il n'y a pas ___ élèves.",
+        "options": [
+          "des",
+          "d'",
+          "de"
+        ],
+        "answer": [
+          "d'"
+        ],
+        "en": "There are no pupils.",
+        "note": "After a negative, des becomes de, or d' before a vowel."
+      },
+      {
+        "prompt": "Tu ___ écoutes pas.",
+        "options": [
+          "ne",
+          "n'",
+          "pas"
+        ],
+        "answer": [
+          "n'"
+        ],
+        "en": "You're not listening.",
+        "note": "Ne becomes n' before a vowel: tu n'écoutes pas."
+      },
+      {
+        "prompt": "Nous ne mangeons pas ___ pain.",
+        "options": [
+          "du",
+          "de"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "We don't eat bread.",
+        "note": "After a negative, du and de la become de."
+      },
+      {
+        "prompt": "Il ___ habite plus ici.",
+        "options": [
+          "ne",
+          "n'"
+        ],
+        "answer": [
+          "n'"
+        ],
+        "en": "He doesn't live here any more.",
+        "note": "Ne becomes n' before a vowel or silent h."
+      },
+      {
+        "prompt": "Tu ___ lèves pas ?",
+        "options": [
+          "te ne",
+          "ne te"
+        ],
+        "answer": [
+          "ne te"
+        ],
+        "en": "Aren't you getting up?",
+        "note": "With a reflexive verb, ne goes before the pronoun."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make each sentence negative with ne ... pas.",
+    "items": [
+      {
+        "prompt": "J'ai un chat.",
+        "answer": [
+          "Je n'ai pas de chat."
+        ],
+        "en": "I don't have a cat.",
+        "note": "Ne becomes n' before a vowel, and un becomes de after a negative."
+      },
+      {
+        "prompt": "Il parle anglais.",
+        "answer": [
+          "Il ne parle pas anglais."
+        ],
+        "en": "He doesn't speak English.",
+        "note": "Ne goes before the verb and pas after it."
+      },
+      {
+        "prompt": "Nous sommes en retard.",
+        "answer": [
+          "Nous ne sommes pas en retard."
+        ],
+        "en": "We're not late.",
+        "note": "Ne goes before the verb and pas after it."
+      },
+      {
+        "prompt": "Tu aimes le thé.",
+        "answer": [
+          "Tu n'aimes pas le thé."
+        ],
+        "en": "You don't like tea.",
+        "note": "Ne becomes n' before a vowel; le doesn't change."
+      },
+      {
+        "prompt": "Il y a des élèves dans la classe.",
+        "answer": [
+          "Il n'y a pas d'élèves dans la classe."
+        ],
+        "en": "There are no pupils in the classroom.",
+        "note": "Il y a becomes il n'y a pas; des becomes d' before a vowel."
+      },
+      {
+        "prompt": "C'est une table.",
+        "answer": [
+          "Ce n'est pas une table."
+        ],
+        "en": "It's not a table.",
+        "note": "C'est becomes ce n'est pas; after être, une doesn't change."
+      },
+      {
+        "prompt": "Elle se lève à six heures.",
+        "answer": [
+          "Elle ne se lève pas à six heures."
+        ],
+        "en": "She doesn't get up at six o'clock.",
+        "note": "With a reflexive verb, ne goes before the pronoun."
+      },
+      {
+        "prompt": "Vous avez une voiture.",
+        "answer": [
+          "Vous n'avez pas de voiture."
+        ],
+        "en": "You don't have a car.",
+        "note": "After a negative, une becomes de."
+      },
+      {
+        "prompt": "Ils mangent de la viande.",
+        "answer": [
+          "Ils ne mangent pas de viande."
+        ],
+        "en": "They don't eat meat.",
+        "note": "After a negative, de la becomes de."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a negative sentence.",
+    "items": [
+      {
+        "prompt": "pas / ne / il / travaille / samedi / le",
+        "options": [
+          "pas",
+          "ne",
+          "il",
+          "travaille",
+          "samedi",
+          "le"
+        ],
+        "answer": [
+          "Il ne travaille pas le samedi.",
+          "Le samedi il ne travaille pas."
+        ],
+        "en": "He doesn't work on Saturdays.",
+        "note": "Ne goes before the verb and pas after it."
+      },
+      {
+        "prompt": "jamais / elle / thé / de / boit / ne",
+        "options": [
+          "jamais",
+          "elle",
+          "thé",
+          "de",
+          "boit",
+          "ne"
+        ],
+        "answer": [
+          "Elle ne boit jamais de thé."
+        ],
+        "en": "She never drinks tea.",
+        "note": "Ne ... jamais goes around the verb; du becomes de."
+      },
+      {
+        "prompt": "plus / n'habitent / Lyon / à / ils",
+        "options": [
+          "plus",
+          "n'habitent",
+          "Lyon",
+          "à",
+          "ils"
+        ],
+        "answer": [
+          "Ils n'habitent plus à Lyon."
+        ],
+        "en": "They don't live in Lyon any more.",
+        "note": "Ne ... plus means not any more; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "rien / ne / manges / tu",
+        "options": [
+          "rien",
+          "ne",
+          "manges",
+          "tu"
+        ],
+        "answer": [
+          "Tu ne manges rien ?"
+        ],
+        "en": "Aren't you eating anything?",
+        "note": "Ne ... rien goes around the verb: tu ne manges rien."
+      },
+      {
+        "prompt": "personne / il / ici / n'y / a",
+        "options": [
+          "personne",
+          "il",
+          "ici",
+          "n'y",
+          "a"
+        ],
+        "answer": [
+          "Il n'y a personne ici."
+        ],
+        "en": "There's nobody here.",
+        "note": "Il y a becomes il n'y a; personne takes the place of pas."
+      },
+      {
+        "prompt": "pas / nous / levons / nous / ne / tôt",
+        "options": [
+          "pas",
+          "nous",
+          "levons",
+          "nous",
+          "ne",
+          "tôt"
+        ],
+        "answer": [
+          "Nous ne nous levons pas tôt."
+        ],
+        "en": "We don't get up early.",
+        "note": "With a reflexive verb, ne goes before the pronoun."
+      },
+      {
+        "prompt": "pas / ce / un / n'est / livre",
+        "options": [
+          "pas",
+          "ce",
+          "un",
+          "n'est",
+          "livre"
+        ],
+        "answer": [
+          "Ce n'est pas un livre."
+        ],
+        "en": "It's not a book.",
+        "note": "After être, un and une don't change."
+      },
+      {
+        "prompt": "pas / n'aime / le / elle / chocolat",
+        "options": [
+          "pas",
+          "n'aime",
+          "le",
+          "elle",
+          "chocolat"
+        ],
+        "answer": [
+          "Elle n'aime pas le chocolat."
+        ],
+        "en": "She doesn't like chocolate.",
+        "note": "Le, la and les don't change after a negative."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je n'ai pas un frère.",
+        "answer": [
+          "Je n'ai pas de frère."
+        ],
+        "en": "I don't have a brother.",
+        "note": "After a negative, un, une and des become de."
+      },
+      {
+        "prompt": "Il ne parle anglais.",
+        "answer": [
+          "Il ne parle pas anglais."
+        ],
+        "en": "He doesn't speak English.",
+        "note": "Ne needs pas after the verb."
+      },
+      {
+        "prompt": "Je ne aime pas le poisson.",
+        "answer": [
+          "Je n'aime pas le poisson."
+        ],
+        "en": "I don't like fish.",
+        "note": "Ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Ce n'est pas de chaise.",
+        "answer": [
+          "Ce n'est pas une chaise."
+        ],
+        "en": "It's not a chair.",
+        "note": "After être, un and une don't change to de."
+      },
+      {
+        "prompt": "Je n'aime pas de café.",
+        "answer": [
+          "Je n'aime pas le café."
+        ],
+        "en": "I don't like coffee.",
+        "note": "Le, la and les don't change after a negative."
+      },
+      {
+        "prompt": "Elle ne mange pas du pain.",
+        "answer": [
+          "Elle ne mange pas de pain."
+        ],
+        "en": "She doesn't eat bread.",
+        "note": "After a negative, du and de la become de."
+      },
+      {
+        "prompt": "Je me ne lève pas tôt.",
+        "answer": [
+          "Je ne me lève pas tôt."
+        ],
+        "en": "I don't get up early.",
+        "note": "With a reflexive verb, ne goes before the pronoun."
+      },
+      {
+        "prompt": "Il ne y a personne.",
+        "answer": [
+          "Il n'y a personne."
+        ],
+        "en": "There's nobody there.",
+        "note": "Ne becomes n' before a vowel: il n'y a."
+      },
+      {
+        "prompt": "Il n'y a pas des chaises.",
+        "answer": [
+          "Il n'y a pas de chaises."
+        ],
+        "en": "There aren't any chairs.",
+        "note": "After a negative, des becomes de."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Write the full negative with ne.",
+    "items": [
+      {
+        "prompt": "I don't have a dog.",
+        "answer": [
+          "Je n'ai pas de chien."
+        ],
+        "note": "After a negative, un becomes de: pas de chien."
+      },
+      {
+        "prompt": "She never watches TV.",
+        "answer": [
+          "Elle ne regarde jamais la télé.",
+          "Elle ne regarde jamais la télévision."
+        ],
+        "note": "Ne ... jamais means never; la doesn't change after a negative."
+      },
+      {
+        "prompt": "We don't live in Lyon any more.",
+        "answer": [
+          "Nous n'habitons plus à Lyon.",
+          "On n'habite plus à Lyon.",
+          "Nous n'habitons plus Lyon.",
+          "On n'habite plus Lyon."
+        ],
+        "note": "Ne ... plus means not any more; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "I don't understand anything.",
+        "answer": [
+          "Je ne comprends rien."
+        ],
+        "note": "Ne ... rien means not anything."
+      },
+      {
+        "prompt": "There's nobody at home.",
+        "answer": [
+          "Il n'y a personne à la maison."
+        ],
+        "note": "Ne ... personne means nobody: il n'y a personne."
+      },
+      {
+        "prompt": "That's not a car.",
+        "answer": [
+          "Ce n'est pas une voiture."
+        ],
+        "note": "After être, une doesn't change: ce n'est pas une voiture."
+      },
+      {
+        "prompt": "We don't speak German.",
+        "answer": [
+          "Nous ne parlons pas allemand.",
+          "On ne parle pas allemand.",
+          "Nous ne parlons pas l'allemand.",
+          "On ne parle pas l'allemand."
+        ],
+        "note": "Ne goes before the verb and pas after it."
+      },
+      {
+        "prompt": "They aren't ready yet.",
+        "answer": [
+          "Ils ne sont pas encore prêts.",
+          "Elles ne sont pas encore prêtes."
+        ],
+        "note": "Pas encore means not yet."
+      },
+      {
+        "prompt": "He doesn't get up early.",
+        "answer": [
+          "Il ne se lève pas tôt."
+        ],
+        "note": "With a reflexive verb, ne goes before the pronoun."
       }
     ]
   }
