@@ -419,7 +419,7 @@ The user message holds the lesson Markdown, the type, its instruction, and the t
 
 **Blind answers.** System prompt, with `temperature 0`:
 
-> Answer each item of this French exercise. Reply ONLY with JSON {"answers":[one answer per item, in order]}.
+> Answer each item of this French exercise. Reply ONLY with JSON {"answers":[one answer per item, in order]}. Give one complete answer per item: no brackets, slashes or alternative forms.
 
 **Choosing items.** An item is kept when `itemShapeErrors` is empty and `checkAnswer(blind, item.answer, { lang: 'fr' }).verdict === 'correct'`. Return the first 6 kept.
 
