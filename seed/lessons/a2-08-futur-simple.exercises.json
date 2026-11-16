@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Put the verb in brackets into the futur simple.",
     "items": [
       {
         "prompt": "Demain, il ___ toute la journée. (pleuvoir, futur simple)",
@@ -10,7 +10,7 @@
           "pleuvra"
         ],
         "en": "Tomorrow it will rain all day.",
-        "note": ""
+        "note": "Pleuvoir has an irregular future: il pleuvra."
       },
       {
         "prompt": "Il ___ beau ce week-end sur la côte. (faire, futur simple)",
@@ -18,7 +18,7 @@
           "fera"
         ],
         "en": "The weather will be nice on the coast this weekend.",
-        "note": ""
+        "note": "Faire has the future stem fer-: il fera beau."
       },
       {
         "prompt": "Nous ___ à la montagne en juillet. (aller, futur simple)",
@@ -26,7 +26,7 @@
           "irons"
         ],
         "en": "We'll go to the mountains in July.",
-        "note": ""
+        "note": "Aller has the future stem ir-: nous irons."
       },
       {
         "prompt": "Tu ___ la mer depuis l'hôtel. (voir, futur simple)",
@@ -34,7 +34,7 @@
           "verras"
         ],
         "en": "You'll see the sea from the hotel.",
-        "note": ""
+        "note": "Voir has the future stem verr-: tu verras."
       },
       {
         "prompt": "Les enfants ___ dans le jardin. (jouer, futur simple)",
@@ -42,7 +42,7 @@
           "joueront"
         ],
         "en": "The children will play in the garden.",
-        "note": ""
+        "note": "Regular verbs add the endings to the infinitive: ils joueront."
       },
       {
         "prompt": "Le ciel ___ nuageux demain matin. (être, futur simple)",
@@ -50,7 +50,7 @@
           "sera"
         ],
         "en": "The sky will be cloudy tomorrow morning.",
-        "note": ""
+        "note": "Être has the future stem ser-: il sera."
       },
       {
         "prompt": "Vous ___ le temps de vous promener. (avoir, futur simple)",
@@ -58,7 +58,7 @@
           "aurez"
         ],
         "en": "You'll have time to go for a walk.",
-        "note": ""
+        "note": "Avoir has the future stem aur-: vous aurez."
       },
       {
         "prompt": "Je ___ une promenade en forêt. (faire, futur simple)",
@@ -66,7 +66,7 @@
           "ferai"
         ],
         "en": "I'll go for a walk in the forest.",
-        "note": ""
+        "note": "Faire has the future stem fer-, and je takes -ai: je ferai."
       },
       {
         "prompt": "On ___ partir tôt à cause de l'orage. (devoir, futur simple)",
@@ -74,7 +74,7 @@
           "devra"
         ],
         "en": "We'll have to leave early because of the storm.",
-        "note": ""
+        "note": "Devoir has the future stem devr-: on devra."
       },
       {
         "prompt": "Elles ___ au lac samedi. (venir, futur simple)",
@@ -82,7 +82,7 @@
           "viendront"
         ],
         "en": "They'll come to the lake on Saturday.",
-        "note": ""
+        "note": "Venir has the future stem viendr-: elles viendront."
       },
       {
         "prompt": "Il ___ prendre un manteau. (falloir, futur simple)",
@@ -90,7 +90,7 @@
           "faudra"
         ],
         "en": "You'll need to take a coat.",
-        "note": ""
+        "note": "Il faut becomes il faudra in the future."
       },
       {
         "prompt": "Nous ___ les étoiles cette nuit. (regarder, futur simple)",
@@ -98,7 +98,7 @@
           "regarderons"
         ],
         "en": "We'll look at the stars tonight.",
-        "note": ""
+        "note": "Regular -er verbs keep the whole infinitive and add the ending: nous regarderons."
       },
       {
         "prompt": "Je t'___ ce soir. (appeler, futur simple)",
@@ -106,7 +106,7 @@
           "appellerai"
         ],
         "en": "I'll call you this evening.",
-        "note": ""
+        "note": "Appeler doubles the l in the future: j'appellerai."
       },
       {
         "prompt": "Tu ___ venir avec nous à la plage ? (pouvoir, futur simple)",
@@ -114,7 +114,7 @@
           "pourras"
         ],
         "en": "Will you be able to come to the beach with us?",
-        "note": ""
+        "note": "Pouvoir has the future stem pourr-: tu pourras."
       },
       {
         "prompt": "Il y ___ du vent sur la côte. (avoir, futur simple)",
@@ -122,7 +122,7 @@
           "aura"
         ],
         "en": "It will be windy on the coast.",
-        "note": ""
+        "note": "Il y a becomes il y aura in the future."
       },
       {
         "prompt": "Je ___ le train de midi. (prendre, futur simple)",
@@ -130,7 +130,7 @@
           "prendrai"
         ],
         "en": "I'll take the midday train.",
-        "note": ""
+        "note": "-re verbs drop the final e before the ending: prendre → je prendrai."
       },
       {
         "prompt": "Ils ___ des fleurs au marché. (acheter, futur simple)",
@@ -138,7 +138,418 @@
           "achèteront"
         ],
         "en": "They'll buy some flowers at the market.",
-        "note": ""
+        "note": "Acheter takes a grave accent in the future: ils achèteront."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right future form.",
+    "items": [
+      {
+        "prompt": "Tu ___ le résultat lundi.",
+        "options": [
+          "savras",
+          "sauras",
+          "saveras"
+        ],
+        "answer": [
+          "sauras"
+        ],
+        "en": "You'll know the result on Monday.",
+        "note": "Savoir has the future stem saur-: tu sauras."
+      },
+      {
+        "prompt": "Ils ne ___ pas venir.",
+        "options": [
+          "voudront",
+          "vouleront",
+          "vouldront"
+        ],
+        "answer": [
+          "voudront"
+        ],
+        "en": "They won't want to come.",
+        "note": "Vouloir has the future stem voudr-: ils voudront."
+      },
+      {
+        "prompt": "Je ___ chez toi vers huit heures.",
+        "options": [
+          "passrai",
+          "passerai"
+        ],
+        "answer": [
+          "passerai"
+        ],
+        "en": "I'll come round to yours at about eight.",
+        "note": "Regular -er verbs keep the whole infinitive: passer → je passerai."
+      },
+      {
+        "prompt": "Nous ___ le travail avant midi.",
+        "options": [
+          "finerons",
+          "finrons",
+          "finirons"
+        ],
+        "answer": [
+          "finirons"
+        ],
+        "en": "We'll finish the work before noon.",
+        "note": "-ir verbs keep the whole infinitive: finir → nous finirons."
+      },
+      {
+        "prompt": "Elle ___ la réponse demain.",
+        "options": [
+          "écrira",
+          "écrirera",
+          "écrivera"
+        ],
+        "answer": [
+          "écrira"
+        ],
+        "en": "She'll write the answer tomorrow.",
+        "note": "-re verbs drop the final e: écrire → elle écrira."
+      },
+      {
+        "prompt": "Vous ___ fatigués après le voyage.",
+        "options": [
+          "aurez",
+          "serez",
+          "êterez"
+        ],
+        "answer": [
+          "serez"
+        ],
+        "en": "You'll be tired after the journey.",
+        "note": "Être has the future stem ser-: vous serez."
+      },
+      {
+        "prompt": "Mes amis ___ en retard.",
+        "options": [
+          "arriverons",
+          "arriveront",
+          "arrivront"
+        ],
+        "answer": [
+          "arriveront"
+        ],
+        "en": "My friends will be late.",
+        "note": "Ils and elles take the ending -ont: ils arriveront."
+      },
+      {
+        "prompt": "J'___ un nouveau téléphone.",
+        "options": [
+          "acheterai",
+          "achètrai",
+          "achèterai"
+        ],
+        "answer": [
+          "achèterai"
+        ],
+        "en": "I'll buy a new phone.",
+        "note": "Acheter takes a grave accent in the future: j'achèterai."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Conjugate the verb in the futur simple.",
+    "items": [
+      {
+        "prompt": "Ce soir, nous (dîner) ___ au restaurant.",
+        "answer": [
+          "dînerons",
+          "dinerons"
+        ],
+        "en": "Tonight we'll have dinner at the restaurant.",
+        "note": "Regular -er verbs add the ending to the infinitive: nous dînerons."
+      },
+      {
+        "prompt": "Je (ne pas / oublier) ___ ton anniversaire.",
+        "answer": [
+          "n'oublierai pas"
+        ],
+        "en": "I won't forget your birthday.",
+        "note": "Ne … pas goes around the future verb; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Vous (venir) ___ à notre mariage ?",
+        "answer": [
+          "viendrez"
+        ],
+        "en": "Will you come to our wedding?",
+        "note": "Venir has the future stem viendr-: vous viendrez."
+      },
+      {
+        "prompt": "Tu (dormir) ___ dans la chambre d'amis.",
+        "answer": [
+          "dormiras"
+        ],
+        "en": "You'll sleep in the guest room.",
+        "note": "-ir verbs keep the whole infinitive: dormir → tu dormiras."
+      },
+      {
+        "prompt": "Le magasin (ouvrir) ___ à dix heures.",
+        "answer": [
+          "ouvrira"
+        ],
+        "en": "The shop will open at ten.",
+        "note": "Ouvrir keeps the whole infinitive: il ouvrira."
+      },
+      {
+        "prompt": "Mes parents (ne pas / être) ___ là ce week-end.",
+        "answer": [
+          "ne seront pas"
+        ],
+        "en": "My parents won't be there this weekend.",
+        "note": "Être has the future stem ser-: ils ne seront pas."
+      },
+      {
+        "prompt": "Paul (attendre) ___ devant la gare.",
+        "answer": [
+          "attendra"
+        ],
+        "en": "Paul will wait in front of the station.",
+        "note": "-re verbs drop the final e: attendre → il attendra."
+      },
+      {
+        "prompt": "Nous (faire) ___ du ski en février.",
+        "answer": [
+          "ferons"
+        ],
+        "en": "We'll go skiing in February.",
+        "note": "Faire has the future stem fer-: nous ferons."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Change aller + infinitive into the futur simple.",
+    "items": [
+      {
+        "prompt": "Je vais partir à six heures.",
+        "answer": [
+          "Je partirai à six heures."
+        ],
+        "en": "I'll leave at six.",
+        "note": "-ir verbs keep the whole infinitive: je partirai."
+      },
+      {
+        "prompt": "Tu vas aimer ce film.",
+        "answer": [
+          "Tu aimeras ce film."
+        ],
+        "en": "You'll like this film.",
+        "note": "Regular -er verbs add the ending to the infinitive: tu aimeras."
+      },
+      {
+        "prompt": "Nous allons prendre le métro.",
+        "answer": [
+          "Nous prendrons le métro."
+        ],
+        "en": "We'll take the metro.",
+        "note": "-re verbs drop the final e: prendre → nous prendrons."
+      },
+      {
+        "prompt": "Il va neiger cet hiver.",
+        "answer": [
+          "Il neigera cet hiver."
+        ],
+        "en": "It will snow this winter.",
+        "note": "Neiger is regular: il neigera."
+      },
+      {
+        "prompt": "Elles vont être contentes.",
+        "answer": [
+          "Elles seront contentes."
+        ],
+        "en": "They'll be happy.",
+        "note": "Être has the future stem ser-: elles seront."
+      },
+      {
+        "prompt": "Les enfants vont avoir faim.",
+        "answer": [
+          "Les enfants auront faim."
+        ],
+        "en": "The children will be hungry.",
+        "note": "Avoir has the future stem aur-: ils auront."
+      },
+      {
+        "prompt": "Elle ne va pas venir ce soir.",
+        "answer": [
+          "Elle ne viendra pas ce soir."
+        ],
+        "en": "She won't come tonight.",
+        "note": "Venir has the future stem viendr-; ne … pas goes around it."
+      },
+      {
+        "prompt": "On va voir.",
+        "answer": [
+          "On verra."
+        ],
+        "en": "We'll see.",
+        "note": "Voir has the future stem verr-: on verra."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the future verb. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous allerons au cinéma samedi.",
+        "answer": [
+          "Nous irons au cinéma samedi."
+        ],
+        "en": "We'll go to the cinema on Saturday.",
+        "note": "Aller has the irregular future stem ir-: nous irons."
+      },
+      {
+        "prompt": "Tu répondreras à sa lettre ?",
+        "answer": [
+          "Tu répondras à sa lettre ?"
+        ],
+        "en": "Will you answer her letter?",
+        "note": "-re verbs drop the final e before the ending: tu répondras."
+      },
+      {
+        "prompt": "Elles faireront les courses.",
+        "answer": [
+          "Elles feront les courses."
+        ],
+        "en": "They'll do the shopping.",
+        "note": "Faire has the irregular future stem fer-: elles feront."
+      },
+      {
+        "prompt": "Je venirai avec toi.",
+        "answer": [
+          "Je viendrai avec toi."
+        ],
+        "en": "I'll come with you.",
+        "note": "Venir has the irregular future stem viendr-: je viendrai."
+      },
+      {
+        "prompt": "Nous saverons la réponse ce soir.",
+        "answer": [
+          "Nous saurons la réponse ce soir."
+        ],
+        "en": "We'll know the answer this evening.",
+        "note": "Savoir has the irregular future stem saur-: nous saurons."
+      },
+      {
+        "prompt": "Mes cousins partirons lundi.",
+        "answer": [
+          "Mes cousins partiront lundi."
+        ],
+        "en": "My cousins will leave on Monday.",
+        "note": "Ils and elles take the ending -ont: ils partiront."
+      },
+      {
+        "prompt": "Je seras en retard.",
+        "answer": [
+          "Je serai en retard."
+        ],
+        "en": "I'll be late.",
+        "note": "Je takes the ending -ai: je serai."
+      },
+      {
+        "prompt": "Nous visiterez le musée demain.",
+        "answer": [
+          "Nous visiterons le musée demain."
+        ],
+        "en": "We'll visit the museum tomorrow.",
+        "note": "Nous takes the ending -ons: nous visiterons."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the futur simple.",
+    "items": [
+      {
+        "prompt": "Will you be at home tomorrow?",
+        "answer": [
+          "Tu seras à la maison demain ?",
+          "Est-ce que tu seras à la maison demain ?",
+          "Seras-tu à la maison demain ?",
+          "Vous serez à la maison demain ?",
+          "Est-ce que vous serez à la maison demain ?",
+          "Serez-vous à la maison demain ?",
+          "Tu seras chez toi demain ?",
+          "Est-ce que tu seras chez toi demain ?",
+          "Seras-tu chez toi demain ?",
+          "Vous serez chez vous demain ?",
+          "Est-ce que vous serez chez vous demain ?",
+          "Serez-vous chez vous demain ?"
+        ],
+        "note": "Être has the future stem ser-: tu seras, vous serez."
+      },
+      {
+        "prompt": "They'll sell their house.",
+        "answer": [
+          "Ils vendront leur maison.",
+          "Elles vendront leur maison."
+        ],
+        "note": "-re verbs drop the final e: vendre → ils vendront."
+      },
+      {
+        "prompt": "I'll do my homework this evening.",
+        "answer": [
+          "Je ferai mes devoirs ce soir.",
+          "Ce soir, je ferai mes devoirs."
+        ],
+        "note": "Faire has the future stem fer-: je ferai."
+      },
+      {
+        "prompt": "We won't go to the beach.",
+        "answer": [
+          "Nous n'irons pas à la plage.",
+          "On n'ira pas à la plage."
+        ],
+        "note": "Aller has the future stem ir-; ne becomes n' before it: nous n'irons pas."
+      },
+      {
+        "prompt": "My brother will be twenty in March.",
+        "answer": [
+          "Mon frère aura vingt ans en mars.",
+          "Mon frère aura 20 ans en mars."
+        ],
+        "note": "French uses avoir for age; its future stem is aur-: il aura."
+      },
+      {
+        "prompt": "I'll call my mother on Sunday.",
+        "answer": [
+          "J'appellerai ma mère dimanche.",
+          "Dimanche, j'appellerai ma mère."
+        ],
+        "note": "Appeler doubles the l in the future: j'appellerai."
+      },
+      {
+        "prompt": "They'll know soon.",
+        "answer": [
+          "Ils sauront bientôt.",
+          "Elles sauront bientôt.",
+          "Ils le sauront bientôt.",
+          "Elles le sauront bientôt."
+        ],
+        "note": "Savoir has the future stem saur-: ils sauront."
+      },
+      {
+        "prompt": "What will you do this summer?",
+        "answer": [
+          "Qu'est-ce que tu feras cet été ?",
+          "Que feras-tu cet été ?",
+          "Tu feras quoi cet été ?",
+          "Qu'est-ce que vous ferez cet été ?",
+          "Que ferez-vous cet été ?",
+          "Vous ferez quoi cet été ?"
+        ],
+        "note": "Faire has the future stem fer-: tu feras, vous ferez."
       }
     ]
   }

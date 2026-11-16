@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete with depuis, il y a, pendant, dans or que.",
     "items": [
       {
         "prompt": "J'habite à Paris ___ deux ans. (for — still true)",
@@ -10,7 +10,7 @@
           "depuis"
         ],
         "en": "I've lived in Paris for two years.",
-        "note": ""
+        "note": "Depuis + present tense: the action started in the past and is still true."
       },
       {
         "prompt": "Il est parti ___ une heure. (ago)",
@@ -18,7 +18,7 @@
           "il y a"
         ],
         "en": "He left an hour ago.",
-        "note": ""
+        "note": "Il y a + a length of time means ago, with a past tense."
       },
       {
         "prompt": "Hier, j'ai dormi ___ dix heures. (for — finished)",
@@ -27,7 +27,7 @@
           "durant"
         ],
         "en": "Yesterday I slept for ten hours.",
-        "note": ""
+        "note": "Pendant gives the length of a finished period: j'ai dormi pendant dix heures."
       },
       {
         "prompt": "Elle apprend le français ___ janvier. (since)",
@@ -35,7 +35,7 @@
           "depuis"
         ],
         "en": "She's been learning French since January.",
-        "note": ""
+        "note": "Depuis + a starting point means since, with the present tense."
       },
       {
         "prompt": "Nous avons visité Rome ___ trois ans. (ago)",
@@ -43,7 +43,7 @@
           "il y a"
         ],
         "en": "We visited Rome three years ago.",
-        "note": ""
+        "note": "Il y a + a length of time means ago, with a past tense."
       },
       {
         "prompt": "___ combien de temps tu travailles ici ? (how long — still true)",
@@ -51,7 +51,7 @@
           "Depuis"
         ],
         "en": "How long have you been working here?",
-        "note": ""
+        "note": "Depuis combien de temps + present asks how long something has been going on."
       },
       {
         "prompt": "Ils ont attendu le bus ___ vingt minutes. (for — finished)",
@@ -60,7 +60,7 @@
           "durant"
         ],
         "en": "They waited for the bus for twenty minutes.",
-        "note": ""
+        "note": "Pendant gives the length of a finished period."
       },
       {
         "prompt": "Je ne l'ai pas vu ___ longtemps. (for — still true)",
@@ -68,7 +68,7 @@
           "depuis"
         ],
         "en": "I haven't seen him for a long time.",
-        "note": ""
+        "note": "With a negative, depuis can take the passé composé: je ne l'ai pas vu depuis longtemps."
       },
       {
         "prompt": "Le train part ___ cinq minutes. (in … from now)",
@@ -76,7 +76,7 @@
           "dans"
         ],
         "en": "The train leaves in five minutes.",
-        "note": ""
+        "note": "Dans + a length of time means in, counting from now."
       },
       {
         "prompt": "Je l'ai rencontré ___ longtemps. (a long time ago)",
@@ -84,7 +84,7 @@
           "il y a"
         ],
         "en": "I met him a long time ago.",
-        "note": ""
+        "note": "Il y a means ago: il y a longtemps means a long time ago."
       },
       {
         "prompt": "___ les vacances, j'ai lu trois livres. (during)",
@@ -93,7 +93,7 @@
           "Durant"
         ],
         "en": "During the holidays, I read three books.",
-        "note": ""
+        "note": "Pendant + a period means during."
       },
       {
         "prompt": "Il pleut ___ ce matin. (since)",
@@ -101,7 +101,7 @@
           "depuis"
         ],
         "en": "It's been raining since this morning.",
-        "note": ""
+        "note": "Depuis + a starting point means since, with the present tense."
       },
       {
         "prompt": "Ça fait deux ans ___ j'habite ici. (that)",
@@ -109,7 +109,7 @@
           "que"
         ],
         "en": "I've been living here for two years.",
-        "note": ""
+        "note": "Ça fait + a length of time + que + present means the same as depuis."
       },
       {
         "prompt": "J'ai commencé ce travail ___ un mois. (ago)",
@@ -117,7 +117,7 @@
           "il y a"
         ],
         "en": "I started this job a month ago.",
-        "note": ""
+        "note": "Il y a + a length of time means ago, with a past tense."
       },
       {
         "prompt": "Nous partirons en vacances ___ une semaine. (in … from now)",
@@ -125,7 +125,7 @@
           "dans"
         ],
         "en": "We'll go on holiday in a week.",
-        "note": ""
+        "note": "Dans + a length of time means in, counting from now."
       },
       {
         "prompt": "Je fais du sport ___ un an. (for — still true)",
@@ -133,7 +133,422 @@
           "depuis"
         ],
         "en": "I've been doing sport for a year.",
-        "note": ""
+        "note": "Depuis + present tense: the action started in the past and is still true."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right time expression.",
+    "items": [
+      {
+        "prompt": "J'ai vu ce film ___ deux semaines.",
+        "options": [
+          "depuis",
+          "il y a",
+          "dans"
+        ],
+        "answer": [
+          "il y a"
+        ],
+        "en": "I saw this film two weeks ago.",
+        "note": "Il y a + a length of time means ago, with a past tense."
+      },
+      {
+        "prompt": "Nous apprenons l'espagnol ___ septembre.",
+        "options": [
+          "il y a",
+          "dans",
+          "depuis"
+        ],
+        "answer": [
+          "depuis"
+        ],
+        "en": "We've been learning Spanish since September.",
+        "note": "Depuis + a starting point means since, with the present tense."
+      },
+      {
+        "prompt": "Le cours finit ___ vingt minutes.",
+        "options": [
+          "dans",
+          "depuis",
+          "il y a"
+        ],
+        "answer": [
+          "dans"
+        ],
+        "en": "The lesson finishes in twenty minutes.",
+        "note": "Dans + a length of time means in, counting from now."
+      },
+      {
+        "prompt": "Il a plu ___ tout le week-end.",
+        "options": [
+          "depuis",
+          "pendant",
+          "dans"
+        ],
+        "answer": [
+          "pendant"
+        ],
+        "en": "It rained all weekend.",
+        "note": "Pendant gives the length of a finished period."
+      },
+      {
+        "prompt": "Le magasin est fermé ___ lundi.",
+        "options": [
+          "depuis",
+          "il y a",
+          "dans"
+        ],
+        "answer": [
+          "depuis"
+        ],
+        "en": "The shop has been closed since Monday.",
+        "note": "Depuis + a starting point means since; the situation is still true."
+      },
+      {
+        "prompt": "Nous avons marché ___ deux heures.",
+        "options": [
+          "dans",
+          "depuis",
+          "pendant"
+        ],
+        "answer": [
+          "pendant"
+        ],
+        "en": "We walked for two hours.",
+        "note": "Pendant gives the length of a finished period: nous avons marché pendant deux heures."
+      },
+      {
+        "prompt": "Ça fait une heure ___ je t'attends.",
+        "options": [
+          "depuis",
+          "que",
+          "il y a"
+        ],
+        "answer": [
+          "que"
+        ],
+        "en": "I've been waiting for you for an hour.",
+        "note": "Ça fait + a length of time + que + present: ça fait une heure que j'attends."
+      },
+      {
+        "prompt": "Il ne m'a pas appelé ___ dimanche.",
+        "options": [
+          "il y a",
+          "pendant",
+          "depuis"
+        ],
+        "answer": [
+          "depuis"
+        ],
+        "en": "He hasn't called me since Sunday.",
+        "note": "With a negative, depuis can take the passé composé."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Conjugate the verb in the present or the passé composé, as the time expression requires.",
+    "items": [
+      {
+        "prompt": "Je (connaître) ___ Marc depuis l'école.",
+        "answer": [
+          "connais"
+        ],
+        "en": "I've known Marc since school.",
+        "note": "Depuis + present tense for something still true: je connais."
+      },
+      {
+        "prompt": "Nous (habiter) ___ ici depuis 2019.",
+        "answer": [
+          "habitons"
+        ],
+        "en": "We've been living here since 2019.",
+        "note": "English says have been living; French uses the present with depuis."
+      },
+      {
+        "prompt": "Elle (vendre) ___ son vélo il y a un mois.",
+        "answer": [
+          "a vendu"
+        ],
+        "en": "She sold her bike a month ago.",
+        "note": "Il y a (ago) goes with a past tense: elle a vendu."
+      },
+      {
+        "prompt": "Ils (travailler) ___ ensemble pendant dix ans.",
+        "answer": [
+          "ont travaillé"
+        ],
+        "en": "They worked together for ten years.",
+        "note": "For a finished period, pendant goes with a past tense: ils ont travaillé."
+      },
+      {
+        "prompt": "Tu (attendre) ___ depuis longtemps ?",
+        "answer": [
+          "attends"
+        ],
+        "en": "Have you been waiting long?",
+        "note": "Depuis + present tense for something still going on: tu attends."
+      },
+      {
+        "prompt": "Je (ne pas / recevoir) ___ de nouvelles depuis Noël.",
+        "answer": [
+          "n'ai pas reçu"
+        ],
+        "en": "I haven't had any news since Christmas.",
+        "note": "With a negative, depuis takes the passé composé: je n'ai pas reçu."
+      },
+      {
+        "prompt": "Le bébé (naître) ___ il y a deux semaines.",
+        "answer": [
+          "est né"
+        ],
+        "en": "The baby was born two weeks ago.",
+        "note": "Il y a (ago) goes with a past tense: il est né."
+      },
+      {
+        "prompt": "Ça fait vingt minutes que je (chercher) ___ mes clés.",
+        "answer": [
+          "cherche"
+        ],
+        "en": "I've been looking for my keys for twenty minutes.",
+        "note": "Ça fait … que takes the present for something still going on."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with depuis, keeping the meaning.",
+    "items": [
+      {
+        "prompt": "Ça fait trois ans que je joue au tennis.",
+        "answer": [
+          "Je joue au tennis depuis trois ans.",
+          "Depuis trois ans, je joue au tennis."
+        ],
+        "en": "I've been playing tennis for three years.",
+        "note": "Ça fait X que + present = present + depuis X."
+      },
+      {
+        "prompt": "Ça fait six mois qu'elle travaille ici.",
+        "answer": [
+          "Elle travaille ici depuis six mois.",
+          "Depuis six mois, elle travaille ici."
+        ],
+        "en": "She's been working here for six months.",
+        "note": "Ça fait X que + present = present + depuis X."
+      },
+      {
+        "prompt": "Ça fait deux semaines que mon ordinateur ne marche plus.",
+        "answer": [
+          "Mon ordinateur ne marche plus depuis deux semaines.",
+          "Depuis deux semaines, mon ordinateur ne marche plus."
+        ],
+        "en": "My computer hasn't worked for two weeks.",
+        "note": "Ça fait X que + present = present + depuis X."
+      },
+      {
+        "prompt": "Ça fait une semaine qu'il fait froid.",
+        "answer": [
+          "Il fait froid depuis une semaine.",
+          "Depuis une semaine, il fait froid."
+        ],
+        "en": "It's been cold for a week.",
+        "note": "Ça fait X que + present = present + depuis X."
+      },
+      {
+        "prompt": "J'ai commencé à courir il y a deux mois.",
+        "answer": [
+          "Je cours depuis deux mois.",
+          "Depuis deux mois, je cours."
+        ],
+        "en": "I've been running for two months.",
+        "note": "Started X ago and still true = present + depuis X."
+      },
+      {
+        "prompt": "Ça fait combien de temps que vous êtes en France ?",
+        "answer": [
+          "Depuis combien de temps vous êtes en France ?",
+          "Depuis combien de temps êtes-vous en France ?",
+          "Depuis combien de temps est-ce que vous êtes en France ?"
+        ],
+        "en": "How long have you been in France?",
+        "note": "Ça fait combien de temps que = depuis combien de temps, with the present."
+      },
+      {
+        "prompt": "Ça fait deux heures que je n'ai pas mangé.",
+        "answer": [
+          "Je n'ai pas mangé depuis deux heures.",
+          "Depuis deux heures, je n'ai pas mangé."
+        ],
+        "en": "I haven't eaten for two hours.",
+        "note": "With a negative, depuis can take the passé composé: je n'ai pas mangé depuis."
+      },
+      {
+        "prompt": "Ça fait dix ans qu'ils se connaissent.",
+        "answer": [
+          "Ils se connaissent depuis dix ans.",
+          "Depuis dix ans, ils se connaissent."
+        ],
+        "en": "They've known each other for ten years.",
+        "note": "Ça fait X que + present = present + depuis X."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a time expression or its tense. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je travaille dans cette école il y a cinq ans.",
+        "answer": [
+          "Je travaille dans cette école depuis cinq ans."
+        ],
+        "en": "I've been working at this school for five years.",
+        "note": "Still true now: depuis + present, not il y a."
+      },
+      {
+        "prompt": "J'ai visité le Japon depuis deux ans.",
+        "answer": [
+          "J'ai visité le Japon il y a deux ans."
+        ],
+        "en": "I visited Japan two years ago.",
+        "note": "Ago is il y a, with a past tense."
+      },
+      {
+        "prompt": "Elle a été malade depuis trois jours.",
+        "answer": [
+          "Elle est malade depuis trois jours."
+        ],
+        "en": "She's been ill for three days.",
+        "note": "Depuis takes the present for something still true: elle est malade depuis."
+      },
+      {
+        "prompt": "Ce matin, j'ai couru depuis une heure.",
+        "answer": [
+          "Ce matin, j'ai couru pendant une heure.",
+          "Ce matin, j'ai couru durant une heure."
+        ],
+        "en": "This morning I ran for an hour.",
+        "note": "For a finished period, use pendant, not depuis."
+      },
+      {
+        "prompt": "Le concert commence il y a un quart d'heure.",
+        "answer": [
+          "Le concert commence dans un quart d'heure."
+        ],
+        "en": "The concert starts in a quarter of an hour.",
+        "note": "In (from now) is dans; il y a means ago."
+      },
+      {
+        "prompt": "Ça fait trois mois je prends des cours de guitare.",
+        "answer": [
+          "Ça fait trois mois que je prends des cours de guitare."
+        ],
+        "en": "I've been taking guitar lessons for three months.",
+        "note": "Ça fait + a length of time needs que before the verb."
+      },
+      {
+        "prompt": "Mes parents sont mariés pendant trente ans.",
+        "answer": [
+          "Mes parents sont mariés depuis trente ans."
+        ],
+        "en": "My parents have been married for thirty years.",
+        "note": "Still true now: depuis + present, not pendant."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using depuis, il y a, pendant or dans.",
+    "items": [
+      {
+        "prompt": "I've been learning the piano for three years.",
+        "answer": [
+          "J'apprends le piano depuis trois ans.",
+          "J'apprends le piano depuis 3 ans.",
+          "J'apprends à jouer du piano depuis trois ans.",
+          "J'apprends à jouer du piano depuis 3 ans.",
+          "Ça fait trois ans que j'apprends le piano.",
+          "Ça fait 3 ans que j'apprends le piano.",
+          "Ça fait trois ans que j'apprends à jouer du piano.",
+          "Ça fait 3 ans que j'apprends à jouer du piano."
+        ],
+        "note": "Have been learning = present + depuis: j'apprends depuis trois ans."
+      },
+      {
+        "prompt": "She left ten minutes ago.",
+        "answer": [
+          "Elle est partie il y a dix minutes.",
+          "Elle est partie il y a 10 minutes."
+        ],
+        "note": "Ago is il y a, with a past tense: elle est partie il y a."
+      },
+      {
+        "prompt": "We'll leave in an hour.",
+        "answer": [
+          "Nous partirons dans une heure.",
+          "On partira dans une heure.",
+          "Nous partons dans une heure.",
+          "On part dans une heure."
+        ],
+        "note": "In (from now) is dans: dans une heure."
+      },
+      {
+        "prompt": "He lived in Spain for a year.",
+        "answer": [
+          "Il a habité en Espagne pendant un an.",
+          "Il a vécu en Espagne pendant un an.",
+          "Il a habité en Espagne durant un an.",
+          "Il a vécu en Espagne durant un an."
+        ],
+        "note": "For a finished period, use pendant with a past tense."
+      },
+      {
+        "prompt": "It's been snowing for two days.",
+        "answer": [
+          "Il neige depuis deux jours.",
+          "Il neige depuis 2 jours.",
+          "Ça fait deux jours qu'il neige.",
+          "Ça fait 2 jours qu'il neige."
+        ],
+        "note": "Has been snowing = present + depuis: il neige depuis deux jours."
+      },
+      {
+        "prompt": "We bought this house five years ago.",
+        "answer": [
+          "Nous avons acheté cette maison il y a cinq ans.",
+          "Nous avons acheté cette maison il y a 5 ans.",
+          "On a acheté cette maison il y a cinq ans.",
+          "On a acheté cette maison il y a 5 ans."
+        ],
+        "note": "Ago is il y a, with a past tense."
+      },
+      {
+        "prompt": "The shop opens in ten minutes.",
+        "answer": [
+          "Le magasin ouvre dans dix minutes.",
+          "Le magasin ouvre dans 10 minutes.",
+          "La boutique ouvre dans dix minutes.",
+          "La boutique ouvre dans 10 minutes."
+        ],
+        "note": "In (from now) is dans: dans dix minutes."
+      },
+      {
+        "prompt": "During the summer, I work in a hotel.",
+        "answer": [
+          "Pendant l'été, je travaille dans un hôtel.",
+          "Durant l'été, je travaille dans un hôtel.",
+          "Je travaille dans un hôtel pendant l'été.",
+          "Je travaille dans un hôtel durant l'été."
+        ],
+        "note": "Pendant + a period means during, with any tense."
       }
     ]
   }

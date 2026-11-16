@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete with the reflexive verb in the form shown, pronoun included.",
     "items": [
       {
         "prompt": "Je ___ tous les matins à sept heures. (se lever, present)",
@@ -10,7 +10,7 @@
           "me lève"
         ],
         "en": "I get up at seven every morning.",
-        "note": ""
+        "note": "With je, the reflexive pronoun is me: je me lève."
       },
       {
         "prompt": "Tu ___ les dents après le repas ? (se brosser, present)",
@@ -18,7 +18,7 @@
           "te brosses"
         ],
         "en": "Do you brush your teeth after meals?",
-        "note": ""
+        "note": "With tu, the reflexive pronoun is te: tu te brosses."
       },
       {
         "prompt": "Elle ___ mieux aujourd'hui. (se sentir, present)",
@@ -26,7 +26,7 @@
           "se sent"
         ],
         "en": "She feels better today.",
-        "note": ""
+        "note": "With il, elle and on, the reflexive pronoun is se: elle se sent."
       },
       {
         "prompt": "Nous ___ ce week-end. (se reposer, present)",
@@ -34,7 +34,7 @@
           "nous reposons"
         ],
         "en": "We're resting this weekend.",
-        "note": ""
+        "note": "With nous, the reflexive pronoun is nous too: nous nous reposons."
       },
       {
         "prompt": "Vous ___ ici, s'il vous plaît. (s'asseoir, present)",
@@ -43,7 +43,7 @@
           "vous assoyez"
         ],
         "en": "Please sit here.",
-        "note": ""
+        "note": "With vous, the reflexive pronoun is vous too: vous vous asseyez."
       },
       {
         "prompt": "Ils ___ tôt quand ils sont malades. (se coucher, present)",
@@ -51,7 +51,7 @@
           "se couchent"
         ],
         "en": "They go to bed early when they're ill.",
-        "note": ""
+        "note": "With ils and elles, the reflexive pronoun is se: ils se couchent."
       },
       {
         "prompt": "Je ___ bien depuis hier. (se sentir, present, negative)",
@@ -59,7 +59,7 @@
           "ne me sens pas"
         ],
         "en": "I haven't been feeling well since yesterday.",
-        "note": ""
+        "note": "In the negative, ne goes before the pronoun and pas after the verb."
       },
       {
         "prompt": "Elle ___ mal au bras. (se faire, passé composé)",
@@ -67,7 +67,7 @@
           "s'est fait"
         ],
         "en": "She hurt her arm.",
-        "note": ""
+        "note": "Reflexive verbs take être; with mal after the verb, the participle doesn't agree."
       },
       {
         "prompt": "Il ___ la jambe au ski. (se casser, passé composé)",
@@ -75,7 +75,7 @@
           "s'est cassé"
         ],
         "en": "He broke his leg skiing.",
-        "note": ""
+        "note": "Reflexive verbs take être; with a body part after the verb, there's no agreement."
       },
       {
         "prompt": "Ce matin, nous ___ tard. (se réveiller, passé composé; nous = Anne et Léa)",
@@ -83,7 +83,7 @@
           "nous sommes réveillées"
         ],
         "en": "This morning we woke up late.",
-        "note": ""
+        "note": "Reflexive verbs take être, and the participle agrees with the subject: réveillées."
       },
       {
         "prompt": "___, monsieur. (s'asseoir, imperative vous)",
@@ -92,7 +92,7 @@
           "Assoyez-vous"
         ],
         "en": "Sit down, sir.",
-        "note": ""
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: asseyez-vous."
       },
       {
         "prompt": "___ ! Tu es fatigué. (se reposer, imperative tu)",
@@ -100,7 +100,7 @@
           "Repose-toi"
         ],
         "en": "Rest! You're tired.",
-        "note": ""
+        "note": "In a positive order, te becomes toi after the verb: repose-toi."
       },
       {
         "prompt": "Ne ___ pas, ce n'est pas grave. (s'inquiéter, imperative tu)",
@@ -108,7 +108,7 @@
           "t'inquiète"
         ],
         "en": "Don't worry, it's OK.",
-        "note": ""
+        "note": "In a negative order, the pronoun stays before the verb; te becomes t' before a vowel."
       },
       {
         "prompt": "Je vais ___ derrière le rideau. (se déshabiller, infinitive)",
@@ -116,7 +116,7 @@
           "me déshabiller"
         ],
         "en": "I'm going to get undressed behind the curtain.",
-        "note": ""
+        "note": "With an infinitive, the pronoun matches the subject: je vais me déshabiller."
       },
       {
         "prompt": "Elle ___ à neuf heures hier soir. (se coucher, passé composé)",
@@ -124,7 +124,7 @@
           "s'est couchée"
         ],
         "en": "She went to bed at nine last night.",
-        "note": ""
+        "note": "Reflexive verbs take être, and the participle agrees with elle: couchée."
       },
       {
         "prompt": "Tu ___ comment aujourd'hui ? (se sentir, present)",
@@ -132,7 +132,7 @@
           "te sens"
         ],
         "en": "How are you feeling today?",
-        "note": ""
+        "note": "With tu, the reflexive pronoun is te: tu te sens."
       },
       {
         "prompt": "Il ___ au tennis. (se blesser, passé composé)",
@@ -140,7 +140,422 @@
           "s'est blessé"
         ],
         "en": "He got injured playing tennis.",
-        "note": ""
+        "note": "Reflexive verbs take être, and the participle agrees with il: blessé."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Je ___ appelle Sophie.",
+        "options": [
+          "me",
+          "m'",
+          "se"
+        ],
+        "answer": [
+          "m'"
+        ],
+        "en": "My name is Sophie.",
+        "note": "Me becomes m' before a vowel: je m'appelle."
+      },
+      {
+        "prompt": "Tu ___ amuses bien ?",
+        "options": [
+          "te",
+          "t'",
+          "se"
+        ],
+        "answer": [
+          "t'"
+        ],
+        "en": "Are you having fun?",
+        "note": "Te becomes t' before a vowel: tu t'amuses."
+      },
+      {
+        "prompt": "Ils ___ dépêchent pour prendre le bus.",
+        "options": [
+          "s'",
+          "se",
+          "leur"
+        ],
+        "answer": [
+          "se"
+        ],
+        "en": "They're hurrying to catch the bus.",
+        "note": "With ils and elles, the reflexive pronoun is se: ils se dépêchent."
+      },
+      {
+        "prompt": "Nous allons ___ promener au parc.",
+        "options": [
+          "se",
+          "nous",
+          "s'"
+        ],
+        "answer": [
+          "nous"
+        ],
+        "en": "We're going to go for a walk in the park.",
+        "note": "With an infinitive, the pronoun matches the subject: nous allons nous promener."
+      },
+      {
+        "prompt": "Lave-___ les mains !",
+        "options": [
+          "te",
+          "toi",
+          "tu"
+        ],
+        "answer": [
+          "toi"
+        ],
+        "en": "Wash your hands!",
+        "note": "In a positive order, te becomes toi after the verb: lave-toi."
+      },
+      {
+        "prompt": "Ne ___ lève pas trop tard !",
+        "options": [
+          "toi",
+          "te",
+          "t'"
+        ],
+        "answer": [
+          "te"
+        ],
+        "en": "Don't get up too late!",
+        "note": "In a negative order, the pronoun stays before the verb: ne te lève pas."
+      },
+      {
+        "prompt": "Hier soir, Marie ___ endormie devant la télé.",
+        "options": [
+          "a",
+          "s'est",
+          "s'a"
+        ],
+        "answer": [
+          "s'est"
+        ],
+        "en": "Last night Marie fell asleep in front of the TV.",
+        "note": "Reflexive verbs make the passé composé with être: elle s'est endormie."
+      },
+      {
+        "prompt": "Elle se maquille ___ yeux.",
+        "options": [
+          "ses",
+          "les",
+          "des"
+        ],
+        "answer": [
+          "les"
+        ],
+        "en": "She's doing her eye make-up.",
+        "note": "With a reflexive verb, a body part takes le, la or les, not a possessive."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Conjugate the reflexive verb in the present, with the right pronoun (keep the infinitive after a verb like vais).",
+    "items": [
+      {
+        "prompt": "Vous (s'habiller) ___ pour la fête ?",
+        "answer": [
+          "vous habillez"
+        ],
+        "en": "Are you getting dressed for the party?",
+        "note": "With vous, the reflexive pronoun is vous too: vous vous habillez."
+      },
+      {
+        "prompt": "Mon fils (s'intéresser) ___ à la musique.",
+        "answer": [
+          "s'intéresse"
+        ],
+        "en": "My son is interested in music.",
+        "note": "Se becomes s' before a vowel: il s'intéresse."
+      },
+      {
+        "prompt": "Nous (ne pas / se lever) ___ avant huit heures le dimanche.",
+        "answer": [
+          "ne nous levons pas"
+        ],
+        "en": "We don't get up before eight on Sundays.",
+        "note": "In the negative, ne goes before the pronoun: nous ne nous levons pas."
+      },
+      {
+        "prompt": "Tu (ne pas / s'ennuyer) ___ ici ?",
+        "answer": [
+          "ne t'ennuies pas"
+        ],
+        "en": "Aren't you bored here?",
+        "note": "Ne goes before the pronoun, and te becomes t' before a vowel."
+      },
+      {
+        "prompt": "Je (s'arrêter) ___ à la boulangerie tous les matins.",
+        "answer": [
+          "m'arrête"
+        ],
+        "en": "I stop at the bakery every morning.",
+        "note": "Me becomes m' before a vowel: je m'arrête."
+      },
+      {
+        "prompt": "Les enfants (se disputer) ___ tout le temps.",
+        "answer": [
+          "se disputent"
+        ],
+        "en": "The children argue all the time.",
+        "note": "With ils and elles, the reflexive pronoun is se: ils se disputent."
+      },
+      {
+        "prompt": "Ma fille (se coiffer) ___ devant le miroir.",
+        "answer": [
+          "se coiffe"
+        ],
+        "en": "My daughter does her hair in front of the mirror.",
+        "note": "With il and elle, the reflexive pronoun is se: elle se coiffe."
+      },
+      {
+        "prompt": "Je vais (se doucher) ___ après le sport.",
+        "answer": [
+          "me doucher"
+        ],
+        "en": "I'm going to have a shower after sport.",
+        "note": "With an infinitive, the pronoun matches the subject: je vais me doucher."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the passé composé (reflexive verbs take être).",
+    "items": [
+      {
+        "prompt": "Paul se rase.",
+        "answer": [
+          "Paul s'est rasé."
+        ],
+        "en": "Paul shaved.",
+        "note": "Reflexive verbs take être, and the participle agrees with the subject: il s'est rasé."
+      },
+      {
+        "prompt": "Les enfants s'amusent au parc.",
+        "answer": [
+          "Les enfants se sont amusés au parc."
+        ],
+        "en": "The children had fun in the park.",
+        "note": "Reflexive verbs take être; the participle agrees with a plural subject: amusés."
+      },
+      {
+        "prompt": "Ma sœur se prépare pour son examen.",
+        "answer": [
+          "Ma sœur s'est préparée pour son examen."
+        ],
+        "en": "My sister got ready for her exam.",
+        "note": "Reflexive verbs take être; the participle agrees with a feminine subject: préparée."
+      },
+      {
+        "prompt": "Tu te trompes de numéro.",
+        "answer": [
+          "Tu t'es trompé de numéro.",
+          "Tu t'es trompée de numéro."
+        ],
+        "en": "You dialled the wrong number.",
+        "note": "Reflexive verbs take être: tu t'es trompé (trompée for a woman)."
+      },
+      {
+        "prompt": "Nous nous baignons dans le lac.",
+        "answer": [
+          "Nous nous sommes baignés dans le lac.",
+          "Nous nous sommes baignées dans le lac."
+        ],
+        "en": "We went swimming in the lake.",
+        "note": "Reflexive verbs take être: nous nous sommes baignés (baignées if all women)."
+      },
+      {
+        "prompt": "Mes amies ne s'inquiètent pas.",
+        "answer": [
+          "Mes amies ne se sont pas inquiétées."
+        ],
+        "en": "My friends didn't worry.",
+        "note": "Ne goes before the pronoun, pas after être; the participle agrees: inquiétées."
+      },
+      {
+        "prompt": "Léa se coupe le doigt.",
+        "answer": [
+          "Léa s'est coupé le doigt."
+        ],
+        "en": "Léa cut her finger.",
+        "note": "With a body part after the verb, the participle doesn't agree: elle s'est coupé le doigt."
+      },
+      {
+        "prompt": "Mes parents se reposent dans le jardin.",
+        "answer": [
+          "Mes parents se sont reposés dans le jardin."
+        ],
+        "en": "My parents rested in the garden.",
+        "note": "Reflexive verbs take être; the participle agrees with a plural subject: reposés."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a reflexive verb. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le train s'a arrêté.",
+        "answer": [
+          "Le train s'est arrêté."
+        ],
+        "en": "The train stopped.",
+        "note": "Reflexive verbs make the passé composé with être, never avoir: il s'est arrêté."
+      },
+      {
+        "prompt": "Nathalie s'est habillé en noir.",
+        "answer": [
+          "Nathalie s'est habillée en noir."
+        ],
+        "en": "Nathalie dressed in black.",
+        "note": "The participle agrees with the subject: Nathalie s'est habillée."
+      },
+      {
+        "prompt": "Ma mère s'est lavée les cheveux.",
+        "answer": [
+          "Ma mère s'est lavé les cheveux."
+        ],
+        "en": "My mother washed her hair.",
+        "note": "With a body part after the verb, the participle doesn't agree: s'est lavé les cheveux."
+      },
+      {
+        "prompt": "Je me suis fait mal à mon genou.",
+        "answer": [
+          "Je me suis fait mal au genou."
+        ],
+        "en": "I hurt my knee.",
+        "note": "With a reflexive verb, a body part takes le, la or les, not a possessive: au genou."
+      },
+      {
+        "prompt": "Dépêche-te, le bus arrive !",
+        "answer": [
+          "Dépêche-toi, le bus arrive !"
+        ],
+        "en": "Hurry up, the bus is coming!",
+        "note": "In a positive order, te becomes toi after the verb: dépêche-toi."
+      },
+      {
+        "prompt": "Ne dispute-toi pas avec ta sœur.",
+        "answer": [
+          "Ne te dispute pas avec ta sœur."
+        ],
+        "en": "Don't argue with your sister.",
+        "note": "In a negative order, the pronoun stays before the verb: ne te dispute pas."
+      },
+      {
+        "prompt": "Tu te ne reposes jamais ?",
+        "answer": [
+          "Tu ne te reposes jamais ?"
+        ],
+        "en": "Don't you ever rest?",
+        "note": "In the negative, ne goes before the reflexive pronoun: tu ne te reposes jamais."
+      },
+      {
+        "prompt": "Bonne nuit, je vais se coucher.",
+        "answer": [
+          "Bonne nuit, je vais me coucher."
+        ],
+        "en": "Good night, I'm going to bed.",
+        "note": "With an infinitive, the pronoun matches the subject: je vais me coucher."
+      },
+      {
+        "prompt": "Il se excuse toujours.",
+        "answer": [
+          "Il s'excuse toujours."
+        ],
+        "en": "He's always apologising.",
+        "note": "Se becomes s' before a vowel: il s'excuse."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using a reflexive verb.",
+    "items": [
+      {
+        "prompt": "We're going to rest.",
+        "answer": [
+          "Nous allons nous reposer.",
+          "On va se reposer."
+        ],
+        "note": "With an infinitive, the pronoun matches the subject: nous allons nous reposer, on va se reposer."
+      },
+      {
+        "prompt": "My daughters woke up at eight.",
+        "answer": [
+          "Mes filles se sont réveillées à huit heures.",
+          "Mes filles se sont réveillées à 8 heures.",
+          "Mes filles se sont réveillées à 8h.",
+          "Mes filles se sont réveillées à 8 h."
+        ],
+        "note": "Reflexive verbs take être; the participle agrees with a feminine plural subject: réveillées."
+      },
+      {
+        "prompt": "Wake up!",
+        "answer": [
+          "Réveille-toi !",
+          "Réveillez-vous !"
+        ],
+        "note": "In a positive order, the pronoun follows the verb, and te becomes toi."
+      },
+      {
+        "prompt": "He didn't wash this morning.",
+        "answer": [
+          "Il ne s'est pas lavé ce matin.",
+          "Ce matin, il ne s'est pas lavé."
+        ],
+        "note": "In the negative passé composé, ne goes before the pronoun and pas after être."
+      },
+      {
+        "prompt": "I'm going to sit by the window.",
+        "answer": [
+          "Je vais m'asseoir près de la fenêtre.",
+          "Je vais m'asseoir à côté de la fenêtre.",
+          "Je vais m'assoir près de la fenêtre.",
+          "Je vais m'assoir à côté de la fenêtre."
+        ],
+        "note": "With an infinitive, the pronoun matches the subject; me becomes m' before a vowel."
+      },
+      {
+        "prompt": "Do you get up early?",
+        "answer": [
+          "Tu te lèves tôt ?",
+          "Est-ce que tu te lèves tôt ?",
+          "Te lèves-tu tôt ?",
+          "Vous vous levez tôt ?",
+          "Est-ce que vous vous levez tôt ?",
+          "Vous levez-vous tôt ?"
+        ],
+        "note": "The reflexive pronoun stays before the verb, even in an inverted question: te lèves-tu."
+      },
+      {
+        "prompt": "My brother broke his nose.",
+        "answer": [
+          "Mon frère s'est cassé le nez."
+        ],
+        "note": "With a body part after the verb: le nez, not son nez, and no agreement."
+      },
+      {
+        "prompt": "We got married in 2010.",
+        "answer": [
+          "Nous nous sommes mariés en 2010.",
+          "Nous nous sommes mariées en 2010.",
+          "On s'est mariés en 2010.",
+          "On s'est mariées en 2010.",
+          "On s'est marié en 2010."
+        ],
+        "note": "Reflexive verbs take être, and the participle agrees with the subject: nous nous sommes mariés."
       }
     ]
   }

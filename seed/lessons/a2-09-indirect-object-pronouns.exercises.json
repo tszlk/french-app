@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete with the indirect object pronoun: me, te, lui, nous, vous or leur.",
     "items": [
       {
         "prompt": "Je parle à ma mère. → Je ___ parle. (to her)",
@@ -10,7 +10,7 @@
           "lui"
         ],
         "en": "I'm talking to her.",
-        "note": ""
+        "note": "À + one person (him or her) becomes lui, before the verb."
       },
       {
         "prompt": "Tu téléphones à tes parents ? → Tu ___ téléphones ? (to them)",
@@ -18,7 +18,7 @@
           "leur"
         ],
         "en": "Are you phoning them?",
-        "note": ""
+        "note": "À + several people becomes leur, before the verb."
       },
       {
         "prompt": "Ce film ___ plaît beaucoup. (to me)",
@@ -26,7 +26,7 @@
           "me"
         ],
         "en": "I really like this film.",
-        "note": ""
+        "note": "Plaire à: the thing pleases the person, so ce film me plaît means I like it."
       },
       {
         "prompt": "Tu ___ manques beaucoup. (I miss you)",
@@ -34,7 +34,7 @@
           "me"
         ],
         "en": "I miss you a lot.",
-        "note": ""
+        "note": "Manquer à reverses the roles: tu me manques means I miss you."
       },
       {
         "prompt": "Paul est parti, il ___ manque. (we miss him)",
@@ -42,7 +42,7 @@
           "nous"
         ],
         "en": "Paul has gone, we miss him.",
-        "note": ""
+        "note": "Manquer à reverses the roles: il nous manque means we miss him."
       },
       {
         "prompt": "Elle ___ a souri. (to him)",
@@ -50,7 +50,7 @@
           "lui"
         ],
         "en": "She smiled at him.",
-        "note": ""
+        "note": "Sourire à takes lui for him or her, placed before avoir."
       },
       {
         "prompt": "Je vais ___ écrire demain. (to them)",
@@ -58,7 +58,7 @@
           "leur"
         ],
         "en": "I'm going to write to them tomorrow.",
-        "note": ""
+        "note": "With an infinitive, the pronoun goes before the infinitive: je vais leur écrire."
       },
       {
         "prompt": "Il ne ___ répond pas. (to me)",
@@ -66,7 +66,7 @@
           "me"
         ],
         "en": "He isn't answering me.",
-        "note": ""
+        "note": "Répondre à takes an indirect pronoun; ne goes before it: il ne me répond pas."
       },
       {
         "prompt": "Votre visite ___ fait très plaisir. (to us)",
@@ -74,7 +74,7 @@
           "nous"
         ],
         "en": "Your visit makes us very happy.",
-        "note": ""
+        "note": "Faire plaisir à takes an indirect pronoun: ça nous fait plaisir."
       },
       {
         "prompt": "Je ___ ai dit bonjour. (to him)",
@@ -82,7 +82,7 @@
           "lui"
         ],
         "en": "I said hello to him.",
-        "note": ""
+        "note": "Dire à takes lui for him or her, placed before avoir."
       },
       {
         "prompt": "Qu'est-ce qui ___ arrive ? (to you, informal)",
@@ -90,7 +90,7 @@
           "t'"
         ],
         "en": "What's the matter with you?",
-        "note": ""
+        "note": "Te becomes t' before a vowel: qu'est-ce qui t'arrive ?"
       },
       {
         "prompt": "Je ___ donne mon numéro. (to you, formal)",
@@ -98,7 +98,7 @@
           "vous"
         ],
         "en": "I'll give you my number.",
-        "note": ""
+        "note": "Vous is the same as a direct or an indirect pronoun."
       },
       {
         "prompt": "Elle ___ a demandé pourquoi. (to them)",
@@ -106,7 +106,7 @@
           "leur"
         ],
         "en": "She asked them why.",
-        "note": ""
+        "note": "À + several people becomes leur, never leurs: elle leur a demandé."
       },
       {
         "prompt": "Est-ce que ce cadeau ___ plaît ? (to you, informal)",
@@ -114,7 +114,7 @@
           "te"
         ],
         "en": "Do you like this present?",
-        "note": ""
+        "note": "Plaire à: ce cadeau te plaît means you like this present."
       },
       {
         "prompt": "Ne ___ parle pas comme ça ! (to him)",
@@ -122,7 +122,7 @@
           "lui"
         ],
         "en": "Don't talk to him like that!",
-        "note": ""
+        "note": "In a negative order, the pronoun stays before the verb: ne lui parle pas."
       },
       {
         "prompt": "Tu as écrit à Julie ? Oui, je ___ ai écrit. (to her)",
@@ -130,7 +130,7 @@
           "lui"
         ],
         "en": "Did you write to Julie? Yes, I wrote to her.",
-        "note": ""
+        "note": "Lui means to her as well as to him."
       },
       {
         "prompt": "Mes grands-parents ___ manquent. (I miss them)",
@@ -138,7 +138,452 @@
           "me"
         ],
         "en": "I miss my grandparents.",
-        "note": ""
+        "note": "Manquer à: the people missed are the subject, so mes grands-parents me manquent."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun.",
+    "items": [
+      {
+        "prompt": "J'offre des fleurs à ma grand-mère. → Je ___ offre des fleurs.",
+        "options": [
+          "la",
+          "lui",
+          "leur"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "I'm giving her flowers.",
+        "note": "À + one person becomes lui, for a woman as well as a man."
+      },
+      {
+        "prompt": "Nous envoyons une carte à nos voisins. → Nous ___ envoyons une carte.",
+        "options": [
+          "leurs",
+          "les",
+          "leur"
+        ],
+        "answer": [
+          "leur"
+        ],
+        "en": "We're sending them a card.",
+        "note": "À + several people becomes leur, never leurs."
+      },
+      {
+        "prompt": "Marie ? Je ___ vois demain.",
+        "options": [
+          "lui",
+          "la",
+          "l'"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "Marie? I'm seeing her tomorrow.",
+        "note": "Voir takes a direct object, so her is la, not lui."
+      },
+      {
+        "prompt": "Paul ? Je ___ ai demandé son adresse.",
+        "options": [
+          "l'",
+          "lui",
+          "le"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "Paul? I asked him for his address.",
+        "note": "Demander à takes an indirect object: je lui ai demandé."
+      },
+      {
+        "prompt": "Les enfants ? Je ___ attends devant l'école.",
+        "options": [
+          "leur",
+          "les"
+        ],
+        "answer": [
+          "les"
+        ],
+        "en": "The children? I wait for them outside the school.",
+        "note": "Attendre takes a direct object, so them is les, not leur."
+      },
+      {
+        "prompt": "Mes parents ? Je ___ dis tout.",
+        "options": [
+          "lui",
+          "les",
+          "leur"
+        ],
+        "answer": [
+          "leur"
+        ],
+        "en": "My parents? I tell them everything.",
+        "note": "Dire à + several people becomes leur."
+      },
+      {
+        "prompt": "Ta sœur t'a écrit ? Réponds-___ vite !",
+        "options": [
+          "la",
+          "lui",
+          "elle"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "Your sister wrote to you? Answer her quickly!",
+        "note": "In a positive order, the pronoun follows the verb: réponds-lui."
+      },
+      {
+        "prompt": "Dis-___ la vérité !",
+        "options": [
+          "me",
+          "m'",
+          "moi"
+        ],
+        "answer": [
+          "moi"
+        ],
+        "en": "Tell me the truth!",
+        "note": "In a positive order, me becomes moi after the verb: dis-moi."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace à + the person with lui or leur, in the right place.",
+    "items": [
+      {
+        "prompt": "Il écrit à sa cousine.",
+        "answer": [
+          "Il lui écrit."
+        ],
+        "en": "He writes to her.",
+        "note": "À + one person becomes lui, before the verb."
+      },
+      {
+        "prompt": "Nous répondons aux clients.",
+        "answer": [
+          "Nous leur répondons."
+        ],
+        "en": "We answer them.",
+        "note": "À + several people becomes leur, before the verb."
+      },
+      {
+        "prompt": "Elle a donné un cadeau à son frère.",
+        "answer": [
+          "Elle lui a donné un cadeau."
+        ],
+        "en": "She gave him a present.",
+        "note": "In the passé composé, the pronoun goes before avoir: elle lui a donné."
+      },
+      {
+        "prompt": "Je n'ai pas parlé à mes collègues.",
+        "answer": [
+          "Je ne leur ai pas parlé."
+        ],
+        "en": "I didn't talk to them.",
+        "note": "Ne goes before the pronoun, and pas after avoir: je ne leur ai pas parlé."
+      },
+      {
+        "prompt": "Tu vas montrer tes photos à ton oncle ?",
+        "answer": [
+          "Tu vas lui montrer tes photos ?"
+        ],
+        "en": "Are you going to show him your photos?",
+        "note": "With an infinitive, the pronoun goes before the infinitive: tu vas lui montrer."
+      },
+      {
+        "prompt": "Le professeur explique la leçon aux élèves.",
+        "answer": [
+          "Le professeur leur explique la leçon."
+        ],
+        "en": "The teacher explains the lesson to them.",
+        "note": "À + several people becomes leur, before the verb."
+      },
+      {
+        "prompt": "Ne téléphone pas à Paul !",
+        "answer": [
+          "Ne lui téléphone pas !"
+        ],
+        "en": "Don't phone him!",
+        "note": "In a negative order, the pronoun stays before the verb: ne lui téléphone pas."
+      },
+      {
+        "prompt": "Parle à ta voisine !",
+        "answer": [
+          "Parle-lui !"
+        ],
+        "en": "Talk to her!",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: parle-lui."
+      },
+      {
+        "prompt": "Ce gâteau plaît à mon père.",
+        "answer": [
+          "Ce gâteau lui plaît."
+        ],
+        "en": "My father likes this cake.",
+        "note": "Plaire à + one person becomes lui plaît."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order. Watch where the pronoun goes.",
+    "items": [
+      {
+        "prompt": "vélo / lui / mon / je / prête",
+        "options": [
+          "vélo",
+          "lui",
+          "mon",
+          "je",
+          "prête"
+        ],
+        "answer": [
+          "Je lui prête mon vélo."
+        ],
+        "en": "I'm lending him my bike.",
+        "note": "The indirect pronoun goes before the verb: je lui prête."
+      },
+      {
+        "prompt": "parle / pas / il / leur / ne",
+        "options": [
+          "parle",
+          "pas",
+          "il",
+          "leur",
+          "ne"
+        ],
+        "answer": [
+          "Il ne leur parle pas."
+        ],
+        "en": "He doesn't talk to them.",
+        "note": "Ne goes before the pronoun and pas after the verb."
+      },
+      {
+        "prompt": "manques / lui / tu",
+        "options": [
+          "manques",
+          "lui",
+          "tu"
+        ],
+        "answer": [
+          "Tu lui manques."
+        ],
+        "en": "He misses you.",
+        "note": "Manquer à reverses the roles: tu lui manques means he or she misses you."
+      },
+      {
+        "prompt": "offrir / lui / livre / nous / un / allons",
+        "options": [
+          "offrir",
+          "lui",
+          "livre",
+          "nous",
+          "un",
+          "allons"
+        ],
+        "answer": [
+          "Nous allons lui offrir un livre."
+        ],
+        "en": "We're going to give her a book.",
+        "note": "With an infinitive, the pronoun goes before the infinitive: nous allons lui offrir."
+      },
+      {
+        "prompt": "répondu / elle / m'a",
+        "options": [
+          "répondu",
+          "elle",
+          "m'a"
+        ],
+        "answer": [
+          "Elle m'a répondu."
+        ],
+        "en": "She answered me.",
+        "note": "The pronoun goes before avoir; me becomes m' before a vowel."
+      },
+      {
+        "prompt": "soir / téléphone-moi / ce",
+        "options": [
+          "soir",
+          "téléphone-moi",
+          "ce"
+        ],
+        "answer": [
+          "Téléphone-moi ce soir.",
+          "Ce soir téléphone-moi."
+        ],
+        "en": "Phone me this evening.",
+        "note": "In a positive order, the pronoun follows the verb, and me becomes moi."
+      },
+      {
+        "prompt": "écrit / pas / nous / ils / ont / ne",
+        "options": [
+          "écrit",
+          "pas",
+          "nous",
+          "ils",
+          "ont",
+          "ne"
+        ],
+        "answer": [
+          "Ils ne nous ont pas écrit."
+        ],
+        "en": "They didn't write to us.",
+        "note": "Ne goes before the pronoun, and pas after avoir: ils ne nous ont pas écrit."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with an object pronoun. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je leurs ai téléphoné hier.",
+        "answer": [
+          "Je leur ai téléphoné hier."
+        ],
+        "en": "I phoned them yesterday.",
+        "note": "The pronoun leur never takes an s."
+      },
+      {
+        "prompt": "Ma tante ? Je la parle tous les jours.",
+        "answer": [
+          "Ma tante ? Je lui parle tous les jours."
+        ],
+        "en": "My aunt? I talk to her every day.",
+        "note": "Parler à takes an indirect object: je lui parle, not je la parle."
+      },
+      {
+        "prompt": "Mes amis ? Je leur invite samedi.",
+        "answer": [
+          "Mes amis ? Je les invite samedi."
+        ],
+        "en": "My friends? I'm inviting them on Saturday.",
+        "note": "Inviter takes a direct object, so them is les, not leur."
+      },
+      {
+        "prompt": "Il a lui donné son numéro.",
+        "answer": [
+          "Il lui a donné son numéro."
+        ],
+        "en": "He gave her his number.",
+        "note": "In the passé composé, the pronoun goes before avoir: il lui a donné."
+      },
+      {
+        "prompt": "Je manque ma famille.",
+        "answer": [
+          "Ma famille me manque."
+        ],
+        "en": "I miss my family.",
+        "note": "Manquer à reverses the roles: the person or thing missed is the subject."
+      },
+      {
+        "prompt": "Lui écris une carte !",
+        "answer": [
+          "Écris-lui une carte !"
+        ],
+        "en": "Write him a card!",
+        "note": "In a positive order, the pronoun follows the verb with a hyphen: écris-lui."
+      },
+      {
+        "prompt": "Ne demande-lui pas son âge !",
+        "answer": [
+          "Ne lui demande pas son âge !"
+        ],
+        "en": "Don't ask her her age!",
+        "note": "In a negative order, the pronoun stays before the verb: ne lui demande pas."
+      },
+      {
+        "prompt": "Ces chaussures me plaît.",
+        "answer": [
+          "Ces chaussures me plaisent."
+        ],
+        "en": "I like these shoes.",
+        "note": "With plaire, the thing liked is the subject, so the verb agrees with it: plaisent."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using an indirect object pronoun.",
+    "items": [
+      {
+        "prompt": "Ask them the way.",
+        "answer": [
+          "Demande-leur le chemin.",
+          "Demandez-leur le chemin."
+        ],
+        "note": "In a positive order, leur follows the verb with a hyphen: demande-leur."
+      },
+      {
+        "prompt": "Do you miss Paris?",
+        "answer": [
+          "Paris te manque ?",
+          "Est-ce que Paris te manque ?",
+          "Paris te manque-t-il ?",
+          "Paris vous manque ?",
+          "Est-ce que Paris vous manque ?",
+          "Paris vous manque-t-il ?"
+        ],
+        "note": "Manquer à reverses the roles: Paris is the subject, and you becomes te or vous."
+      },
+      {
+        "prompt": "We're going to answer them.",
+        "answer": [
+          "Nous allons leur répondre.",
+          "On va leur répondre."
+        ],
+        "note": "With an infinitive, the pronoun goes before the infinitive: nous allons leur répondre."
+      },
+      {
+        "prompt": "She didn't say anything to him.",
+        "answer": [
+          "Elle ne lui a rien dit."
+        ],
+        "note": "Ne goes before the pronoun, and rien after avoir: elle ne lui a rien dit."
+      },
+      {
+        "prompt": "I like this town.",
+        "answer": [
+          "Cette ville me plaît."
+        ],
+        "note": "Plaire à: the thing liked is the subject, and I becomes me."
+      },
+      {
+        "prompt": "Can you give me the salt?",
+        "answer": [
+          "Tu peux me donner le sel ?",
+          "Est-ce que tu peux me donner le sel ?",
+          "Peux-tu me donner le sel ?",
+          "Vous pouvez me donner le sel ?",
+          "Est-ce que vous pouvez me donner le sel ?",
+          "Pouvez-vous me donner le sel ?"
+        ],
+        "note": "With an infinitive, the pronoun goes before the infinitive: tu peux me donner."
+      },
+      {
+        "prompt": "He sent them a letter.",
+        "answer": [
+          "Il leur a envoyé une lettre."
+        ],
+        "note": "In the passé composé, leur goes before avoir: il leur a envoyé."
+      },
+      {
+        "prompt": "Answer me!",
+        "answer": [
+          "Réponds-moi !",
+          "Répondez-moi !"
+        ],
+        "note": "In a positive order, me becomes moi after the verb: réponds-moi."
       }
     ]
   }

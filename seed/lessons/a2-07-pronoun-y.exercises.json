@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete the answer with y (j'y, n'y where needed) or the missing verb.",
     "items": [
       {
         "prompt": "Tu habites à Paris ? Oui, ___ habite. (I … there)",
@@ -10,7 +10,7 @@
           "j'y"
         ],
         "en": "Do you live in Paris? Yes, I live there.",
-        "note": ""
+        "note": "Y replaces a place with à and goes before the verb; je becomes j' before y."
       },
       {
         "prompt": "Vous allez à la banque ? Oui, nous ___ allons. (there)",
@@ -18,7 +18,7 @@
           "y"
         ],
         "en": "Are you going to the bank? Yes, we're going there.",
-        "note": ""
+        "note": "Y replaces a place with à and goes before the conjugated verb: nous y allons."
       },
       {
         "prompt": "Le vélo est dans le garage ? Oui, il ___ est. (there)",
@@ -26,7 +26,7 @@
           "y"
         ],
         "en": "Is the bike in the garage? Yes, it's in there.",
-        "note": ""
+        "note": "Y replaces a place with dans, sur, sous, chez …: il y est."
       },
       {
         "prompt": "Tu vas chez le propriétaire ? Non, je ___ vais pas. (there)",
@@ -34,7 +34,7 @@
           "n'y"
         ],
         "en": "Are you going to the landlord's? No, I'm not going there.",
-        "note": ""
+        "note": "In the negative, ne becomes n' before y: je n'y vais pas."
       },
       {
         "prompt": "Tu penses au loyer ? Oui, ___ pense. (I … about it)",
@@ -42,7 +42,7 @@
           "j'y"
         ],
         "en": "Are you thinking about the rent? Yes, I'm thinking about it.",
-        "note": ""
+        "note": "Y replaces à + a thing or idea: penser au loyer → j'y pense."
       },
       {
         "prompt": "Elle travaille en ville ? Oui, elle ___ travaille. (there)",
@@ -50,7 +50,7 @@
           "y"
         ],
         "en": "Does she work in town? Yes, she works there.",
-        "note": ""
+        "note": "Y replaces a place with en too: elle y travaille."
       },
       {
         "prompt": "Vous êtes allés au studio ? Oui, nous ___ allés. (there; passé composé)",
@@ -58,7 +58,7 @@
           "y sommes"
         ],
         "en": "Did you go to the studio flat? Yes, we went there.",
-        "note": ""
+        "note": "In the passé composé, y goes before the auxiliary: nous y sommes allés."
       },
       {
         "prompt": "Ils vont déménager à Lyon ? Oui, ils vont ___ déménager. (there)",
@@ -66,7 +66,7 @@
           "y"
         ],
         "en": "Are they going to move to Lyon? Yes, they're going to move there.",
-        "note": ""
+        "note": "With an infinitive, y goes before the infinitive: ils vont y déménager."
       },
       {
         "prompt": "Tu as répondu à l'annonce ? Oui, j'___ répondu. (to it; passé composé)",
@@ -74,7 +74,7 @@
           "y ai"
         ],
         "en": "Did you answer the advert? Yes, I answered it.",
-        "note": ""
+        "note": "Y replaces à + a thing and goes before the auxiliary: j'y ai répondu."
       },
       {
         "prompt": "Tu es déjà allé en Italie ? Non, je ___ suis jamais allé. (there)",
@@ -82,7 +82,7 @@
           "n'y"
         ],
         "en": "Have you ever been to Italy? No, I've never been there.",
-        "note": ""
+        "note": "In the negative, n'y goes before the auxiliary: je n'y suis jamais allé."
       },
       {
         "prompt": "___-y, c'est au troisième étage. (aller, imperative tu)",
@@ -90,7 +90,7 @@
           "Vas"
         ],
         "en": "Go ahead, it's on the third floor.",
-        "note": ""
+        "note": "In a positive order, y follows the verb, and va becomes vas: vas-y."
       },
       {
         "prompt": "Ta clé est sur la table ? Oui, elle ___ est. (there)",
@@ -98,7 +98,7 @@
           "y"
         ],
         "en": "Is your key on the table? Yes, it's there.",
-        "note": ""
+        "note": "Y replaces a place with sur: elle y est."
       },
       {
         "prompt": "Tu restes chez toi ce soir ? Oui, ___ reste. (I … there)",
@@ -106,7 +106,7 @@
           "j'y"
         ],
         "en": "Are you staying at home tonight? Yes, I'm staying there.",
-        "note": ""
+        "note": "Y replaces a place with chez; je becomes j' before y: j'y reste."
       },
       {
         "prompt": "Tout le monde est prêt ? On ___ va ! (let's go)",
@@ -114,7 +114,7 @@
           "y"
         ],
         "en": "Is everyone ready? Let's go!",
-        "note": ""
+        "note": "On y va is a fixed expression meaning let's go."
       },
       {
         "prompt": "Les clés sont à la cave ? Non, elles ___ sont pas. (there)",
@@ -122,7 +122,435 @@
           "n'y"
         ],
         "en": "Are the keys in the cellar? No, they're not there.",
-        "note": ""
+        "note": "In the negative, ne becomes n' before y: elles n'y sont pas."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun or word order.",
+    "items": [
+      {
+        "prompt": "Tu vas souvent chez tes grands-parents ? Oui, ___ vais souvent.",
+        "options": [
+          "je les",
+          "j'y",
+          "je leur"
+        ],
+        "answer": [
+          "j'y"
+        ],
+        "en": "Do you often go to your grandparents'? Yes, I often go there.",
+        "note": "Chez + a person is a place, so it becomes y: j'y vais."
+      },
+      {
+        "prompt": "Tu joues au tennis ? Oui, ___ joue le samedi.",
+        "options": [
+          "je le",
+          "j'y",
+          "je lui"
+        ],
+        "answer": [
+          "j'y"
+        ],
+        "en": "Do you play tennis? Yes, I play on Saturdays.",
+        "note": "Y replaces à + a thing: jouer au tennis → j'y joue."
+      },
+      {
+        "prompt": "Vous allez au marché ? Oui, ___.",
+        "options": [
+          "nous allons y",
+          "nous y allons",
+          "y nous allons"
+        ],
+        "answer": [
+          "nous y allons"
+        ],
+        "en": "Are you going to the market? Yes, we're going there.",
+        "note": "Y goes right before the conjugated verb: nous y allons."
+      },
+      {
+        "prompt": "Tu veux aller au musée ? Oui, ___.",
+        "options": [
+          "je veux aller y",
+          "je veux y aller",
+          "y je veux aller"
+        ],
+        "answer": [
+          "je veux y aller"
+        ],
+        "en": "Do you want to go to the museum? Yes, I want to go there.",
+        "note": "With an infinitive, y goes before the infinitive: je veux y aller."
+      },
+      {
+        "prompt": "Tu es allé à la poste ? Oui, ___.",
+        "options": [
+          "je suis y allé",
+          "j'y suis allé",
+          "je suis allé y"
+        ],
+        "answer": [
+          "j'y suis allé"
+        ],
+        "en": "Did you go to the post office? Yes, I went there.",
+        "note": "In the passé composé, y goes before the auxiliary: j'y suis allé."
+      },
+      {
+        "prompt": "Il ___ a un problème avec le chauffage.",
+        "options": [
+          "en",
+          "y",
+          "lui"
+        ],
+        "answer": [
+          "y"
+        ],
+        "en": "There's a problem with the heating.",
+        "note": "Il y a (there is) is a fixed expression with y."
+      },
+      {
+        "prompt": "Vous êtes allés à Rome ? Non, nous ___ allés.",
+        "options": [
+          "ne sommes pas y",
+          "n'y sommes pas",
+          "n'y pas sommes"
+        ],
+        "answer": [
+          "n'y sommes pas"
+        ],
+        "en": "Did you go to Rome? No, we didn't go there.",
+        "note": "N'y goes before the auxiliary and pas after it: nous n'y sommes pas allés."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the place, or the thing after à, with y.",
+    "items": [
+      {
+        "prompt": "Je déjeune à la cantine.",
+        "answer": [
+          "J'y déjeune."
+        ],
+        "en": "I have lunch there.",
+        "note": "Y replaces a place with à; je becomes j' before y."
+      },
+      {
+        "prompt": "Nous habitons en Bretagne.",
+        "answer": [
+          "Nous y habitons."
+        ],
+        "en": "We live there.",
+        "note": "Y replaces a place with en and goes before the verb."
+      },
+      {
+        "prompt": "Le chat dort sous le lit.",
+        "answer": [
+          "Le chat y dort."
+        ],
+        "en": "The cat sleeps there.",
+        "note": "Y replaces a place with sous, sur, dans …: le chat y dort."
+      },
+      {
+        "prompt": "Elle ne va pas chez le dentiste.",
+        "answer": [
+          "Elle n'y va pas."
+        ],
+        "en": "She isn't going there.",
+        "note": "In the negative, ne becomes n' before y: elle n'y va pas."
+      },
+      {
+        "prompt": "Ils sont restés à la plage.",
+        "answer": [
+          "Ils y sont restés."
+        ],
+        "en": "They stayed there.",
+        "note": "In the passé composé, y goes before the auxiliary: ils y sont restés."
+      },
+      {
+        "prompt": "Il a réfléchi à ta proposition.",
+        "answer": [
+          "Il y a réfléchi."
+        ],
+        "en": "He thought about it.",
+        "note": "Y replaces à + a thing and goes before the auxiliary: il y a réfléchi."
+      },
+      {
+        "prompt": "Je vais retourner en Grèce.",
+        "answer": [
+          "Je vais y retourner."
+        ],
+        "en": "I'm going to go back there.",
+        "note": "With an infinitive, y goes before the infinitive: je vais y retourner."
+      },
+      {
+        "prompt": "J'ai laissé mon parapluie dans le train.",
+        "answer": [
+          "J'y ai laissé mon parapluie."
+        ],
+        "en": "I left my umbrella there.",
+        "note": "Y goes before the auxiliary; je becomes j' before y: j'y ai laissé."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order. Watch where y goes.",
+    "items": [
+      {
+        "prompt": "plus / n'y / nous / allons",
+        "options": [
+          "plus",
+          "n'y",
+          "nous",
+          "allons"
+        ],
+        "answer": [
+          "Nous n'y allons plus."
+        ],
+        "en": "We don't go there any more.",
+        "note": "N'y goes before the verb and plus after it."
+      },
+      {
+        "prompt": "dormir / y / pouvez / vous",
+        "options": [
+          "dormir",
+          "y",
+          "pouvez",
+          "vous"
+        ],
+        "answer": [
+          "Vous pouvez y dormir."
+        ],
+        "en": "You can sleep there.",
+        "note": "With an infinitive, y goes before the infinitive: vous pouvez y dormir."
+      },
+      {
+        "prompt": "hier / y / passés / nous / sommes",
+        "options": [
+          "hier",
+          "y",
+          "passés",
+          "nous",
+          "sommes"
+        ],
+        "answer": [
+          "Nous y sommes passés hier.",
+          "Hier nous y sommes passés."
+        ],
+        "en": "We dropped in there yesterday.",
+        "note": "In the passé composé, y goes before the auxiliary: nous y sommes passés."
+      },
+      {
+        "prompt": "souvent / pense / il / y",
+        "options": [
+          "souvent",
+          "pense",
+          "il",
+          "y"
+        ],
+        "answer": [
+          "Il y pense souvent."
+        ],
+        "en": "He often thinks about it.",
+        "note": "Y replaces à + a thing and goes before the verb: il y pense."
+      },
+      {
+        "prompt": "comment / y / vas / tu",
+        "options": [
+          "comment",
+          "y",
+          "vas",
+          "tu"
+        ],
+        "answer": [
+          "Tu y vas comment ?",
+          "Comment tu y vas ?"
+        ],
+        "en": "How are you getting there?",
+        "note": "Y stays right before the verb, even in a question: tu y vas."
+      },
+      {
+        "prompt": "né / père / y / mon / est",
+        "options": [
+          "né",
+          "père",
+          "y",
+          "mon",
+          "est"
+        ],
+        "answer": [
+          "Mon père y est né."
+        ],
+        "en": "My father was born there.",
+        "note": "In the passé composé, y goes before the auxiliary: il y est né."
+      },
+      {
+        "prompt": "jamais / monte / elle / n'y",
+        "options": [
+          "jamais",
+          "monte",
+          "elle",
+          "n'y"
+        ],
+        "answer": [
+          "Elle n'y monte jamais."
+        ],
+        "en": "She never goes up there.",
+        "note": "N'y goes before the verb and jamais after it."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with y. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je y vais en bus.",
+        "answer": [
+          "J'y vais en bus."
+        ],
+        "en": "I go there by bus.",
+        "note": "Je becomes j' before y: j'y vais."
+      },
+      {
+        "prompt": "Elle va y tous les jours.",
+        "answer": [
+          "Elle y va tous les jours."
+        ],
+        "en": "She goes there every day.",
+        "note": "Y goes before the conjugated verb: elle y va."
+      },
+      {
+        "prompt": "Ils sont y arrivés à midi.",
+        "answer": [
+          "Ils y sont arrivés à midi."
+        ],
+        "en": "They got there at noon.",
+        "note": "In the passé composé, y goes before the auxiliary: ils y sont arrivés."
+      },
+      {
+        "prompt": "Tu y vas aller ?",
+        "answer": [
+          "Tu vas y aller ?"
+        ],
+        "en": "Are you going to go there?",
+        "note": "With an infinitive, y goes before the infinitive: tu vas y aller."
+      },
+      {
+        "prompt": "Tu as parlé à ton frère ? Oui, j'y ai parlé.",
+        "answer": [
+          "Tu as parlé à ton frère ? Oui, je lui ai parlé."
+        ],
+        "en": "Did you talk to your brother? Yes, I talked to him.",
+        "note": "Y is not for people: à + a person becomes lui or leur."
+      },
+      {
+        "prompt": "Y allez, c'est ouvert !",
+        "answer": [
+          "Allez-y, c'est ouvert !"
+        ],
+        "en": "Go ahead, it's open!",
+        "note": "In a positive order, y follows the verb with a hyphen: allez-y."
+      },
+      {
+        "prompt": "Le rendez-vous ? Je n'ai pas y pensé.",
+        "answer": [
+          "Le rendez-vous ? Je n'y ai pas pensé."
+        ],
+        "en": "The appointment? I didn't think about it.",
+        "note": "Y goes before the auxiliary, inside ne … pas: je n'y ai pas pensé."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using y.",
+    "items": [
+      {
+        "prompt": "Do you still live there?",
+        "answer": [
+          "Tu y habites toujours ?",
+          "Est-ce que tu y habites toujours ?",
+          "Y habites-tu toujours ?",
+          "Vous y habitez toujours ?",
+          "Est-ce que vous y habitez toujours ?",
+          "Y habitez-vous toujours ?",
+          "Tu y vis toujours ?",
+          "Est-ce que tu y vis toujours ?",
+          "Y vis-tu toujours ?",
+          "Vous y vivez toujours ?",
+          "Est-ce que vous y vivez toujours ?",
+          "Y vivez-vous toujours ?"
+        ],
+        "note": "Y goes before the verb, even in an inverted question: y habites-tu."
+      },
+      {
+        "prompt": "We often eat there.",
+        "answer": [
+          "Nous y mangeons souvent.",
+          "On y mange souvent."
+        ],
+        "note": "Y goes before the verb: nous y mangeons, on y mange."
+      },
+      {
+        "prompt": "Are you going there tomorrow?",
+        "answer": [
+          "Tu y vas demain ?",
+          "Est-ce que tu y vas demain ?",
+          "Y vas-tu demain ?",
+          "Vous y allez demain ?",
+          "Est-ce que vous y allez demain ?",
+          "Y allez-vous demain ?"
+        ],
+        "note": "Y goes before the verb: tu y vas, vous y allez."
+      },
+      {
+        "prompt": "I'm not going to stay there.",
+        "answer": [
+          "Je ne vais pas y rester."
+        ],
+        "note": "With an infinitive, y goes before the infinitive: je ne vais pas y rester."
+      },
+      {
+        "prompt": "The exam? I'm not thinking about it.",
+        "answer": [
+          "L'examen ? Je n'y pense pas."
+        ],
+        "note": "Y replaces à + a thing; ne becomes n' before y."
+      },
+      {
+        "prompt": "We went there last year.",
+        "answer": [
+          "Nous y sommes allés l'année dernière.",
+          "Nous y sommes allées l'année dernière.",
+          "On y est allés l'année dernière.",
+          "On y est allées l'année dernière.",
+          "On y est allé l'année dernière.",
+          "Nous y sommes allés l'an dernier.",
+          "Nous y sommes allées l'an dernier.",
+          "On y est allés l'an dernier.",
+          "On y est allées l'an dernier.",
+          "On y est allé l'an dernier."
+        ],
+        "note": "In the passé composé, y goes before the auxiliary: nous y sommes allés."
+      },
+      {
+        "prompt": "Can we go there on foot?",
+        "answer": [
+          "On peut y aller à pied ?",
+          "Est-ce qu'on peut y aller à pied ?",
+          "Peut-on y aller à pied ?",
+          "Nous pouvons y aller à pied ?",
+          "Est-ce que nous pouvons y aller à pied ?",
+          "Pouvons-nous y aller à pied ?"
+        ],
+        "note": "With an infinitive, y goes before the infinitive: on peut y aller."
       }
     ]
   }
