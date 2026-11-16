@@ -145,7 +145,8 @@ Exercise items are marked with the existing `checkAnswer` (`server/grader.js`), 
 | `checkAnswer` verdict | Exercise verdict | Review rating |
 |---|---|---|
 | `correct` | correct | good |
-| `typo` (one edit in a word of 5+ letters) | correct, with the diff shown | hard |
+| `typo`, in a `transform`, `fix` or `translate` answer, the one edit (accents counting) inside a word of 5+ letters and not in its last 3 letters | correct, with the diff shown | hard |
+| any other `typo` (a one-word answer, or the edit in a word's ending, where French grammar lives: *mangez* / *manger*) | wrong, with the diff shown | again |
 | `accent` | wrong, with the accent highlighted | again |
 | `wrong`, model answer under 3 words | wrong | again |
 | `wrong`, model answer of 3+ words | the tutor decides (below) | good / again |
