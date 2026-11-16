@@ -19,15 +19,17 @@ export async function checkExercises(seed, llm, { timeoutMs } = {}) {
       const answers = await answerBlind(llm, exercise, { timeoutMs });
       exercise.items.forEach((item, j) => {
         if (checkAnswer(answers[j], item.answer, { lang: 'fr' }).verdict === 'correct') return;
-        mismatches.push({ file: exercisesFile(lesson), exercise: i + 1, prompt: item.prompt, expected: item.answer, tutor: answers[j] });
+        mismatches.push({
+          file: exercisesFile(lesson), exercise: i + 1, type: exercise.type, prompt: item.prompt, expected: item.answer, tutor: answers[j],
+        });
       });
     }
   }
   return mismatches;
 }
 
-export function formatMismatch({ file, exercise, prompt, expected, tutor }) {
-  return `${file} Ex ${exercise}: ${prompt} — key ${expected.join(' | ')} / tutor ${tutor || '(no answer)'}`;
+export function formatMismatch({ file, exercise, type, prompt, expected, tutor }) {
+  return `${file} Ex ${exercise} (${type}): ${prompt} — key ${expected.join(' | ')} / tutor ${tutor || '(no answer)'}`;
 }
 
 // Loaded here, not at import: importing this module (as the tests do) leaves process.env alone.
@@ -43,11 +45,13 @@ export async function main(dir = SEED_DIR, tutor) {
   let total = 0;
   let found = 0;
   try {
+    // Before the first progress line, so an offline tutor prints nothing else.
+    if (!(await llm.health())) throw new LlmOfflineError();
     for (const lesson of lessons) {
+      console.log(`Checking ${exercisesFile(lesson)} …`);
       const mismatches = await checkExercises({ lessons: [lesson] }, llm, { timeoutMs });
       total += lesson.exercises.length;
       found += mismatches.length;
-      console.log(`${exercisesFile(lesson)}: ${plural(lesson.exercises.length, 'exercise')}, ${plural(mismatches.length, 'mismatch', 'mismatches')}`);
       for (const m of mismatches) console.log(formatMismatch(m));
     }
   } catch (err) {

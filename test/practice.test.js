@@ -16,7 +16,8 @@ const GENERATE_PROMPT = 'You write French grammar exercises for an English-speak
   + "given type that practise the lesson's rules, at the lesson's level. Reply ONLY with JSON "
   + '{"items":[{"prompt":string,"answer":[accepted answers, model first],"note":the rule in one sentence,'
   + '"options":[strings] or null,"en":English translation or null}]}.';
-const BLIND_PROMPT = 'Answer each item of this French exercise. Reply ONLY with JSON {"answers":[one answer per item, in order]}.';
+const BLIND_PROMPT = 'Answer each item of this French exercise. Reply ONLY with JSON {"answers":[one answer per item, in order]}. '
+  + 'Give one complete answer per item: no brackets, slashes or alternative forms.';
 
 const fillItem = (prompt, answer, en) => ({ prompt, answer: [answer], note: `The rule for ${answer}.`, options: null, en });
 const FILL = [

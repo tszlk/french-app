@@ -54,6 +54,7 @@ test('checkExercises returns the one item the tutor answers against the key, one
   assert.deepEqual(mismatches, [{
     file: 'lessons/a1-01-etre.exercises.json',
     exercise: 3,
+    type: 'conjugate',
     prompt: WRONG_PROMPT,
     expected: ['ne sont pas'],
     tutor: 'ne sommes pas',
@@ -64,10 +65,13 @@ test('checkExercises returns the one item the tutor answers against the key, one
   assert.deepEqual(await mtimes(FIXTURE), before);
 });
 
-test('a mismatch prints as file, exercise, prompt, key and tutor answer', () => {
+test('a mismatch prints as file, exercise and type, prompt, key and tutor answer', () => {
   assert.equal(
-    formatMismatch({ file: 'lessons/a1-01-etre.exercises.json', exercise: 5, prompt: 'I am tired.', expected: ['Je suis fatigué.', 'Je suis fatiguée.'], tutor: 'Je fatigué.' }),
-    'lessons/a1-01-etre.exercises.json Ex 5: I am tired. — key Je suis fatigué. | Je suis fatiguée. / tutor Je fatigué.',
+    formatMismatch({
+      file: 'lessons/a1-01-etre.exercises.json', exercise: 5, type: 'translate', prompt: 'I am tired.',
+      expected: ['Je suis fatigué.', 'Je suis fatiguée.'], tutor: 'Je fatigué.',
+    }),
+    'lessons/a1-01-etre.exercises.json Ex 5 (translate): I am tired. — key Je suis fatigué. | Je suis fatiguée. / tutor Je fatigué.',
   );
 });
 
@@ -79,18 +83,26 @@ function captureConsole(t) {
 }
 
 test('main prints progress, each mismatch and a summary, and exits 1 on mismatches', async (t) => {
-  const lines = captureConsole(t);
   const llm = keyedLlm(await loadSeed(FIXTURE));
+  const lines = captureConsole(t);
+  const callsAt = [];
+  const log = console.log;
+  console.log = (...args) => {
+    callsAt.push(llm.calls);
+    log(...args);
+  };
   try {
     await main(FIXTURE, { llm, timeoutMs: 1000 });
     assert.equal(process.exitCode, 1);
   } finally {
     process.exitCode = undefined;
   }
-  assert.equal(lines.length, 3);
-  assert.match(lines[0], /^lessons\/a1-01-etre\.exercises\.json: 5 exercises, 1 mismatch$/);
-  assert.equal(lines[1], `lessons/a1-01-etre.exercises.json Ex 3: ${WRONG_PROMPT} — key ne sont pas / tutor ne sommes pas`);
-  assert.equal(lines[2], '1 mismatch in 5 exercises');
+  assert.deepEqual(lines, [
+    'Checking lessons/a1-01-etre.exercises.json …',
+    `lessons/a1-01-etre.exercises.json Ex 3 (conjugate): ${WRONG_PROMPT} — key ne sont pas / tutor ne sommes pas`,
+    '1 mismatch in 5 exercises',
+  ]);
+  assert.deepEqual(callsAt, [0, 5, 5], "the progress line comes before the lesson's tutor calls");
 });
 
 test('main says so when every answer matches the key', async (t) => {
@@ -98,8 +110,12 @@ test('main says so when every answer matches the key', async (t) => {
   const seed = await loadSeed(FIXTURE);
   const key = new Map(seed.lessons.flatMap((l) => l.exercises.flatMap((e) => e.items.map((i) => [i.prompt, i.answer[0]]))));
   const llm = fakeLlm({ reply: (messages) => ({ answers: JSON.parse(messages.at(-1).content).items.map((i) => key.get(i.prompt)) }) });
-  await main(FIXTURE, { llm, timeoutMs: 1000 });
-  assert.equal(process.exitCode, undefined);
+  try {
+    await main(FIXTURE, { llm, timeoutMs: 1000 });
+    assert.equal(process.exitCode, undefined);
+  } finally {
+    process.exitCode = undefined;
+  }
   assert.equal(lines.at(-1), 'All 5 exercises match the key');
 });
 

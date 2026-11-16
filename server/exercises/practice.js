@@ -16,7 +16,8 @@ const GENERATE_PROMPT = 'You write French grammar exercises for an English-speak
   + '{"items":[{"prompt":string,"answer":[accepted answers, model first],"note":the rule in one sentence,'
   + '"options":[strings] or null,"en":English translation or null}]}.';
 
-const BLIND_PROMPT = 'Answer each item of this French exercise. Reply ONLY with JSON {"answers":[one answer per item, in order]}.';
+const BLIND_PROMPT = 'Answer each item of this French exercise. Reply ONLY with JSON {"answers":[one answer per item, in order]}. '
+  + 'Give one complete answer per item: no brackets, slashes or alternative forms.';
 
 export class PracticeError extends Error {
   constructor() {
