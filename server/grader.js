@@ -37,7 +37,7 @@ function distanceMatrix(a, b) {
   return d;
 }
 
-function levenshtein(a, b) {
+export function levenshtein(a, b) {
   const x = Array.from(a);
   const y = Array.from(b);
   return distanceMatrix(x, y)[x.length][y.length];

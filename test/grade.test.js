@@ -332,3 +332,44 @@ test('a sentence drill without an instruction keeps the review tutor', async () 
   assert.match(llm.log[0].messages[0].content, /You grade a beginner's French/);
   assert.equal(r.verdict, 'correct');
 });
+
+const voitureDrill = { ...drill, fr: "Je n'ai pas de voiture.", prompt: "J'ai une voiture.", en: ["I don't have a car."], note: 'un/une becomes de after a negation.' };
+
+test('a transform drill forgives a stem slip as a typo', async () => {
+  const llm = fakeLlm();
+  const item = { ...voitureDrill, exerciseType: 'transform' };
+  const first = await gradeAnswer({ item, direction: 'drill', answer: "Je n'ai pas de voeture.", attempt: 1, llm });
+  assert.deepEqual(
+    { verdict: first.verdict, final: first.final, hint: first.hint, errorType: first.errorType },
+    { verdict: 'typo', final: false, hint: 'Almost — check your spelling.', errorType: 'spelling' },
+  );
+  const second = await gradeAnswer({ item, direction: 'drill', answer: "Je n'ai pas de voeture.", attempt: 2, llm });
+  assert.deepEqual({ verdict: second.verdict, final: second.final, rating: second.rating }, { verdict: 'typo', final: true, rating: 'hard' });
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
+test('a drill without an exercise type is strict about typos', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const first = await gradeAnswer({ item: voitureDrill, direction: 'drill', answer: "Je n'ai pas de voeture.", attempt: 1, llm });
+  assert.deepEqual(
+    { verdict: first.verdict, final: first.final, hint: first.hint, errorType: first.errorType },
+    { verdict: 'wrong', final: false, hint: 'un/une becomes de after a negation.', errorType: 'spelling' },
+  );
+  assert.ok(first.diff);
+  const second = await gradeAnswer({ item: voitureDrill, direction: 'drill', answer: "Je n'ai pas de voeture.", attempt: 2, llm });
+  assert.deepEqual(
+    { verdict: second.verdict, final: second.final, rating: second.rating, errorType: second.errorType },
+    { verdict: 'wrong', final: true, rating: 'again', errorType: 'spelling' },
+  );
+  const ending = await gradeAnswer({ item: { ...drill, fr: 'manger' }, direction: 'drill', answer: 'mangez', attempt: 2, llm });
+  assert.deepEqual({ verdict: ending.verdict, rating: ending.rating }, { verdict: 'wrong', rating: 'again' });
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
+test('a drill counts its words like an exercise: a spaced question mark is no word', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const item = { ...drill, fr: 'Ça va ?', prompt: 'How are you?', instruction: 'Translate into French.' };
+  const r = await gradeAnswer({ item, direction: 'drill', answer: 'Tu vas bien', attempt: 2, llm });
+  assert.deepEqual({ verdict: r.verdict, rating: r.rating, gradedBy: r.gradedBy }, { verdict: 'wrong', rating: 'again', gradedBy: 'rule' });
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});

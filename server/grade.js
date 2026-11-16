@@ -1,6 +1,7 @@
 import { checkAnswer } from './grader.js';
 import { LlmError } from './llm.js';
-import { ERROR_TYPES, LLM_MIN_WORDS, exerciseLlmGrade } from './exercises/mark.js';
+import { ERROR_TYPES, LLM_MIN_WORDS, exerciseLlmGrade, forgivesTypo } from './exercises/mark.js';
+import { wordsOf } from './exercises/shape.js';
 
 export { ERROR_TYPES };
 
@@ -81,7 +82,7 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
   const lang = direction === 'recog' ? 'en' : 'fr';
   const expected = expectedAnswer(item, direction);
   const noun = nounAnswer(item, direction, answer);
-  const { verdict, diff } = checkAnswer(noun.answer, acceptedAnswers(item, direction), { lang });
+  const { verdict, matched, diff } = checkAnswer(noun.answer, acceptedAnswers(item, direction), { lang });
   // The article's gender only matters when the noun itself was (nearly) right.
   if (noun.genderClash && NOUN_RIGHT.has(verdict)) {
     const wrong = {
@@ -94,20 +95,23 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
     verdict, final: true, rating: null, expected, hint: null,
     errorType: null, errorSpan: null, diff, gradedBy: 'rule',
   };
-  // Drill cards are grammar: a wrong accent is a wrong answer.
+  // Drill cards are grammar, marked like their exercise: a wrong accent is a wrong
+  // answer, and a typo is forgiven only where the exercise forgives it.
   const drill = item.kind === 'grammar_drill';
+  const typoForgiven = verdict === 'typo' && (!drill || forgivesTypo(item.exerciseType ?? 'fill', noun.answer, matched));
 
   if (verdict === 'correct' || (verdict === 'accent' && !drill)) {
     return { ...result, rating: 'good', errorType: verdict === 'accent' ? 'accent' : null };
   }
-  if (verdict === 'typo') {
+  if (typoForgiven) {
     if (attempt >= 2) return { ...result, rating: 'hard', errorType: 'spelling' };
     return { ...result, final: false, expected: null, hint: TYPO_HINT, errorType: 'spelling' };
   }
 
-  const wrong = { ...result, verdict: 'wrong', errorType: verdict === 'accent' ? 'accent' : null };
+  const wrong = { ...result, verdict: 'wrong', errorType: { accent: 'accent', typo: 'spelling' }[verdict] ?? null };
+  const expectedWords = drill ? wordsOf(expected ?? '').length : (expected ?? '').trim().split(/\s+/).length;
   let llmVerdict = null;
-  if (verdict === 'wrong' && (expected ?? '').trim().split(/\s+/).length >= LLM_MIN_WORDS) {
+  if (verdict === 'wrong' && expectedWords >= LLM_MIN_WORDS) {
     const self = { ...result, verdict: 'self', gradedBy: 'self' };
     if (!(await llm.health())) return self;
     try {

@@ -1,4 +1,4 @@
-import { checkAnswer } from '../grader.js';
+import { checkAnswer, levenshtein } from '../grader.js';
 import { LlmError } from '../llm.js';
 import { wordsOf } from './shape.js';
 
@@ -6,6 +6,26 @@ export const ERROR_TYPES = ['gender', 'agreement', 'conjugation', 'word_order', 
 export const LLM_MIN_WORDS = 3;
 
 const TAPPED_TYPES = new Set(['choice', 'order']);
+const TYPO_TYPES = new Set(['transform', 'fix', 'translate']);
+const TYPO_MIN_LETTERS = 5;
+const ENDING_LETTERS = 3;
+
+// checkAnswer's `typo` ignores accents and word endings, where French grammar lives
+// (mangé/manger, mangez/manger). It is forgiven only for a sentence type, when one
+// accent-counting edit sits in the stem of a single 5+ letter word.
+export function forgivesTypo(type, answer, matched) {
+  if (!TYPO_TYPES.has(type)) return false;
+  const given = wordsOf(answer);
+  const target = wordsOf(matched);
+  if (given.length !== target.length) return false;
+  const differing = given.map((word, i) => [word, target[i]]).filter(([word, t]) => word !== t);
+  if (differing.length !== 1) return false;
+  const [word, t] = differing[0].map((w) => Array.from(w));
+  if (word.length < TYPO_MIN_LETTERS) return false;
+  const ending = (w) => w.slice(-ENDING_LETTERS).join('');
+  const stem = (w) => w.slice(0, -ENDING_LETTERS).join('');
+  return ending(word) === ending(t) && levenshtein(stem(word), stem(t)) === 1;
+}
 
 const SYSTEM_PROMPT = "You mark a beginner's French grammar exercise. "
   + `Reply ONLY with JSON {"correct":bool,"error_span":string,"error_type":one of [${ERROR_TYPES.join(',')}]}. `
@@ -34,13 +54,16 @@ export async function exerciseLlmGrade(llm, { instruction, prompt, note, answers
 }
 
 export async function markItem({ type, instruction, item, answer, llm }) {
-  const { verdict, diff } = checkAnswer(answer, item.answers, { lang: 'fr' });
+  const { verdict, matched, diff } = checkAnswer(answer, item.answers, { lang: 'fr' });
   const mark = { verdict: 'wrong', rating: 'again', diff, errorType: null, errorSpan: null, gradedBy: 'rule' };
 
   if (verdict === 'correct') return { ...mark, verdict: 'correct', rating: 'good' };
   // A tapped answer is an option or the tiles in order: anything but an exact match is wrong.
   if (TAPPED_TYPES.has(type)) return mark;
-  if (verdict === 'typo') return { ...mark, verdict: 'correct', rating: 'hard', errorType: 'spelling' };
+  if (verdict === 'typo') {
+    const forgiven = forgivesTypo(type, answer, matched);
+    return { ...mark, errorType: 'spelling', ...(forgiven && { verdict: 'correct', rating: 'hard' }) };
+  }
   if (verdict === 'accent') return { ...mark, errorType: 'accent' };
   if (verdict !== 'wrong' || wordsOf(item.answers[0]).length < LLM_MIN_WORDS) return mark;
 

@@ -38,11 +38,59 @@ test('a fill with a wrong accent is wrong too', async () => {
   assert.deepEqual({ verdict: m.verdict, rating: m.rating, errorType: m.errorType }, { verdict: 'wrong', rating: 'again', errorType: 'accent' });
 });
 
-test('a one-edit typo is correct/hard with the diff, without the tutor', async () => {
+const voiture = { ...negate, answers: ["Je n'ai pas de voiture."] };
+const spellingWrong = (m) => ({ verdict: m.verdict, rating: m.rating, errorType: m.errorType, gradedBy: m.gradedBy });
+const SPELLING_WRONG = { verdict: 'wrong', rating: 'again', errorType: 'spelling', gradedBy: 'rule' };
+
+test('a one-edit slip in the stem of a sentence word is correct/hard with the diff, without the tutor', async () => {
   const llm = fakeLlm();
-  const m = await mark('transform', negate, "Je n'ai pas de chiem.", llm);
-  assert.deepEqual({ verdict: m.verdict, rating: m.rating, gradedBy: m.gradedBy }, { verdict: 'correct', rating: 'hard', gradedBy: 'rule' });
-  assert.ok(m.diff);
+  for (const type of ['transform', 'fix', 'translate']) {
+    const m = await mark(type, voiture, "Je n'ai pas de voeture.", llm);
+    assert.deepEqual(
+      { verdict: m.verdict, rating: m.rating, errorType: m.errorType, gradedBy: m.gradedBy },
+      { verdict: 'correct', rating: 'hard', errorType: 'spelling', gradedBy: 'rule' },
+      type,
+    );
+    assert.ok(m.diff);
+  }
+  const inserted = await mark('transform', voiture, "Je n'ai pas de voitture.", llm);
+  assert.equal(inserted.rating, 'hard');
+  assert.ok(untouched(llm));
+});
+
+test('a one-edit slip in a word ending is wrong/again with the diff, without the tutor', async () => {
+  const llm = fakeLlm({ reply: { correct: true } });
+  const cases = [
+    ['transform', negate, "Je n'ai pas de chiem."],
+    ['transform', { ...negate, answers: ['Vous mangez.'] }, 'Vous manger.'],
+    ['translate', { ...translate, answers: ['Tu parles français.'] }, 'Tu parle français.'],
+    ['transform', { ...negate, answers: ['Il finit son travail.'] }, 'Il finis son travail.'],
+  ];
+  for (const [type, item, answer] of cases) {
+    const m = await mark(type, item, answer, llm);
+    assert.deepEqual(spellingWrong(m), SPELLING_WRONG, answer);
+    assert.ok(m.diff, answer);
+  }
+  assert.ok(untouched(llm));
+});
+
+test('an accent slip that looks like a typo once accents are stripped is wrong', async () => {
+  const llm = fakeLlm({ reply: { correct: true } });
+  const ate = { ...negate, answers: ["J'ai mangé."] };
+  assert.deepEqual(spellingWrong(await mark('transform', ate, "J'ai manger.", llm)), SPELLING_WRONG);
+  const plural = { ...negate, answers: ['Les étudiant arrivent.'] };
+  assert.equal((await mark('transform', plural, 'Les etudiants arrivent.', llm)).verdict, 'wrong');
+  const accent = await mark('transform', ate, "J'ai mange.", llm);
+  assert.deepEqual({ verdict: accent.verdict, errorType: accent.errorType }, { verdict: 'wrong', errorType: 'accent' });
+  assert.ok(untouched(llm));
+});
+
+test('a typo in a fill or conjugate answer is wrong/again, even in the stem', async () => {
+  const llm = fakeLlm();
+  for (const type of ['fill', 'conjugate']) {
+    assert.deepEqual(spellingWrong(await mark(type, { ...conjugate, answers: ['manger'] }, 'mangez', llm)), SPELLING_WRONG, type);
+    assert.deepEqual(spellingWrong(await mark(type, { ...conjugate, answers: ['parlons'] }, 'porlons', llm)), SPELLING_WRONG, type);
+  }
   assert.ok(untouched(llm));
 });
 
