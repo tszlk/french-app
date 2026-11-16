@@ -54,7 +54,7 @@ Each item has a `prompt`, accepted `answer`s (first = model answer), a `note` (t
 | `conjugate` | `Nous (ne pas / manger) ___ de viande.` | `ne mangeons pas` | — |
 | `transform` | `J'ai un chien.` | `Je n'ai pas de chien.` | — |
 | `fix` | `Je n'ai pas un chien.` (contains one mistake) | `Je n'ai pas de chien.` | — |
-| `order` | `Put the words in order.` | `Je ne travaille pas.` | the tiles, in scrambled order: `pas`, `ne`, `je`, `travaille` |
+| `order` | the tiles joined with ` / `: `pas / ne / je / travaille` | `Je ne travaille pas.` | the same tiles, in that scrambled order |
 | `translate` | `I never drink coffee.` | `Je ne bois jamais de café.` | — |
 
 **Exercise 1** is always `fill`, level 1. Its items are today's drills with the same prompts and answers, so the database sees the same items and their review history is kept. Each one also gets a rule note.
@@ -98,7 +98,9 @@ create table exercise_attempts (
   exercise_id int not null references exercises (id) on delete cascade,
   ts timestamptz not null default now(),
   score int,            -- null until every self-marked item is marked
-  total int not null
+  total int not null,
+  correct int not null default 0,          -- items marked right so far
+  pending int[] not null default '{}'      -- item ids still awaiting a self mark
 );
 create index exercise_attempts_exercise_id on exercise_attempts (exercise_id);
 
@@ -106,7 +108,11 @@ alter table items
   add column exercise_id int references exercises (id) on delete set null,
   add column options text[],
   add column note text;
+
+alter table cards add column from_exercise boolean not null default false;
 ```
+
+`cards.from_exercise` marks the cards created by Check, which don't count towards `new_per_day` (§4.3).
 
 - Exercise items stay `items` rows with `kind 'grammar_drill'` and `pos 'drill'`, as drills are now. `fr` holds the model answer, `alt_fr` the other accepted answers, and `en` the translation or `{}`. Their cards use direction `drill`.
 - The seed upserts exercises on `(lesson_slug, position)`. Items upsert on the existing natural key, and the update also sets `exercise_id`, `options` and `note`.
@@ -117,8 +123,10 @@ alter table items
 `npm run seed` rejects a lesson unless:
 
 - it has 5–6 exercises, the first is `fill` at level 1, and levels never go down;
+- Exercice 1 has at least 10 items, and every later exercise has 6–10;
 - it uses at least 4 different types;
-- every item has a prompt, at least one answer and a note, and no prompt repeats within the lesson;
+- every item has a prompt, at least one answer and a note, and no prompt repeats within the CEFR level (the existing rule: the prompt is part of the items' natural key);
+- every `order` prompt is its tiles joined with ` / `;
 - every `fill` and `conjugate` prompt contains `___`;
 - every `choice` item has 2–4 options and exactly one answer, which is one of them;
 - every `order` item's tiles match the model answer's words exactly, ignoring case and end punctuation;
@@ -172,6 +180,8 @@ Self items are scheduled when the learner marks them.
 
 **Review card.** A drill card's DTO gains `instruction` and `options`. The review card shows the instruction above the prompt. Options appear as text: *(un / de / du)* for choice, *pas / ne / je / travaille* for order. The learner types the answer, so the review card's input stays as it is.
 
+**Level mastery.** Items of Exercises 2–6 don't count towards a level's mastered % (`server/levels.js`). Otherwise the ~750 new items, which only get cards once you do them, would hold back level completion.
+
 **Daily session.** When a unit opens, `introduceItems` creates drill cards only for the items of each lesson's **Exercice 1**, as it does now for drills. Items of Exercises 2–6 join the reviews once checked on the lesson page.
 
 ## 5. More practice
@@ -213,6 +223,8 @@ The lesson text, the session's lesson step and **Mark as read** are unchanged.
 ## 8. Content
 
 About 1,000 items: 30 lessons with about 25 new items each on top of their current drills, plus a rule note on every drill. The items are written in batches of lessons, following the content rules (`.superpowers/sdd/2026-11-06-french-app-phase1/content-rules.md`): A1–A2 vocabulary from each lesson's level, natural sentences, and English that matches the French.
+
+**Reading coverage.** `server/known-words.js` reads its words from the exercise items instead of the drills: prompts (except `translate`, which are English), answers and options. The coverage check for the seeded readings keeps working.
 
 **Check script.** `npm run check:exercises` (a new `package.json` script running `scripts/check-exercises.js`, modelled on `scripts/check-readings.js`) asks the tutor to answer every curated item blind. It lists every item where its answer differs from the key, for the author to fix or to add as an accepted answer. It changes no files.
 
