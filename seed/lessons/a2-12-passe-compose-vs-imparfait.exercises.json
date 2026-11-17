@@ -475,12 +475,12 @@
         "note": "The action in progress ('was …ing') takes the imparfait."
       },
       {
-        "prompt": "La maison était vieille et elle a eu un grand jardin.",
+        "prompt": "Mon grand-père était grand et il a porté des lunettes.",
         "answer": [
-          "La maison était vieille et elle avait un grand jardin."
+          "Mon grand-père était grand et il portait des lunettes."
         ],
-        "en": "The house was old and it had a big garden.",
-        "note": "A description in the past takes the imparfait."
+        "en": "My grandfather was tall and he wore glasses.",
+        "note": "A description of a person in the past takes the imparfait: il portait."
       }
     ]
   },
@@ -495,7 +495,9 @@
           "Elle faisait la cuisine quand son mari est arrivé.",
           "Elle cuisinait quand son mari est arrivé.",
           "Elle était en train de faire la cuisine quand son mari est arrivé.",
-          "Elle était en train de cuisiner quand son mari est arrivé."
+          "Elle était en train de cuisiner quand son mari est arrivé.",
+          "Elle préparait le repas quand son mari est arrivé.",
+          "Elle préparait le dîner quand son mari est arrivé."
         ],
         "note": "The action in progress takes the imparfait; the interruption takes the passé composé."
       },
@@ -512,30 +514,20 @@
         "note": "Childhood descriptions and habits take the imparfait: j'étais, j'allais."
       },
       {
-        "prompt": "Yesterday it was very hot, so we went to the swimming pool.",
+        "prompt": "The film was boring, so we left.",
         "answer": [
-          "Hier, il faisait très chaud, alors nous sommes allés à la piscine.",
-          "Hier, il faisait très chaud, alors nous sommes allées à la piscine.",
-          "Hier, il faisait très chaud, alors on est allés à la piscine.",
-          "Hier, il faisait très chaud, alors on est allées à la piscine.",
-          "Hier, il faisait très chaud, alors on est allé à la piscine.",
-          "Hier, il faisait très chaud, donc nous sommes allés à la piscine.",
-          "Hier, il faisait très chaud, donc nous sommes allées à la piscine.",
-          "Hier, il faisait très chaud, donc on est allés à la piscine.",
-          "Hier, il faisait très chaud, donc on est allées à la piscine.",
-          "Hier, il faisait très chaud, donc on est allé à la piscine.",
-          "Il faisait très chaud hier, alors nous sommes allés à la piscine.",
-          "Il faisait très chaud hier, alors nous sommes allées à la piscine.",
-          "Il faisait très chaud hier, alors on est allés à la piscine.",
-          "Il faisait très chaud hier, alors on est allées à la piscine.",
-          "Il faisait très chaud hier, alors on est allé à la piscine.",
-          "Il faisait très chaud hier, donc nous sommes allés à la piscine.",
-          "Il faisait très chaud hier, donc nous sommes allées à la piscine.",
-          "Il faisait très chaud hier, donc on est allés à la piscine.",
-          "Il faisait très chaud hier, donc on est allées à la piscine.",
-          "Il faisait très chaud hier, donc on est allé à la piscine."
+          "Le film était ennuyeux, alors nous sommes partis.",
+          "Le film était ennuyeux, alors nous sommes parties.",
+          "Le film était ennuyeux, alors on est partis.",
+          "Le film était ennuyeux, alors on est parties.",
+          "Le film était ennuyeux, alors on est parti.",
+          "Le film était ennuyeux, donc nous sommes partis.",
+          "Le film était ennuyeux, donc nous sommes parties.",
+          "Le film était ennuyeux, donc on est partis.",
+          "Le film était ennuyeux, donc on est parties.",
+          "Le film était ennuyeux, donc on est parti."
         ],
-        "note": "The weather is background (imparfait); what we did is an event (passé composé)."
+        "note": "The description is background (imparfait); what we did next is an event (passé composé)."
       },
       {
         "prompt": "They stayed in a hotel for a week.",

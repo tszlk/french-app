@@ -322,22 +322,21 @@
     "instruction": "Put the words in order.",
     "items": [
       {
-        "prompt": "une / qui / maison / voulons / a / nous / un / jardin",
+        "prompt": "un / qui / ont / ils / fils / est / médecin",
         "options": [
-          "une",
-          "qui",
-          "maison",
-          "voulons",
-          "a",
-          "nous",
           "un",
-          "jardin"
+          "qui",
+          "ont",
+          "ils",
+          "fils",
+          "est",
+          "médecin"
         ],
         "answer": [
-          "Nous voulons une maison qui a un jardin."
+          "Ils ont un fils qui est médecin."
         ],
-        "en": "We want a house that has a garden.",
-        "note": "Qui is the subject, so a verb comes right after it: qui a."
+        "en": "They have a son who's a doctor.",
+        "note": "Qui is the subject, so a verb comes right after it: qui est."
       },
       {
         "prompt": "que / roman / le / lis / je / génial / est",
@@ -389,22 +388,21 @@
         "note": "Qui is the subject, so a verb comes right after it: qui chante."
       },
       {
-        "prompt": "vu / que / était / le / nous / film / avons / drôle",
+        "prompt": "regardons / que / est / la / nous / série / drôle",
         "options": [
-          "vu",
+          "regardons",
           "que",
-          "était",
-          "le",
+          "est",
+          "la",
           "nous",
-          "film",
-          "avons",
+          "série",
           "drôle"
         ],
         "answer": [
-          "Le film que nous avons vu était drôle."
+          "La série que nous regardons est drôle."
         ],
-        "en": "The film (that) we saw was funny.",
-        "note": "Que is the object, so a subject and verb follow it: que nous avons vu."
+        "en": "The series (that) we're watching is funny.",
+        "note": "Que is the object, so a subject and verb follow it: que nous regardons."
       },
       {
         "prompt": "vend / un / c'est / anciens / qui / livres / magasin / des",
@@ -540,12 +538,11 @@
     "instruction": "Translate into French. Don't leave out que, even where English drops 'that'.",
     "items": [
       {
-        "prompt": "I have a sister who lives in Canada.",
+        "prompt": "The girl who opened the door is my cousin.",
         "answer": [
-          "J'ai une sœur qui habite au Canada.",
-          "J'ai une sœur qui vit au Canada."
+          "La fille qui a ouvert la porte est ma cousine."
         ],
-        "note": "Qui is the subject, so a verb comes right after it: qui habite."
+        "note": "Qui is the subject, so a verb comes right after it: qui a ouvert."
       },
       {
         "prompt": "The bag I'm carrying is heavy.",
@@ -555,23 +552,23 @@
         "note": "French never drops que: le sac que je porte."
       },
       {
-        "prompt": "Do you know the man who's speaking?",
+        "prompt": "Do you know the boy who's crying?",
         "answer": [
-          "Tu connais l'homme qui parle ?",
-          "Est-ce que tu connais l'homme qui parle ?",
-          "Connais-tu l'homme qui parle ?",
-          "Vous connaissez l'homme qui parle ?",
-          "Est-ce que vous connaissez l'homme qui parle ?",
-          "Connaissez-vous l'homme qui parle ?"
+          "Tu connais le garçon qui pleure ?",
+          "Est-ce que tu connais le garçon qui pleure ?",
+          "Connais-tu le garçon qui pleure ?",
+          "Vous connaissez le garçon qui pleure ?",
+          "Est-ce que vous connaissez le garçon qui pleure ?",
+          "Connaissez-vous le garçon qui pleure ?"
         ],
-        "note": "Qui is the subject, so a verb comes right after it: qui parle."
+        "note": "Qui is the subject, so a verb comes right after it: qui pleure."
       },
       {
-        "prompt": "It's a book everyone reads.",
+        "prompt": "It's a word everyone knows.",
         "answer": [
-          "C'est un livre que tout le monde lit."
+          "C'est un mot que tout le monde connaît."
         ],
-        "note": "Que is the object, so a subject and verb follow it: que tout le monde lit."
+        "note": "Que is the object, so a subject and verb follow it: que tout le monde connaît."
       },
       {
         "prompt": "The bus that goes to the airport is late.",
@@ -592,25 +589,21 @@
         "note": "With avoir, the participle agrees with the noun before que: perdues."
       },
       {
-        "prompt": "She's a singer I don't know.",
+        "prompt": "She's a singer I often listen to.",
         "answer": [
-          "C'est une chanteuse que je ne connais pas."
+          "C'est une chanteuse que j'écoute souvent."
         ],
-        "note": "French never drops que: une chanteuse que je ne connais pas."
+        "note": "French never drops que: une chanteuse que j'écoute souvent."
       },
       {
-        "prompt": "The film that starts at eight is French.",
+        "prompt": "The students who live here are Spanish.",
         "answer": [
-          "Le film qui commence à huit heures est français.",
-          "Le film qui commence à 8 heures est français.",
-          "Le film qui commence à 8h est français.",
-          "Le film qui commence à 8 h est français.",
-          "Le film qui commence à vingt heures est français.",
-          "Le film qui commence à 20 heures est français.",
-          "Le film qui commence à 20h est français.",
-          "Le film qui commence à 20 h est français."
+          "Les étudiants qui habitent ici sont espagnols.",
+          "Les étudiants qui vivent ici sont espagnols.",
+          "Les étudiantes qui habitent ici sont espagnoles.",
+          "Les étudiantes qui vivent ici sont espagnoles."
         ],
-        "note": "Qui is the subject, so a verb comes right after it: qui commence."
+        "note": "Qui is the subject, so a verb comes right after it: qui habitent."
       }
     ]
   }

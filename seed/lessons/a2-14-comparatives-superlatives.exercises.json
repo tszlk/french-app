@@ -272,7 +272,7 @@
   {
     "type": "transform",
     "level": 2,
-    "instruction": "Make a comparison using the word in brackets: more = plus, less = moins, as = aussi.",
+    "instruction": "Make a comparison using the word in brackets: more = plus, less = moins, as … as = aussi; as much/many = autant.",
     "items": [
       {
         "prompt": "Le train est rapide. (more / la voiture)",
@@ -340,12 +340,12 @@
         "note": "Mauvais becomes pire or plus mauvais; que becomes qu' before a vowel."
       },
       {
-        "prompt": "J'ai des amis. (as many / toi)",
+        "prompt": "Il y a des voitures. (as many / l'année dernière)",
         "answer": [
-          "J'ai autant d'amis que toi."
+          "Il y a autant de voitures que l'année dernière."
         ],
-        "en": "I have as many friends as you.",
-        "note": "With a noun, as many is autant de (d' before a vowel) + noun + que."
+        "en": "There are as many cars as last year.",
+        "note": "With a noun, as many is autant de + noun + que."
       }
     ]
   },
@@ -405,19 +405,19 @@
         "note": "Less … than is moins + adjective + que; then a stressed pronoun: toi."
       },
       {
-        "prompt": "travaille / elle / que / plus / lui",
+        "prompt": "dort / elle / que / plus / lui",
         "options": [
-          "travaille",
+          "dort",
           "elle",
           "que",
           "plus",
           "lui"
         ],
         "answer": [
-          "Elle travaille plus que lui."
+          "Elle dort plus que lui."
         ],
-        "en": "She works more than him.",
-        "note": "With a verb, more is verb + plus que."
+        "en": "She sleeps more than him.",
+        "note": "With a verb, more is verb + plus que; then a stressed pronoun: lui."
       },
       {
         "prompt": "le / c'est / plus / magasin / grand / quartier / du",
@@ -469,21 +469,18 @@
         "note": "After the noun, repeat the article: les chaussures les moins chères."
       },
       {
-        "prompt": "de / ici / il / plus / y / a / monde",
+        "prompt": "plus / mange / de / légumes / il",
         "options": [
-          "de",
-          "ici",
-          "il",
           "plus",
-          "y",
-          "a",
-          "monde"
+          "mange",
+          "de",
+          "légumes",
+          "il"
         ],
         "answer": [
-          "Il y a plus de monde ici.",
-          "Ici il y a plus de monde."
+          "Il mange plus de légumes."
         ],
-        "en": "There are more people here.",
+        "en": "He eats more vegetables.",
         "note": "With a noun, more is plus de + noun."
       }
     ]
@@ -581,26 +578,27 @@
         "note": "More … than is plus + adjective + que; grande agrees with sœur."
       },
       {
-        "prompt": "Tea is better than coffee.",
+        "prompt": "She's my best friend.",
         "answer": [
-          "Le thé est meilleur que le café."
+          "C'est ma meilleure amie.",
+          "Elle est ma meilleure amie."
         ],
-        "note": "Bon becomes meilleur in a comparison."
+        "note": "The best (from bon) is meilleur(e); it agrees and goes before the noun: ma meilleure amie."
       },
       {
-        "prompt": "He drives better than me.",
+        "prompt": "Who sings the best?",
         "answer": [
-          "Il conduit mieux que moi."
+          "Qui chante le mieux ?",
+          "Qui est-ce qui chante le mieux ?"
         ],
-        "note": "With a verb, better is mieux."
+        "note": "With a verb, the best is le mieux (from bien): qui chante le mieux ?"
       },
       {
-        "prompt": "It's the most beautiful beach in France.",
+        "prompt": "It's the least interesting film of the year.",
         "answer": [
-          "C'est la plus belle plage de France.",
-          "C'est la plage la plus belle de France."
+          "C'est le film le moins intéressant de l'année."
         ],
-        "note": "The most is la plus + adjective; \"in\" after a superlative is de."
+        "note": "The least is le moins + adjective, repeating le after the noun; \"of\" after it is de."
       },
       {
         "prompt": "We have fewer pupils this year.",

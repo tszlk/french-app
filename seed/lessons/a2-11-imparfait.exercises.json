@@ -522,18 +522,14 @@
         "note": "States and descriptions in the past take the imparfait: j'étais, j'avais."
       },
       {
-        "prompt": "We used to go to the beach every summer.",
+        "prompt": "We used to spend our holidays by the sea.",
         "answer": [
-          "Nous allions à la plage chaque été.",
-          "On allait à la plage chaque été.",
-          "Nous allions à la plage tous les étés.",
-          "On allait à la plage tous les étés.",
-          "Chaque été, nous allions à la plage.",
-          "Chaque été, on allait à la plage.",
-          "Tous les étés, nous allions à la plage.",
-          "Tous les étés, on allait à la plage."
+          "Nous passions nos vacances au bord de la mer.",
+          "On passait nos vacances au bord de la mer.",
+          "Nous passions nos vacances à la mer.",
+          "On passait nos vacances à la mer."
         ],
-        "note": "Used to = imparfait: nous allions, on allait."
+        "note": "Used to = imparfait: nous passions, on passait."
       },
       {
         "prompt": "It was cold and it was snowing.",
@@ -575,7 +571,19 @@
           "Parliez-vous anglais à la maison ?",
           "Vous parliez anglais chez vous ?",
           "Est-ce que vous parliez anglais chez vous ?",
-          "Parliez-vous anglais chez vous ?"
+          "Parliez-vous anglais chez vous ?",
+          "Tu parlais l'anglais à la maison ?",
+          "Est-ce que tu parlais l'anglais à la maison ?",
+          "Parlais-tu l'anglais à la maison ?",
+          "Tu parlais l'anglais chez toi ?",
+          "Est-ce que tu parlais l'anglais chez toi ?",
+          "Parlais-tu l'anglais chez toi ?",
+          "Vous parliez l'anglais à la maison ?",
+          "Est-ce que vous parliez l'anglais à la maison ?",
+          "Parliez-vous l'anglais à la maison ?",
+          "Vous parliez l'anglais chez vous ?",
+          "Est-ce que vous parliez l'anglais chez vous ?",
+          "Parliez-vous l'anglais chez vous ?"
         ],
         "note": "Used to = imparfait: tu parlais, vous parliez."
       },
@@ -605,7 +613,15 @@
           "Ils mangeaient à 8h.",
           "Elles mangeaient à 8h.",
           "Ils mangeaient à 8 h.",
-          "Elles mangeaient à 8 h."
+          "Elles mangeaient à 8 h.",
+          "Ils mangeaient à vingt heures.",
+          "Elles mangeaient à vingt heures.",
+          "Ils mangeaient à 20 heures.",
+          "Elles mangeaient à 20 heures.",
+          "Ils mangeaient à 20h.",
+          "Elles mangeaient à 20h.",
+          "Ils mangeaient à 20 h.",
+          "Elles mangeaient à 20 h."
         ],
         "note": "Manger keeps an e before a: ils mangeaient."
       }

@@ -382,18 +382,19 @@
         "note": "In the passé composé, en goes before avoir."
       },
       {
-        "prompt": "parle / en / souvent / il",
+        "prompt": "rêve / en / elle / souvent",
         "options": [
-          "parle",
+          "rêve",
           "en",
-          "souvent",
-          "il"
+          "elle",
+          "souvent"
         ],
         "answer": [
-          "Il en parle souvent."
+          "Elle en rêve souvent.",
+          "Souvent elle en rêve."
         ],
-        "en": "He often talks about it.",
-        "note": "En replaces de + noun after parler de and goes before the verb."
+        "en": "She often dreams about it.",
+        "note": "En replaces de + noun after rêver de and goes before the verb."
       },
       {
         "prompt": "kilo / achetez-en / un",
@@ -468,12 +469,12 @@
         "note": "Ne becomes n' before en: elle n'en lit pas."
       },
       {
-        "prompt": "Je vais acheter en.",
+        "prompt": "Ils vont vendre en.",
         "answer": [
-          "Je vais en acheter."
+          "Ils vont en vendre."
         ],
-        "en": "I'm going to buy some.",
-        "note": "With an infinitive, en goes before the infinitive: je vais en acheter."
+        "en": "They're going to sell some.",
+        "note": "With an infinitive, en goes before the infinitive: ils vont en vendre."
       },
       {
         "prompt": "Elle en a achetées deux.",
@@ -523,11 +524,11 @@
         "note": "With a number, en goes before the verb and the number stays at the end."
       },
       {
-        "prompt": "He never eats any.",
+        "prompt": "He never buys any.",
         "answer": [
-          "Il n'en mange jamais."
+          "Il n'en achète jamais."
         ],
-        "note": "Ne ... jamais goes around en + verb: il n'en mange jamais."
+        "note": "Ne ... jamais goes around en + verb: il n'en achète jamais."
       },
       {
         "prompt": "Has he got any?",
@@ -554,16 +555,16 @@
         "note": "Il y a + en in the negative: il n'y en a plus."
       },
       {
-        "prompt": "Did you buy any?",
+        "prompt": "Did you find any?",
         "answer": [
-          "Tu en as acheté ?",
-          "Est-ce que tu en as acheté ?",
-          "En as-tu acheté ?",
-          "Vous en avez acheté ?",
-          "Est-ce que vous en avez acheté ?",
-          "En avez-vous acheté ?"
+          "Tu en as trouvé ?",
+          "Est-ce que tu en as trouvé ?",
+          "En as-tu trouvé ?",
+          "Vous en avez trouvé ?",
+          "Est-ce que vous en avez trouvé ?",
+          "En avez-vous trouvé ?"
         ],
-        "note": "In the passé composé, en goes before avoir."
+        "note": "In the passé composé, en goes before avoir, with no agreement."
       },
       {
         "prompt": "How many do you want?",
@@ -578,12 +579,12 @@
         "note": "With combien, French needs en before the verb: tu en veux combien ?"
       },
       {
-        "prompt": "They didn't eat any.",
+        "prompt": "They didn't see any.",
         "answer": [
-          "Ils n'en ont pas mangé.",
-          "Elles n'en ont pas mangé."
+          "Ils n'en ont pas vu.",
+          "Elles n'en ont pas vu."
         ],
-        "note": "Ne ... pas goes around en + avoir: ils n'en ont pas mangé."
+        "note": "Ne ... pas goes around en + avoir: ils n'en ont pas vu."
       }
     ]
   }
