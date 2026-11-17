@@ -148,6 +148,30 @@ describe('POST /api/exercises/:id/check', () => {
     assert.equal(await count('select score as n from exercise_attempts where id = $1', [first.body.attemptId]), 9);
   });
 
+  test('a retry with 2 of the items marks and returns exactly those 2, and writes nothing', async () => {
+    const ex = await exercise(1);
+    const answers = rightAnswers(ex.items);
+    answers[3].answer = 'es';
+    answers[7].answer = 'sont';
+    const first = await check(ex.id, { answers });
+    assert.equal(first.body.results.length, 10);
+    const cards = (await pool.query('select * from cards order by id')).rows;
+    const logs = await reviewLogs();
+
+    const open = [answers[7], answers[3]].map((a) => ({ ...a, answer: ex.items.find((i) => i.id === a.itemId).fr }));
+    open[1].answer = 'est';
+    const retry = await check(ex.id, { answers: open, attemptId: first.body.attemptId });
+    assert.equal(retry.status, 200);
+    assert.deepEqual(
+      retry.body.results.map((r) => [r.itemId, r.verdict]).sort((a, b) => a[0] - b[0]),
+      [[ex.items[3].id, 'wrong'], [ex.items[7].id, 'correct']],
+    );
+    assert.deepEqual([retry.body.attemptId, retry.body.score, retry.body.total], [first.body.attemptId, 8, 10]);
+    assert.equal(await reviewLogs(), logs);
+    assert.equal(await attempts(), 1);
+    assert.deepEqual((await pool.query('select * from cards order by id')).rows, cards);
+  });
+
   test('checking twice in a row makes two attempts but reviews the cards once', async () => {
     const ex = await exercise(2);
     const answers = rightAnswers(ex.items);

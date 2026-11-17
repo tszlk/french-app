@@ -96,7 +96,8 @@ function itemRow(type, item, n, hooks) {
 }
 
 // ---------- one exercise ----------
-// check(answers, { retry }) → { score, total, best?, results } with results in item order;
+// check(answers, { retry, indexes }) → { score, total, best?, results }: answers and results
+// are for the items at `indexes` (every item on a first Check, the reopened ones on a retry);
 // markSelf(index, right) → { score, total, best? }. `record` ({ last, best, total }) is the
 // saved history of a curated exercise, null for More practice.
 
@@ -205,12 +206,13 @@ function exerciseBlock({ type, heading, tag, instruction, items, record, check, 
   async function submit() {
     if (busy || selfInFlight || phase !== 'answer') return;
     const gen = generation;
-    const open = rows.filter((r) => r.status === 'open');
-    const answers = rows.map((r) => r.answer());
+    // A first Check sends every row; a retry only the rows it reopened.
+    const indexes = rows.flatMap((r, i) => (r.status === 'open' ? [i] : []));
+    const answers = indexes.map((i) => rows[i].answer());
     setBusy(true);
     let res;
     try {
-      res = await check(answers, { retry: retrying });
+      res = await check(answers, { retry: retrying, indexes });
     } catch (err) {
       if (gen !== generation) return;
       toast(err.message, 'error');
@@ -221,10 +223,9 @@ function exerciseBlock({ type, heading, tag, instruction, items, record, check, 
     if (gen !== generation) return;
     setBusy(false);
     const retry = retrying;
-    for (const r of open) {
-      const i = rows.indexOf(r);
-      r.show(res.results[i], { retry, onSelf: (right) => selfMark(r, i, right) });
-    }
+    indexes.forEach((i, k) => {
+      rows[i].show(res.results[k], { retry, onSelf: (right) => selfMark(rows[i], i, right) });
+    });
     for (const r of rows) r.control.enable(false);
     phase = 'marked';
     if (retry) {
@@ -304,13 +305,13 @@ export function exerciseSection(exercise) {
     instruction: exercise.instruction,
     items: exercise.items,
     record: { last: exercise.last, best: exercise.best, total: exercise.total },
-    async check(answers, { retry }) {
-      const body = { answers: ids.map((itemId, i) => ({ itemId, answer: answers[i] })) };
+    async check(answers, { retry, indexes }) {
+      const body = { answers: indexes.map((i, k) => ({ itemId: ids[i], answer: answers[k] })) };
       if (retry) body.attemptId = attemptId;
       const res = await api.post(`/exercises/${exercise.id}/check`, body);
       attemptId = res.attemptId;
       const byId = new Map(res.results.map((r) => [r.itemId, r]));
-      return { ...res, results: ids.map((id) => byId.get(id)) };
+      return { ...res, results: indexes.map((i) => byId.get(ids[i])) };
     },
     markSelf: (index, right) => api.post(`/exercise-attempts/${attemptId}/self`, { marks: [{ itemId: ids[index], right }] }),
   });
@@ -329,17 +330,18 @@ function practiceBlock(practice) {
     instruction: practice.instruction,
     items: practice.items,
     record: null,
-    async check(answers, { retry }) {
+    async check(answers, { retry, indexes }) {
       const { results } = await api.post('/practice/check', {
         type: practice.type,
         instruction: practice.instruction,
-        items: practice.items.map((item, i) => ({
-          prompt: item.prompt, options: item.options, answer: item.answer, note: item.note ?? '', given: answers[i],
-        })),
+        items: indexes.map((i, k) => {
+          const item = practice.items[i];
+          return { prompt: item.prompt, options: item.options, answer: item.answer, note: item.note ?? '', given: answers[k] };
+        }),
       });
       if (retry) return { results, total };
       correct = results.filter((r) => r.verdict === 'correct').length;
-      pending = new Set(results.flatMap((r, i) => (r.verdict === 'self' ? [i] : [])));
+      pending = new Set(results.flatMap((r, k) => (r.verdict === 'self' ? [indexes[k]] : [])));
       return { results, total, score: pending.size ? null : correct };
     },
     async markSelf(index, right) {

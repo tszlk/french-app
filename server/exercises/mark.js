@@ -4,6 +4,8 @@ import { wordsOf } from './shape.js';
 
 export const ERROR_TYPES = ['gender', 'agreement', 'conjugation', 'word_order', 'vocab', 'spelling', 'accent', 'other'];
 export const LLM_MIN_WORDS = 3;
+// Items of one Check marked at once: the local tutor serves one request at a time.
+export const MARK_CONCURRENCY = 2;
 
 const TAPPED_TYPES = new Set(['choice', 'order']);
 const TYPO_TYPES = new Set(['transform', 'fix', 'translate']);

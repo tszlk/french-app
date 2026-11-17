@@ -1,6 +1,7 @@
 import { BadRequestError } from '../levels.js';
 import { NotFoundError, rateDrillItem, withTransaction } from '../session.js';
-import { markItem } from './mark.js';
+import { mapLimit } from './map-limit.js';
+import { MARK_CONCURRENCY, markItem } from './mark.js';
 
 const FINISHED = 'a.exercise_id = e.id and a.score is not null';
 
@@ -89,8 +90,10 @@ export async function checkExercise(pool, llm, { exerciseId, answers, attemptId 
     throw new BadRequestError(`attempt ${attemptId} is not of exercise ${exerciseId}`);
   }
 
+  // A first Check marks every item (one left out is blank); a retry marks only the items it sends.
+  const toMark = retryOf ? exercise.items.filter((item) => given.has(item.id)) : exercise.items;
   // Marked before any transaction opens: a tutor call can take seconds.
-  const marked = await Promise.all(exercise.items.map(async (item) => {
+  const marked = await mapLimit(toMark, MARK_CONCURRENCY, async (item) => {
     const answer = given.get(item.id) ?? '';
     const accepted = [item.fr, ...item.alt_fr];
     const mark = await markItem({
@@ -98,7 +101,7 @@ export async function checkExercise(pool, llm, { exerciseId, answers, attemptId 
       item: { prompt: item.prompt, answers: accepted, note: item.note }, answer, llm,
     });
     return { item, answer, accepted, mark };
-  }));
+  });
   const results = marked.map(({ item, accepted, mark }) => ({
     itemId: item.id,
     verdict: mark.verdict,

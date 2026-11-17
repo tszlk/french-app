@@ -3,7 +3,8 @@ import { checkAnswer, normalize } from '../grader.js';
 import { LlmReplyError } from '../llm.js';
 import { askTutorJson } from '../readings/tutor.js';
 import { NotFoundError } from '../session.js';
-import { markItem } from './mark.js';
+import { mapLimit } from './map-limit.js';
+import { MARK_CONCURRENCY, markItem } from './mark.js';
 import { itemShapeErrors } from './shape.js';
 import { lessonExercises } from './store.js';
 
@@ -128,11 +129,11 @@ export async function makePractice(pool, llm, { slug, type, timeoutMs }) {
 }
 
 export async function checkPractice(llm, { type, instruction, items }) {
-  const results = await Promise.all(items.map(async ({ prompt, answer, note, given }) => {
+  const results = await mapLimit(items, MARK_CONCURRENCY, async ({ prompt, answer, note, given }) => {
     const mark = await markItem({ type, instruction, item: { prompt, answers: answer, note }, answer: given, llm });
     return {
       verdict: mark.verdict, expected: answer[0], accepted: answer, diff: mark.diff, errorType: mark.errorType, note: note || null,
     };
-  }));
+  });
   return { results };
 }
