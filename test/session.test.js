@@ -400,12 +400,12 @@ describe('recordAnswer', () => {
     assert.deepEqual({ verdict: f.verdict, rating: f.rating, errorType: f.errorType }, { verdict: 'wrong', rating: 'again', errorType: 'spelling' });
   });
 
-  test("a drill card's hint on a wrong first attempt is its item's note", async () => {
+  test("a drill card's hint on a wrong first attempt is its item's note, with the answer masked", async () => {
     const { rows: [card] } = await pool.query(
       `select c.id from cards c join items i on i.id = c.item_id where i.prompt = 'Nous ___ amis. (être)'`,
     );
     const r = await recordAnswer(pool, { cardId: card.id, answer: 'sont', attempt: 1, msTaken: 3000 }, fakeLlm(), NOV_6);
-    assert.deepEqual({ final: r.final, hint: r.hint }, { final: false, hint: 'With nous, être is sommes.' });
+    assert.deepEqual({ final: r.final, hint: r.hint }, { final: false, hint: 'With nous, être is ___.' });
   });
 
   test('an unknown card is a NotFoundError', async () => {
