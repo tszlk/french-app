@@ -1,6 +1,8 @@
 import { checkAnswer } from './grader.js';
 import { LlmError } from './llm.js';
-import { ERROR_TYPES, LLM_MIN_WORDS, exerciseLlmGrade, forgivesTypo } from './exercises/mark.js';
+import {
+  ERROR_TYPES, LLM_MIN_WORDS, exerciseLlmGrade, forgivesTypo, hintFromNote, unchangedFix,
+} from './exercises/mark.js';
 import { wordsOf } from './exercises/shape.js';
 
 export { ERROR_TYPES };
@@ -98,20 +100,26 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
   // Drill cards are grammar, marked like their exercise: a wrong accent is a wrong
   // answer, and a typo is forgiven only where the exercise forgives it.
   const drill = item.kind === 'grammar_drill';
-  const typoForgiven = verdict === 'typo' && (!drill || forgivesTypo(item.exerciseType ?? 'fill', noun.answer, matched));
+  // A drill answered right only after its hint is Hard.
+  const right = drill && attempt >= 2 ? 'hard' : 'good';
+  const unchanged = drill && item.exerciseType === 'fix' && unchangedFix(item.prompt, noun.answer);
+  const typoForgiven = verdict === 'typo' && !unchanged
+    && (!drill || forgivesTypo(item.exerciseType ?? 'fill', noun.answer, matched));
 
   if (verdict === 'correct' || (verdict === 'accent' && !drill)) {
-    return { ...result, rating: 'good', errorType: verdict === 'accent' ? 'accent' : null };
+    return { ...result, rating: right, errorType: verdict === 'accent' ? 'accent' : null };
   }
   if (typoForgiven) {
     if (attempt >= 2) return { ...result, rating: 'hard', errorType: 'spelling' };
     return { ...result, final: false, expected: null, hint: TYPO_HINT, errorType: 'spelling' };
   }
 
-  const wrong = { ...result, verdict: 'wrong', errorType: { accent: 'accent', typo: 'spelling' }[verdict] ?? null };
+  const wrong = {
+    ...result, verdict: 'wrong', errorType: unchanged ? 'other' : ({ accent: 'accent', typo: 'spelling' }[verdict] ?? null),
+  };
   const expectedWords = drill ? wordsOf(expected ?? '').length : (expected ?? '').trim().split(/\s+/).length;
   let llmVerdict = null;
-  if (verdict === 'wrong' && expectedWords >= LLM_MIN_WORDS) {
+  if (verdict === 'wrong' && !unchanged && expectedWords >= LLM_MIN_WORDS) {
     const self = { ...result, verdict: 'self', gradedBy: 'self' };
     if (!(await llm.health())) return self;
     try {
@@ -125,14 +133,15 @@ export async function gradeAnswer({ item, direction, answer, attempt, llm }) {
       if (err instanceof LlmError) return self;
       throw err;
     }
-    if (llmVerdict.correct) return { ...result, verdict: 'correct', rating: 'good', diff: null, gradedBy: 'llm' };
+    if (llmVerdict.correct) return { ...result, verdict: 'correct', rating: right, diff: null, gradedBy: 'llm' };
     Object.assign(wrong, { errorType: llmVerdict.errorType, errorSpan: llmVerdict.errorSpan, gradedBy: 'llm' });
   }
 
   if (attempt === 1) {
     return {
       ...wrong, final: false, expected: null,
-      hint: llmVerdict?.hint ?? ((drill && item.note) || ruleHint(item, direction, expected)),
+      hint: llmVerdict?.hint
+        ?? ((drill && hintFromNote(item.note, acceptedAnswers(item, direction))) || ruleHint(item, direction, expected)),
     };
   }
   return { ...wrong, rating: 'again' };

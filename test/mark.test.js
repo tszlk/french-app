@@ -1,8 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { markItem } from '../server/exercises/mark.js';
+import { fileURLToPath } from 'node:url';
+import { hintFromNote, markItem } from '../server/exercises/mark.js';
 import { LlmError } from '../server/llm.js';
+import { loadSeed } from '../server/seed.js';
 import { fakeLlm } from './helpers/fake-llm.js';
+
+const REAL_SEED = fileURLToPath(new URL('../seed/', import.meta.url));
 
 const fill = { prompt: 'Je ne mange ___ de viande.', answers: ['pas'], note: 'ne … pas goes around the verb.' };
 const conjugate = { prompt: 'Il ___ une pomme. (manger)', answers: ['mange'], note: 'il mange: present tense, -e ending.' };
@@ -249,4 +253,67 @@ test('an empty answer is wrong/again without the tutor', async () => {
     assert.deepEqual({ verdict: m.verdict, rating: m.rating, gradedBy: m.gradedBy }, { verdict: 'wrong', rating: 'again', gradedBy: 'rule' }, String(answer));
   }
   assert.ok(untouched(llm));
+});
+
+test('hintFromNote masks the accepted answers in the note', () => {
+  assert.equal(hintFromNote('With je, être is suis.', ['suis']), 'With je, être is ___.');
+  assert.equal(hintFromNote('With il, elle and on, être is est.', ['est']), 'With il, elle and on, être is ___.');
+  assert.equal(hintFromNote('Avoir with je is j’ai.', ["j'ai"]), 'Avoir with je is ___.');
+});
+
+test('hintFromNote masks every accepted answer, ignoring case and accents, on word boundaries only', () => {
+  assert.equal(hintFromNote('Etre with vous: Êtes, or etes in speech.', ['êtes']), 'Etre with vous: ___, or ___ in speech.');
+  assert.equal(hintFromNote('Use un or une: une pomme.', ['une', 'un']), 'Use ___ or ___: ___ pomme.');
+  assert.equal(hintFromNote('Il reste à l’ouest.', ['est']), 'Il reste à l’ouest.');
+  assert.equal(hintFromNote('A whole sentence: Je ne travaille pas!', ['Je ne travaille pas.']), 'A whole sentence: ___!');
+});
+
+test('hintFromNote gives null when the note is only the answer, or empty', () => {
+  assert.equal(hintFromNote('suis.', ['suis']), null);
+  assert.equal(hintFromNote('Nous mangeons !', ['Nous mangeons.']), null);
+  assert.equal(hintFromNote('', ['suis']), null);
+  assert.equal(hintFromNote(null, ['suis']), null);
+});
+
+const fixItem = (prompt, answers) => ({ prompt, answers, note: 'The rule.' });
+const FIX_UNCHANGED = { verdict: 'wrong', rating: 'again', errorType: 'other', gradedBy: 'rule' };
+const fixVerdict = (m) => ({ verdict: m.verdict, rating: m.rating, errorType: m.errorType, gradedBy: m.gradedBy });
+
+test('a fix prompt fed back unchanged is wrong by rule, without the tutor', async () => {
+  const llm = fakeLlm({ reply: { correct: true } });
+  const pizza = fixItem('Nous mangons une pizza.', ['Nous mangeons une pizza.']);
+  const tante = fixItem('Je mangais souvent chez ma tante.', ['Je mangeais souvent chez ma tante.']);
+  const cases = [[pizza, 'Nous mangons une pizza.'], [pizza, 'nous mangons une pizza'], [tante, 'Je mangais souvent chez ma tante.']];
+  for (const [item, answer] of cases) {
+    assert.deepEqual(fixVerdict(await mark('fix', item, answer, llm)), FIX_UNCHANGED, answer);
+  }
+  assert.ok(untouched(llm));
+});
+
+test('every real fix prompt fed back unchanged is wrong, with no tutor call', async () => {
+  const seed = await loadSeed(REAL_SEED);
+  const llm = fakeLlm({ reply: { correct: true } });
+  let count = 0;
+  for (const lesson of seed.lessons) {
+    for (const exercise of lesson.exercises.filter((e) => e.type === 'fix')) {
+      for (const item of exercise.items) {
+        const m = await markItem({
+          type: 'fix', instruction: exercise.instruction,
+          item: { prompt: item.prompt, answers: item.answer, note: item.note }, answer: item.prompt, llm,
+        });
+        assert.deepEqual(fixVerdict(m), FIX_UNCHANGED, `${lesson.slug}: ${item.prompt}`);
+        count++;
+      }
+    }
+  }
+  assert.ok(count > 100, `only ${count} fix items`);
+  assert.equal(llm.calls, 0);
+});
+
+test('a corrected fix item is still correct, and the unchanged rule is only for fix', async () => {
+  const llm = fakeLlm();
+  const pizza = fixItem('Nous mangons une pizza.', ['Nous mangeons une pizza.']);
+  assert.equal((await mark('fix', pizza, 'Nous mangeons une pizza.', llm)).verdict, 'correct');
+  const typo = await mark('transform', pizza, 'Nous mangons une pizza.', llm);
+  assert.notEqual(typo.errorType, 'other');
 });

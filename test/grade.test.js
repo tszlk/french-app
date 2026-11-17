@@ -279,7 +279,7 @@ test('a drill with only an accent wrong hints its note on attempt 1', async () =
   const r = await gradeAnswer({ item: drill, direction: 'drill', answer: 'mangé', attempt: 1, llm });
   assert.deepEqual(
     { verdict: r.verdict, final: r.final, rating: r.rating, hint: r.hint, errorType: r.errorType, expected: r.expected },
-    { verdict: 'wrong', final: false, rating: null, hint: 'Present tense: il mange, no accent.', errorType: 'accent', expected: null },
+    { verdict: 'wrong', final: false, rating: null, hint: 'Present tense: il ___, no accent.', errorType: 'accent', expected: null },
   );
   assert.ok(r.diff);
   assert.equal(llm.calls + llm.healthCalls, 0);
@@ -371,5 +371,63 @@ test('a drill counts its words like an exercise: a spaced question mark is no wo
   const item = { ...drill, fr: 'Ça va ?', prompt: 'How are you?', instruction: 'Translate into French.' };
   const r = await gradeAnswer({ item, direction: 'drill', answer: 'Tu vas bien', attempt: 2, llm });
   assert.deepEqual({ verdict: r.verdict, rating: r.rating, gradedBy: r.gradedBy }, { verdict: 'wrong', rating: 'again', gradedBy: 'rule' });
+  assert.equal(llm.calls + llm.healthCalls, 0);
+});
+
+const etre = {
+  fr: 'suis', alt_fr: [], en: ['I am a student.'], prompt: 'Je ___ étudiant. (être, present)',
+  kind: 'grammar_drill', pos: 'drill', gender: null, note: 'With je, être is suis.', exerciseType: 'fill', instruction: 'Fill the gap.',
+};
+
+test('a drill hint masks the answer in its note', async () => {
+  const r = await gradeAnswer({ item: etre, direction: 'drill', answer: 'es', attempt: 1, llm: fakeLlm() });
+  assert.deepEqual({ final: r.final, hint: r.hint }, { final: false, hint: 'With je, être is ___.' });
+});
+
+test('a drill whose note is only its answer falls back to the starts-with hint', async () => {
+  const r = await gradeAnswer({ item: { ...etre, note: 'Suis.' }, direction: 'drill', answer: 'es', attempt: 1, llm: fakeLlm() });
+  assert.deepEqual({ final: r.final, hint: r.hint }, { final: false, hint: 'Hint: starts with "su"' });
+});
+
+test('a drill right on attempt 2, after the hint, is Hard', async () => {
+  const r = await gradeAnswer({ item: etre, direction: 'drill', answer: 'suis', attempt: 2, llm: fakeLlm() });
+  assert.deepEqual({ verdict: r.verdict, final: r.final, rating: r.rating }, { verdict: 'correct', final: true, rating: 'hard' });
+  const first = await gradeAnswer({ item: etre, direction: 'drill', answer: 'suis', attempt: 1, llm: fakeLlm() });
+  assert.equal(first.rating, 'good');
+
+  const llm = fakeLlm({ reply: { correct: true } });
+  const item = { ...drill, fr: 'Je ne travaille pas.', prompt: 'Je travaille.', instruction: 'Make it negative.' };
+  const tutor = await gradeAnswer({ item, direction: 'drill', answer: 'Moi, je travaille pas.', attempt: 2, llm });
+  assert.deepEqual({ verdict: tutor.verdict, rating: tutor.rating, gradedBy: tutor.gradedBy }, { verdict: 'correct', rating: 'hard', gradedBy: 'llm' });
+});
+
+test('a word card right on attempt 2 is still Good', async () => {
+  const r = await gradeAnswer({ item: chat, direction: 'prod', answer: 'chat', attempt: 2, llm: fakeLlm() });
+  assert.deepEqual({ verdict: r.verdict, final: r.final, rating: r.rating }, { verdict: 'correct', final: true, rating: 'good' });
+  const recog = await gradeAnswer({ item: chat, direction: 'recog', answer: 'cat', attempt: 2, llm: fakeLlm() });
+  assert.equal(recog.rating, 'good');
+});
+
+test('a fix drill fed back unchanged is wrong by rule, without the tutor', async () => {
+  const llm = fakeLlm({ reply: llmCorrect });
+  const cases = [
+    { fr: 'Nous mangeons une pizza.', prompt: 'Nous mangons une pizza.', note: '-ger verbs keep an e before -ons: nous mangeons.' },
+    { fr: 'Je mangeais souvent chez ma tante.', prompt: 'Je mangais souvent chez ma tante.', note: 'Manger keeps an e before a: je mangeais.' },
+  ];
+  for (const fields of cases) {
+    const item = { ...drill, ...fields, exerciseType: 'fix', instruction: 'Each sentence has one mistake. Write the corrected sentence.' };
+    const first = await gradeAnswer({ item, direction: 'drill', answer: item.prompt, attempt: 1, llm });
+    assert.deepEqual(
+      { verdict: first.verdict, final: first.final, errorType: first.errorType, gradedBy: first.gradedBy, hint: first.hint },
+      { verdict: 'wrong', final: false, errorType: 'other', gradedBy: 'rule', hint: item.note },
+      item.prompt,
+    );
+    const second = await gradeAnswer({ item, direction: 'drill', answer: item.prompt, attempt: 2, llm });
+    assert.deepEqual(
+      { verdict: second.verdict, final: second.final, rating: second.rating, errorType: second.errorType, gradedBy: second.gradedBy },
+      { verdict: 'wrong', final: true, rating: 'again', errorType: 'other', gradedBy: 'rule' },
+      item.prompt,
+    );
+  }
   assert.equal(llm.calls + llm.healthCalls, 0);
 });
