@@ -435,12 +435,12 @@
         "note": "With ils and elles, faire is font."
       },
       {
-        "prompt": "Il est froid ce matin.",
+        "prompt": "Quel temps est-il à Paris ?",
         "answer": [
-          "Il fait froid ce matin."
+          "Quel temps fait-il à Paris ?"
         ],
-        "en": "It's cold this morning.",
-        "note": "Weather uses il fait: il fait froid."
+        "en": "What's the weather like in Paris?",
+        "note": "Weather uses faire, not être: quel temps fait-il ?"
       },
       {
         "prompt": "Je fais du danse.",
@@ -583,9 +583,11 @@
           "Nous faisons une promenade.",
           "On fait une promenade.",
           "Nous allons faire une promenade.",
-          "On va faire une promenade."
+          "On va faire une promenade.",
+          "Nous allons nous promener.",
+          "On va se promener."
         ],
-        "note": "To go for a walk is faire une promenade."
+        "note": "To go for a walk is faire une promenade, or se promener."
       }
     ]
   }

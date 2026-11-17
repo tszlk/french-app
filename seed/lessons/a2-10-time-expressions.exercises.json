@@ -500,7 +500,11 @@
           "Elle a appelé il y a dix minutes.",
           "Elle a appelé il y a 10 minutes.",
           "Elle a téléphoné il y a dix minutes.",
-          "Elle a téléphoné il y a 10 minutes."
+          "Elle a téléphoné il y a 10 minutes.",
+          "Il y a dix minutes, elle a appelé.",
+          "Il y a 10 minutes, elle a appelé.",
+          "Il y a dix minutes, elle a téléphoné.",
+          "Il y a 10 minutes, elle a téléphoné."
         ],
         "note": "Ago is il y a, with a past tense: elle a appelé il y a dix minutes."
       },
@@ -512,7 +516,13 @@
           "Nous mangeons dans une heure.",
           "On mange dans une heure.",
           "Nous allons manger dans une heure.",
-          "On va manger dans une heure."
+          "On va manger dans une heure.",
+          "Dans une heure, nous mangerons.",
+          "Dans une heure, on mangera.",
+          "Dans une heure, nous mangeons.",
+          "Dans une heure, on mange.",
+          "Dans une heure, nous allons manger.",
+          "Dans une heure, on va manger."
         ],
         "note": "In (from now) is dans: dans une heure."
       },
@@ -544,7 +554,11 @@
           "Nous avons acheté cette maison il y a cinq ans.",
           "Nous avons acheté cette maison il y a 5 ans.",
           "On a acheté cette maison il y a cinq ans.",
-          "On a acheté cette maison il y a 5 ans."
+          "On a acheté cette maison il y a 5 ans.",
+          "Il y a cinq ans, nous avons acheté cette maison.",
+          "Il y a 5 ans, nous avons acheté cette maison.",
+          "Il y a cinq ans, on a acheté cette maison.",
+          "Il y a 5 ans, on a acheté cette maison."
         ],
         "note": "Ago is il y a, with a past tense."
       },
@@ -558,7 +572,15 @@
           "Le magasin va ouvrir dans dix minutes.",
           "Le magasin va ouvrir dans 10 minutes.",
           "La boutique va ouvrir dans dix minutes.",
-          "La boutique va ouvrir dans 10 minutes."
+          "La boutique va ouvrir dans 10 minutes.",
+          "Dans dix minutes, le magasin ouvre.",
+          "Dans 10 minutes, le magasin ouvre.",
+          "Dans dix minutes, la boutique ouvre.",
+          "Dans 10 minutes, la boutique ouvre.",
+          "Dans dix minutes, le magasin va ouvrir.",
+          "Dans 10 minutes, le magasin va ouvrir.",
+          "Dans dix minutes, la boutique va ouvrir.",
+          "Dans 10 minutes, la boutique va ouvrir."
         ],
         "note": "In (from now) is dans: dans dix minutes."
       },

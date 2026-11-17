@@ -242,7 +242,7 @@
   {
     "type": "transform",
     "level": 2,
-    "instruction": "Replace the de + noun with en.",
+    "instruction": "Replace the de + noun, or the noun after a number or un/une, with en.",
     "items": [
       {
         "prompt": "Je bois du café.",

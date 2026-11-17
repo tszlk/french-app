@@ -596,14 +596,12 @@
         "note": "French never drops que: une chanteuse que j'écoute souvent."
       },
       {
-        "prompt": "The students who live here are Spanish.",
+        "prompt": "The students who arrived this morning are Spanish.",
         "answer": [
-          "Les étudiants qui habitent ici sont espagnols.",
-          "Les étudiants qui vivent ici sont espagnols.",
-          "Les étudiantes qui habitent ici sont espagnoles.",
-          "Les étudiantes qui vivent ici sont espagnoles."
+          "Les étudiants qui sont arrivés ce matin sont espagnols.",
+          "Les étudiantes qui sont arrivées ce matin sont espagnoles."
         ],
-        "note": "Qui is the subject, so a verb comes right after it: qui habitent."
+        "note": "Qui is the subject, so a verb comes right after it: qui sont arrivés."
       }
     ]
   }

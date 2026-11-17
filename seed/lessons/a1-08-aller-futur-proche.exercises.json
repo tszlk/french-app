@@ -525,14 +525,14 @@
         "note": "Ne ... pas goes around aller, not around the infinitive."
       },
       {
-        "prompt": "Are you going to work tomorrow?",
+        "prompt": "Are you going to work on Saturday?",
         "answer": [
-          "Tu vas travailler demain ?",
-          "Est-ce que tu vas travailler demain ?",
-          "Vas-tu travailler demain ?",
-          "Vous allez travailler demain ?",
-          "Est-ce que vous allez travailler demain ?",
-          "Allez-vous travailler demain ?"
+          "Tu vas travailler samedi ?",
+          "Est-ce que tu vas travailler samedi ?",
+          "Vas-tu travailler samedi ?",
+          "Vous allez travailler samedi ?",
+          "Est-ce que vous allez travailler samedi ?",
+          "Allez-vous travailler samedi ?"
         ],
         "note": "Near future: tu vas, or vous allez, + infinitive."
       },

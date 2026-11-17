@@ -548,7 +548,8 @@
       {
         "prompt": "The children went to bed early.",
         "answer": [
-          "Les enfants se sont couchés tôt."
+          "Les enfants se sont couchés tôt.",
+          "Les enfants sont allés se coucher tôt."
         ],
         "note": "Reflexive verbs take être and agree with the subject: les enfants se sont couchés."
       }

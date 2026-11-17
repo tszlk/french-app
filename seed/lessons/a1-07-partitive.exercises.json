@@ -541,11 +541,11 @@
         "note": "French never drops the article: du pain."
       },
       {
-        "prompt": "There's no more milk.",
+        "prompt": "There's no more water.",
         "answer": [
-          "Il n'y a plus de lait."
+          "Il n'y a plus d'eau."
         ],
-        "note": "After ne ... plus, du becomes de: plus de lait."
+        "note": "After ne ... plus, de l' becomes d': plus d'eau."
       },
       {
         "prompt": "We're eating fish tonight.",

@@ -65,7 +65,8 @@
       {
         "prompt": "Le train part à dix-huit heures ___. (18:30)",
         "answer": [
-          "trente"
+          "trente",
+          "et demie"
         ],
         "en": "The train leaves at 18:30.",
         "note": "Timetables use the 24-hour clock with the minutes: dix-huit heures trente."

@@ -478,11 +478,11 @@
         "note": "Feminine: heureux becomes heureuse, content becomes contente."
       },
       {
-        "prompt": "Paul and Marie are tired.",
+        "prompt": "Marc and Léa are ready.",
         "answer": [
-          "Paul et Marie sont fatigués."
+          "Marc et Léa sont prêts."
         ],
-        "note": "A mixed group takes the masculine plural: fatigués."
+        "note": "A mixed group takes the masculine plural: prêts."
       },
       {
         "prompt": "The bags are grey.",

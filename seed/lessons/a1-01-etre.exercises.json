@@ -356,7 +356,8 @@
         ],
         "answer": [
           "C'est mon ami Paul.",
-          "Paul c'est mon ami."
+          "Paul c'est mon ami.",
+          "Mon ami c'est Paul."
         ],
         "en": "This is my friend Paul.",
         "note": "C'est introduces someone: c'est mon ami Paul."
@@ -548,7 +549,7 @@
           "Voici madame Martin.",
           "Voici Mme Martin."
         ],
-        "note": "Introduce someone with c'est."
+        "note": "Introduce someone with c'est, or with voici."
       },
       {
         "prompt": "Paul is a doctor.",

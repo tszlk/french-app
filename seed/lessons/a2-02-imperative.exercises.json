@@ -551,7 +551,9 @@
           "Tournez à droite aux feux.",
           "Tourne à droite aux feux.",
           "Tournez à droite au feu rouge.",
-          "Tourne à droite au feu rouge."
+          "Tourne à droite au feu rouge.",
+          "Tournez à droite aux feux de circulation.",
+          "Tourne à droite aux feux de circulation."
         ],
         "note": "The imperative has no subject: tournez with vous, tourne with tu."
       },
@@ -583,7 +585,10 @@
         "answer": [
           "Ne perds pas ton billet.",
           "Ne perdez pas votre billet.",
-          "Ne perdez pas vos billets."
+          "Ne perdez pas vos billets.",
+          "Ne perds pas ton ticket.",
+          "Ne perdez pas votre ticket.",
+          "Ne perdez pas vos tickets."
         ],
         "note": "Ne ... pas goes around the verb; perdre keeps the -s with tu: ne perds pas."
       },
