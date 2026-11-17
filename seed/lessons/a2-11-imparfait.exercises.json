@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the verb in the imparfait.",
     "items": [
       {
         "prompt": "Quand j'___ petit, j'habitais à la campagne. (être, imparfait)",
@@ -10,7 +10,7 @@
           "étais"
         ],
         "en": "When I was little, I lived in the countryside.",
-        "note": ""
+        "note": "Être has the only irregular imparfait stem, ét-: j'étais."
       },
       {
         "prompt": "Nous ___ au parc tous les jours. (jouer, imparfait)",
@@ -18,7 +18,7 @@
           "jouions"
         ],
         "en": "We used to play in the park every day.",
-        "note": ""
+        "note": "Imparfait: nous stem + ending; with nous the ending is -ions: nous jouions."
       },
       {
         "prompt": "Tu ___ souvent chez tes grands-parents ? (aller, imparfait)",
@@ -26,7 +26,7 @@
           "allais"
         ],
         "en": "Did you often go to your grandparents'?",
-        "note": ""
+        "note": "Aller: nous allons → all-; with tu the ending is -ais: tu allais."
       },
       {
         "prompt": "Ma grand-mère ___ des gâteaux le dimanche. (faire, imparfait)",
@@ -34,7 +34,7 @@
           "faisait"
         ],
         "en": "My grandmother used to make cakes on Sundays.",
-        "note": ""
+        "note": "Faire: nous faisons → fais-; a singular noun takes -ait: faisait."
       },
       {
         "prompt": "Ils ___ des dessins animés le mercredi. (regarder, imparfait)",
@@ -42,7 +42,7 @@
           "regardaient"
         ],
         "en": "They used to watch cartoons on Wednesdays.",
-        "note": ""
+        "note": "With ils or elles, the imparfait ending is -aient: ils regardaient."
       },
       {
         "prompt": "Il y ___ une balançoire derrière la maison. (avoir, imparfait)",
@@ -50,7 +50,7 @@
           "avait"
         ],
         "en": "There was a swing behind the house.",
-        "note": ""
+        "note": "Il y a becomes il y avait in the imparfait: there was, there were."
       },
       {
         "prompt": "Vous ___ à quelle école ? (aller, imparfait)",
@@ -58,7 +58,7 @@
           "alliez"
         ],
         "en": "Which school did you go to?",
-        "note": ""
+        "note": "With vous, the imparfait ending is -iez: vous alliez."
       },
       {
         "prompt": "Je ___ beaucoup de bonbons. (manger, imparfait)",
@@ -66,7 +66,7 @@
           "mangeais"
         ],
         "en": "I used to eat a lot of sweets.",
-        "note": ""
+        "note": "Manger keeps an e before a: je mangeais."
       },
       {
         "prompt": "L'école ___ à huit heures et demie. (commencer, imparfait)",
@@ -74,7 +74,7 @@
           "commençait"
         ],
         "en": "School used to start at half past eight.",
-        "note": ""
+        "note": "Commencer takes ç before a: commençait."
       },
       {
         "prompt": "Mes parents ___ toujours raison. (avoir, imparfait)",
@@ -82,7 +82,7 @@
           "avaient"
         ],
         "en": "My parents were always right.",
-        "note": ""
+        "note": "Avoir: nous avons → av-; a plural noun takes -aient: avaient."
       },
       {
         "prompt": "Nous ___ très sages à l'école. (être, imparfait)",
@@ -90,7 +90,7 @@
           "étions"
         ],
         "en": "We were very well-behaved at school.",
-        "note": ""
+        "note": "Être's imparfait stem is ét-; with nous: nous étions."
       },
       {
         "prompt": "Tu ___ lire à cinq ans ? (savoir, imparfait)",
@@ -98,7 +98,7 @@
           "savais"
         ],
         "en": "Could you read at five?",
-        "note": ""
+        "note": "Savoir: nous savons → sav-; with tu the ending is -ais: tu savais."
       },
       {
         "prompt": "Elle ___ devenir vétérinaire. (vouloir, imparfait)",
@@ -106,7 +106,7 @@
           "voulait"
         ],
         "en": "She wanted to become a vet.",
-        "note": ""
+        "note": "Vouloir: nous voulons → voul-; with elle the ending is -ait: elle voulait."
       },
       {
         "prompt": "Mon frère et moi, nous ___ la même chambre. (partager, imparfait)",
@@ -114,7 +114,7 @@
           "partagions"
         ],
         "en": "My brother and I shared the same room.",
-        "note": ""
+        "note": "Partager needs an e only before a: nous partagions has none."
       },
       {
         "prompt": "Le soir, mon père me ___ un conte. (lire, imparfait)",
@@ -122,7 +122,7 @@
           "lisait"
         ],
         "en": "In the evening, my father used to read me a story.",
-        "note": ""
+        "note": "Lire: nous lisons → lis-; a singular noun takes -ait: lisait."
       },
       {
         "prompt": "Il ___ beau tout l'été. (faire, imparfait)",
@@ -130,7 +130,7 @@
           "faisait"
         ],
         "en": "The weather was nice all summer.",
-        "note": ""
+        "note": "Weather in the past is a description, so it takes the imparfait: il faisait beau."
       },
       {
         "prompt": "Mes cousins ___ chez nous en août. (venir, imparfait)",
@@ -138,7 +138,476 @@
           "venaient"
         ],
         "en": "My cousins used to come to our house in August.",
-        "note": ""
+        "note": "Venir: nous venons → ven-; a plural noun takes -aient: venaient."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right imparfait form.",
+    "items": [
+      {
+        "prompt": "Le samedi, je ___ au foot avec mon père.",
+        "options": [
+          "jouait",
+          "jouais",
+          "jouaient"
+        ],
+        "answer": [
+          "jouais"
+        ],
+        "en": "On Saturdays, I used to play football with my dad.",
+        "note": "With je, the imparfait ending is -ais: je jouais."
+      },
+      {
+        "prompt": "Mes grands-parents ___ une ferme.",
+        "options": [
+          "avaient",
+          "avait",
+          "aviez"
+        ],
+        "answer": [
+          "avaient"
+        ],
+        "en": "My grandparents had a farm.",
+        "note": "A plural noun takes -aient: mes grands-parents avaient."
+      },
+      {
+        "prompt": "Vous ___ toujours en retard !",
+        "options": [
+          "étions",
+          "étaient",
+          "étiez"
+        ],
+        "answer": [
+          "étiez"
+        ],
+        "en": "You were always late!",
+        "note": "Être has the stem ét-; with vous the ending is -iez: vous étiez."
+      },
+      {
+        "prompt": "Il y ___ beaucoup de monde au marché.",
+        "options": [
+          "avaient",
+          "avait",
+          "avais"
+        ],
+        "answer": [
+          "avait"
+        ],
+        "en": "There were lots of people at the market.",
+        "note": "Il y avait never changes: there was, there were."
+      },
+      {
+        "prompt": "Nous ___ nos devoirs dans la cuisine.",
+        "options": [
+          "faisions",
+          "faisais",
+          "faisiez"
+        ],
+        "answer": [
+          "faisions"
+        ],
+        "en": "We used to do our homework in the kitchen.",
+        "note": "Faire: nous faisons → fais-; with nous the ending is -ions: nous faisions."
+      },
+      {
+        "prompt": "Tu ___ à la piscine le mercredi ?",
+        "options": [
+          "nagais",
+          "nageait",
+          "nageais"
+        ],
+        "answer": [
+          "nageais"
+        ],
+        "en": "Did you use to swim at the pool on Wednesdays?",
+        "note": "Nager keeps an e before a: tu nageais."
+      },
+      {
+        "prompt": "C'___ un petit village tranquille.",
+        "options": [
+          "était",
+          "étais",
+          "étaient"
+        ],
+        "answer": [
+          "était"
+        ],
+        "en": "It was a quiet little village.",
+        "note": "C'est becomes c'était in the imparfait."
+      },
+      {
+        "prompt": "Ma sœur ___ peur du noir.",
+        "options": [
+          "avais",
+          "avait",
+          "avaient"
+        ],
+        "answer": [
+          "avait"
+        ],
+        "en": "My sister was afraid of the dark.",
+        "note": "A feeling in the past takes the imparfait; a singular noun takes -ait."
+      },
+      {
+        "prompt": "Il ___ souvent en novembre.",
+        "options": [
+          "pleuvait",
+          "pleuvaient",
+          "pleuvais"
+        ],
+        "answer": [
+          "pleuvait"
+        ],
+        "en": "It often rained in November.",
+        "note": "Weather in the past takes the imparfait: il pleuvait."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the imparfait.",
+    "items": [
+      {
+        "prompt": "Avant, nous (habiter) ___ à Marseille.",
+        "answer": [
+          "habitions"
+        ],
+        "en": "We used to live in Marseille.",
+        "note": "With nous, the imparfait ending is -ions: nous habitions."
+      },
+      {
+        "prompt": "Mon oncle (prendre) ___ le train tous les matins.",
+        "answer": [
+          "prenait"
+        ],
+        "en": "My uncle used to take the train every morning.",
+        "note": "Prendre: nous prenons → pren-; a singular noun takes -ait: prenait."
+      },
+      {
+        "prompt": "Vous (choisir) ___ toujours le même dessert ?",
+        "answer": [
+          "choisissiez"
+        ],
+        "en": "Did you always use to choose the same dessert?",
+        "note": "Choisir: nous choisissons → choisiss-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Quand j'étais petit, je (ne pas / aimer) ___ le poisson.",
+        "answer": [
+          "n'aimais pas"
+        ],
+        "en": "When I was little, I didn't like fish.",
+        "note": "Ne ... pas goes around the imparfait verb: je n'aimais pas."
+      },
+      {
+        "prompt": "Les enfants (dormir) ___ chez leur grand-mère le samedi.",
+        "answer": [
+          "dormaient"
+        ],
+        "en": "The children used to sleep at their grandmother's on Saturdays.",
+        "note": "Dormir: nous dormons → dorm-; a plural noun takes -aient: dormaient."
+      },
+      {
+        "prompt": "Tu (boire) ___ du lait le matin ?",
+        "answer": [
+          "buvais"
+        ],
+        "en": "Did you use to drink milk in the morning?",
+        "note": "Boire: nous buvons → buv-; with tu the ending is -ais: tu buvais."
+      },
+      {
+        "prompt": "Nous (commencer) ___ le travail très tôt.",
+        "answer": [
+          "commencions"
+        ],
+        "en": "We used to start work very early.",
+        "note": "No a follows in -ions, so no ç: nous commencions."
+      },
+      {
+        "prompt": "On (ne pas / avoir) ___ de télévision.",
+        "answer": [
+          "n'avait pas"
+        ],
+        "en": "We didn't have a television.",
+        "note": "On takes the il ending -ait; ne ... pas goes around it: on n'avait pas."
+      },
+      {
+        "prompt": "Je (voir) ___ mes cousins à Noël.",
+        "answer": [
+          "voyais"
+        ],
+        "en": "I used to see my cousins at Christmas.",
+        "note": "Voir: nous voyons → voy-; with je the ending is -ais: je voyais."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the imparfait.",
+    "items": [
+      {
+        "prompt": "Je suis fatigué le soir.",
+        "answer": [
+          "J'étais fatigué le soir."
+        ],
+        "en": "I used to be tired in the evenings.",
+        "note": "Être's stem is ét-, and je becomes j' before it: j'étais."
+      },
+      {
+        "prompt": "Nous allons à l'école à pied.",
+        "answer": [
+          "Nous allions à l'école à pied."
+        ],
+        "en": "We used to walk to school.",
+        "note": "With nous, the imparfait ending is -ions: nous allions."
+      },
+      {
+        "prompt": "Il y a un cinéma dans notre rue.",
+        "answer": [
+          "Il y avait un cinéma dans notre rue."
+        ],
+        "en": "There was a cinema in our street.",
+        "note": "Il y a becomes il y avait in the imparfait."
+      },
+      {
+        "prompt": "Tu fais du vélo le dimanche.",
+        "answer": [
+          "Tu faisais du vélo le dimanche."
+        ],
+        "en": "You used to go cycling on Sundays.",
+        "note": "Faire: nous faisons → fais-; with tu the ending is -ais: tu faisais."
+      },
+      {
+        "prompt": "Mes voisins ont un grand chien.",
+        "answer": [
+          "Mes voisins avaient un grand chien."
+        ],
+        "en": "My neighbours had a big dog.",
+        "note": "Avoir: nous avons → av-; a plural noun takes -aient: avaient."
+      },
+      {
+        "prompt": "Vous mangez à la cantine.",
+        "answer": [
+          "Vous mangiez à la cantine."
+        ],
+        "en": "You used to eat in the canteen.",
+        "note": "Manger needs an e only before a, so vous mangiez has none."
+      },
+      {
+        "prompt": "Elle ne veut pas sortir.",
+        "answer": [
+          "Elle ne voulait pas sortir."
+        ],
+        "en": "She didn't want to go out.",
+        "note": "Ne ... pas stays around the verb: elle ne voulait pas."
+      },
+      {
+        "prompt": "On joue aux cartes après le dîner.",
+        "answer": [
+          "On jouait aux cartes après le dîner."
+        ],
+        "en": "We used to play cards after dinner.",
+        "note": "On takes the il ending -ait: on jouait."
+      },
+      {
+        "prompt": "Les magasins ferment à midi.",
+        "answer": [
+          "Les magasins fermaient à midi."
+        ],
+        "en": "The shops used to close at midday.",
+        "note": "A plural noun takes -aient: les magasins fermaient."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the imparfait. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous étais très contents.",
+        "answer": [
+          "Nous étions très contents."
+        ],
+        "en": "We were very happy.",
+        "note": "With nous, the imparfait ending is -ions: nous étions."
+      },
+      {
+        "prompt": "Je mangais souvent chez ma tante.",
+        "answer": [
+          "Je mangeais souvent chez ma tante."
+        ],
+        "en": "I often used to eat at my aunt's.",
+        "note": "Manger keeps an e before a: je mangeais."
+      },
+      {
+        "prompt": "Il commencait à pleuvoir.",
+        "answer": [
+          "Il commençait à pleuvoir."
+        ],
+        "en": "It was starting to rain.",
+        "note": "Commencer takes ç before a: il commençait."
+      },
+      {
+        "prompt": "Ils jouait dans le jardin.",
+        "answer": [
+          "Ils jouaient dans le jardin."
+        ],
+        "en": "They used to play in the garden.",
+        "note": "With ils, the imparfait ending is -aient: ils jouaient."
+      },
+      {
+        "prompt": "Quand j'étais petit, je suis timide.",
+        "answer": [
+          "Quand j'étais petit, j'étais timide."
+        ],
+        "en": "When I was little, I was shy.",
+        "note": "A description in the past takes the imparfait: j'étais timide."
+      },
+      {
+        "prompt": "Nous finions les cours à midi le mercredi.",
+        "answer": [
+          "Nous finissions les cours à midi le mercredi."
+        ],
+        "en": "On Wednesdays we finished lessons at midday.",
+        "note": "Finir: nous finissons → finiss-, so nous finissions."
+      },
+      {
+        "prompt": "Il y avaient beaucoup d'arbres.",
+        "answer": [
+          "Il y avait beaucoup d'arbres."
+        ],
+        "en": "There were lots of trees.",
+        "note": "Il y avait never changes, even before a plural noun."
+      },
+      {
+        "prompt": "Mes parents travaillais beaucoup.",
+        "answer": [
+          "Mes parents travaillaient beaucoup."
+        ],
+        "en": "My parents used to work a lot.",
+        "note": "A plural noun takes -aient: mes parents travaillaient."
+      },
+      {
+        "prompt": "On allions au marché le samedi.",
+        "answer": [
+          "On allait au marché le samedi.",
+          "Nous allions au marché le samedi."
+        ],
+        "en": "We used to go to the market on Saturdays.",
+        "note": "On takes the il ending -ait (on allait); nous takes -ions (nous allions)."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the imparfait.",
+    "items": [
+      {
+        "prompt": "When I was young, I had a cat.",
+        "answer": [
+          "Quand j'étais jeune, j'avais un chat.",
+          "Quand j'étais petit, j'avais un chat.",
+          "Quand j'étais petite, j'avais un chat.",
+          "J'avais un chat quand j'étais jeune.",
+          "J'avais un chat quand j'étais petit.",
+          "J'avais un chat quand j'étais petite."
+        ],
+        "note": "States and descriptions in the past take the imparfait: j'étais, j'avais."
+      },
+      {
+        "prompt": "We used to go to the beach every summer.",
+        "answer": [
+          "Nous allions à la plage chaque été.",
+          "On allait à la plage chaque été.",
+          "Nous allions à la plage tous les étés.",
+          "On allait à la plage tous les étés.",
+          "Chaque été, nous allions à la plage.",
+          "Chaque été, on allait à la plage.",
+          "Tous les étés, nous allions à la plage.",
+          "Tous les étés, on allait à la plage."
+        ],
+        "note": "Used to = imparfait: nous allions, on allait."
+      },
+      {
+        "prompt": "It was cold and it was snowing.",
+        "answer": [
+          "Il faisait froid et il neigeait."
+        ],
+        "note": "Weather in the past takes the imparfait: il faisait froid, il neigeait."
+      },
+      {
+        "prompt": "My father used to work in a bank.",
+        "answer": [
+          "Mon père travaillait dans une banque."
+        ],
+        "note": "Used to = imparfait: il travaillait."
+      },
+      {
+        "prompt": "There were lots of shops in the village.",
+        "answer": [
+          "Il y avait beaucoup de magasins dans le village.",
+          "Il y avait beaucoup de boutiques dans le village.",
+          "Il y avait beaucoup de magasins au village.",
+          "Il y avait beaucoup de boutiques au village.",
+          "Dans le village, il y avait beaucoup de magasins.",
+          "Dans le village, il y avait beaucoup de boutiques."
+        ],
+        "note": "There was / there were is il y avait, even before a plural."
+      },
+      {
+        "prompt": "Did you use to speak English at home?",
+        "answer": [
+          "Tu parlais anglais à la maison ?",
+          "Est-ce que tu parlais anglais à la maison ?",
+          "Parlais-tu anglais à la maison ?",
+          "Tu parlais anglais chez toi ?",
+          "Est-ce que tu parlais anglais chez toi ?",
+          "Parlais-tu anglais chez toi ?",
+          "Vous parliez anglais à la maison ?",
+          "Est-ce que vous parliez anglais à la maison ?",
+          "Parliez-vous anglais à la maison ?",
+          "Vous parliez anglais chez vous ?",
+          "Est-ce que vous parliez anglais chez vous ?",
+          "Parliez-vous anglais chez vous ?"
+        ],
+        "note": "Used to = imparfait: tu parlais, vous parliez."
+      },
+      {
+        "prompt": "We didn't know the neighbours.",
+        "answer": [
+          "Nous ne connaissions pas les voisins.",
+          "On ne connaissait pas les voisins."
+        ],
+        "note": "Connaître: nous connaissons → connaiss-; ne ... pas goes around the verb."
+      },
+      {
+        "prompt": "She was reading a book.",
+        "answer": [
+          "Elle lisait un livre.",
+          "Elle était en train de lire un livre."
+        ],
+        "note": "An action in progress in the past ('was …ing') takes the imparfait: elle lisait."
+      },
+      {
+        "prompt": "They used to eat at eight o'clock.",
+        "answer": [
+          "Ils mangeaient à huit heures.",
+          "Elles mangeaient à huit heures.",
+          "Ils mangeaient à 8 heures.",
+          "Elles mangeaient à 8 heures.",
+          "Ils mangeaient à 8h.",
+          "Elles mangeaient à 8h.",
+          "Ils mangeaient à 8 h.",
+          "Elles mangeaient à 8 h."
+        ],
+        "note": "Manger keeps an e before a: ils mangeaient."
       }
     ]
   }

@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with qui, que or qu'.",
     "items": [
       {
         "prompt": "C'est l'homme ___ habite à côté. (qui or que?)",
@@ -10,7 +10,7 @@
           "qui"
         ],
         "en": "That's the man who lives next door.",
-        "note": ""
+        "note": "Qui is the subject, so a verb comes right after it: qui habite."
       },
       {
         "prompt": "C'est la femme ___ j'aime. (qui or que?)",
@@ -18,7 +18,7 @@
           "que"
         ],
         "en": "She's the woman (that) I love.",
-        "note": ""
+        "note": "Que is the direct object, so a subject and verb follow it: que j'aime."
       },
       {
         "prompt": "Le garçon ___ tu as rencontré est sympa. (qui or que?)",
@@ -26,7 +26,7 @@
           "que"
         ],
         "en": "The boy (that) you met is nice.",
-        "note": ""
+        "note": "Que is the direct object: a subject (tu) and verb follow it."
       },
       {
         "prompt": "J'ai une amie ___ vit à Lyon. (qui or que?)",
@@ -34,7 +34,7 @@
           "qui"
         ],
         "en": "I have a friend who lives in Lyon.",
-        "note": ""
+        "note": "Qui is the subject, so a verb comes right after it: qui vit."
       },
       {
         "prompt": "C'est un film ___ parle d'amour. (qui or que?)",
@@ -42,7 +42,7 @@
           "qui"
         ],
         "en": "It's a film that's about love.",
-        "note": ""
+        "note": "Qui is the subject, so a verb comes right after it: qui parle."
       },
       {
         "prompt": "La lettre ___ il m'a écrite est très belle. (qui or que?)",
@@ -50,7 +50,7 @@
           "qu'"
         ],
         "en": "The letter (that) he wrote me is very beautiful.",
-        "note": ""
+        "note": "Que is the object and becomes qu' before a vowel: qu'il."
       },
       {
         "prompt": "C'est le cadeau ___ elle m'a offert. (qui or que?)",
@@ -58,7 +58,7 @@
           "qu'"
         ],
         "en": "It's the present (that) she gave me.",
-        "note": ""
+        "note": "Que is the object and becomes qu' before a vowel: qu'elle."
       },
       {
         "prompt": "Mon frère, ___ est marié, a deux enfants. (qui or que?)",
@@ -66,7 +66,7 @@
           "qui"
         ],
         "en": "My brother, who is married, has two children.",
-        "note": ""
+        "note": "Qui is the subject of est; qui never becomes qu'."
       },
       {
         "prompt": "Les amis ___ nous voyons le samedi sont des collègues. (qui or que?)",
@@ -74,7 +74,7 @@
           "que"
         ],
         "en": "The friends (that) we see on Saturdays are colleagues.",
-        "note": ""
+        "note": "Que is the direct object: a subject (nous) and verb follow it."
       },
       {
         "prompt": "C'est la personne ___ m'a aidé. (qui or que?)",
@@ -82,7 +82,7 @@
           "qui"
         ],
         "en": "That's the person who helped me.",
-        "note": ""
+        "note": "Qui is the subject; an object pronoun (m') can stand between qui and the verb."
       },
       {
         "prompt": "Les voisins ___ vous connaissez ont déménagé. (qui or que?)",
@@ -90,7 +90,7 @@
           "que"
         ],
         "en": "The neighbours (that) you know have moved.",
-        "note": ""
+        "note": "Que is the direct object: a subject (vous) and verb follow it."
       },
       {
         "prompt": "Le couple ___ habite en face s'est séparé. (qui or que?)",
@@ -98,7 +98,7 @@
           "qui"
         ],
         "en": "The couple who live opposite have split up.",
-        "note": ""
+        "note": "Qui is the subject, so a verb comes right after it: qui habite."
       },
       {
         "prompt": "Le livre ___ Paul m'a prêté est passionnant. (qui or que?)",
@@ -106,7 +106,7 @@
           "que"
         ],
         "en": "The book (that) Paul lent me is fascinating.",
-        "note": ""
+        "note": "Que is the direct object: a subject (Paul) and verb follow it."
       },
       {
         "prompt": "J'ai un cousin ___ s'appelle Hugo. (qui or que?)",
@@ -114,7 +114,7 @@
           "qui"
         ],
         "en": "I have a cousin who's called Hugo.",
-        "note": ""
+        "note": "Qui is the subject; the reflexive s' can stand between qui and the verb."
       },
       {
         "prompt": "La robe ___ elle porte est très jolie. (qui or que?)",
@@ -122,7 +122,7 @@
           "qu'"
         ],
         "en": "The dress (that) she's wearing is very pretty.",
-        "note": ""
+        "note": "Que is the object and becomes qu' before a vowel: qu'elle."
       },
       {
         "prompt": "Ma sœur a un petit ami ___ ne me plaît pas. (qui or que?)",
@@ -130,7 +130,487 @@
           "qui"
         ],
         "en": "My sister has a boyfriend I don't like (literally: who doesn't please me).",
-        "note": ""
+        "note": "Qui is the subject; ne and pronouns can stand between qui and the verb."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose qui, que or qu'.",
+    "items": [
+      {
+        "prompt": "Le train ___ part à midi est complet.",
+        "options": [
+          "que",
+          "qui",
+          "qu'"
+        ],
+        "answer": [
+          "qui"
+        ],
+        "en": "The train that leaves at midday is full.",
+        "note": "Qui is the subject, so a verb comes right after it."
+      },
+      {
+        "prompt": "Le gâteau ___ tu as fait est délicieux.",
+        "options": [
+          "qui",
+          "que",
+          "qu'"
+        ],
+        "answer": [
+          "que"
+        ],
+        "en": "The cake (that) you made is delicious.",
+        "note": "Que is the direct object, so a subject and verb follow it."
+      },
+      {
+        "prompt": "La chanson ___ il chante est triste.",
+        "options": [
+          "qu'",
+          "qui",
+          "que"
+        ],
+        "answer": [
+          "qu'"
+        ],
+        "en": "The song (that) he's singing is sad.",
+        "note": "Que is the object and becomes qu' before a vowel: qu'il."
+      },
+      {
+        "prompt": "Les enfants ___ jouent dans le jardin sont mes neveux.",
+        "options": [
+          "qui",
+          "qu'",
+          "que"
+        ],
+        "answer": [
+          "qui"
+        ],
+        "en": "The children who are playing in the garden are my nephews.",
+        "note": "Qui is the subject, so a verb comes right after it."
+      },
+      {
+        "prompt": "C'est une ville ___ je connais bien.",
+        "options": [
+          "que",
+          "qui",
+          "qu'"
+        ],
+        "answer": [
+          "que"
+        ],
+        "en": "It's a town (that) I know well.",
+        "note": "Que is the direct object, so a subject and verb follow it."
+      },
+      {
+        "prompt": "J'ai un ami ___ adore le jazz.",
+        "options": [
+          "qu'",
+          "que",
+          "qui"
+        ],
+        "answer": [
+          "qui"
+        ],
+        "en": "I have a friend who loves jazz.",
+        "note": "Qui is the subject, and it never becomes qu', even before a vowel."
+      },
+      {
+        "prompt": "Le film ___ on a vu hier était long.",
+        "options": [
+          "qui",
+          "qu'",
+          "que"
+        ],
+        "answer": [
+          "qu'"
+        ],
+        "en": "The film (that) we saw yesterday was long.",
+        "note": "Que is the object and becomes qu' before a vowel: qu'on."
+      },
+      {
+        "prompt": "La dame ___ nous attendons est en retard.",
+        "options": [
+          "que",
+          "qu'",
+          "qui"
+        ],
+        "answer": [
+          "que"
+        ],
+        "en": "The lady (that) we're waiting for is late.",
+        "note": "Que is the direct object, so a subject and verb follow it."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two sentences with qui or que.",
+    "items": [
+      {
+        "prompt": "J'ai un voisin. Il joue de la guitare.",
+        "answer": [
+          "J'ai un voisin qui joue de la guitare."
+        ],
+        "en": "I have a neighbour who plays the guitar.",
+        "note": "Il is the subject of joue, so use qui."
+      },
+      {
+        "prompt": "Le pull est trop grand. Ma mère a acheté le pull.",
+        "answer": [
+          "Le pull que ma mère a acheté est trop grand."
+        ],
+        "en": "The jumper (that) my mother bought is too big.",
+        "note": "Le pull is the object of a acheté, so use que."
+      },
+      {
+        "prompt": "Nous avons une amie. Elle parle cinq langues.",
+        "answer": [
+          "Nous avons une amie qui parle cinq langues."
+        ],
+        "en": "We have a friend who speaks five languages.",
+        "note": "Elle is the subject of parle, so use qui."
+      },
+      {
+        "prompt": "Voici le restaurant. Mes amis adorent ce restaurant.",
+        "answer": [
+          "Voici le restaurant que mes amis adorent."
+        ],
+        "en": "Here is the restaurant (that) my friends love.",
+        "note": "Ce restaurant is the object of adorent, so use que."
+      },
+      {
+        "prompt": "Je cherche un appartement. Cet appartement a un balcon.",
+        "answer": [
+          "Je cherche un appartement qui a un balcon."
+        ],
+        "en": "I'm looking for a flat that has a balcony.",
+        "note": "Cet appartement is the subject of a, so use qui."
+      },
+      {
+        "prompt": "Les photos sont très belles. Tu as pris les photos.",
+        "answer": [
+          "Les photos que tu as prises sont très belles."
+        ],
+        "en": "The photos (that) you took are very beautiful.",
+        "note": "Before que, the noun is the object, so the participle agrees: prises."
+      },
+      {
+        "prompt": "C'est un professeur. Les élèves aiment beaucoup ce professeur.",
+        "answer": [
+          "C'est un professeur que les élèves aiment beaucoup."
+        ],
+        "en": "He's a teacher (that) the pupils like a lot.",
+        "note": "Ce professeur is the object of aiment, so use que."
+      },
+      {
+        "prompt": "J'ai acheté des fleurs. Elles sentent bon.",
+        "answer": [
+          "J'ai acheté des fleurs qui sentent bon."
+        ],
+        "en": "I bought some flowers that smell nice.",
+        "note": "Elles is the subject of sentent, so use qui."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "une / qui / maison / voulons / a / nous / un / jardin",
+        "options": [
+          "une",
+          "qui",
+          "maison",
+          "voulons",
+          "a",
+          "nous",
+          "un",
+          "jardin"
+        ],
+        "answer": [
+          "Nous voulons une maison qui a un jardin."
+        ],
+        "en": "We want a house that has a garden.",
+        "note": "Qui is the subject, so a verb comes right after it: qui a."
+      },
+      {
+        "prompt": "que / roman / le / lis / je / génial / est",
+        "options": [
+          "que",
+          "roman",
+          "le",
+          "lis",
+          "je",
+          "génial",
+          "est"
+        ],
+        "answer": [
+          "Le roman que je lis est génial."
+        ],
+        "en": "The novel (that) I'm reading is great.",
+        "note": "Que is the object, so a subject and verb follow it: que je lis."
+      },
+      {
+        "prompt": "prépare / le / qu'il / bon / plat / l'air / a",
+        "options": [
+          "prépare",
+          "le",
+          "qu'il",
+          "bon",
+          "plat",
+          "l'air",
+          "a"
+        ],
+        "answer": [
+          "Le plat qu'il prépare a l'air bon."
+        ],
+        "en": "The dish (that) he's making looks good.",
+        "note": "Que becomes qu' before a vowel: qu'il prépare."
+      },
+      {
+        "prompt": "qui / la / c'est / chante / fille",
+        "options": [
+          "qui",
+          "la",
+          "c'est",
+          "chante",
+          "fille"
+        ],
+        "answer": [
+          "C'est la fille qui chante."
+        ],
+        "en": "She's the girl who's singing.",
+        "note": "Qui is the subject, so a verb comes right after it: qui chante."
+      },
+      {
+        "prompt": "vu / que / était / le / nous / film / avons / drôle",
+        "options": [
+          "vu",
+          "que",
+          "était",
+          "le",
+          "nous",
+          "film",
+          "avons",
+          "drôle"
+        ],
+        "answer": [
+          "Le film que nous avons vu était drôle."
+        ],
+        "en": "The film (that) we saw was funny.",
+        "note": "Que is the object, so a subject and verb follow it: que nous avons vu."
+      },
+      {
+        "prompt": "vend / un / c'est / anciens / qui / livres / magasin / des",
+        "options": [
+          "vend",
+          "un",
+          "c'est",
+          "anciens",
+          "qui",
+          "livres",
+          "magasin",
+          "des"
+        ],
+        "answer": [
+          "C'est un magasin qui vend des livres anciens."
+        ],
+        "en": "It's a shop that sells old books.",
+        "note": "Qui is the subject, so a verb comes right after it: qui vend."
+      },
+      {
+        "prompt": "réservé / que / l'hôtel / de / est / nous / la / avons / près / gare",
+        "options": [
+          "réservé",
+          "que",
+          "l'hôtel",
+          "de",
+          "est",
+          "nous",
+          "la",
+          "avons",
+          "près",
+          "gare"
+        ],
+        "answer": [
+          "L'hôtel que nous avons réservé est près de la gare."
+        ],
+        "en": "The hotel (that) we booked is near the station.",
+        "note": "Que is the object, so a subject and verb follow it."
+      },
+      {
+        "prompt": "moi / qui / voici / avec / collègues / travaillent / les",
+        "options": [
+          "moi",
+          "qui",
+          "voici",
+          "avec",
+          "collègues",
+          "travaillent",
+          "les"
+        ],
+        "answer": [
+          "Voici les collègues qui travaillent avec moi."
+        ],
+        "en": "Here are the colleagues who work with me.",
+        "note": "Qui is the subject, so a verb comes right after it: qui travaillent."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with qui or que. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "C'est le musée qui je préfère.",
+        "answer": [
+          "C'est le musée que je préfère."
+        ],
+        "en": "It's the museum (that) I prefer.",
+        "note": "A subject (je) follows, so the pronoun is the object: que."
+      },
+      {
+        "prompt": "L'homme que parle avec Marie est mon oncle.",
+        "answer": [
+          "L'homme qui parle avec Marie est mon oncle."
+        ],
+        "en": "The man who is talking to Marie is my uncle.",
+        "note": "A verb follows directly, so the pronoun is the subject: qui."
+      },
+      {
+        "prompt": "Le pantalon que il a choisi est trop court.",
+        "answer": [
+          "Le pantalon qu'il a choisi est trop court."
+        ],
+        "en": "The trousers (that) he chose are too short.",
+        "note": "Que becomes qu' before a vowel: qu'il."
+      },
+      {
+        "prompt": "Elle a un chat qu'aime dormir au soleil.",
+        "answer": [
+          "Elle a un chat qui aime dormir au soleil."
+        ],
+        "en": "She has a cat that likes sleeping in the sun.",
+        "note": "A verb follows, so use qui; qui never becomes qu'."
+      },
+      {
+        "prompt": "Les chaussures que j'ai acheté sont confortables.",
+        "answer": [
+          "Les chaussures que j'ai achetées sont confortables."
+        ],
+        "en": "The shoes (that) I bought are comfortable.",
+        "note": "With avoir, the participle agrees with the noun before que: achetées."
+      },
+      {
+        "prompt": "Voici la ville j'ai visitée l'été dernier.",
+        "answer": [
+          "Voici la ville que j'ai visitée l'été dernier."
+        ],
+        "en": "Here's the town (that) I visited last summer.",
+        "note": "French never drops que, even when English drops 'that'."
+      },
+      {
+        "prompt": "La voiture qui mon père conduit est neuve.",
+        "answer": [
+          "La voiture que mon père conduit est neuve."
+        ],
+        "en": "The car (that) my father drives is new.",
+        "note": "A subject (mon père) follows, so the pronoun is the object: que."
+      },
+      {
+        "prompt": "C'est le voisin que m'a appelé hier.",
+        "answer": [
+          "C'est le voisin qui m'a appelé hier."
+        ],
+        "en": "That's the neighbour who called me yesterday.",
+        "note": "No subject follows, so the pronoun is the subject: qui."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Don't leave out que, even where English drops 'that'.",
+    "items": [
+      {
+        "prompt": "I have a sister who lives in Canada.",
+        "answer": [
+          "J'ai une sœur qui habite au Canada.",
+          "J'ai une sœur qui vit au Canada."
+        ],
+        "note": "Qui is the subject, so a verb comes right after it: qui habite."
+      },
+      {
+        "prompt": "The bag I'm carrying is heavy.",
+        "answer": [
+          "Le sac que je porte est lourd."
+        ],
+        "note": "French never drops que: le sac que je porte."
+      },
+      {
+        "prompt": "Do you know the man who's speaking?",
+        "answer": [
+          "Tu connais l'homme qui parle ?",
+          "Est-ce que tu connais l'homme qui parle ?",
+          "Connais-tu l'homme qui parle ?",
+          "Vous connaissez l'homme qui parle ?",
+          "Est-ce que vous connaissez l'homme qui parle ?",
+          "Connaissez-vous l'homme qui parle ?"
+        ],
+        "note": "Qui is the subject, so a verb comes right after it: qui parle."
+      },
+      {
+        "prompt": "It's a book everyone reads.",
+        "answer": [
+          "C'est un livre que tout le monde lit."
+        ],
+        "note": "Que is the object, so a subject and verb follow it: que tout le monde lit."
+      },
+      {
+        "prompt": "The bus that goes to the airport is late.",
+        "answer": [
+          "Le bus qui va à l'aéroport est en retard.",
+          "Le bus qui va à l'aéroport a du retard.",
+          "L'autobus qui va à l'aéroport est en retard.",
+          "L'autobus qui va à l'aéroport a du retard."
+        ],
+        "note": "Qui is the subject, so a verb comes right after it: qui va."
+      },
+      {
+        "prompt": "The keys I lost were in my bag.",
+        "answer": [
+          "Les clés que j'ai perdues étaient dans mon sac.",
+          "Les clefs que j'ai perdues étaient dans mon sac."
+        ],
+        "note": "With avoir, the participle agrees with the noun before que: perdues."
+      },
+      {
+        "prompt": "She's a singer I don't know.",
+        "answer": [
+          "C'est une chanteuse que je ne connais pas."
+        ],
+        "note": "French never drops que: une chanteuse que je ne connais pas."
+      },
+      {
+        "prompt": "The film that starts at eight is French.",
+        "answer": [
+          "Le film qui commence à huit heures est français.",
+          "Le film qui commence à 8 heures est français.",
+          "Le film qui commence à 8h est français.",
+          "Le film qui commence à 8 h est français.",
+          "Le film qui commence à vingt heures est français.",
+          "Le film qui commence à 20 heures est français.",
+          "Le film qui commence à 20h est français.",
+          "Le film qui commence à 20 h est français."
+        ],
+        "note": "Qui is the subject, so a verb comes right after it: qui commence."
       }
     ]
   }

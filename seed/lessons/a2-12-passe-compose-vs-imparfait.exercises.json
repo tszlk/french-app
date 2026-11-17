@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each sentence with the passé composé or the imparfait.",
     "items": [
       {
         "prompt": "Quand j'étais petit, je ___ des dessins animés tous les mercredis. (regarder; passé composé or imparfait?)",
@@ -10,7 +10,7 @@
           "regardais"
         ],
         "en": "When I was little, I used to watch cartoons every Wednesday.",
-        "note": ""
+        "note": "A habit in the past ('used to') takes the imparfait."
       },
       {
         "prompt": "Hier soir, nous ___ un film quand le portable a sonné. (regarder; passé composé or imparfait?)",
@@ -18,7 +18,7 @@
           "regardions"
         ],
         "en": "Last night we were watching a film when the phone rang.",
-        "note": ""
+        "note": "An action in progress when something happened takes the imparfait."
       },
       {
         "prompt": "Soudain, l'écran ___ noir. (devenir; passé composé or imparfait?)",
@@ -26,7 +26,7 @@
           "est devenu"
         ],
         "en": "Suddenly the screen went black.",
-        "note": ""
+        "note": "A sudden change (soudain) takes the passé composé."
       },
       {
         "prompt": "Il ___ très froid, alors nous sommes restés à la maison. (faire; passé composé or imparfait?)",
@@ -34,7 +34,7 @@
           "faisait"
         ],
         "en": "It was very cold, so we stayed at home.",
-        "note": ""
+        "note": "Weather as the background to the story takes the imparfait."
       },
       {
         "prompt": "Ce matin, Léa ___ ses mails, puis elle est partie. (lire; passé composé or imparfait?)",
@@ -42,7 +42,7 @@
           "a lu"
         ],
         "en": "This morning Léa read her emails, then she left.",
-        "note": ""
+        "note": "An action in a series of events (… puis …) takes the passé composé."
       },
       {
         "prompt": "Autrefois, mon grand-père ___ le journal tous les matins. (lire; passé composé or imparfait?)",
@@ -50,7 +50,7 @@
           "lisait"
         ],
         "en": "In the old days, my grandfather used to read the newspaper every morning.",
-        "note": ""
+        "note": "A past habit (autrefois, tous les matins) takes the imparfait."
       },
       {
         "prompt": "Hier soir, nous ___ la série pendant trois heures. (regarder; passé composé or imparfait?)",
@@ -58,7 +58,7 @@
           "avons regardé"
         ],
         "en": "Last night we watched the series for three hours.",
-        "note": ""
+        "note": "An action over a limited period (pendant trois heures) takes the passé composé."
       },
       {
         "prompt": "Je dormais quand tu ___. (appeler; passé composé or imparfait?)",
@@ -66,7 +66,7 @@
           "as appelé"
         ],
         "en": "I was sleeping when you called.",
-        "note": ""
+        "note": "The action that interrupts the scene takes the passé composé."
       },
       {
         "prompt": "Quand nous sommes arrivés au stade, il ___ depuis une heure. (pleuvoir; passé composé or imparfait?)",
@@ -74,7 +74,7 @@
           "pleuvait"
         ],
         "en": "When we arrived at the stadium, it had been raining for an hour.",
-        "note": ""
+        "note": "An action still going on when something happened takes the imparfait, even with depuis."
       },
       {
         "prompt": "Ils ___ en Espagne l'été dernier. (partir; passé composé or imparfait?)",
@@ -82,7 +82,7 @@
           "sont partis"
         ],
         "en": "They went to Spain last summer.",
-        "note": ""
+        "note": "A completed event at a stated time (l'été dernier) takes the passé composé."
       },
       {
         "prompt": "À l'époque, les gens ___ des lettres. (écrire; passé composé or imparfait?)",
@@ -90,7 +90,7 @@
           "écrivaient"
         ],
         "en": "Back then, people used to write letters.",
-        "note": ""
+        "note": "A past habit (à l'époque) takes the imparfait."
       },
       {
         "prompt": "Un jour, Paul ___ son mot de passe. (oublier; passé composé or imparfait?)",
@@ -98,7 +98,7 @@
           "a oublié"
         ],
         "en": "One day, Paul forgot his password.",
-        "note": ""
+        "note": "A single event (un jour) takes the passé composé."
       },
       {
         "prompt": "Elle ___ fatiguée, alors elle s'est couchée tôt. (être; passé composé or imparfait?)",
@@ -106,7 +106,7 @@
           "était"
         ],
         "en": "She was tired, so she went to bed early.",
-        "note": ""
+        "note": "A feeling or state in the past takes the imparfait."
       },
       {
         "prompt": "Pendant que je ___, l'ordinateur est tombé en panne. (travailler; passé composé or imparfait?)",
@@ -114,7 +114,7 @@
           "travaillais"
         ],
         "en": "While I was working, the computer broke down.",
-        "note": ""
+        "note": "Pendant que + an action in progress takes the imparfait."
       },
       {
         "prompt": "Tu ___ quel âge quand tu as eu ton premier portable ? (avoir; passé composé or imparfait?)",
@@ -122,7 +122,7 @@
           "avais"
         ],
         "en": "How old were you when you got your first mobile phone?",
-        "note": ""
+        "note": "Age in the past takes the imparfait: tu avais quel âge ?"
       },
       {
         "prompt": "Hier, mes parents ___ une nouvelle télévision. (acheter; passé composé or imparfait?)",
@@ -130,7 +130,7 @@
           "ont acheté"
         ],
         "en": "Yesterday my parents bought a new television.",
-        "note": ""
+        "note": "A completed action (hier) takes the passé composé."
       },
       {
         "prompt": "Petite, tu ___ tes devoirs avant le dîner ? (faire; passé composé or imparfait?)",
@@ -138,7 +138,484 @@
           "faisais"
         ],
         "en": "When you were little, did you do your homework before dinner?",
-        "note": ""
+        "note": "A childhood habit takes the imparfait."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the passé composé or the imparfait.",
+    "items": [
+      {
+        "prompt": "D'habitude, je ___ au basket le samedi.",
+        "options": [
+          "ai joué",
+          "jouais"
+        ],
+        "answer": [
+          "jouais"
+        ],
+        "en": "I usually played basketball on Saturdays.",
+        "note": "D'habitude signals a past habit: imparfait."
+      },
+      {
+        "prompt": "Tout à coup, le chat ___ sur la table.",
+        "options": [
+          "a sauté",
+          "sautait"
+        ],
+        "answer": [
+          "a sauté"
+        ],
+        "en": "Suddenly the cat jumped onto the table.",
+        "note": "Tout à coup signals a sudden event: passé composé."
+      },
+      {
+        "prompt": "Il ___ minuit quand Paul est rentré.",
+        "options": [
+          "était",
+          "a été"
+        ],
+        "answer": [
+          "était"
+        ],
+        "en": "It was midnight when Paul got home.",
+        "note": "The time is background to the event, so it takes the imparfait."
+      },
+      {
+        "prompt": "L'an dernier, nous ___ deux semaines en Italie.",
+        "options": [
+          "passions",
+          "avons passé"
+        ],
+        "answer": [
+          "avons passé"
+        ],
+        "en": "Last year we spent two weeks in Italy.",
+        "note": "A finished, limited period (deux semaines) takes the passé composé."
+      },
+      {
+        "prompt": "Pendant que tu ___, j'ai fait la vaisselle.",
+        "options": [
+          "as dormi",
+          "dormais"
+        ],
+        "answer": [
+          "dormais"
+        ],
+        "en": "While you were sleeping, I did the washing-up.",
+        "note": "Pendant que + an action in progress takes the imparfait."
+      },
+      {
+        "prompt": "Hier, Marc ___ trois fois.",
+        "options": [
+          "a téléphoné",
+          "téléphonait"
+        ],
+        "answer": [
+          "a téléphoné"
+        ],
+        "en": "Yesterday Marc phoned three times.",
+        "note": "A counted number of times (trois fois) takes the passé composé."
+      },
+      {
+        "prompt": "La maison de mes grands-parents ___ de grandes fenêtres.",
+        "options": [
+          "avait",
+          "a eu"
+        ],
+        "answer": [
+          "avait"
+        ],
+        "en": "My grandparents' house had big windows.",
+        "note": "A description in the past takes the imparfait."
+      },
+      {
+        "prompt": "D'abord, nous ___ un café, puis nous sommes partis.",
+        "options": [
+          "buvions",
+          "avons bu"
+        ],
+        "answer": [
+          "avons bu"
+        ],
+        "en": "First we had a coffee, then we left.",
+        "note": "A series of actions (d'abord … puis) takes the passé composé."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Put the verb in the passé composé or the imparfait.",
+    "items": [
+      {
+        "prompt": "Quand je suis sorti, il (neiger) ___.",
+        "answer": [
+          "neigeait"
+        ],
+        "en": "When I went out, it was snowing.",
+        "note": "Weather as the background to an event takes the imparfait."
+      },
+      {
+        "prompt": "Soudain, quelqu'un (frapper) ___ à la porte.",
+        "answer": [
+          "a frappé"
+        ],
+        "en": "Suddenly someone knocked at the door.",
+        "note": "A sudden event (soudain) takes the passé composé."
+      },
+      {
+        "prompt": "Nous (manger) ___ quand Marie est arrivée.",
+        "answer": [
+          "mangions"
+        ],
+        "en": "We were eating when Marie arrived.",
+        "note": "The action in progress takes the imparfait; the interruption takes the passé composé."
+      },
+      {
+        "prompt": "Les enfants (jouer) ___ dehors quand il a commencé à pleuvoir.",
+        "answer": [
+          "jouaient"
+        ],
+        "en": "The children were playing outside when it started to rain.",
+        "note": "The action in progress takes the imparfait; the interruption takes the passé composé."
+      },
+      {
+        "prompt": "Le mois dernier, mes amis (visiter) ___ Rome.",
+        "answer": [
+          "ont visité"
+        ],
+        "en": "Last month my friends visited Rome.",
+        "note": "A completed event (le mois dernier) takes the passé composé."
+      },
+      {
+        "prompt": "Petit, mon frère (avoir) ___ peur des chiens.",
+        "answer": [
+          "avait"
+        ],
+        "en": "As a child, my brother was afraid of dogs.",
+        "note": "A feeling in the past takes the imparfait."
+      },
+      {
+        "prompt": "Hier soir, je (ne pas / sortir) ___ : j'étais fatigué.",
+        "answer": [
+          "ne suis pas sorti"
+        ],
+        "en": "Last night I didn't go out: I was tired.",
+        "note": "A single completed event takes the passé composé; ne ... pas goes around être."
+      },
+      {
+        "prompt": "D'habitude, vous (finir) ___ le travail à six heures ?",
+        "answer": [
+          "finissiez"
+        ],
+        "en": "Did you usually finish work at six?",
+        "note": "D'habitude signals a past habit: imparfait."
+      },
+      {
+        "prompt": "Un matin, Julie (recevoir) ___ une lettre de Paul.",
+        "answer": [
+          "a reçu"
+        ],
+        "en": "One morning, Julie got a letter from Paul.",
+        "note": "A single event (un matin) takes the passé composé."
+      },
+      {
+        "prompt": "Le ciel (être) ___ gris et il faisait froid.",
+        "answer": [
+          "était"
+        ],
+        "en": "The sky was grey and it was cold.",
+        "note": "A description in the past takes the imparfait."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the time expression in brackets, changing the tense to fit it.",
+    "items": [
+      {
+        "prompt": "Hier, j'ai joué au tennis. (Autrefois)",
+        "answer": [
+          "Autrefois, je jouais au tennis.",
+          "Je jouais au tennis autrefois."
+        ],
+        "en": "In the old days, I used to play tennis.",
+        "note": "Autrefois signals a past habit: imparfait."
+      },
+      {
+        "prompt": "Le samedi, nous mangions au restaurant. (Samedi dernier)",
+        "answer": [
+          "Samedi dernier, nous avons mangé au restaurant.",
+          "Nous avons mangé au restaurant samedi dernier."
+        ],
+        "en": "Last Saturday we ate at a restaurant.",
+        "note": "Samedi dernier is one finished occasion: passé composé."
+      },
+      {
+        "prompt": "Ce matin, elle a pris le bus. (Tous les matins)",
+        "answer": [
+          "Tous les matins, elle prenait le bus.",
+          "Elle prenait le bus tous les matins."
+        ],
+        "en": "Every morning she used to take the bus.",
+        "note": "Tous les matins signals a habit: imparfait."
+      },
+      {
+        "prompt": "D'habitude, il rentrait à six heures. (Hier soir)",
+        "answer": [
+          "Hier soir, il est rentré à six heures.",
+          "Il est rentré à six heures hier soir."
+        ],
+        "en": "Last night he got home at six.",
+        "note": "Hier soir is one finished event: passé composé, with être for rentrer."
+      },
+      {
+        "prompt": "Un jour, j'ai vu un chat noir dans le jardin. (Souvent)",
+        "answer": [
+          "Je voyais souvent un chat noir dans le jardin.",
+          "Souvent, je voyais un chat noir dans le jardin."
+        ],
+        "en": "I often used to see a black cat in the garden.",
+        "note": "Souvent signals a repeated past action: imparfait."
+      },
+      {
+        "prompt": "Chaque été, ils louaient une maison au bord de la mer. (L'été dernier)",
+        "answer": [
+          "L'été dernier, ils ont loué une maison au bord de la mer.",
+          "Ils ont loué une maison au bord de la mer l'été dernier."
+        ],
+        "en": "Last summer they rented a house by the sea.",
+        "note": "L'été dernier is one finished event: passé composé."
+      },
+      {
+        "prompt": "Une fois, tu as oublié tes clés. (Toujours)",
+        "answer": [
+          "Tu oubliais toujours tes clés."
+        ],
+        "en": "You always used to forget your keys.",
+        "note": "Toujours signals a habit: imparfait, with toujours after the verb."
+      },
+      {
+        "prompt": "Tous les dimanches, nous allions chez nos grands-parents. (Dimanche dernier)",
+        "answer": [
+          "Dimanche dernier, nous sommes allés chez nos grands-parents.",
+          "Dimanche dernier, nous sommes allées chez nos grands-parents.",
+          "Nous sommes allés chez nos grands-parents dimanche dernier.",
+          "Nous sommes allées chez nos grands-parents dimanche dernier."
+        ],
+        "en": "Last Sunday we went to our grandparents'.",
+        "note": "Dimanche dernier is one finished event: passé composé, with être for aller."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence uses the wrong past tense once. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Tout à coup, j'entendais un bruit.",
+        "answer": [
+          "Tout à coup, j'ai entendu un bruit."
+        ],
+        "en": "Suddenly I heard a noise.",
+        "note": "A sudden event (tout à coup) takes the passé composé."
+      },
+      {
+        "prompt": "D'habitude, nous avons pris le petit déjeuner à sept heures.",
+        "answer": [
+          "D'habitude, nous prenions le petit déjeuner à sept heures.",
+          "D'habitude, nous prenions le petit-déjeuner à sept heures."
+        ],
+        "en": "We usually had breakfast at seven.",
+        "note": "D'habitude signals a past habit: imparfait."
+      },
+      {
+        "prompt": "Hier soir, je suis allé au cinéma, puis je rentrais à pied.",
+        "answer": [
+          "Hier soir, je suis allé au cinéma, puis je suis rentré à pied."
+        ],
+        "en": "Last night I went to the cinema, then I walked home.",
+        "note": "A series of actions (… puis …) takes the passé composé."
+      },
+      {
+        "prompt": "Il a été huit heures quand je me suis réveillé.",
+        "answer": [
+          "Il était huit heures quand je me suis réveillé."
+        ],
+        "en": "It was eight o'clock when I woke up.",
+        "note": "The time is background to the event, so it takes the imparfait."
+      },
+      {
+        "prompt": "Quand il était petit, il a joué du piano tous les jours.",
+        "answer": [
+          "Quand il était petit, il jouait du piano tous les jours."
+        ],
+        "en": "When he was little, he used to play the piano every day.",
+        "note": "A childhood habit (tous les jours) takes the imparfait."
+      },
+      {
+        "prompt": "Hier, j'attendais le bus pendant vingt minutes.",
+        "answer": [
+          "Hier, j'ai attendu le bus pendant vingt minutes."
+        ],
+        "en": "Yesterday I waited for the bus for twenty minutes.",
+        "note": "A finished, limited period (pendant vingt minutes) takes the passé composé."
+      },
+      {
+        "prompt": "J'ai lu un livre quand le facteur a sonné.",
+        "answer": [
+          "Je lisais un livre quand le facteur a sonné."
+        ],
+        "en": "I was reading a book when the postman rang.",
+        "note": "The action in progress ('was …ing') takes the imparfait."
+      },
+      {
+        "prompt": "La maison était vieille et elle a eu un grand jardin.",
+        "answer": [
+          "La maison était vieille et elle avait un grand jardin."
+        ],
+        "en": "The house was old and it had a big garden.",
+        "note": "A description in the past takes the imparfait."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, choosing the passé composé or the imparfait.",
+    "items": [
+      {
+        "prompt": "She was cooking when her husband arrived.",
+        "answer": [
+          "Elle faisait la cuisine quand son mari est arrivé.",
+          "Elle cuisinait quand son mari est arrivé.",
+          "Elle était en train de faire la cuisine quand son mari est arrivé.",
+          "Elle était en train de cuisiner quand son mari est arrivé."
+        ],
+        "note": "The action in progress takes the imparfait; the interruption takes the passé composé."
+      },
+      {
+        "prompt": "When I was a child, I used to go to school by bike.",
+        "answer": [
+          "Quand j'étais enfant, j'allais à l'école à vélo.",
+          "Quand j'étais petit, j'allais à l'école à vélo.",
+          "Quand j'étais petite, j'allais à l'école à vélo.",
+          "J'allais à l'école à vélo quand j'étais enfant.",
+          "J'allais à l'école à vélo quand j'étais petit.",
+          "J'allais à l'école à vélo quand j'étais petite."
+        ],
+        "note": "Childhood descriptions and habits take the imparfait: j'étais, j'allais."
+      },
+      {
+        "prompt": "Yesterday it was very hot, so we went to the swimming pool.",
+        "answer": [
+          "Hier, il faisait très chaud, alors nous sommes allés à la piscine.",
+          "Hier, il faisait très chaud, alors nous sommes allées à la piscine.",
+          "Hier, il faisait très chaud, alors on est allés à la piscine.",
+          "Hier, il faisait très chaud, alors on est allées à la piscine.",
+          "Hier, il faisait très chaud, alors on est allé à la piscine.",
+          "Hier, il faisait très chaud, donc nous sommes allés à la piscine.",
+          "Hier, il faisait très chaud, donc nous sommes allées à la piscine.",
+          "Hier, il faisait très chaud, donc on est allés à la piscine.",
+          "Hier, il faisait très chaud, donc on est allées à la piscine.",
+          "Hier, il faisait très chaud, donc on est allé à la piscine.",
+          "Il faisait très chaud hier, alors nous sommes allés à la piscine.",
+          "Il faisait très chaud hier, alors nous sommes allées à la piscine.",
+          "Il faisait très chaud hier, alors on est allés à la piscine.",
+          "Il faisait très chaud hier, alors on est allées à la piscine.",
+          "Il faisait très chaud hier, alors on est allé à la piscine.",
+          "Il faisait très chaud hier, donc nous sommes allés à la piscine.",
+          "Il faisait très chaud hier, donc nous sommes allées à la piscine.",
+          "Il faisait très chaud hier, donc on est allés à la piscine.",
+          "Il faisait très chaud hier, donc on est allées à la piscine.",
+          "Il faisait très chaud hier, donc on est allé à la piscine."
+        ],
+        "note": "The weather is background (imparfait); what we did is an event (passé composé)."
+      },
+      {
+        "prompt": "They stayed in a hotel for a week.",
+        "answer": [
+          "Ils sont restés à l'hôtel pendant une semaine.",
+          "Ils sont restés une semaine à l'hôtel.",
+          "Ils sont restés dans un hôtel pendant une semaine.",
+          "Ils sont restés une semaine dans un hôtel.",
+          "Elles sont restées à l'hôtel pendant une semaine.",
+          "Elles sont restées une semaine à l'hôtel.",
+          "Elles sont restées dans un hôtel pendant une semaine.",
+          "Elles sont restées une semaine dans un hôtel."
+        ],
+        "note": "A finished, limited period (a week) takes the passé composé."
+      },
+      {
+        "prompt": "Suddenly my phone fell on the floor.",
+        "answer": [
+          "Soudain, mon portable est tombé par terre.",
+          "Soudain, mon portable est tombé sur le sol.",
+          "Soudain, mon téléphone est tombé par terre.",
+          "Soudain, mon téléphone est tombé sur le sol.",
+          "Tout à coup, mon portable est tombé par terre.",
+          "Tout à coup, mon portable est tombé sur le sol.",
+          "Tout à coup, mon téléphone est tombé par terre.",
+          "Tout à coup, mon téléphone est tombé sur le sol."
+        ],
+        "note": "A sudden event takes the passé composé: tomber takes être."
+      },
+      {
+        "prompt": "Back then, there was no internet.",
+        "answer": [
+          "À l'époque, il n'y avait pas d'internet.",
+          "À l'époque, il n'y avait pas internet.",
+          "À cette époque, il n'y avait pas d'internet.",
+          "À cette époque, il n'y avait pas internet.",
+          "Il n'y avait pas d'internet à l'époque.",
+          "Il n'y avait pas internet à l'époque."
+        ],
+        "note": "A description of how things were (il y avait) takes the imparfait."
+      },
+      {
+        "prompt": "Were you working when the storm started?",
+        "answer": [
+          "Tu travaillais quand l'orage a commencé ?",
+          "Est-ce que tu travaillais quand l'orage a commencé ?",
+          "Travaillais-tu quand l'orage a commencé ?",
+          "Vous travailliez quand l'orage a commencé ?",
+          "Est-ce que vous travailliez quand l'orage a commencé ?",
+          "Travailliez-vous quand l'orage a commencé ?"
+        ],
+        "note": "The action in progress takes the imparfait; the interruption takes the passé composé."
+      },
+      {
+        "prompt": "First I had a shower, then I got dressed.",
+        "answer": [
+          "D'abord, j'ai pris une douche, puis je me suis habillé.",
+          "D'abord, j'ai pris une douche, ensuite je me suis habillé.",
+          "D'abord, je me suis douché, puis je me suis habillé.",
+          "D'abord, je me suis douché, ensuite je me suis habillé.",
+          "D'abord, j'ai pris une douche, puis je me suis habillée.",
+          "D'abord, j'ai pris une douche, ensuite je me suis habillée.",
+          "D'abord, je me suis douchée, puis je me suis habillée.",
+          "D'abord, je me suis douchée, ensuite je me suis habillée."
+        ],
+        "note": "A series of actions (d'abord … puis) takes the passé composé."
+      },
+      {
+        "prompt": "I was ten when we moved.",
+        "answer": [
+          "J'avais dix ans quand nous avons déménagé.",
+          "Quand nous avons déménagé, j'avais dix ans.",
+          "J'avais dix ans quand on a déménagé.",
+          "Quand on a déménagé, j'avais dix ans.",
+          "J'avais 10 ans quand nous avons déménagé.",
+          "Quand nous avons déménagé, j'avais 10 ans.",
+          "J'avais 10 ans quand on a déménagé.",
+          "Quand on a déménagé, j'avais 10 ans."
+        ],
+        "note": "Age in the past takes the imparfait; the move is an event, in the passé composé."
       }
     ]
   }

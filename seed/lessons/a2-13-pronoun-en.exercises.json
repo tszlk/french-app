@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each answer with en, j'en or n'en.",
     "items": [
       {
         "prompt": "Tu fais du sport ? Oui, ___ fais tous les jours. (I … some)",
@@ -10,7 +10,7 @@
           "j'en"
         ],
         "en": "Do you do any sport? Yes, I do some every day.",
-        "note": ""
+        "note": "En replaces du + noun; je becomes j' before en."
       },
       {
         "prompt": "Vous avez des billets pour le match ? Non, nous ___ avons pas. (any)",
@@ -18,7 +18,7 @@
           "n'en"
         ],
         "en": "Have you got tickets for the match? No, we haven't got any.",
-        "note": ""
+        "note": "In the negative, ne becomes n' before en: nous n'en avons pas."
       },
       {
         "prompt": "Il boit de l'eau pendant le match ? Oui, il ___ boit beaucoup. (some)",
@@ -26,7 +26,7 @@
           "en"
         ],
         "en": "Does he drink water during the match? Yes, he drinks a lot (of it).",
-        "note": ""
+        "note": "En replaces de l' + noun and goes before the verb: il en boit."
       },
       {
         "prompt": "Il y a combien de joueurs dans une équipe de foot ? Il y ___ a onze. (of them)",
@@ -34,7 +34,7 @@
           "en"
         ],
         "en": "How many players are there in a football team? There are eleven.",
-        "note": ""
+        "note": "With a number, use en and keep the number at the end: il y en a onze."
       },
       {
         "prompt": "Tu veux du gâteau ? Oui, ___ veux bien un morceau. (I … some)",
@@ -42,7 +42,7 @@
           "j'en"
         ],
         "en": "Do you want some cake? Yes, I'd like a piece.",
-        "note": ""
+        "note": "En replaces de + noun; the quantity (un morceau) stays at the end."
       },
       {
         "prompt": "Elle a gagné des médailles ? Oui, elle ___ a gagné trois. (of them)",
@@ -50,7 +50,7 @@
           "en"
         ],
         "en": "Has she won any medals? Yes, she's won three.",
-        "note": ""
+        "note": "In the passé composé, en goes before avoir; the number stays at the end."
       },
       {
         "prompt": "Tu reviens de la piscine ? Oui, ___ reviens. (I … from there)",
@@ -58,7 +58,7 @@
           "j'en"
         ],
         "en": "Are you coming back from the pool? Yes, I've just come from there.",
-        "note": ""
+        "note": "En replaces de + place: j'en reviens means I've come from there."
       },
       {
         "prompt": "Vous parlez du match d'hier ? Oui, nous ___ parlons. (about it)",
@@ -66,7 +66,7 @@
           "en"
         ],
         "en": "Are you talking about yesterday's match? Yes, we're talking about it.",
-        "note": ""
+        "note": "En replaces de + noun after parler de: nous en parlons."
       },
       {
         "prompt": "Tu as combien de raquettes ? ___ ai deux. (I … of them)",
@@ -74,7 +74,7 @@
           "j'en"
         ],
         "en": "How many rackets have you got? I've got two.",
-        "note": ""
+        "note": "With a number, en goes before the verb and the number stays at the end."
       },
       {
         "prompt": "Il fait encore de la natation ? Non, il ___ fait plus. (any more)",
@@ -82,7 +82,7 @@
           "n'en"
         ],
         "en": "Does he still go swimming? No, he doesn't any more.",
-        "note": ""
+        "note": "Ne ... plus goes around en + verb: il n'en fait plus."
       },
       {
         "prompt": "Tu as besoin d'un casque ? Oui, ___ ai besoin. (I … of it)",
@@ -90,7 +90,7 @@
           "j'en"
         ],
         "en": "Do you need a helmet? Yes, I need one.",
-        "note": ""
+        "note": "En replaces de + noun after avoir besoin de: j'en ai besoin."
       },
       {
         "prompt": "Elle va manger des pâtes avant la course ? Oui, elle va ___ manger. (some)",
@@ -98,7 +98,7 @@
           "en"
         ],
         "en": "Is she going to eat pasta before the race? Yes, she's going to eat some.",
-        "note": ""
+        "note": "With an infinitive, en goes before the infinitive: elle va en manger."
       },
       {
         "prompt": "Tu veux des bonbons ? Prends-___ deux ! (of them)",
@@ -106,7 +106,7 @@
           "en"
         ],
         "en": "Do you want some sweets? Take two!",
-        "note": ""
+        "note": "In a positive command, en goes after the verb with a hyphen: prends-en."
       },
       {
         "prompt": "Vous avez fait du ski cet hiver ? Oui, nous ___ avons fait. (some)",
@@ -114,7 +114,7 @@
           "en"
         ],
         "en": "Did you go skiing this winter? Yes, we did.",
-        "note": ""
+        "note": "In the passé composé, en goes before avoir: nous en avons fait."
       },
       {
         "prompt": "Tu as un vélo ? Oui, ___ ai un. (I … one)",
@@ -122,7 +122,7 @@
           "j'en"
         ],
         "en": "Have you got a bike? Yes, I've got one.",
-        "note": ""
+        "note": "With en, un or une stays at the end: j'en ai un."
       },
       {
         "prompt": "Tu as assez d'eau pour la randonnée ? Oui, ___ ai assez. (I … enough of it)",
@@ -130,7 +130,460 @@
           "j'en"
         ],
         "en": "Have you got enough water for the hike? Yes, I've got enough.",
-        "note": ""
+        "note": "Quantity words like assez stay at the end: j'en ai assez."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the answer with en in the right place.",
+    "items": [
+      {
+        "prompt": "Tu manges de la viande ? Oui, ___.",
+        "options": [
+          "je mange en",
+          "j'en mange",
+          "en je mange"
+        ],
+        "answer": [
+          "j'en mange"
+        ],
+        "en": "Do you eat meat? Yes, I do.",
+        "note": "En goes before the conjugated verb, and je becomes j'."
+      },
+      {
+        "prompt": "Vous avez des enfants ? Oui, nous ___ deux.",
+        "options": [
+          "avons en",
+          "en avons"
+        ],
+        "answer": [
+          "en avons"
+        ],
+        "en": "Have you got children? Yes, we have two.",
+        "note": "With a number, en goes before the verb and the number at the end."
+      },
+      {
+        "prompt": "Il a acheté du pain ? Non, il ___ acheté.",
+        "options": [
+          "n'a pas en",
+          "n'en a pas"
+        ],
+        "answer": [
+          "n'en a pas"
+        ],
+        "en": "Did he buy bread? No, he didn't buy any.",
+        "note": "In the negative, ne ... pas goes around en + avoir: il n'en a pas acheté."
+      },
+      {
+        "prompt": "Il reste de la salade. ___ !",
+        "options": [
+          "Mange-en",
+          "Manges-en",
+          "En mange"
+        ],
+        "answer": [
+          "Manges-en"
+        ],
+        "en": "There's some salad left. Eat some!",
+        "note": "In a positive command, -er verbs get their s back before en: manges-en."
+      },
+      {
+        "prompt": "Tu vas acheter des fleurs ? Oui, ___.",
+        "options": [
+          "j'en vais acheter",
+          "je vais en acheter"
+        ],
+        "answer": [
+          "je vais en acheter"
+        ],
+        "en": "Are you going to buy flowers? Yes, I am.",
+        "note": "With an infinitive, en goes before the infinitive: je vais en acheter."
+      },
+      {
+        "prompt": "Il y a du lait dans le frigo ? Oui, il ___ a.",
+        "options": [
+          "en y",
+          "y en"
+        ],
+        "answer": [
+          "y en"
+        ],
+        "en": "Is there any milk in the fridge? Yes, there is.",
+        "note": "Il y a + en becomes il y en a."
+      },
+      {
+        "prompt": "Il a beaucoup d'amis ? Oui, il ___ a beaucoup.",
+        "options": [
+          "les",
+          "en"
+        ],
+        "answer": [
+          "en"
+        ],
+        "en": "Has he got lots of friends? Yes, he has lots.",
+        "note": "Quantity words like beaucoup stay at the end: il en a beaucoup."
+      },
+      {
+        "prompt": "Tu parles de tes vacances ? Oui, ___ parle souvent.",
+        "options": [
+          "j'en",
+          "je les"
+        ],
+        "answer": [
+          "j'en"
+        ],
+        "en": "Do you talk about your holidays? Yes, I often talk about them.",
+        "note": "En replaces de + noun after parler de: j'en parle."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the de + noun with en.",
+    "items": [
+      {
+        "prompt": "Je bois du café.",
+        "answer": [
+          "J'en bois."
+        ],
+        "en": "I drink some.",
+        "note": "En replaces du + noun and goes before the verb; je becomes j'."
+      },
+      {
+        "prompt": "Nous avons trois chats.",
+        "answer": [
+          "Nous en avons trois."
+        ],
+        "en": "We've got three.",
+        "note": "With a number, en goes before the verb and the number stays at the end."
+      },
+      {
+        "prompt": "Elle ne mange pas de fromage.",
+        "answer": [
+          "Elle n'en mange pas."
+        ],
+        "en": "She doesn't eat any.",
+        "note": "In the negative, ne becomes n' before en: elle n'en mange pas."
+      },
+      {
+        "prompt": "Ils ont acheté des pommes.",
+        "answer": [
+          "Ils en ont acheté."
+        ],
+        "en": "They bought some.",
+        "note": "In the passé composé, en goes before avoir, with no agreement."
+      },
+      {
+        "prompt": "Je vais faire des crêpes.",
+        "answer": [
+          "Je vais en faire."
+        ],
+        "en": "I'm going to make some.",
+        "note": "With an infinitive, en goes before the infinitive: je vais en faire."
+      },
+      {
+        "prompt": "Il y a beaucoup de touristes.",
+        "answer": [
+          "Il y en a beaucoup."
+        ],
+        "en": "There are lots (of them).",
+        "note": "Il y a + en becomes il y en a; beaucoup stays at the end."
+      },
+      {
+        "prompt": "Prenez du gâteau !",
+        "answer": [
+          "Prenez-en !"
+        ],
+        "en": "Have some!",
+        "note": "In a positive command, en goes after the verb with a hyphen: prenez-en."
+      },
+      {
+        "prompt": "Vous avez une voiture ?",
+        "answer": [
+          "Vous en avez une ?"
+        ],
+        "en": "Have you got one?",
+        "note": "With en, un or une stays at the end: vous en avez une."
+      },
+      {
+        "prompt": "Je n'ai pas fait de sport hier.",
+        "answer": [
+          "Je n'en ai pas fait hier."
+        ],
+        "en": "I didn't do any yesterday.",
+        "note": "In the negative passé composé, n'en goes before avoir: je n'en ai pas fait."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "en / boit / il / trop",
+        "options": [
+          "en",
+          "boit",
+          "il",
+          "trop"
+        ],
+        "answer": [
+          "Il en boit trop."
+        ],
+        "en": "He drinks too much (of it).",
+        "note": "En goes before the verb; the quantity word (trop) stays at the end."
+      },
+      {
+        "prompt": "pas / n'en / je / ai",
+        "options": [
+          "pas",
+          "n'en",
+          "je",
+          "ai"
+        ],
+        "answer": [
+          "Je n'en ai pas."
+        ],
+        "en": "I haven't got any.",
+        "note": "In the negative, ne becomes n' before en: je n'en ai pas."
+      },
+      {
+        "prompt": "en / peux / tu / prendre",
+        "options": [
+          "en",
+          "peux",
+          "tu",
+          "prendre"
+        ],
+        "answer": [
+          "Tu peux en prendre."
+        ],
+        "en": "You can take some.",
+        "note": "With an infinitive, en goes before the infinitive: tu peux en prendre."
+      },
+      {
+        "prompt": "en / avons / nous / mangé / beaucoup",
+        "options": [
+          "en",
+          "avons",
+          "nous",
+          "mangé",
+          "beaucoup"
+        ],
+        "answer": [
+          "Nous en avons mangé beaucoup.",
+          "Nous en avons beaucoup mangé."
+        ],
+        "en": "We ate a lot (of it).",
+        "note": "In the passé composé, en goes before avoir."
+      },
+      {
+        "prompt": "parle / en / souvent / il",
+        "options": [
+          "parle",
+          "en",
+          "souvent",
+          "il"
+        ],
+        "answer": [
+          "Il en parle souvent."
+        ],
+        "en": "He often talks about it.",
+        "note": "En replaces de + noun after parler de and goes before the verb."
+      },
+      {
+        "prompt": "kilo / achetez-en / un",
+        "options": [
+          "kilo",
+          "achetez-en",
+          "un"
+        ],
+        "answer": [
+          "Achetez-en un kilo !"
+        ],
+        "en": "Buy a kilo (of them)!",
+        "note": "In a positive command, en goes after the verb with a hyphen; the quantity stays at the end."
+      },
+      {
+        "prompt": "en / tu / veux / encore",
+        "options": [
+          "en",
+          "tu",
+          "veux",
+          "encore"
+        ],
+        "answer": [
+          "Tu en veux encore ?"
+        ],
+        "en": "Do you want some more?",
+        "note": "En goes before the conjugated verb: tu en veux."
+      },
+      {
+        "prompt": "plus / n'en / elle / veut",
+        "options": [
+          "plus",
+          "n'en",
+          "elle",
+          "veut"
+        ],
+        "answer": [
+          "Elle n'en veut plus."
+        ],
+        "en": "She doesn't want any more.",
+        "note": "Ne ... plus goes around en + verb: elle n'en veut plus."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with en. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ils ont en quatre.",
+        "answer": [
+          "Ils en ont quatre."
+        ],
+        "en": "They've got four (of them).",
+        "note": "En goes before the conjugated verb: ils en ont quatre."
+      },
+      {
+        "prompt": "Je en veux un.",
+        "answer": [
+          "J'en veux un."
+        ],
+        "en": "I want one.",
+        "note": "Je becomes j' before en: j'en veux un."
+      },
+      {
+        "prompt": "Elle ne en lit pas.",
+        "answer": [
+          "Elle n'en lit pas."
+        ],
+        "en": "She doesn't read any.",
+        "note": "Ne becomes n' before en: elle n'en lit pas."
+      },
+      {
+        "prompt": "Je vais acheter en.",
+        "answer": [
+          "Je vais en acheter."
+        ],
+        "en": "I'm going to buy some.",
+        "note": "With an infinitive, en goes before the infinitive: je vais en acheter."
+      },
+      {
+        "prompt": "Elle en a achetées deux.",
+        "answer": [
+          "Elle en a acheté deux."
+        ],
+        "en": "She bought two (of them).",
+        "note": "The past participle doesn't agree with en: elle en a acheté."
+      },
+      {
+        "prompt": "Goûte-en !",
+        "answer": [
+          "Goûtes-en !"
+        ],
+        "en": "Taste some!",
+        "note": "In a positive command, -er verbs get their s back before en: goûtes-en."
+      },
+      {
+        "prompt": "Il y a en trois dans la boîte.",
+        "answer": [
+          "Il y en a trois dans la boîte."
+        ],
+        "en": "There are three (of them) in the box.",
+        "note": "Il y a + en becomes il y en a."
+      },
+      {
+        "prompt": "Nous n'avons pas en pris.",
+        "answer": [
+          "Nous n'en avons pas pris."
+        ],
+        "en": "We didn't take any.",
+        "note": "In the negative passé composé, n'en goes before avoir: nous n'en avons pas pris."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using en.",
+    "items": [
+      {
+        "prompt": "She's got five (of them).",
+        "answer": [
+          "Elle en a cinq.",
+          "Elle en a 5."
+        ],
+        "note": "With a number, en goes before the verb and the number stays at the end."
+      },
+      {
+        "prompt": "He never eats any.",
+        "answer": [
+          "Il n'en mange jamais."
+        ],
+        "note": "Ne ... jamais goes around en + verb: il n'en mange jamais."
+      },
+      {
+        "prompt": "Has he got any?",
+        "answer": [
+          "Il en a ?",
+          "Est-ce qu'il en a ?",
+          "En a-t-il ?"
+        ],
+        "note": "En goes before the verb, and stays in front in an inversion: en a-t-il ?"
+      },
+      {
+        "prompt": "She wants to drink some.",
+        "answer": [
+          "Elle veut en boire."
+        ],
+        "note": "With an infinitive, en goes before the infinitive: elle veut en boire."
+      },
+      {
+        "prompt": "There isn't any left.",
+        "answer": [
+          "Il n'y en a plus.",
+          "Il n'en reste plus."
+        ],
+        "note": "Il y a + en in the negative: il n'y en a plus."
+      },
+      {
+        "prompt": "Did you buy any?",
+        "answer": [
+          "Tu en as acheté ?",
+          "Est-ce que tu en as acheté ?",
+          "En as-tu acheté ?",
+          "Vous en avez acheté ?",
+          "Est-ce que vous en avez acheté ?",
+          "En avez-vous acheté ?"
+        ],
+        "note": "In the passé composé, en goes before avoir."
+      },
+      {
+        "prompt": "How many do you want?",
+        "answer": [
+          "Tu en veux combien ?",
+          "Combien est-ce que tu en veux ?",
+          "Combien en veux-tu ?",
+          "Vous en voulez combien ?",
+          "Combien est-ce que vous en voulez ?",
+          "Combien en voulez-vous ?"
+        ],
+        "note": "With combien, French needs en before the verb: tu en veux combien ?"
+      },
+      {
+        "prompt": "They didn't eat any.",
+        "answer": [
+          "Ils n'en ont pas mangé.",
+          "Elles n'en ont pas mangé."
+        ],
+        "note": "Ne ... pas goes around en + avoir: ils n'en ont pas mangé."
       }
     ]
   }

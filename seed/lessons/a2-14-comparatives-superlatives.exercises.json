@@ -2,7 +2,7 @@
   {
     "type": "fill",
     "level": 1,
-    "instruction": "Complete each sentence.",
+    "instruction": "Complete each comparison with the missing word.",
     "items": [
       {
         "prompt": "Ce pull est ___ cher que la veste. (more)",
@@ -10,7 +10,7 @@
           "plus"
         ],
         "en": "This jumper is more expensive than the jacket.",
-        "note": ""
+        "note": "More … than is plus + adjective + que."
       },
       {
         "prompt": "Le marché est ___ cher que le supermarché. (less)",
@@ -18,7 +18,7 @@
           "moins"
         ],
         "en": "The market is less expensive than the supermarket.",
-        "note": ""
+        "note": "Less … than is moins + adjective + que."
       },
       {
         "prompt": "Ce magasin est ___ grand que l'autre. (as … as)",
@@ -26,7 +26,7 @@
           "aussi"
         ],
         "en": "This shop is as big as the other one.",
-        "note": ""
+        "note": "As … as is aussi + adjective + que."
       },
       {
         "prompt": "Ce pain est ___ que l'autre. (bon → better)",
@@ -34,7 +34,7 @@
           "meilleur"
         ],
         "en": "This bread is better than the other one.",
-        "note": ""
+        "note": "Bon becomes meilleur in a comparison, never plus bon."
       },
       {
         "prompt": "Ces chaussures sont ___ que les autres. (bon → better)",
@@ -42,7 +42,7 @@
           "meilleures"
         ],
         "en": "These shoes are better than the others.",
-        "note": ""
+        "note": "Meilleur agrees with the noun: chaussures is feminine plural, so meilleures."
       },
       {
         "prompt": "Elle chante ___ que moi. (bien → better)",
@@ -50,7 +50,7 @@
           "mieux"
         ],
         "en": "She sings better than me.",
-        "note": ""
+        "note": "Bien (an adverb) becomes mieux: elle chante mieux."
       },
       {
         "prompt": "C'est le magasin le ___ cher de la ville. (most)",
@@ -58,7 +58,7 @@
           "plus"
         ],
         "en": "It's the most expensive shop in town.",
-        "note": ""
+        "note": "The most is le/la/les + plus + adjective; \"in\" after it is de."
       },
       {
         "prompt": "C'est la ___ pâtisserie du quartier. (bon → best)",
@@ -66,7 +66,7 @@
           "meilleure"
         ],
         "en": "It's the best cake shop in the neighbourhood.",
-        "note": ""
+        "note": "The best is le/la meilleur(e); it agrees and goes before the noun, like bon."
       },
       {
         "prompt": "Ici, il y a ___ choix qu'au marché. (more)",
@@ -75,7 +75,7 @@
           "davantage de"
         ],
         "en": "There's more choice here than at the market.",
-        "note": ""
+        "note": "With a noun, more is plus de + noun."
       },
       {
         "prompt": "J'ai acheté ___ pommes que toi. (fewer)",
@@ -83,7 +83,7 @@
           "moins de"
         ],
         "en": "I bought fewer apples than you.",
-        "note": ""
+        "note": "With a noun, fewer or less is moins de + noun."
       },
       {
         "prompt": "Ce produit est ___ que l'autre. (mauvais → worse)",
@@ -92,7 +92,7 @@
           "plus mauvais"
         ],
         "en": "This product is worse than the other one.",
-        "note": ""
+        "note": "Mauvais becomes pire or plus mauvais: worse."
       },
       {
         "prompt": "C'est la vendeuse la ___ gentille du magasin. (most)",
@@ -100,7 +100,7 @@
           "plus"
         ],
         "en": "She's the nicest shop assistant in the shop.",
-        "note": ""
+        "note": "After the noun, the superlative repeats the article: la vendeuse la plus gentille."
       },
       {
         "prompt": "Paul travaille ___ que Marc. (more)",
@@ -109,7 +109,7 @@
           "davantage"
         ],
         "en": "Paul works more than Marc.",
-        "note": ""
+        "note": "With a verb, more is verb + plus (que)."
       },
       {
         "prompt": "Le marché n'est pas ___ cher que le supermarché. (as … as)",
@@ -118,7 +118,7 @@
           "si"
         ],
         "en": "The market isn't as expensive as the supermarket.",
-        "note": ""
+        "note": "In the negative, aussi can become si: pas si cher que."
       },
       {
         "prompt": "C'est l'article le ___ cher du rayon. (least)",
@@ -126,7 +126,7 @@
           "moins"
         ],
         "en": "It's the least expensive item in the department.",
-        "note": ""
+        "note": "The least is le/la/les + moins + adjective."
       },
       {
         "prompt": "Elle parle français ___ que son frère. (bien → as well as)",
@@ -134,7 +134,7 @@
           "aussi bien"
         ],
         "en": "She speaks French as well as her brother.",
-        "note": ""
+        "note": "As well as is aussi bien que, with the adverb bien."
       },
       {
         "prompt": "C'est le ___ restaurant de la ville. (bon → best)",
@@ -142,7 +142,505 @@
           "meilleur"
         ],
         "en": "It's the best restaurant in town.",
-        "note": ""
+        "note": "The best is le meilleur; it goes before the noun."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Le poisson est ___ au marché.",
+        "options": [
+          "plus bon",
+          "meilleur",
+          "meilleure"
+        ],
+        "answer": [
+          "meilleur"
+        ],
+        "en": "Fish is better at the market.",
+        "note": "Bon becomes meilleur, never plus bon; poisson is masculine."
+      },
+      {
+        "prompt": "Il danse ___ que son frère.",
+        "options": [
+          "mieux",
+          "meilleur"
+        ],
+        "answer": [
+          "mieux"
+        ],
+        "en": "He dances better than his brother.",
+        "note": "With a verb, better is mieux (from bien), not meilleur."
+      },
+      {
+        "prompt": "Cette robe est ___ chère que la jupe.",
+        "options": [
+          "plus de",
+          "autant",
+          "plus"
+        ],
+        "answer": [
+          "plus"
+        ],
+        "en": "This dress is more expensive than the skirt.",
+        "note": "With an adjective, use plus … que, not plus de."
+      },
+      {
+        "prompt": "J'ai ___ livres que toi.",
+        "options": [
+          "aussi",
+          "autant de",
+          "aussi de"
+        ],
+        "answer": [
+          "autant de"
+        ],
+        "en": "I have as many books as you.",
+        "note": "With a noun, as many / as much is autant de."
+      },
+      {
+        "prompt": "Ces gâteaux sont les ___ de la boulangerie.",
+        "options": [
+          "meilleurs",
+          "plus bons",
+          "meilleures"
+        ],
+        "answer": [
+          "meilleurs"
+        ],
+        "en": "These cakes are the best in the bakery.",
+        "note": "The best is les meilleurs; it agrees with gâteaux (masculine plural)."
+      },
+      {
+        "prompt": "Tu es plus patient que ___.",
+        "options": [
+          "il",
+          "lui",
+          "le"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "You're more patient than him.",
+        "note": "After que, use moi, toi, lui, elle, nous, vous, eux."
+      },
+      {
+        "prompt": "Ces bonbons sont ___ pour les dents que le chocolat.",
+        "options": [
+          "pire",
+          "plus pires",
+          "pires"
+        ],
+        "answer": [
+          "pires"
+        ],
+        "en": "These sweets are worse for your teeth than chocolate.",
+        "note": "Pire agrees in number: pires with a plural noun; never plus pire."
+      },
+      {
+        "prompt": "Ce film n'est pas ___ long que ça.",
+        "options": [
+          "si",
+          "autant",
+          "plus de"
+        ],
+        "answer": [
+          "si"
+        ],
+        "en": "This film isn't as long as all that.",
+        "note": "In the negative, aussi can become si: pas si long que ça."
+      },
+      {
+        "prompt": "Lucas lit ___ que moi.",
+        "options": [
+          "aussi",
+          "autant de",
+          "autant"
+        ],
+        "answer": [
+          "autant"
+        ],
+        "en": "Lucas reads as much as me.",
+        "note": "With a verb, as much as is autant que."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make a comparison using the word in brackets: more = plus, less = moins, as = aussi.",
+    "items": [
+      {
+        "prompt": "Le train est rapide. (more / la voiture)",
+        "answer": [
+          "Le train est plus rapide que la voiture."
+        ],
+        "en": "The train is faster than the car.",
+        "note": "More … than is plus + adjective + que."
+      },
+      {
+        "prompt": "Cette veste est chère. (less / le manteau)",
+        "answer": [
+          "Cette veste est moins chère que le manteau."
+        ],
+        "en": "This jacket is less expensive than the coat.",
+        "note": "Less … than is moins + adjective + que; the adjective still agrees."
+      },
+      {
+        "prompt": "Mon frère est sportif. (as / moi)",
+        "answer": [
+          "Mon frère est aussi sportif que moi."
+        ],
+        "en": "My brother is as sporty as me.",
+        "note": "As … as is aussi + adjective + que."
+      },
+      {
+        "prompt": "Ces pommes sont bonnes. (more / les poires)",
+        "answer": [
+          "Ces pommes sont meilleures que les poires."
+        ],
+        "en": "These apples are better than the pears.",
+        "note": "Plus bon becomes meilleur, and it agrees: meilleures."
+      },
+      {
+        "prompt": "Léo nage bien. (more / son père)",
+        "answer": [
+          "Léo nage mieux que son père."
+        ],
+        "en": "Léo swims better than his father.",
+        "note": "Plus bien becomes mieux."
+      },
+      {
+        "prompt": "Le quartier est animé. (less / le centre-ville)",
+        "answer": [
+          "Le quartier est moins animé que le centre-ville."
+        ],
+        "en": "The neighbourhood is less lively than the town centre.",
+        "note": "Less … than is moins + adjective + que."
+      },
+      {
+        "prompt": "Elle est petite. (more / il)",
+        "answer": [
+          "Elle est plus petite que lui."
+        ],
+        "en": "She's smaller than him.",
+        "note": "After que, use the stressed pronoun: lui, not il."
+      },
+      {
+        "prompt": "Le temps est mauvais. (more / hier)",
+        "answer": [
+          "Le temps est pire qu'hier.",
+          "Le temps est plus mauvais qu'hier."
+        ],
+        "en": "The weather is worse than yesterday.",
+        "note": "Mauvais becomes pire or plus mauvais; que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "J'ai des amis. (as many / toi)",
+        "answer": [
+          "J'ai autant d'amis que toi."
+        ],
+        "en": "I have as many friends as you.",
+        "note": "With a noun, as many is autant de (d' before a vowel) + noun + que."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "la / c'est / plus / de / la / ville / rue / belle",
+        "options": [
+          "la",
+          "c'est",
+          "plus",
+          "de",
+          "la",
+          "ville",
+          "rue",
+          "belle"
+        ],
+        "answer": [
+          "C'est la plus belle rue de la ville."
+        ],
+        "en": "It's the most beautiful street in town.",
+        "note": "Belle goes before the noun, so the superlative does too: la plus belle rue."
+      },
+      {
+        "prompt": "le / meilleur / c'est / du / gâteau / monde",
+        "options": [
+          "le",
+          "meilleur",
+          "c'est",
+          "du",
+          "gâteau",
+          "monde"
+        ],
+        "answer": [
+          "C'est le meilleur gâteau du monde."
+        ],
+        "en": "It's the best cake in the world.",
+        "note": "\"In\" after a superlative is de: du monde."
+      },
+      {
+        "prompt": "toi / que / moins / suis / fatigué / je",
+        "options": [
+          "toi",
+          "que",
+          "moins",
+          "suis",
+          "fatigué",
+          "je"
+        ],
+        "answer": [
+          "Je suis moins fatigué que toi."
+        ],
+        "en": "I'm less tired than you.",
+        "note": "Less … than is moins + adjective + que; then a stressed pronoun: toi."
+      },
+      {
+        "prompt": "travaille / elle / que / plus / lui",
+        "options": [
+          "travaille",
+          "elle",
+          "que",
+          "plus",
+          "lui"
+        ],
+        "answer": [
+          "Elle travaille plus que lui."
+        ],
+        "en": "She works more than him.",
+        "note": "With a verb, more is verb + plus que."
+      },
+      {
+        "prompt": "le / c'est / plus / magasin / grand / quartier / du",
+        "options": [
+          "le",
+          "c'est",
+          "plus",
+          "magasin",
+          "grand",
+          "quartier",
+          "du"
+        ],
+        "answer": [
+          "C'est le plus grand magasin du quartier."
+        ],
+        "en": "It's the biggest shop in the neighbourhood.",
+        "note": "Grand goes before the noun: le plus grand magasin; \"in\" is de (du)."
+      },
+      {
+        "prompt": "si / pas / n'est / difficile / ce",
+        "options": [
+          "si",
+          "pas",
+          "n'est",
+          "difficile",
+          "ce"
+        ],
+        "answer": [
+          "Ce n'est pas si difficile."
+        ],
+        "en": "It isn't that difficult.",
+        "note": "In the negative, aussi can become si."
+      },
+      {
+        "prompt": "les / sont / ce / moins / chères / chaussures / les",
+        "options": [
+          "les",
+          "sont",
+          "ce",
+          "moins",
+          "chères",
+          "chaussures",
+          "les"
+        ],
+        "answer": [
+          "Ce sont les chaussures les moins chères."
+        ],
+        "en": "These are the least expensive shoes.",
+        "note": "After the noun, repeat the article: les chaussures les moins chères."
+      },
+      {
+        "prompt": "de / ici / il / plus / y / a / monde",
+        "options": [
+          "de",
+          "ici",
+          "il",
+          "plus",
+          "y",
+          "a",
+          "monde"
+        ],
+        "answer": [
+          "Il y a plus de monde ici.",
+          "Ici il y a plus de monde."
+        ],
+        "en": "There are more people here.",
+        "note": "With a noun, more is plus de + noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the comparison. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ce vin rouge est plus bon que le blanc.",
+        "answer": [
+          "Ce vin rouge est meilleur que le blanc."
+        ],
+        "en": "This red wine is better than the white.",
+        "note": "Bon becomes meilleur, never plus bon."
+      },
+      {
+        "prompt": "Tu cuisines meilleur que moi.",
+        "answer": [
+          "Tu cuisines mieux que moi."
+        ],
+        "en": "You cook better than me.",
+        "note": "With a verb, better is mieux, not meilleur."
+      },
+      {
+        "prompt": "Cette chambre est plus petit que le salon.",
+        "answer": [
+          "Cette chambre est plus petite que le salon."
+        ],
+        "en": "This bedroom is smaller than the living room.",
+        "note": "The adjective still agrees: chambre is feminine, so petite."
+      },
+      {
+        "prompt": "Il est plus âgé que je.",
+        "answer": [
+          "Il est plus âgé que moi."
+        ],
+        "en": "He's older than me.",
+        "note": "After que, use moi, toi, lui, elle, nous, vous, eux."
+      },
+      {
+        "prompt": "C'est la voiture plus rapide du monde.",
+        "answer": [
+          "C'est la voiture la plus rapide du monde."
+        ],
+        "en": "It's the fastest car in the world.",
+        "note": "After the noun, the superlative repeats the article: la voiture la plus rapide."
+      },
+      {
+        "prompt": "Il y a plus touristes en été.",
+        "answer": [
+          "Il y a plus de touristes en été."
+        ],
+        "en": "There are more tourists in summer.",
+        "note": "With a noun, more is plus de + noun."
+      },
+      {
+        "prompt": "Ce film est plus pire que le premier.",
+        "answer": [
+          "Ce film est pire que le premier.",
+          "Ce film est plus mauvais que le premier."
+        ],
+        "en": "This film is worse than the first one.",
+        "note": "Pire already means worse: never plus pire."
+      },
+      {
+        "prompt": "Il mange aussi que son frère.",
+        "answer": [
+          "Il mange autant que son frère."
+        ],
+        "en": "He eats as much as his brother.",
+        "note": "With a verb, as much as is autant que, not aussi que."
+      },
+      {
+        "prompt": "Les fraises sont meilleurs en juin.",
+        "answer": [
+          "Les fraises sont meilleures en juin."
+        ],
+        "en": "Strawberries are better in June.",
+        "note": "Meilleur agrees: fraises is feminine plural, so meilleures."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "My sister is taller than me.",
+        "answer": [
+          "Ma sœur est plus grande que moi."
+        ],
+        "note": "More … than is plus + adjective + que; grande agrees with sœur."
+      },
+      {
+        "prompt": "Tea is better than coffee.",
+        "answer": [
+          "Le thé est meilleur que le café."
+        ],
+        "note": "Bon becomes meilleur in a comparison."
+      },
+      {
+        "prompt": "He drives better than me.",
+        "answer": [
+          "Il conduit mieux que moi."
+        ],
+        "note": "With a verb, better is mieux."
+      },
+      {
+        "prompt": "It's the most beautiful beach in France.",
+        "answer": [
+          "C'est la plus belle plage de France.",
+          "C'est la plage la plus belle de France."
+        ],
+        "note": "The most is la plus + adjective; \"in\" after a superlative is de."
+      },
+      {
+        "prompt": "We have fewer pupils this year.",
+        "answer": [
+          "Nous avons moins d'élèves cette année.",
+          "On a moins d'élèves cette année.",
+          "Cette année, nous avons moins d'élèves.",
+          "Cette année, on a moins d'élèves."
+        ],
+        "note": "With a noun, fewer is moins de (d' before a vowel)."
+      },
+      {
+        "prompt": "You're as tall as your father.",
+        "answer": [
+          "Tu es aussi grand que ton père.",
+          "Tu es aussi grande que ton père.",
+          "Vous êtes aussi grand que votre père.",
+          "Vous êtes aussi grande que votre père.",
+          "Vous êtes aussi grands que votre père.",
+          "Vous êtes aussi grandes que votre père."
+        ],
+        "note": "As … as is aussi + adjective + que; the adjective agrees."
+      },
+      {
+        "prompt": "It's the oldest house in the street.",
+        "answer": [
+          "C'est la maison la plus ancienne de la rue.",
+          "C'est la plus vieille maison de la rue.",
+          "C'est la maison la plus vieille de la rue.",
+          "C'est la plus ancienne maison de la rue."
+        ],
+        "note": "The most is la plus + adjective; \"in\" after a superlative is de."
+      },
+      {
+        "prompt": "We walk less than before.",
+        "answer": [
+          "Nous marchons moins qu'avant.",
+          "On marche moins qu'avant."
+        ],
+        "note": "With a verb, less is verb + moins que; que becomes qu' before a vowel."
       }
     ]
   }

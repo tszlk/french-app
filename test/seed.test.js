@@ -122,7 +122,7 @@ test('loadSeed tolerates missing lessons, readings, pairs and scenarios', async 
   assert.deepEqual([seed.lessons, seed.pairs, seed.readings, seed.scenarios], [[], [], [], []]);
 });
 
-test('the real seed/ directory is valid', { todo: 'until the content batches (Tasks 9–14) land' }, async () => {
+test('the real seed/ directory is valid', async () => {
   assert.deepEqual(validateSeed(await loadSeed(REAL_SEED)), []);
 });
 
