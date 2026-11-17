@@ -83,6 +83,8 @@ The **Lessons** page (`#/lessons`) lists the 30 grammar lessons, each with its p
 
 For authors: `npm run check:exercises` asks the tutor to answer every curated item without the key and lists each one where its answer differs, to fix the item or add an accepted answer. It changes no files.
 
+A lesson's exercises are in `seed/lessons/<lesson>.exercises.json`, and saved scores are keyed by each exercise's place in that file. Add new exercises at the end of a lesson's file; never reorder or remove existing ones once you have practised them, or saved scores attach to the wrong exercise.
+
 ### Reading library
 
 The **Reading** page (`#/reading`) is a library you can open any time, outside the session. Fill it with `npm run import:readings` (see [above](#optional-the-reading-library)). Until then the page says *The library is empty until you run npm run import:readings in the terminal*, and **Write me a story** is off, since the word list that command downloads is needed to check a text's difficulty. The library sorts every text into five **bands** by the share of its words you already know. This is worked out from your own cards: a word counts as known once you have a card for it or for its base word, and names and numbers always count. As your deck grows, texts move into easier bands.
