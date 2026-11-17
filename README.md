@@ -28,6 +28,8 @@ Then open **<http://localhost:3000>**. Leave the terminal window open while you 
 
 On the first `npm start`, the app creates the `french_app` database, sets up its tables and loads the A1–A2 content. Later starts just reuse it, and your progress is kept.
 
+After updating the app, run `npm run seed` once to load its new content: startup only fills an empty database or a missing exercise set.
+
 `npm run setup` asks for your Postgres user, password and host, your timezone (default `Asia/Hong_Kong`, used for "today", streaks and the daily new-word limit) and the LLM settings. It suggests the LLM settings from your OpenCode config. The password and API key are typed hidden and saved only in `.env`. That file is never committed to git.
 
 ### Optional: more vocabulary and native audio

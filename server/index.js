@@ -3,7 +3,7 @@ import { createApp } from './app.js';
 import { loadConfig } from './config.js';
 import { createPool, ensureDatabase, maskUrl, migrate } from './db.js';
 import { createLlmClient } from './llm.js';
-import { applySeed, loadSeed, validateSeed } from './seed.js';
+import { applySeed, loadSeed, needsSeed, validateSeed } from './seed.js';
 
 const config = loadConfig();
 if (!config.databaseUrl) {
@@ -35,9 +35,10 @@ function describe(err) {
   return scrub(err?.message || err?.code || err);
 }
 
-async function seedIfEmpty(pool) {
-  const { rows: [{ n }] } = await pool.query('select count(*)::int as n from items');
-  if (n > 0) return;
+async function seedIfNeeded(pool) {
+  const reason = await needsSeed(pool);
+  if (!reason) return;
+  if (reason === 'exercises') console.log('Lessons have no exercises yet: applying the seed.');
   const seed = await loadSeed(config.seedDir);
   const errors = validateSeed(seed);
   if (errors.length) {
@@ -46,7 +47,7 @@ async function seedIfEmpty(pool) {
     process.exit(1);
   }
   const counts = await applySeed(pool, seed);
-  console.log(`Seeded ${counts.items} items, ${counts.lessons} lessons, ${counts.pairs} minimal-pair sets, ${counts.readings} readings.`);
+  console.log(`Seeded ${counts.items} items, ${counts.lessons} lessons, ${counts.exercises} exercises, ${counts.pairs} minimal-pair sets, ${counts.readings} readings.`);
 }
 
 let pool;
@@ -55,7 +56,7 @@ try {
   pool = createPool(config.databaseUrl, config.tz);
   pool.on('error', logError);
   await migrate(pool);
-  await seedIfEmpty(pool);
+  await seedIfNeeded(pool);
 } catch (err) {
   console.error(`Cannot connect to Postgres at ${maskUrl(config.databaseUrl)}`);
   console.error(`  ${describe(err)}`);

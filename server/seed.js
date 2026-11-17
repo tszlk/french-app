@@ -337,6 +337,19 @@ export function validateSeed(seed) {
 
 // ---------- applying ----------
 
+// Why startup should apply the seed: 'empty' for a new database, 'exercises' when the
+// lessons were seeded before exercises existed (an upgrade), or null when nothing is missing.
+export async function needsSeed(pool) {
+  const { rows: [counts] } = await pool.query(
+    `select (select count(*) from items)::int as items,
+            (select count(*) from lessons)::int as lessons,
+            (select count(*) from exercises)::int as exercises`,
+  );
+  if (counts.items === 0) return 'empty';
+  if (counts.lessons > 0 && counts.exercises === 0) return 'exercises';
+  return null;
+}
+
 // Upsert on the natural key (migrations/002). Columns other importers fill
 // (audio_url, and examples the seed leaves out) are kept.
 const UPSERT_ITEM = `

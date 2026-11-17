@@ -2,7 +2,7 @@ import { test, describe, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { getTestPool } from './helpers/db.js';
-import { loadSeed, validateSeed, applySeed } from '../server/seed.js';
+import { loadSeed, validateSeed, applySeed, needsSeed } from '../server/seed.js';
 
 const fixture = (name) => fileURLToPath(new URL(`./fixtures/${name}/`, import.meta.url));
 const REAL_SEED = fileURLToPath(new URL('../seed/', import.meta.url));
@@ -378,5 +378,38 @@ describe('applySeed', () => {
       await pool.query(`delete from minimal_pairs where contrast = 'played'`);
       await pool.query(`delete from readings where title = 'Read'`);
     }
+  });
+});
+
+describe('needsSeed', () => {
+  let pool;
+
+  before(async () => {
+    pool = await getTestPool();
+  });
+
+  after(async () => {
+    await pool?.end();
+  });
+
+  test('an empty database needs the seed', async () => {
+    assert.equal(await needsSeed(pool), 'empty');
+  });
+
+  test('lessons and items without exercises (an upgrade) need the exercises; after applySeed nothing does', async () => {
+    const seed = await loadSeed(fixture('seed'));
+    await applySeed(pool, seed);
+    // As a database seeded before migration 006 looks once it has run.
+    await pool.query("delete from items where kind = 'grammar_drill'");
+    await pool.query('delete from exercises');
+    const { rows: [counts] } = await pool.query(
+      'select (select count(*) from lessons)::int as lessons, (select count(*) from items)::int as items',
+    );
+    assert.ok(counts.lessons > 0 && counts.items > 0);
+    assert.equal(await needsSeed(pool), 'exercises');
+
+    const applied = await applySeed(pool, seed);
+    assert.equal(applied.exercises, 5);
+    assert.equal(await needsSeed(pool), null);
   });
 });
