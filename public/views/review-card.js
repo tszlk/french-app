@@ -2,7 +2,7 @@ import { api, ApiError } from '../api.js';
 import { nextVoiceIndex, play, playExample, stopAudio } from '../audio.js';
 import { diffHtml, hasMistakes } from '../lib/diff.js';
 import { childSignal, el, onKeys, toast } from '../lib/dom.js';
-import { reviewOptionsLine } from '../lib/exercises.js';
+import { reviewFrench, reviewOptionsLine } from '../lib/exercises.js';
 import { isSpace, shouldHandleKey } from '../lib/keys.js';
 
 export const ACCENTS = ['é', 'è', 'ê', 'ë', 'à', 'â', 'ç', 'î', 'ï', 'ô', 'ù', 'û', 'œ'];
@@ -28,18 +28,6 @@ const PLACEHOLDER = {
 };
 
 export const kbd = (key) => el('kbd', {}, key);
-
-// Exercise types whose answer is a whole sentence, not the prompt with its gap filled.
-const WHOLE_ANSWER_TYPES = new Set(['transform', 'fix', 'order', 'translate']);
-
-// The French to play for this card, or null while playing it would give the answer away.
-function frenchFor(card, expected) {
-  if (card.direction === 'recog') return { fr: card.prompt, audioUrl: card.audioUrl };
-  if (!expected) return null;
-  if (card.direction === 'prod') return { fr: expected, audioUrl: card.audioUrl };
-  if (WHOLE_ANSWER_TYPES.has(card.exerciseType)) return { fr: expected, audioUrl: null };
-  return { fr: card.prompt.replace('___', expected).replace(/\s*\([^)]*\)\s*$/, ''), audioUrl: null };
-}
 
 function promptContent(card, filled) {
   if (card.direction !== 'drill') return [card.prompt];
@@ -120,7 +108,7 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
       actions);
 
     root.replaceChildren(article);
-    audioRow.hidden = !frenchFor(card, null);
+    audioRow.hidden = !reviewFrench(card, null);
     input.focus();
     if (card.direction === 'recog') listen(false);
 
@@ -147,7 +135,7 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
     });
 
     function listen(slow) {
-      const source = frenchFor(card, result?.expected);
+      const source = reviewFrench(card, result?.expected);
       if (source) play(source, { slow, voiceIndex });
     }
 
@@ -205,7 +193,7 @@ export function reviewCard(root, card, { signal, llmOnline = false, voiceIndex =
       checkBtn.hidden = true;
       if (accents) accents.hidden = true;
       if (card.direction === 'drill') prompt.replaceChildren(...promptContent(card, result.expected));
-      audioRow.hidden = !frenchFor(card, result.expected);
+      audioRow.hidden = !reviewFrench(card, result.expected);
     }
 
     function showExample() {

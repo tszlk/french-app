@@ -37,6 +37,20 @@ export function tileAnswer(state) {
   return state.placed.map((i) => state.tiles[i]).join(' ');
 }
 
+// Exercise types whose answer is a whole sentence, not the prompt with its gap filled.
+const WHOLE_ANSWER_TYPES = new Set(['transform', 'fix', 'order', 'translate']);
+
+// The French a review card plays, or null while playing it would give the answer away.
+// A filled-in drill drops its cues in brackets, such as (être), wherever they are.
+export function reviewFrench(card, expected) {
+  if (card.direction === 'recog') return { fr: card.prompt, audioUrl: card.audioUrl };
+  if (!expected) return null;
+  if (card.direction === 'prod') return { fr: expected, audioUrl: card.audioUrl };
+  if (WHOLE_ANSWER_TYPES.has(card.exerciseType)) return { fr: expected, audioUrl: null };
+  const fr = card.prompt.replace('___', expected).replace(/\s*\([^)]*\)/g, '').replace(/\s{2,}/g, ' ').trim();
+  return { fr, audioUrl: null };
+}
+
 // The options a drill card shows under its prompt. An order prompt is already its tiles.
 export function reviewOptionsLine(card) {
   if (card?.exerciseType !== 'choice' || !Array.isArray(card.options) || card.options.length === 0) return null;
