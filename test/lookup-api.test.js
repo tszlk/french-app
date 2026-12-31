@@ -96,7 +96,7 @@ test('a look-up is answered by the tutor, saved, and a repeat tap does not call 
   const [row] = await lookups(id);
   assert.deepEqual(first.body, {
     id: row.id, text: 'mange', lemma: 'manger', meaningEn: 'is eating', noteEn: 'Present tense of manger.',
-    pos: 'verb', gender: null, dictionary: ['to eat', 'to have a meal'], courseMeanings: null, offline: false,
+    pos: 'verb', gender: null, genderPos: null, dictionary: ['to eat', 'to have a meal'], courseMeanings: null, offline: false,
   });
   assert.equal(tutor.calls, 1);
   const [{ messages, opts }] = tutor.log;
@@ -221,7 +221,7 @@ test('offline: the look-up is saved without a meaning; course meanings are retur
   assert.equal(res.status, 200);
   const [row] = await lookups(id);
   assert.deepEqual(res.body, {
-    id: row.id, text: 'chat', lemma: null, meaningEn: null, noteEn: null, pos: null, gender: null,
+    id: row.id, text: 'chat', lemma: null, meaningEn: null, noteEn: null, pos: null, gender: null, genderPos: null,
     dictionary: [], courseMeanings: ['cat'], offline: true,
   });
   assert.deepEqual([row.sentence_fr, row.meaning_en], ['Le chat mange.', null]);
@@ -234,6 +234,22 @@ test('offline: the look-up is saved without a meaning; course meanings are retur
   const failed = await lookup(id, 0, 'Le chat');
   assert.deepEqual([failed.status, failed.body.offline], [200, true], 'a failing call is offline too, never a 503');
   assert.equal((await lookups(id)).length, 3);
+});
+
+test('a single word\'s look-up has its gender, Lexique\'s over the tutor\'s, also offline; a phrase has none', async () => {
+  await pool.query('truncate word_genders');
+  await pool.query(`insert into word_genders (form, pos, gender, top) values ('pomme', 'noun', 'f', true), ('chat', 'noun', 'm', true)`);
+  const id = await addReading('Le chat mange la pomme.');
+  tutor = fakeLlm({ reply: { ...MANGE, meaning_en: 'apple', lemma: 'pomme', pos: 'noun', gender: 'm' } });
+
+  const pomme = await lookup(id, 0, 'pomme');
+  assert.deepEqual([pomme.body.gender, pomme.body.genderPos], ['f', 'noun']);
+  assert.deepEqual([(await lookup(id, 0, 'pomme')).body.gender], ['f'], 'a saved look-up too');
+  assert.deepEqual([(await lookup(id, 0, 'la pomme')).body.gender], [null]);
+
+  tutor = fakeLlm({ healthy: false });
+  const chat = await lookup(id, 0, 'chat');
+  assert.deepEqual([chat.body.gender, chat.body.genderPos, chat.body.offline], ['m', 'noun', true]);
 });
 
 test('offline then online: the next tap fills the saved look-up', async () => {

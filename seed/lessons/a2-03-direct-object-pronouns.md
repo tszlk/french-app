@@ -1,7 +1,7 @@
 ---
 level: A2
 unit: 21
-order: 3
+order: 4
 title: Direct object pronouns (le, la, les …)
 ---
 # Direct object pronouns

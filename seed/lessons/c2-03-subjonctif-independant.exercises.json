@@ -1,0 +1,449 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the subjunctive.",
+    "items": [
+      {
+        "prompt": "Qu'il ___ ! Je l'attends. (entrer, subjonctif)",
+        "answer": ["entre"],
+        "en": "Show him in! I'm expecting him.",
+        "note": "The imperative has no il form, so a third-person order is que + present subjunctive."
+      },
+      {
+        "prompt": "Qu'ils ___ immédiatement ! (se taire, subjonctif)",
+        "answer": ["se taisent"],
+        "en": "Make them be quiet at once!",
+        "note": "A third-person order is que + subjunctive; se taire keeps its reflexive pronoun."
+      },
+      {
+        "prompt": "Que personne ne ___ ! (bouger, subjonctif)",
+        "answer": ["bouge"],
+        "en": "Nobody move!",
+        "note": "Personne is singular, and a third-person order takes que + subjunctive."
+      },
+      {
+        "prompt": "___ la République ! (vivre, subjonctif)",
+        "answer": ["Vive"],
+        "en": "Long live the Republic!",
+        "note": "'Long live' is a frozen wish: the bare subjunctive of vivre, with no que."
+      },
+      {
+        "prompt": "Ainsi ___-il. (être, subjonctif)",
+        "answer": ["soit"],
+        "en": "Amen. / So be it.",
+        "note": "This frozen formula uses the subjunctive of être, inverted with il."
+      },
+      {
+        "prompt": "___ que pourra ! (advenir, subjonctif)",
+        "answer": ["Advienne"],
+        "en": "Come what may!",
+        "note": "'Come what may' is a frozen wish with the bare subjunctive of advenir, conjugated like venir."
+      },
+      {
+        "prompt": "Nous finirons ce projet, ___ que coûte. (coûter, subjonctif)",
+        "answer": ["coûte"],
+        "en": "We'll finish this project at all costs.",
+        "note": "'At all costs' repeats the subjunctive of coûter around que."
+      },
+      {
+        "prompt": "Grand bien vous ___ ! (faire, subjonctif)",
+        "answer": ["fasse"],
+        "en": "Much good may it do you!",
+        "note": "This ironic wish uses the bare subjunctive of faire."
+      },
+      {
+        "prompt": "Dieu vous ___ ! (bénir, subjonctif)",
+        "answer": ["bénisse"],
+        "en": "God bless you!",
+        "note": "Bénir is a regular -ir verb, so its subjunctive has the -iss- stem."
+      },
+      {
+        "prompt": "___ au ciel qu'il revienne sain et sauf ! (plaire, subjonctif)",
+        "answer": ["Plaise"],
+        "en": "Heaven grant that he comes back safe and sound!",
+        "note": "'Heaven grant' is the frozen bare subjunctive of plaire + au ciel."
+      },
+      {
+        "prompt": "Il n'a jamais été marié, que je ___. (savoir, subjonctif)",
+        "answer": ["sache"],
+        "en": "He's never been married, as far as I know.",
+        "note": "'As far as I know' is que + the je form of savoir in the subjunctive."
+      },
+      {
+        "prompt": "Le diable l'___ ! (emporter, subjonctif)",
+        "answer": ["emporte"],
+        "en": "The devil take him!",
+        "note": "This curse is a frozen wish with the bare subjunctive, singular for le diable."
+      },
+      {
+        "prompt": "Qu'elle ___ me voir demain matin. (venir, subjonctif)",
+        "answer": ["vienne"],
+        "en": "Tell her to come and see me tomorrow morning.",
+        "note": "A third-person order is que + subjunctive; venir has the stem vienn- in the singular."
+      },
+      {
+        "prompt": "___ un triangle ABC rectangle en A. (être, subjonctif)",
+        "answer": ["Soit"],
+        "en": "Let ABC be a triangle with a right angle at A.",
+        "note": "In maths, 'let … be' is the bare subjunctive of être placed first."
+      },
+      {
+        "prompt": "Que la lumière ___ ! (être, subjonctif)",
+        "answer": ["soit"],
+        "en": "Let there be light!",
+        "note": "A wish about a third person is que + subjunctive; être's il form is irregular."
+      },
+      {
+        "prompt": "Qu'ils ___ de la brioche ! (manger, subjonctif)",
+        "answer": ["mangent"],
+        "en": "Let them eat brioche!",
+        "note": "A third-person order is que + subjunctive; the ils form ends in -ent."
+      },
+      {
+        "prompt": "___ les mariés ! (vivre, subjonctif, agreeing with the plural)",
+        "answer": ["Vivent"],
+        "en": "Long live the newlyweds!",
+        "note": "In careful writing, the subjunctive of vivre agrees with a plural noun."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Qu'il ___ son travail avant ce soir !",
+        "options": ["finisse", "finit", "finira"],
+        "answer": ["finisse"],
+        "en": "He'd better finish his work before tonight!",
+        "note": "Que at the start of an order about a third person needs the subjunctive."
+      },
+      {
+        "prompt": "Tu veux partir seul ? ___ ! Mais ne te plains pas après.",
+        "options": ["Soit", "Soient", "Sois"],
+        "answer": ["Soit"],
+        "en": "You want to go alone? Fine! But don't complain afterwards.",
+        "note": "The interjection 'fine, so be it' is the invariable third-person subjunctive of être."
+      },
+      {
+        "prompt": "Il viendra ___ lundi, soit mardi.",
+        "options": ["soit", "ou", "soient"],
+        "answer": ["soit"],
+        "en": "He'll come either on Monday or on Tuesday.",
+        "note": "Either … or is soit … soit: the two halves match and never mix with ou."
+      },
+      {
+        "prompt": "Le bateau coule : ___ !",
+        "options": ["sauve qui peut", "sauf qui peut", "sauve qui puisse"],
+        "answer": ["sauve qui peut"],
+        "en": "The boat is sinking: every man for himself!",
+        "note": "This frozen cry pairs the subjunctive of sauver (save himself) with the indicative of pouvoir."
+      },
+      {
+        "prompt": "Personne ne m'a prévenu, ___.",
+        "options": ["que je sache", "que je sais", "que je saurai"],
+        "answer": ["que je sache"],
+        "en": "Nobody warned me, as far as I know.",
+        "note": "'As far as I know' is a frozen formula with savoir in the subjunctive."
+      },
+      {
+        "prompt": "Que tout le monde ___ assis !",
+        "options": ["reste", "restes", "restent"],
+        "answer": ["reste"],
+        "en": "Everybody stay seated!",
+        "note": "Tout le monde is grammatically singular, so the subjunctive takes the il form."
+      },
+      {
+        "prompt": "Les invités arrivent : qu'on les ___ entrer !",
+        "options": ["fasse", "fait", "fera"],
+        "answer": ["fasse"],
+        "en": "The guests are arriving: show them in!",
+        "note": "An order introduced by que takes the subjunctive, here of faire."
+      },
+      {
+        "prompt": "Dieu ___ son âme.",
+        "options": ["ait", "a", "aura"],
+        "answer": ["ait"],
+        "en": "God rest his soul.",
+        "note": "This frozen wish uses the bare subjunctive of avoir."
+      },
+      {
+        "prompt": "Que le meilleur ___ !",
+        "options": ["gagne", "gagnes", "gagnera"],
+        "answer": ["gagne"],
+        "en": "May the best one win!",
+        "note": "A wish introduced by que takes the subjunctive, with the il ending -e."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Turn each sentence into a direct third-person order or wish: que + subjunctive.",
+    "items": [
+      {
+        "prompt": "Il doit sortir tout de suite.",
+        "answer": ["Qu'il sorte tout de suite !"],
+        "en": "He must leave right now!",
+        "note": "Replace devoir + infinitive with que + the subjunctive of the main verb."
+      },
+      {
+        "prompt": "Elles doivent attendre dans le couloir.",
+        "answer": ["Qu'elles attendent dans le couloir !"],
+        "en": "They must wait in the corridor!",
+        "note": "Que becomes qu' before elles, and the subjunctive ends in -ent."
+      },
+      {
+        "prompt": "Il faut qu'ils fassent attention.",
+        "answer": ["Qu'ils fassent attention !"],
+        "en": "They'd better be careful!",
+        "note": "Drop the main clause: the que clause with its subjunctive can stand alone as an order."
+      },
+      {
+        "prompt": "Je veux qu'elle me dise la vérité.",
+        "answer": ["Qu'elle me dise la vérité !"],
+        "en": "She must tell me the truth!",
+        "note": "Without the main verb, que + subjunctive alone expresses the order."
+      },
+      {
+        "prompt": "Personne ne doit partir.",
+        "answer": ["Que personne ne parte !"],
+        "en": "Nobody is to leave!",
+        "note": "Personne stays the subject and ne stays before the subjunctive verb."
+      },
+      {
+        "prompt": "On doit lui ouvrir la porte.",
+        "answer": ["Qu'on lui ouvre la porte !"],
+        "en": "Somebody open the door for him!",
+        "note": "Ouvrir takes -er endings in the subjunctive, and the pronoun stays before the verb."
+      },
+      {
+        "prompt": "Ils doivent être prêts à huit heures.",
+        "answer": ["Qu'ils soient prêts à huit heures !"],
+        "en": "They must be ready at eight!",
+        "note": "Être has an irregular subjunctive; the ils form ends in -ent."
+      },
+      {
+        "prompt": "Il doit savoir que je l'attends.",
+        "answer": ["Qu'il sache que je l'attends !"],
+        "en": "Let him know I'm waiting for him!",
+        "note": "Savoir has the irregular subjunctive stem sach-."
+      },
+      {
+        "prompt": "Les enfants doivent aller se coucher.",
+        "answer": ["Que les enfants aillent se coucher !"],
+        "en": "The children are to go to bed!",
+        "note": "Aller has the subjunctive stem aill- except with nous and vous."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "guérisse / Plaise / vite / ciel / qu'elle / au",
+        "options": ["guérisse", "Plaise", "vite", "ciel", "qu'elle", "au"],
+        "answer": ["Plaise au ciel qu'elle guérisse vite !"],
+        "en": "Heaven grant that she gets better soon!",
+        "note": "The frozen formula comes first, then a que clause in the subjunctive."
+      },
+      {
+        "prompt": "sorte / cette / Que / ne / de / personne / pièce",
+        "options": ["sorte", "cette", "Que", "ne", "de", "personne", "pièce"],
+        "answer": ["Que personne ne sorte de cette pièce !"],
+        "en": "Nobody leave this room!",
+        "note": "Que + subject + ne + subjunctive verb gives a negative third-person order."
+      },
+      {
+        "prompt": "face / me / Qu'ils / dire / en / viennent / le",
+        "options": ["face", "me", "Qu'ils", "dire", "en", "viennent", "le"],
+        "answer": ["Qu'ils viennent me le dire en face !"],
+        "en": "Let them come and say it to my face!",
+        "note": "Que + subjunctive opens the order; the pronouns me le go before the infinitive."
+      },
+      {
+        "prompt": "garde / Que / bénisse / vous / Dieu / et / vous",
+        "options": ["garde", "Que", "bénisse", "vous", "Dieu", "et", "vous"],
+        "answer": [
+          "Que Dieu vous bénisse et vous garde !",
+          "Que Dieu vous garde et vous bénisse !"
+        ],
+        "en": "May God bless you and keep you!",
+        "note": "A wish with que puts both subjunctive verbs after the subject, each with its pronoun."
+      },
+      {
+        "prompt": "coûte / Il / que / réussir / faut / coûte",
+        "options": ["coûte", "Il", "que", "réussir", "faut", "coûte"],
+        "answer": [
+          "Il faut réussir coûte que coûte.",
+          "Il faut coûte que coûte réussir."
+        ],
+        "en": "We must succeed at all costs.",
+        "note": "'At all costs' is a fixed block of three words that never splits."
+      },
+      {
+        "prompt": "Venise / irons / soit / à / Nous / Rome / soit / à",
+        "options": ["Venise", "irons", "soit", "à", "Nous", "Rome", "soit", "à"],
+        "answer": [
+          "Nous irons soit à Rome soit à Venise.",
+          "Nous irons soit à Venise soit à Rome."
+        ],
+        "en": "We'll go either to Rome or to Venice.",
+        "note": "Each soit stands directly before one of the two alternatives."
+      },
+      {
+        "prompt": "ordinateur / Que / emporte / diable / maudit / le / ce",
+        "options": ["ordinateur", "Que", "emporte", "diable", "maudit", "le", "ce"],
+        "answer": ["Que le diable emporte ce maudit ordinateur !"],
+        "en": "To hell with this blasted computer!",
+        "note": "The curse can take que: que + subject + subjunctive + object."
+      },
+      {
+        "prompt": "tranquille / laisse / Qu'on / enfin / me",
+        "options": ["tranquille", "laisse", "Qu'on", "enfin", "me"],
+        "answer": ["Qu'on me laisse enfin tranquille !"],
+        "en": "Will people just leave me alone!",
+        "note": "Que + on + pronoun + subjunctive; the adverb enfin follows the verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Qu'il vient me voir demain !",
+        "answer": ["Qu'il vienne me voir demain !"],
+        "en": "He's to come and see me tomorrow!",
+        "note": "A third-person order with que needs the subjunctive, not the indicative."
+      },
+      {
+        "prompt": "Ainsi soi-il.",
+        "answer": ["Ainsi soit-il."],
+        "en": "Amen.",
+        "note": "The third-person subjunctive of être ends in -t."
+      },
+      {
+        "prompt": "Que personne ne bouges !",
+        "answer": ["Que personne ne bouge !"],
+        "en": "Nobody move!",
+        "note": "Personne is third person singular, so the subjunctive ends in -e."
+      },
+      {
+        "prompt": "Advient que pourra !",
+        "answer": ["Advienne que pourra !"],
+        "en": "Come what may!",
+        "note": "The formula needs the subjunctive of advenir, not the indicative."
+      },
+      {
+        "prompt": "Il faut tenir, coûte qui coûte.",
+        "answer": ["Il faut tenir, coûte que coûte."],
+        "en": "We must hold on, at all costs.",
+        "note": "The fixed expression links its two verbs with the conjunction que, not the pronoun qui."
+      },
+      {
+        "prompt": "Personne n'est venu, que je sais.",
+        "answer": ["Personne n'est venu, que je sache."],
+        "en": "Nobody came, as far as I know.",
+        "note": "'As far as I know' is a frozen formula with savoir in the subjunctive."
+      },
+      {
+        "prompt": "Qu'ils sortent ou qu'ils se taient !",
+        "answer": ["Qu'ils sortent ou qu'ils se taisent !"],
+        "en": "Either they leave or they keep quiet!",
+        "note": "Se taire has the subjunctive stem tais-, taken from ils se taisent."
+      },
+      {
+        "prompt": "Nous partirons soit en mai, ou en juin.",
+        "answer": [
+          "Nous partirons soit en mai, soit en juin.",
+          "Nous partirons soit en mai soit en juin."
+        ],
+        "en": "We'll leave either in May or in June.",
+        "note": "Soit must be repeated before the second alternative; it never pairs with ou."
+      },
+      {
+        "prompt": "Plaît au ciel que la guerre finisse !",
+        "answer": ["Plaise au ciel que la guerre finisse !"],
+        "en": "Heaven grant that the war ends!",
+        "note": "A wish to heaven uses the subjunctive of plaire, not the indicative."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the subjunctive or a fixed formula from this lesson.",
+    "items": [
+      {
+        "prompt": "Let them wait!",
+        "answer": [
+          "Qu'ils attendent !",
+          "Qu'elles attendent !"
+        ],
+        "note": "A third-person order is que + subjunctive."
+      },
+      {
+        "prompt": "Come what may, I'll stay.",
+        "answer": [
+          "Advienne que pourra, je reste.",
+          "Advienne que pourra, je resterai.",
+          "Je reste, advienne que pourra.",
+          "Je resterai, advienne que pourra."
+        ],
+        "note": "'Come what may' is a frozen formula with the subjunctive of advenir."
+      },
+      {
+        "prompt": "As far as I know, he has never lied.",
+        "answer": [
+          "Il n'a jamais menti, que je sache.",
+          "Que je sache, il n'a jamais menti."
+        ],
+        "note": "'As far as I know' is que + the subjunctive of savoir, often after a negative."
+      },
+      {
+        "prompt": "Long live freedom!",
+        "answer": ["Vive la liberté !"],
+        "note": "'Long live' is the bare subjunctive of vivre placed before the noun."
+      },
+      {
+        "prompt": "Let nobody touch this letter!",
+        "answer": [
+          "Que personne ne touche à cette lettre !",
+          "Que personne ne touche cette lettre !"
+        ],
+        "note": "A negative third-person order is que personne ne + subjunctive."
+      },
+      {
+        "prompt": "Every man for himself!",
+        "answer": ["Sauve qui peut !"],
+        "note": "This cry is a frozen formula with the subjunctive of sauver."
+      },
+      {
+        "prompt": "Either you stay or you leave.",
+        "answer": [
+          "Soit tu restes, soit tu pars.",
+          "Soit vous restez, soit vous partez.",
+          "Soit tu restes, soit tu t'en vas.",
+          "Soit vous restez, soit vous vous en allez."
+        ],
+        "note": "Either … or is soit … soit, with soit before each alternative."
+      },
+      {
+        "prompt": "God bless you!",
+        "answer": [
+          "Dieu vous bénisse !",
+          "Dieu te bénisse !",
+          "Que Dieu vous bénisse !",
+          "Que Dieu te bénisse !"
+        ],
+        "note": "This blessing is a wish with the subjunctive of bénir, with or without que."
+      }
+    ]
+  }
+]

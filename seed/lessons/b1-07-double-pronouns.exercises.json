@@ -1,0 +1,616 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Replace the words in brackets with two pronouns in the right order.",
+    "items": [
+      {
+        "prompt": "Tu me prêtes ton vélo ? — Oui, je ___ prête. (ton vélo, à toi)",
+        "answer": [
+          "te le"
+        ],
+        "en": "Will you lend me your bike? — Yes, I will.",
+        "note": "Me, te, nous, vous come before le, la, les."
+      },
+      {
+        "prompt": "Je ___ donne demain. (les clés, à Marie)",
+        "answer": [
+          "les lui"
+        ],
+        "en": "I'll give them to her tomorrow.",
+        "note": "Le, la, les come before lui, leur."
+      },
+      {
+        "prompt": "Il ___ montre ce soir. (ses photos, à ses parents)",
+        "answer": [
+          "les leur"
+        ],
+        "en": "He's showing them to them tonight.",
+        "note": "Le, la, les come before lui, leur; à + several people becomes leur."
+      },
+      {
+        "prompt": "Elle ___ explique encore une fois. (la règle, à nous)",
+        "answer": [
+          "nous l'"
+        ],
+        "en": "She explains it to us once more.",
+        "note": "Nous comes before la, and la becomes l' before a vowel."
+      },
+      {
+        "prompt": "Il y a des œufs ? — Oui, il ___ a six. (des œufs)",
+        "answer": [
+          "y en"
+        ],
+        "en": "Are there any eggs? — Yes, there are six.",
+        "note": "Y comes before en: il y en a."
+      },
+      {
+        "prompt": "Tu m'as envoyé le message ? — Oui, je ___ ai envoyé hier. (le message, à toi)",
+        "answer": [
+          "te l'"
+        ],
+        "en": "Did you send me the message? — Yes, I sent it to you yesterday.",
+        "note": "Te comes before le, and le becomes l' before a vowel."
+      },
+      {
+        "prompt": "Je ___ parle demain. (de ce problème, à mon chef)",
+        "answer": [
+          "lui en"
+        ],
+        "en": "I'll talk to him about it tomorrow.",
+        "note": "De + a thing becomes en, which always comes last."
+      },
+      {
+        "prompt": "Vous offrez des fleurs à votre mère ? — Oui, nous ___ offrons. (des fleurs, à notre mère)",
+        "answer": [
+          "lui en"
+        ],
+        "en": "Are you giving your mother flowers? — Yes, we are.",
+        "note": "Des + noun becomes en, which comes after lui."
+      },
+      {
+        "prompt": "Il vous a rendu les livres ? — Oui, il ___ a rendus. (les livres, à nous)",
+        "answer": [
+          "nous les"
+        ],
+        "en": "Did he give you back the books? — Yes, he gave them back to us.",
+        "note": "Nous comes before les, and the group goes before avoir."
+      },
+      {
+        "prompt": "Je vais ___ montrer cet après-midi. (la maison, aux clients)",
+        "answer": [
+          "la leur"
+        ],
+        "en": "I'm going to show it to them this afternoon.",
+        "note": "With an infinitive, the pronoun group goes before the infinitive."
+      },
+      {
+        "prompt": "Elle ___ a parlé pendant des heures. (de son voyage, à moi)",
+        "answer": [
+          "m'en"
+        ],
+        "en": "She talked to me about it for hours.",
+        "note": "Me becomes m' before en, which always comes last."
+      },
+      {
+        "prompt": "Le sel ? Donne-___, s'il te plaît. (le sel, à moi)",
+        "answer": [
+          "le-moi"
+        ],
+        "en": "The salt? Give it to me, please.",
+        "note": "In an affirmative imperative, the direct object comes first and me becomes moi."
+      },
+      {
+        "prompt": "Ces gâteaux sont pour tes cousins ? Alors donne-___ ! (les gâteaux, à tes cousins)",
+        "answer": [
+          "les-leur"
+        ],
+        "en": "These cakes are for your cousins? Then give them to them!",
+        "note": "In an affirmative imperative, le, la, les come before lui, leur, joined with hyphens."
+      },
+      {
+        "prompt": "Ce secret ? Ne ___ dis pas ! (ce secret, à moi)",
+        "answer": [
+          "me le"
+        ],
+        "en": "That secret? Don't tell me!",
+        "note": "A negative imperative uses the normal order before the verb."
+      },
+      {
+        "prompt": "Tu as de l'argent ? Prête-___ un peu. (de l'argent, à moi)",
+        "answer": [
+          "m'en"
+        ],
+        "en": "Have you got any money? Lend me some.",
+        "note": "In an affirmative imperative, moi becomes m' before en."
+      },
+      {
+        "prompt": "On emmène les enfants au zoo ? — Oui, on ___ emmène samedi. (les enfants, au zoo)",
+        "answer": [
+          "les y"
+        ],
+        "en": "Shall we take the children to the zoo? — Yes, we'll take them there on Saturday.",
+        "note": "Le, la, les come before y; à + a place becomes y."
+      },
+      {
+        "prompt": "Cette histoire ? Je ___ ai déjà racontée. (cette histoire, à vous)",
+        "answer": [
+          "vous l'"
+        ],
+        "en": "That story? I've already told it to you.",
+        "note": "Vous comes before la, and la becomes l' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronouns or form.",
+    "items": [
+      {
+        "prompt": "Le dictionnaire ? Je ___ donne.",
+        "options": [
+          "le lui",
+          "lui le"
+        ],
+        "answer": [
+          "le lui"
+        ],
+        "en": "The dictionary? I'll give it to him.",
+        "note": "Le, la, les come before lui, leur."
+      },
+      {
+        "prompt": "Sa voiture ? Il ___ prête souvent.",
+        "options": [
+          "me la",
+          "la me"
+        ],
+        "answer": [
+          "me la"
+        ],
+        "en": "His car? He often lends it to me.",
+        "note": "Me, te, nous, vous come before le, la, les."
+      },
+      {
+        "prompt": "Les cartes postales ? Elle ___ envoie chaque été.",
+        "options": [
+          "leur les",
+          "les leur"
+        ],
+        "answer": [
+          "les leur"
+        ],
+        "en": "The postcards? She sends them to them every summer.",
+        "note": "Le, la, les come before lui, leur."
+      },
+      {
+        "prompt": "Des pommes ? Il ___ a beaucoup.",
+        "options": [
+          "en y",
+          "y en"
+        ],
+        "answer": [
+          "y en"
+        ],
+        "en": "Apples? There are lots.",
+        "note": "Y comes before en: il y en a."
+      },
+      {
+        "prompt": "Ton stylo ? Prête-___ !",
+        "options": [
+          "le-moi",
+          "moi-le",
+          "me-le"
+        ],
+        "answer": [
+          "le-moi"
+        ],
+        "en": "Your pen? Lend it to me!",
+        "note": "In an affirmative imperative, the direct object comes first and me becomes moi."
+      },
+      {
+        "prompt": "Cette nouvelle ? Ne ___ annonce pas maintenant !",
+        "options": [
+          "la-moi",
+          "me la",
+          "la me"
+        ],
+        "answer": [
+          "me la"
+        ],
+        "en": "That news? Don't announce it to me now!",
+        "note": "A negative imperative uses the normal order before the verb: me before la."
+      },
+      {
+        "prompt": "Du pain ? Donne-___ !",
+        "options": [
+          "moi-en",
+          "m'en",
+          "en-moi"
+        ],
+        "answer": [
+          "m'en"
+        ],
+        "en": "Bread? Give me some!",
+        "note": "In an affirmative imperative, moi becomes m' before en."
+      },
+      {
+        "prompt": "La lettre ? Je la lui ai ___ ce matin.",
+        "options": [
+          "donné",
+          "donnée",
+          "données"
+        ],
+        "answer": [
+          "donnée"
+        ],
+        "en": "The letter? I gave it to him this morning.",
+        "note": "The past participle agrees with la placed before avoir."
+      },
+      {
+        "prompt": "Les photos ? Elle nous les a ___ hier.",
+        "options": [
+          "montré",
+          "montrée",
+          "montrées"
+        ],
+        "answer": [
+          "montrées"
+        ],
+        "en": "The photos? She showed them to us yesterday.",
+        "note": "The past participle agrees with les (feminine plural here) placed before avoir."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the words in square brackets with pronouns.",
+    "items": [
+      {
+        "prompt": "Je prête [ma voiture] [à mon frère].",
+        "answer": [
+          "Je la lui prête."
+        ],
+        "en": "I lend it to him.",
+        "note": "Le, la, les come before lui, leur."
+      },
+      {
+        "prompt": "Il envoie [les invitations] [à ses amis].",
+        "answer": [
+          "Il les leur envoie."
+        ],
+        "en": "He sends them to them.",
+        "note": "Les comes before leur."
+      },
+      {
+        "prompt": "Nous avons offert [ce livre] [à notre professeur].",
+        "answer": [
+          "Nous le lui avons offert."
+        ],
+        "en": "We gave it to him.",
+        "note": "In the passé composé, the pronoun group goes before avoir."
+      },
+      {
+        "prompt": "J'ai rendu [les clés] [à la voisine].",
+        "answer": [
+          "Je les lui ai rendues."
+        ],
+        "en": "I gave them back to her.",
+        "note": "The participle agrees with les (feminine plural here) placed before avoir."
+      },
+      {
+        "prompt": "Il a parlé [de son projet] [à ses collègues].",
+        "answer": [
+          "Il leur en a parlé."
+        ],
+        "en": "He talked to them about it.",
+        "note": "De + a thing becomes en, which comes after leur; no agreement with en."
+      },
+      {
+        "prompt": "Elle ne m'a pas donné [son adresse].",
+        "answer": [
+          "Elle ne me l'a pas donnée."
+        ],
+        "en": "She didn't give it to me.",
+        "note": "Ne goes before the group; the participle agrees with l' (feminine here)."
+      },
+      {
+        "prompt": "Je vais expliquer [la situation] [aux enfants].",
+        "answer": [
+          "Je vais la leur expliquer."
+        ],
+        "en": "I'm going to explain it to them.",
+        "note": "With an infinitive, the group goes before the infinitive."
+      },
+      {
+        "prompt": "Donne [les photos] [à ta sœur] !",
+        "answer": [
+          "Donne-les-lui !"
+        ],
+        "en": "Give them to her!",
+        "note": "In an affirmative imperative, the pronouns follow the verb with hyphens: direct object first."
+      },
+      {
+        "prompt": "Ne donne pas [de bonbons] [aux enfants] !",
+        "answer": [
+          "Ne leur en donne pas !"
+        ],
+        "en": "Don't give them any!",
+        "note": "In a negative imperative, the pronouns go before the verb; en comes last."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "lui / donnée / je / la / ai",
+        "options": [
+          "lui",
+          "donnée",
+          "je",
+          "la",
+          "ai"
+        ],
+        "answer": [
+          "Je la lui ai donnée."
+        ],
+        "en": "I gave it to him.",
+        "note": "La comes before lui, and the group goes before avoir."
+      },
+      {
+        "prompt": "tout / Donnez-les-leur / de / suite",
+        "options": [
+          "tout",
+          "Donnez-les-leur",
+          "de",
+          "suite"
+        ],
+        "answer": [
+          "Donnez-les-leur tout de suite !"
+        ],
+        "en": "Give them to them right away!",
+        "note": "In an affirmative imperative, the pronouns are hyphenated after the verb."
+      },
+      {
+        "prompt": "pas / le / dis / ne / me",
+        "options": [
+          "pas",
+          "le",
+          "dis",
+          "ne",
+          "me"
+        ],
+        "answer": [
+          "Ne me le dis pas !"
+        ],
+        "en": "Don't tell me!",
+        "note": "A negative imperative keeps the normal order before the verb."
+      },
+      {
+        "prompt": "en / il / parlé / a / nous",
+        "options": [
+          "en",
+          "il",
+          "parlé",
+          "a",
+          "nous"
+        ],
+        "answer": [
+          "Il nous en a parlé."
+        ],
+        "en": "He talked to us about it.",
+        "note": "En always comes last in the group."
+      },
+      {
+        "prompt": "vais / te / je / montrer / la",
+        "options": [
+          "vais",
+          "te",
+          "je",
+          "montrer",
+          "la"
+        ],
+        "answer": [
+          "Je vais te la montrer."
+        ],
+        "en": "I'm going to show it to you.",
+        "note": "With an infinitive, the group goes before the infinitive."
+      },
+      {
+        "prompt": "les / ne / leur / avons / pas / nous / envoyées",
+        "options": [
+          "les",
+          "ne",
+          "leur",
+          "avons",
+          "pas",
+          "nous",
+          "envoyées"
+        ],
+        "answer": [
+          "Nous ne les leur avons pas envoyées."
+        ],
+        "en": "We didn't send them to them.",
+        "note": "Ne goes before the whole pronoun group and pas after avoir."
+      },
+      {
+        "prompt": "ce / Rends-les-moi / soir",
+        "options": [
+          "ce",
+          "Rends-les-moi",
+          "soir"
+        ],
+        "answer": [
+          "Rends-les-moi ce soir."
+        ],
+        "en": "Give them back to me tonight.",
+        "note": "In an affirmative imperative, the direct object comes first and me becomes moi."
+      },
+      {
+        "prompt": "en / a / plus / il / n'y",
+        "options": [
+          "en",
+          "a",
+          "plus",
+          "il",
+          "n'y"
+        ],
+        "answer": [
+          "Il n'y en a plus."
+        ],
+        "en": "There aren't any left.",
+        "note": "Y comes before en, and ne goes before the whole group."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with pronouns. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je lui le donne.",
+        "answer": [
+          "Je le lui donne."
+        ],
+        "en": "I give it to him.",
+        "note": "Le, la, les come before lui, leur."
+      },
+      {
+        "prompt": "La photo ? Il me l'a donné.",
+        "answer": [
+          "La photo ? Il me l'a donnée."
+        ],
+        "en": "The photo? He gave it to me.",
+        "note": "The participle agrees with l' when it stands for a feminine noun."
+      },
+      {
+        "prompt": "Donne-moi-le !",
+        "answer": [
+          "Donne-le-moi !"
+        ],
+        "en": "Give it to me!",
+        "note": "In an affirmative imperative, the direct object comes before moi."
+      },
+      {
+        "prompt": "Ne dis-le-moi pas !",
+        "answer": [
+          "Ne me le dis pas !"
+        ],
+        "en": "Don't tell me!",
+        "note": "A negative imperative puts the pronouns before the verb, without hyphens."
+      },
+      {
+        "prompt": "Les photos ? Elle les leur a montré.",
+        "answer": [
+          "Les photos ? Elle les leur a montrées."
+        ],
+        "en": "The photos? She showed them to them.",
+        "note": "The participle agrees with les placed before avoir."
+      },
+      {
+        "prompt": "Il en y a trois.",
+        "answer": [
+          "Il y en a trois."
+        ],
+        "en": "There are three of them.",
+        "note": "Y always comes before en."
+      },
+      {
+        "prompt": "Des cerises ? Je lui en ai achetées.",
+        "answer": [
+          "Des cerises ? Je lui en ai acheté."
+        ],
+        "en": "Cherries? I bought her some.",
+        "note": "The participle never agrees with en."
+      },
+      {
+        "prompt": "Donne-moi-en un peu.",
+        "answer": [
+          "Donne-m'en un peu."
+        ],
+        "en": "Give me a bit.",
+        "note": "In an affirmative imperative, moi becomes m' before en."
+      },
+      {
+        "prompt": "Je leur les ai envoyés.",
+        "answer": [
+          "Je les leur ai envoyés."
+        ],
+        "en": "I sent them to them.",
+        "note": "Les comes before leur."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French using two pronouns.",
+    "items": [
+      {
+        "prompt": "I gave it to her. (it = the book)",
+        "answer": [
+          "Je le lui ai donné."
+        ],
+        "note": "Le comes before lui; the group goes before avoir."
+      },
+      {
+        "prompt": "Give it to me! (it = the key)",
+        "answer": [
+          "Donne-la-moi !",
+          "Donnez-la-moi !"
+        ],
+        "note": "In an affirmative imperative, the direct object comes first and me becomes moi."
+      },
+      {
+        "prompt": "Don't talk to them about it!",
+        "answer": [
+          "Ne leur en parle pas !",
+          "Ne leur en parlez pas !"
+        ],
+        "note": "A negative imperative puts the pronouns before the verb; en comes last."
+      },
+      {
+        "prompt": "He showed them to us. (them = the photos)",
+        "answer": [
+          "Il nous les a montrées."
+        ],
+        "note": "Nous comes before les; the participle agrees with les (feminine plural)."
+      },
+      {
+        "prompt": "There aren't any left.",
+        "answer": [
+          "Il n'y en a plus."
+        ],
+        "note": "Y comes before en; ne ... plus goes around the group and the verb."
+      },
+      {
+        "prompt": "I'm going to explain it to you. (it = the rule)",
+        "answer": [
+          "Je vais te l'expliquer.",
+          "Je vais vous l'expliquer."
+        ],
+        "note": "With an infinitive, the group goes before the infinitive."
+      },
+      {
+        "prompt": "She talked to me about it.",
+        "answer": [
+          "Elle m'en a parlé."
+        ],
+        "note": "Me becomes m' before en; there is no agreement with en."
+      },
+      {
+        "prompt": "Send them to them! (them = the letters)",
+        "answer": [
+          "Envoie-les-leur !",
+          "Envoyez-les-leur !"
+        ],
+        "note": "In an affirmative imperative, les comes before leur, joined with hyphens."
+      }
+    ]
+  }
+]

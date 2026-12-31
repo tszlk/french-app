@@ -1,0 +1,449 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right connector or verb form.",
+    "items": [
+      {
+        "prompt": "Je parle lentement pour que tu me ___. (comprendre)",
+        "answer": ["comprennes"],
+        "en": "I'm speaking slowly so that you understand me.",
+        "note": "Pour que joins two different subjects and takes the subjunctive."
+      },
+      {
+        "prompt": "Elle économise pour ___ une voiture. (acheter)",
+        "answer": ["acheter"],
+        "en": "She's saving to buy a car.",
+        "note": "When both actions have the same subject, pour is followed by an infinitive."
+      },
+      {
+        "prompt": "Prends un parapluie au cas où il ___. (pleuvoir)",
+        "answer": ["pleuvrait"],
+        "en": "Take an umbrella in case it rains.",
+        "note": "Au cas où is followed by the conditionnel, not the subjunctive."
+      },
+      {
+        "prompt": "On ira à la plage, à moins qu'il ne ___ froid. (faire)",
+        "answer": ["fasse"],
+        "en": "We'll go to the beach, unless it's cold.",
+        "note": "À moins que takes the subjunctive, and the ne after it is not negative."
+      },
+      {
+        "prompt": "___ d'incendie, n'utilisez pas l'ascenseur. (in case of)",
+        "answer": ["En cas"],
+        "en": "In case of fire, do not use the lift.",
+        "note": "In case of + noun is a fixed expression with en, not au."
+      },
+      {
+        "prompt": "Dépêche-toi, ___ tu vas rater le train. (otherwise)",
+        "answer": ["sinon"],
+        "en": "Hurry up, otherwise you'll miss the train.",
+        "note": "Otherwise, introducing what will happen if the condition isn't met, is one word."
+      },
+      {
+        "prompt": "Tu peux sortir à condition de ___ avant minuit. (rentrer)",
+        "answer": ["rentrer"],
+        "en": "You can go out on condition that you're home before midnight.",
+        "note": "À condition de is used with the same subject and is followed by an infinitive."
+      },
+      {
+        "prompt": "Il a pris des notes de peur d'___ les détails. (oublier)",
+        "answer": ["oublier"],
+        "en": "He took notes for fear of forgetting the details.",
+        "note": "De peur de is used with the same subject and is followed by an infinitive."
+      },
+      {
+        "prompt": "Je viendrai à ta fête, sauf s'il ___ trop tard. (être)",
+        "answer": ["est"],
+        "en": "I'll come to your party, unless it's too late.",
+        "note": "Sauf si works like si and takes the indicative."
+      },
+      {
+        "prompt": "On fera un barbecue dimanche, pourvu qu'il ___ beau. (faire)",
+        "answer": ["fasse"],
+        "en": "We'll have a barbecue on Sunday, provided the weather's nice.",
+        "note": "Pourvu que, whether a condition or a hope, takes the subjunctive."
+      },
+      {
+        "prompt": "Parle plus fort de sorte que tout le monde t'___. (entendre)",
+        "answer": ["entende"],
+        "en": "Speak louder so that everyone can hear you.",
+        "note": "De sorte que expressing an aim takes the subjunctive."
+      },
+      {
+        "prompt": "Il a parlé très fort, de sorte que tout le monde l'___. (entendre, passé composé)",
+        "answer": ["a entendu"],
+        "en": "He spoke very loudly, so everyone heard him.",
+        "note": "De sorte que expressing a result that really happened takes the indicative."
+      },
+      {
+        "prompt": "Je te laisse mon numéro au cas où tu ___ un problème. (avoir)",
+        "answer": ["aurais"],
+        "en": "I'll leave you my number in case you have a problem.",
+        "note": "Au cas où takes the conditionnel."
+      },
+      {
+        "prompt": "Nous partirons tôt afin d'___ les embouteillages. (éviter)",
+        "answer": ["éviter"],
+        "en": "We'll leave early in order to avoid the traffic jams.",
+        "note": "Afin de, like pour, takes an infinitive when the subject is the same."
+      },
+      {
+        "prompt": "Je ne dirai rien, à moins que tu ne me le ___. (demander)",
+        "answer": ["demandes"],
+        "en": "I won't say anything, unless you ask me to.",
+        "note": "À moins que takes the subjunctive, with an optional ne that is not negative."
+      },
+      {
+        "prompt": "Elle ferme la porte doucement de peur que le bébé ne se ___. (réveiller)",
+        "answer": ["réveille"],
+        "en": "She closes the door gently for fear the baby might wake up.",
+        "note": "De peur que joins two different subjects and takes the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the word or form that fits.",
+    "items": [
+      {
+        "prompt": "Je t'explique encore une fois ___ tu comprennes.",
+        "options": ["pour", "pour que", "afin de"],
+        "answer": ["pour que"],
+        "en": "I'll explain once more so that you understand.",
+        "note": "A new subject with a subjunctive verb needs a conjunction ending in que."
+      },
+      {
+        "prompt": "Il travaille le soir ___ payer ses études.",
+        "options": ["pour que", "afin de", "à moins que"],
+        "answer": ["afin de"],
+        "en": "He works in the evenings to pay for his studies.",
+        "note": "An infinitive with the same subject needs a preposition, not a conjunction."
+      },
+      {
+        "prompt": "Emporte une veste au cas où il ___ froid ce soir.",
+        "options": ["fait", "fasse", "ferait"],
+        "answer": ["ferait"],
+        "en": "Take a jacket in case it's cold tonight.",
+        "note": "Au cas où is always followed by the conditionnel."
+      },
+      {
+        "prompt": "Tu pourras jouer à condition que tu ___ tes devoirs.",
+        "options": ["fais", "fasses", "ferais"],
+        "answer": ["fasses"],
+        "en": "You can play on condition that you do your homework.",
+        "note": "À condition que takes the subjunctive."
+      },
+      {
+        "prompt": "___ de panne, appelez ce numéro.",
+        "options": ["Au cas", "En cas", "Sauf"],
+        "answer": ["En cas"],
+        "en": "In case of a breakdown, call this number.",
+        "note": "Before a noun, in case of is a fixed expression with en."
+      },
+      {
+        "prompt": "Nous irons au parc, sauf s'il ___.",
+        "options": ["pleut", "pleuve", "pleuvrait"],
+        "answer": ["pleut"],
+        "en": "We'll go to the park, unless it rains.",
+        "note": "Sauf si works like si and takes the present indicative."
+      },
+      {
+        "prompt": "Je me tais de peur de ___.",
+        "options": ["le vexer", "je le vexe", "le vexe"],
+        "answer": ["le vexer"],
+        "en": "I keep quiet for fear of upsetting him.",
+        "note": "De peur de, with the same subject, takes an infinitive."
+      },
+      {
+        "prompt": "Il est parti à six heures, de sorte qu'il ___ arrivé à l'heure.",
+        "options": ["est", "soit", "serait"],
+        "answer": ["est"],
+        "en": "He left at six, so he arrived on time.",
+        "note": "De sorte que describing a real result takes the indicative."
+      },
+      {
+        "prompt": "Je ne sortirai pas, ___ tu viennes avec moi.",
+        "options": ["à moins que", "sauf si", "au cas où"],
+        "answer": ["à moins que"],
+        "en": "I won't go out, unless you come with me.",
+        "note": "A subjunctive verb after unless points to à moins que; sauf si and au cas où take other moods."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the mood the connector needs: subjunctive, indicative or conditionnel.",
+    "items": [
+      {
+        "prompt": "Je cache le cadeau pour que ma fille ne le (voir) ___ pas.",
+        "answer": ["voie"],
+        "en": "I'm hiding the present so that my daughter doesn't see it.",
+        "note": "Pour que takes the subjunctive; voir keeps the stem voi- with je, tu, il."
+      },
+      {
+        "prompt": "Au cas où vous (changer) ___ d'avis, appelez-moi.",
+        "answer": ["changeriez"],
+        "en": "In case you change your mind, call me.",
+        "note": "Au cas où takes the conditionnel."
+      },
+      {
+        "prompt": "Je vous aiderai à condition que vous (être) ___ à l'heure.",
+        "answer": ["soyez"],
+        "en": "I'll help you on condition that you're on time.",
+        "note": "À condition que takes the subjunctive, and être is irregular in the subjunctive."
+      },
+      {
+        "prompt": "Nous partirons demain matin, à moins qu'il ne (neiger) ___.",
+        "answer": ["neige"],
+        "en": "We'll leave tomorrow morning, unless it snows.",
+        "note": "À moins que takes the subjunctive."
+      },
+      {
+        "prompt": "Pourvu que le train (ne pas / avoir) ___ de retard !",
+        "answer": ["n'ait pas"],
+        "en": "Let's hope the train isn't late!",
+        "note": "Pourvu que takes the subjunctive, and ne ... pas goes around the verb."
+      },
+      {
+        "prompt": "Je te le répète afin que tu le (savoir) ___.",
+        "answer": ["saches"],
+        "en": "I'm telling you again so that you know.",
+        "note": "Afin que takes the subjunctive, and savoir is irregular in the subjunctive."
+      },
+      {
+        "prompt": "On ira au restaurant, sauf si tu (préférer) ___ rester ici.",
+        "answer": ["préfères"],
+        "en": "We'll go to the restaurant, unless you'd rather stay here.",
+        "note": "Sauf si takes the indicative present."
+      },
+      {
+        "prompt": "Je chuchote de peur que les voisins ne m'(entendre) ___.",
+        "answer": ["entendent"],
+        "en": "I'm whispering for fear the neighbours might hear me.",
+        "note": "De peur que takes the subjunctive."
+      },
+      {
+        "prompt": "Range ta chambre de sorte qu'on (pouvoir) ___ marcher.",
+        "answer": ["puisse"],
+        "en": "Tidy your room so that we can walk in it.",
+        "note": "De sorte que expressing an aim takes the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the connector in brackets.",
+    "items": [
+      {
+        "prompt": "Je travaille dur. Je veux réussir. (pour)",
+        "answer": ["Je travaille dur pour réussir."],
+        "en": "I work hard to succeed.",
+        "note": "With the same subject, pour is followed by an infinitive."
+      },
+      {
+        "prompt": "Je répète. Tu dois comprendre. (pour que)",
+        "answer": ["Je répète pour que tu comprennes."],
+        "en": "I'm repeating so that you understand.",
+        "note": "With two different subjects, pour que is followed by the subjunctive."
+      },
+      {
+        "prompt": "Il prend un parapluie. Il pleuvra peut-être. (au cas où)",
+        "answer": ["Il prend un parapluie au cas où il pleuvrait."],
+        "en": "He's taking an umbrella in case it rains.",
+        "note": "Au cas où is followed by the conditionnel."
+      },
+      {
+        "prompt": "Tu peux venir si tu es discret. (à condition de)",
+        "answer": ["Tu peux venir à condition d'être discret."],
+        "en": "You can come on condition that you're discreet.",
+        "note": "À condition de takes an infinitive, and de elides before a vowel."
+      },
+      {
+        "prompt": "Tu peux venir si tes parents sont d'accord. (à condition que)",
+        "answer": ["Tu peux venir à condition que tes parents soient d'accord."],
+        "en": "You can come on condition that your parents agree.",
+        "note": "À condition que, with a different subject, takes the subjunctive."
+      },
+      {
+        "prompt": "Nous ferons une randonnée sauf s'il pleut. (à moins que)",
+        "answer": ["Nous ferons une randonnée à moins qu'il ne pleuve.", "Nous ferons une randonnée à moins qu'il pleuve."],
+        "en": "We'll go for a hike unless it rains.",
+        "note": "À moins que takes the subjunctive, while sauf si takes the indicative."
+      },
+      {
+        "prompt": "S'il y a un problème, appelez le gardien. (en cas de)",
+        "answer": ["En cas de problème, appelez le gardien.", "Appelez le gardien en cas de problème."],
+        "en": "If there's a problem, call the caretaker.",
+        "note": "En cas de is followed directly by a noun, with no article."
+      },
+      {
+        "prompt": "Elle ne dit rien parce qu'elle a peur de se tromper. (de peur de)",
+        "answer": ["Elle ne dit rien de peur de se tromper."],
+        "en": "She says nothing for fear of getting it wrong.",
+        "note": "De peur de, with the same subject, takes an infinitive."
+      },
+      {
+        "prompt": "Je t'écris. Tu ne dois pas t'inquiéter. (afin que)",
+        "answer": ["Je t'écris afin que tu ne t'inquiètes pas."],
+        "en": "I'm writing to you so that you don't worry.",
+        "note": "Afin que takes the subjunctive, and ne ... pas goes around the reflexive verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je te le dis pour que tu sais la vérité.",
+        "answer": ["Je te le dis pour que tu saches la vérité."],
+        "en": "I'm telling you so that you know the truth.",
+        "note": "Pour que is always followed by the subjunctive."
+      },
+      {
+        "prompt": "Au cas où il pleuvra, on restera à la maison.",
+        "answer": ["Au cas où il pleuvrait, on restera à la maison."],
+        "en": "In case it rains, we'll stay at home.",
+        "note": "Au cas où takes the conditionnel, never the future."
+      },
+      {
+        "prompt": "Elle travaille dur pour qu'elle réussisse.",
+        "answer": ["Elle travaille dur pour réussir."],
+        "en": "She works hard to succeed.",
+        "note": "When the subject is the same, use pour + infinitive, not pour que."
+      },
+      {
+        "prompt": "Au cas de panne, restez calmes.",
+        "answer": ["En cas de panne, restez calmes."],
+        "en": "In case of a breakdown, stay calm.",
+        "note": "Before a noun, in case of is en cas de; au cas où introduces a clause."
+      },
+      {
+        "prompt": "Nous sortirons à moins qu'il pleut.",
+        "answer": ["Nous sortirons à moins qu'il pleuve.", "Nous sortirons à moins qu'il ne pleuve."],
+        "en": "We'll go out unless it rains.",
+        "note": "À moins que is followed by the subjunctive."
+      },
+      {
+        "prompt": "Pourvu qu'il fait beau samedi !",
+        "answer": ["Pourvu qu'il fasse beau samedi !"],
+        "en": "Let's hope it's nice on Saturday!",
+        "note": "Pourvu que is followed by the subjunctive."
+      },
+      {
+        "prompt": "Je resterai, sauf si tu préférerais partir.",
+        "answer": ["Je resterai, sauf si tu préfères partir."],
+        "en": "I'll stay, unless you'd rather leave.",
+        "note": "Like si, sauf si is never followed by the conditionnel."
+      },
+      {
+        "prompt": "Mets ton manteau, sauf tu auras froid.",
+        "answer": ["Mets ton manteau, sinon tu auras froid."],
+        "en": "Put your coat on, otherwise you'll be cold.",
+        "note": "To say what happens if the advice isn't followed, use the word for otherwise."
+      },
+      {
+        "prompt": "Je te donne une clé afin que tu peux entrer.",
+        "answer": ["Je te donne une clé afin que tu puisses entrer."],
+        "en": "I'm giving you a key so that you can get in.",
+        "note": "Afin que is followed by the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I'm saving money to buy a house.",
+        "answer": [
+          "J'économise pour acheter une maison.",
+          "J'économise afin d'acheter une maison.",
+          "J'économise de l'argent pour acheter une maison.",
+          "J'économise de l'argent afin d'acheter une maison.",
+          "Je mets de l'argent de côté pour acheter une maison.",
+          "Je mets de l'argent de côté afin d'acheter une maison."
+        ],
+        "note": "Same subject: pour or afin de + infinitive."
+      },
+      {
+        "prompt": "I'm speaking slowly so that you understand.",
+        "answer": [
+          "Je parle lentement pour que tu comprennes.",
+          "Je parle lentement afin que tu comprennes.",
+          "Je parle lentement pour que vous compreniez.",
+          "Je parle lentement afin que vous compreniez."
+        ],
+        "note": "Different subjects: pour que or afin que + subjunctive."
+      },
+      {
+        "prompt": "Take an umbrella in case it rains.",
+        "answer": [
+          "Prends un parapluie au cas où il pleuvrait.",
+          "Prenez un parapluie au cas où il pleuvrait."
+        ],
+        "note": "In case + clause is au cas où + conditionnel."
+      },
+      {
+        "prompt": "You can go out provided you come home before midnight.",
+        "answer": [
+          "Tu peux sortir à condition de rentrer avant minuit.",
+          "Tu peux sortir à condition que tu rentres avant minuit.",
+          "Tu peux sortir pourvu que tu rentres avant minuit.",
+          "Vous pouvez sortir à condition de rentrer avant minuit.",
+          "Vous pouvez sortir à condition que vous rentriez avant minuit.",
+          "Vous pouvez sortir pourvu que vous rentriez avant minuit."
+        ],
+        "note": "Provided is à condition de + infinitive, or à condition que / pourvu que + subjunctive."
+      },
+      {
+        "prompt": "In case of emergency, call this number.",
+        "answer": [
+          "En cas d'urgence, appelez ce numéro.",
+          "En cas d'urgence, appelle ce numéro.",
+          "Appelez ce numéro en cas d'urgence.",
+          "Appelle ce numéro en cas d'urgence."
+        ],
+        "note": "In case of + noun is en cas de + noun, with no article."
+      },
+      {
+        "prompt": "Hurry up, otherwise we'll be late.",
+        "answer": [
+          "Dépêche-toi, sinon nous serons en retard.",
+          "Dépêche-toi, sinon on sera en retard.",
+          "Dépêchez-vous, sinon nous serons en retard.",
+          "Dépêchez-vous, sinon on sera en retard.",
+          "Dépêche-toi, sinon on va être en retard.",
+          "Dépêchez-vous, sinon on va être en retard."
+        ],
+        "note": "Otherwise is sinon, followed by a full clause."
+      },
+      {
+        "prompt": "We'll go to the beach unless it's cold.",
+        "answer": [
+          "Nous irons à la plage à moins qu'il ne fasse froid.",
+          "Nous irons à la plage à moins qu'il fasse froid.",
+          "On ira à la plage à moins qu'il ne fasse froid.",
+          "On ira à la plage à moins qu'il fasse froid.",
+          "Nous irons à la plage sauf s'il fait froid.",
+          "On ira à la plage sauf s'il fait froid."
+        ],
+        "note": "Unless is à moins que + subjunctive, or sauf si + indicative."
+      },
+      {
+        "prompt": "Let's hope it's nice tomorrow!",
+        "answer": [
+          "Pourvu qu'il fasse beau demain !",
+          "Pourvu qu'il fasse beau temps demain !"
+        ],
+        "note": "Pourvu que on its own expresses a hope and takes the subjunctive."
+      }
+    ]
+  }
+]

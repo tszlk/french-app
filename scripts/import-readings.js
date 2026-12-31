@@ -4,6 +4,7 @@ import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import { loadConfig } from '../server/config.js';
 import { createPool, ensureDatabase, maskUrl, migrate } from '../server/db.js';
+import { parseLexiqueGenders, saveWordGenders } from '../server/genders.js';
 import { downloadOnce } from '../server/importers.js';
 import { loadLemmatizer, parseLexiqueForms, resetLemmatizer, saveWordForms } from '../server/readings/lemmas.js';
 import {
@@ -59,8 +60,10 @@ try {
 
   const { file, downloaded } = await downloadOnce(LEXIQUE_URL, DATA_DIR, { fetchImpl: withUserAgent(fetch) });
   console.log(`${downloaded ? 'Downloaded' : 'Using existing'} ${file}`);
-  const saved = await saveWordForms(pool, parseLexiqueForms(await readFile(file, 'utf8')));
+  const lexique = await readFile(file, 'utf8');
+  const saved = await saveWordForms(pool, parseLexiqueForms(lexique));
   console.log(`Base words: ${saved.forms} word forms, ${saved.lemmas} lemmas.`);
+  console.log(`Word genders: ${await saveWordGenders(pool, parseLexiqueGenders(lexique))} word forms.`);
   resetLemmatizer();
   const lz = await loadLemmatizer(pool);
 

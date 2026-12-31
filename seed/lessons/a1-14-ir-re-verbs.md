@@ -1,7 +1,7 @@
 ---
 level: A1
 unit: 18
-order: 14
+order: 23
 title: Regular -ir and -re verbs
 ---
 # -ir verbs (finir) and -re verbs (vendre)

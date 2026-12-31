@@ -1,0 +1,77 @@
+[
+{"type":"fill","level":1,"instruction":"Complete each sentence with the verb in the passé simple.","items":[
+{"prompt":"Victor Hugo ___ en 1802. (naître, passé simple)","answer":["naquit"],"en":"Victor Hugo was born in 1802.","note":"Naître has an irregular passé simple stem: naqu- with the -i endings."},
+{"prompt":"Le prince ___ la princesse dans toute la forêt. (chercher, passé simple)","answer":["chercha"],"en":"The prince looked for the princess all over the forest.","note":"Every -er verb takes -a in the il/elle form of the passé simple."},
+{"prompt":"Les soldats ___ la ville au petit matin. (quitter, passé simple)","answer":["quittèrent"],"en":"The soldiers left the town at dawn.","note":"Every -er verb takes -èrent in the ils/elles form of the passé simple."},
+{"prompt":"Soudain, elle ___ un bruit étrange. (entendre, passé simple)","answer":["entendit"],"en":"Suddenly, she heard a strange noise.","note":"Regular -re verbs take the -i endings: -it with il/elle."},
+{"prompt":"Ils ___ leur repas en silence. (finir, passé simple)","answer":["finirent"],"en":"They finished their meal in silence.","note":"Regular -ir verbs take -irent with ils/elles."},
+{"prompt":"Ce ___ une soirée inoubliable. (être, passé simple)","answer":["fut"],"en":"It was an unforgettable evening.","note":"Être has the passé simple stem f-: il fut, ils furent."},
+{"prompt":"Le vieil homme ___ très peur. (avoir, passé simple)","answer":["eut"],"en":"The old man was very frightened.","note":"Avoir has the passé simple stem e- with the -u endings."},
+{"prompt":"Elle ___ un long voyage en Italie. (faire, passé simple)","answer":["fit"],"en":"She went on a long journey to Italy.","note":"Faire has the short passé simple stem f- with the -i endings."},
+{"prompt":"Ils ___ un loup au bord du chemin. (voir, passé simple)","answer":["virent"],"en":"They saw a wolf at the side of the path.","note":"Voir has the passé simple stem v- with the -i endings."},
+{"prompt":"Le docteur ___ son chapeau et sortit. (prendre, passé simple)","answer":["prit"],"en":"The doctor took his hat and went out.","note":"Prendre has the short passé simple stem pr- with the -i endings."},
+{"prompt":"Les enfants ___ la vérité à leur mère. (dire, passé simple)","answer":["dirent"],"en":"The children told their mother the truth.","note":"Dire takes the -i endings; only the plural form looks different from the present."},
+{"prompt":"Personne ne ___ répondre. (pouvoir, passé simple)","answer":["put"],"en":"Nobody was able to answer.","note":"Pouvoir is a -u verb in the passé simple, with the short stem p-."},
+{"prompt":"Elle ___ la lettre dans un tiroir. (mettre, passé simple)","answer":["mit"],"en":"She put the letter in a drawer.","note":"Mettre has the short passé simple stem m- with the -i endings."},
+{"prompt":"Mes ancêtres ___ dans ce village pendant deux siècles. (vivre, passé simple)","answer":["vécurent"],"en":"My ancestors lived in this village for two centuries.","note":"Vivre has the passé simple stem véc- with the -u endings."},
+{"prompt":"Nous ___ tard ce soir-là. (arriver, passé simple)","answer":["arrivâmes"],"en":"We arrived late that evening.","note":"With nous, -er verbs take -âmes, with a circumflex."},
+{"prompt":"Le lendemain, ils ___ chercher le médecin. (venir, passé simple)","answer":["vinrent"],"en":"The next day, they came to fetch the doctor.","note":"Venir has the passé simple stem vin-: il vint, ils vinrent."},
+{"prompt":"Il ___ à pleuvoir vers midi. (commencer, passé simple)","answer":["commença"],"en":"It began to rain around midday.","note":"Commencer needs ç before a to keep the soft sound."},
+{"prompt":"Le roi ___ en 1715. (mourir, passé simple)","answer":["mourut"],"en":"The king died in 1715.","note":"Mourir takes the -u endings in the passé simple."}
+]},
+{"type":"choice","level":1,"instruction":"Choose the passé composé form that means the same as the passé simple.","items":[
+{"prompt":"Elle naquit à Paris. → Elle ___ à Paris.","options":["est née","était née","naissait"],"answer":["est née"],"en":"She was born in Paris.","note":"Naquit comes from naître, which takes être in the passé composé."},
+{"prompt":"Ils eurent de la chance. → Ils ___ de la chance.","options":["ont eu","ont été","avaient"],"answer":["ont eu"],"en":"They were lucky.","note":"Eut / eurent come from avoir, not être."},
+{"prompt":"Il vit la mer pour la première fois. → Il ___ la mer pour la première fois.","options":["a vécu","a vu","voyait"],"answer":["a vu"],"en":"He saw the sea for the first time.","note":"Vit with a direct object here is the passé simple of voir."},
+{"prompt":"Elle vécut cent ans. → Elle ___ cent ans.","options":["a vu","a vécu","vivait"],"answer":["a vécu"],"en":"She lived to a hundred.","note":"Vécut is the passé simple of vivre."},
+{"prompt":"Ils firent la paix. → Ils ___ la paix.","options":["ont fait","ont fini","faisaient"],"answer":["ont fait"],"en":"They made peace.","note":"Firent comes from faire; finir would give finirent."},
+{"prompt":"Le roi mourut en 1715. → Le roi ___ en 1715.","options":["est mort","mourait","a mouru"],"answer":["est mort"],"en":"The king died in 1715.","note":"Mourir takes être in the passé composé, with the irregular participle mort."},
+{"prompt":"Elles furent surprises. → Elles ___ surprises.","options":["ont été","avaient","étaient"],"answer":["ont été"],"en":"They were surprised.","note":"Fut / furent come from être; a completed past state matches the passé composé."},
+{"prompt":"Il sut la réponse le lendemain. → Il ___ la réponse le lendemain.","options":["a su","a été","savait"],"answer":["a su"],"en":"He found out the answer the next day.","note":"Sut is the passé simple of savoir, a -u verb."},
+{"prompt":"Ils prirent la route. → Ils ___ la route.","options":["ont pris","ont pu","prenaient"],"answer":["ont pris"],"en":"They set off.","note":"Prirent comes from prendre; pouvoir would give purent."}
+]},
+{"type":"conjugate","level":2,"instruction":"Write the verb in the passé simple (events) or the imparfait (background).","items":[
+{"prompt":"Il (faire) ___ nuit quand le train arriva.","answer":["faisait"],"en":"It was dark when the train arrived.","note":"Background and descriptions in a story take the imparfait."},
+{"prompt":"Elle lisait tranquillement quand le téléphone (sonner) ___.","answer":["sonna"],"en":"She was reading quietly when the phone rang.","note":"A single event interrupting the background takes the passé simple."},
+{"prompt":"Tout à coup, la porte (s'ouvrir) ___.","answer":["s'ouvrit"],"en":"Suddenly, the door opened.","note":"A sudden event takes the passé simple; ouvrir takes the -i endings."},
+{"prompt":"Le château (être) ___ immense et silencieux.","answer":["était"],"en":"The castle was huge and silent.","note":"A description in a story takes the imparfait."},
+{"prompt":"Chaque matin, le vieux pêcheur (partir) ___ avant l'aube.","answer":["partait"],"en":"Every morning, the old fisherman left before dawn.","note":"A repeated habit in a story takes the imparfait."},
+{"prompt":"Un jour, il (rencontrer) ___ une jeune femme sur le port.","answer":["rencontra"],"en":"One day, he met a young woman at the harbour.","note":"Un jour introduces a single event, which takes the passé simple."},
+{"prompt":"Ils (marcher) ___ depuis des heures quand ils virent enfin le village.","answer":["marchaient"],"en":"They had been walking for hours when they finally saw the village.","note":"An action already in progress when something happens takes the imparfait."},
+{"prompt":"Ce soir-là, elle (prendre) ___ une décision importante.","answer":["prit"],"en":"That evening, she made an important decision.","note":"A one-off event at a given moment takes the passé simple."},
+{"prompt":"Les enfants dormaient déjà quand leur père (rentrer) ___.","answer":["rentra"],"en":"The children were already asleep when their father came home.","note":"The event that happens against the background takes the passé simple."}
+]},
+{"type":"transform","level":2,"instruction":"Rewrite each sentence in the passé simple.","items":[
+{"prompt":"Il est entré sans frapper.","answer":["Il entra sans frapper."],"en":"He came in without knocking.","note":"-er verbs take -a with il/elle, and the passé simple needs no auxiliary."},
+{"prompt":"Ils ont choisi la route la plus courte.","answer":["Ils choisirent la route la plus courte."],"en":"They chose the shortest route.","note":"-ir verbs take -irent with ils/elles."},
+{"prompt":"Elle a mis son manteau.","answer":["Elle mit son manteau."],"en":"She put on her coat.","note":"Mettre has the short passé simple stem m- with the -i endings."},
+{"prompt":"Les invités sont partis à minuit.","answer":["Les invités partirent à minuit."],"en":"The guests left at midnight.","note":"Partir takes the -i endings; there is no participle agreement because there is no participle."},
+{"prompt":"Elle a écrit une longue lettre.","answer":["Elle écrivit une longue lettre."],"en":"She wrote a long letter.","note":"Écrire uses the stem écriv- with the -i endings."},
+{"prompt":"Ils sont venus nous voir.","answer":["Ils vinrent nous voir."],"en":"They came to see us.","note":"Venir has the passé simple stem vin-, and the plural is -rent."},
+{"prompt":"Le jeune homme a voulu partir.","answer":["Le jeune homme voulut partir."],"en":"The young man wanted to leave.","note":"Vouloir is a -u verb in the passé simple."},
+{"prompt":"Elles ont été très heureuses.","answer":["Elles furent très heureuses."],"en":"They were very happy.","note":"Être has the passé simple stem f- with the -u endings."},
+{"prompt":"Il a commencé à neiger.","answer":["Il commença à neiger."],"en":"It began to snow.","note":"Commencer takes ç before a in the passé simple."}
+]},
+{"type":"fix","level":3,"instruction":"Each sentence has one wrong passé simple form. Write the corrected sentence.","items":[
+{"prompt":"Le vieux roi moura en hiver.","answer":["Le vieux roi mourut en hiver."],"en":"The old king died in winter.","note":"Mourir takes the -u endings in the passé simple."},
+{"prompt":"Ils parlairent toute la nuit.","answer":["Ils parlèrent toute la nuit."],"en":"They talked all night.","note":"The ils/elles ending of -er verbs is -èrent."},
+{"prompt":"Elle naissa en 1900.","answer":["Elle naquit en 1900."],"en":"She was born in 1900.","note":"Naître is irregular in the passé simple: it uses the stem naqu-."},
+{"prompt":"Ils vienrent nous chercher à la gare.","answer":["Ils vinrent nous chercher à la gare."],"en":"They came to pick us up at the station.","note":"Venir uses the stem vin- in the passé simple."},
+{"prompt":"Il prena son sac et partit.","answer":["Il prit son sac et partit."],"en":"He took his bag and left.","note":"Prendre is not an -er verb: it takes the short stem pr- and the -i endings."},
+{"prompt":"Les soldats fut blessés.","answer":["Les soldats furent blessés."],"en":"The soldiers were wounded.","note":"A plural subject needs the ils form of être in the passé simple."},
+{"prompt":"Il voya la lumière au loin.","answer":["Il vit la lumière au loin."],"en":"He saw the light in the distance.","note":"Voir is irregular: v- with the -i endings."},
+{"prompt":"Ils mangèrent et buvèrent beaucoup.","answer":["Ils mangèrent et burent beaucoup."],"en":"They ate and drank a lot.","note":"Boire is a -u verb in the passé simple, with the short stem b-."},
+{"prompt":"Elle commenca à chanter.","answer":["Elle commença à chanter."],"en":"She began to sing.","note":"A -cer verb needs ç before a to keep the soft sound."}
+]},
+{"type":"transform","level":3,"instruction":"Rewrite each sentence in the passé composé, as you would when telling the story aloud.","items":[
+{"prompt":"Ils arrivèrent à l'aube.","answer":["Ils sont arrivés à l'aube."],"en":"They arrived at dawn.","note":"Arriver takes être in the passé composé, so the participle agrees with the subject."},
+{"prompt":"Elle fit ses valises.","answer":["Elle a fait ses valises."],"en":"She packed her bags.","note":"Fit is the passé simple of faire, which takes avoir."},
+{"prompt":"Ils eurent trois enfants.","answer":["Ils ont eu trois enfants."],"en":"They had three children.","note":"Eurent is the passé simple of avoir."},
+{"prompt":"La reine mourut à quatre-vingts ans.","answer":["La reine est morte à quatre-vingts ans."],"en":"The queen died at eighty.","note":"Mourir takes être, and its participle mort agrees with a feminine subject."},
+{"prompt":"Il dit adieu à sa famille.","answer":["Il a dit adieu à sa famille."],"en":"He said goodbye to his family.","note":"Il dit can be present or passé simple; in a story it is a completed event."},
+{"prompt":"Les deux amis se battirent en duel.","answer":["Les deux amis se sont battus en duel."],"en":"The two friends fought a duel.","note":"Reflexive verbs take être in the passé composé, and the participle agrees here."},
+{"prompt":"Elle vint seule.","answer":["Elle est venue seule."],"en":"She came alone.","note":"Vint is the passé simple of venir, which takes être."},
+{"prompt":"Ils vécurent heureux.","answer":["Ils ont vécu heureux."],"en":"They lived happily.","note":"Vécurent is the passé simple of vivre, which takes avoir."},
+{"prompt":"Il fut élu président.","answer":["Il a été élu président."],"en":"He was elected president.","note":"Fut is the passé simple of être; a passive keeps its participle."}
+]}
+]

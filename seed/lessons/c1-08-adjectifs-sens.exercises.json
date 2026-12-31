@@ -1,0 +1,635 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the noun and the adjective in the right order for the meaning, with the right agreement.",
+    "items": [
+      {
+        "prompt": "Hier soir, j'ai dîné avec une ___ du lycée. (ancien / camarade)",
+        "answer": [
+          "ancienne camarade"
+        ],
+        "en": "Last night I had dinner with a former schoolmate.",
+        "note": "Ancien before the noun means former; after it, it means old or antique."
+      },
+      {
+        "prompt": "Ils ont acheté une ___ pleine de charme, construite en 1650. (ancien / ferme)",
+        "answer": [
+          "ferme ancienne"
+        ],
+        "en": "They bought a charming old farmhouse, built in 1650.",
+        "note": "Ancien after the noun means old, from long ago."
+      },
+      {
+        "prompt": "« Mes ___ , merci d'être venus ce soir. » (cher / amis)",
+        "answer": [
+          "chers amis"
+        ],
+        "en": "\"My dear friends, thank you for coming tonight.\"",
+        "note": "Cher before the noun means dear; after it, it means expensive."
+      },
+      {
+        "prompt": "À dix-huit ans, elle avait déjà sa ___ . (propre / voiture)",
+        "answer": [
+          "propre voiture"
+        ],
+        "en": "At eighteen she already had her own car.",
+        "note": "Propre before the noun means own; after it, it means clean."
+      },
+      {
+        "prompt": "Mets une ___ , celle-ci est tachée. (propre / chemise)",
+        "answer": [
+          "chemise propre"
+        ],
+        "en": "Put on a clean shirt, this one is stained.",
+        "note": "Propre after the noun has its literal meaning: clean."
+      },
+      {
+        "prompt": "Pour beaucoup de Français, de Gaulle reste un ___ de l'histoire. (grand / homme)",
+        "answer": [
+          "grand homme"
+        ],
+        "en": "For many French people, de Gaulle remains a great man of history.",
+        "note": "Grand before homme means great, important."
+      },
+      {
+        "prompt": "Mon frère mesure deux mètres : c'est un ___ . (grand / homme)",
+        "answer": [
+          "homme grand"
+        ],
+        "en": "My brother is two metres tall: he's a tall man.",
+        "note": "Grand after homme describes height."
+      },
+      {
+        "prompt": "Le ___ ! Il a perdu ses clés et son portefeuille. (pauvre / homme)",
+        "answer": [
+          "pauvre homme"
+        ],
+        "en": "The poor man! He's lost his keys and his wallet.",
+        "note": "Pauvre before the noun expresses pity: unfortunate."
+      },
+      {
+        "prompt": "Cette association aide les ___ du quartier. (pauvre / familles)",
+        "answer": [
+          "familles pauvres"
+        ],
+        "en": "This charity helps the poor families in the area.",
+        "note": "Pauvre after the noun means without money."
+      },
+      {
+        "prompt": "Tu es la ___ qui m'a aidé. (seul / personne)",
+        "answer": [
+          "seule personne"
+        ],
+        "en": "You're the only person who helped me.",
+        "note": "Seul before the noun means only."
+      },
+      {
+        "prompt": "Elle n'avait ni famille ni amis : c'était une ___ . (seul / femme)",
+        "answer": [
+          "femme seule"
+        ],
+        "en": "She had no family and no friends: she was a lonely woman.",
+        "note": "Seul after the noun means alone, lonely."
+      },
+      {
+        "prompt": "Nous sommes nés le ___ , à une heure d'intervalle. (même / jour)",
+        "answer": [
+          "même jour"
+        ],
+        "en": "We were born on the same day, an hour apart.",
+        "note": "Même before the noun means same; after it, it means very or even."
+      },
+      {
+        "prompt": "C'était le ___ des vacances, tout le monde était triste. (dernier / jour)",
+        "answer": [
+          "dernier jour"
+        ],
+        "en": "It was the last day of the holidays; everyone was sad.",
+        "note": "Dernier before the noun means the last in a series."
+      },
+      {
+        "prompt": "La ___ , il a plu tous les jours. (dernier / semaine)",
+        "answer": [
+          "semaine dernière"
+        ],
+        "en": "Last week it rained every day.",
+        "note": "After a unit of time, dernier means the one just past."
+      },
+      {
+        "prompt": "Nous partons en vacances le ___ . (prochain / mois)",
+        "answer": [
+          "mois prochain"
+        ],
+        "en": "We're going on holiday next month.",
+        "note": "After a unit of time, prochain means the coming one, counted from now."
+      },
+      {
+        "prompt": "C'est un ___ qui pose sans cesse des questions. (curieux / enfant)",
+        "answer": [
+          "enfant curieux"
+        ],
+        "en": "He's an inquisitive child who never stops asking questions.",
+        "note": "Curieux after the noun means inquisitive; before it, it means odd."
+      },
+      {
+        "prompt": "Je ne suis qu'un ___ , je ne décide rien. (simple / employé)",
+        "answer": [
+          "simple employé"
+        ],
+        "en": "I'm just an ordinary employee; I don't decide anything.",
+        "note": "Simple before the noun means mere, just."
+      },
+      {
+        "prompt": "Ce n'est pas un roman, c'est une ___ . (vrai / histoire)",
+        "answer": [
+          "histoire vraie"
+        ],
+        "en": "It's not a novel, it's a true story.",
+        "note": "Vrai after the noun means true, not invented."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the phrase that gives the meaning in brackets.",
+    "items": [
+      {
+        "prompt": "Mon ___ m'a écrit. (former teacher)",
+        "options": [
+          "ancien professeur",
+          "professeur ancien"
+        ],
+        "answer": [
+          "ancien professeur"
+        ],
+        "en": "My former teacher wrote to me.",
+        "note": "Ancien before the noun means former; after it, old."
+      },
+      {
+        "prompt": "Il a toujours été ___ . (a man with no money)",
+        "options": [
+          "un pauvre homme",
+          "un homme pauvre"
+        ],
+        "answer": [
+          "un homme pauvre"
+        ],
+        "en": "He has always been a poor man.",
+        "note": "Pauvre after the noun has its literal meaning."
+      },
+      {
+        "prompt": "___ ne m'a pas cru. (my own sister)",
+        "options": [
+          "Ma propre sœur",
+          "Ma sœur propre"
+        ],
+        "answer": [
+          "Ma propre sœur"
+        ],
+        "en": "My own sister didn't believe me.",
+        "note": "Propre before the noun means own."
+      },
+      {
+        "prompt": "Le facteur ? C'est ___ . (a decent, kind man)",
+        "options": [
+          "un brave homme",
+          "un homme brave"
+        ],
+        "answer": [
+          "un brave homme"
+        ],
+        "en": "The postman? He's a decent man.",
+        "note": "Brave before the noun means good, decent; after it, courageous."
+      },
+      {
+        "prompt": "Le pompier qui a sauvé l'enfant est ___ . (a courageous man)",
+        "options": [
+          "un brave homme",
+          "un homme brave"
+        ],
+        "answer": [
+          "un homme brave"
+        ],
+        "en": "The firefighter who saved the child is a brave man.",
+        "note": "Brave after the noun keeps its literal meaning: courageous."
+      },
+      {
+        "prompt": "Elle a ___ . (a certain kind of charm)",
+        "options": [
+          "un certain charme",
+          "un charme certain"
+        ],
+        "answer": [
+          "un certain charme"
+        ],
+        "en": "She has a certain charm.",
+        "note": "Certain before the noun means some, a certain."
+      },
+      {
+        "prompt": "Avec ce score, c'est ___ . (a sure victory)",
+        "options": [
+          "une certaine victoire",
+          "une victoire certaine"
+        ],
+        "answer": [
+          "une victoire certaine"
+        ],
+        "en": "With this score, it's a sure victory.",
+        "note": "Certain after the noun means sure, beyond doubt."
+      },
+      {
+        "prompt": "Méfie-toi de lui, c'est ___ . (a nasty guy)",
+        "options": [
+          "un sale type",
+          "un type sale"
+        ],
+        "answer": [
+          "un sale type"
+        ],
+        "en": "Watch out for him, he's a nasty guy.",
+        "note": "Sale before the noun means nasty; after it, dirty."
+      },
+      {
+        "prompt": "___ ont compris la blague. (even the children)",
+        "options": [
+          "Les mêmes enfants",
+          "Les enfants mêmes"
+        ],
+        "answer": [
+          "Les enfants mêmes"
+        ],
+        "en": "Even the children got the joke.",
+        "note": "Même after the noun means even or themselves."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Move the adjective to give the meaning in brackets.",
+    "items": [
+      {
+        "prompt": "C'est un grand homme. (he is tall)",
+        "answer": [
+          "C'est un homme grand."
+        ],
+        "en": "He's a tall man.",
+        "note": "Grand after homme refers to height."
+      },
+      {
+        "prompt": "Ils vivent dans une ancienne église. (it is very old)",
+        "answer": [
+          "Ils vivent dans une église ancienne."
+        ],
+        "en": "They live in an old church.",
+        "note": "Ancien after the noun means old; before it, former."
+      },
+      {
+        "prompt": "Elle porte sa propre robe. (it is clean)",
+        "answer": [
+          "Elle porte sa robe propre."
+        ],
+        "en": "She's wearing her clean dress.",
+        "note": "Propre after the noun means clean."
+      },
+      {
+        "prompt": "C'est une femme pauvre. (she is unfortunate)",
+        "answer": [
+          "C'est une pauvre femme."
+        ],
+        "en": "She's a poor woman (to be pitied).",
+        "note": "Pauvre before the noun expresses pity."
+      },
+      {
+        "prompt": "C'est un homme brave. (he is kind and decent)",
+        "answer": [
+          "C'est un brave homme."
+        ],
+        "en": "He's a decent man.",
+        "note": "Brave before the noun means good, decent; after it, courageous."
+      },
+      {
+        "prompt": "C'est un employé simple. (he is only an employee)",
+        "answer": [
+          "C'est un simple employé."
+        ],
+        "en": "He's just an employee.",
+        "note": "Simple before the noun means mere."
+      },
+      {
+        "prompt": "Je l'ai vu le même jour. (that very day)",
+        "answer": [
+          "Je l'ai vu le jour même."
+        ],
+        "en": "I saw him that very day.",
+        "note": "Même after the noun stresses it: that very."
+      },
+      {
+        "prompt": "C'est une vraie histoire. (it is not invented)",
+        "answer": [
+          "C'est une histoire vraie."
+        ],
+        "en": "It's a true story.",
+        "note": "Vrai after the noun means true, factual."
+      },
+      {
+        "prompt": "Un homme seul attendait le bus. (just one man)",
+        "answer": [
+          "Un seul homme attendait le bus."
+        ],
+        "en": "Only one man was waiting for the bus.",
+        "note": "Seul before the noun means a single, only one."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a noun phrase.",
+    "items": [
+      {
+        "prompt": "noir / un / chat / petit",
+        "options": [
+          "noir",
+          "un",
+          "chat",
+          "petit"
+        ],
+        "answer": [
+          "un petit chat noir"
+        ],
+        "en": "a little black cat",
+        "note": "Each adjective keeps its usual place: short ones before, colours after."
+      },
+      {
+        "prompt": "premiers / jours / deux / les",
+        "options": [
+          "premiers",
+          "jours",
+          "deux",
+          "les"
+        ],
+        "answer": [
+          "les deux premiers jours"
+        ],
+        "en": "the first two days",
+        "note": "Numbers come before premier and dernier."
+      },
+      {
+        "prompt": "dernières / les / semaines / trois",
+        "options": [
+          "dernières",
+          "les",
+          "semaines",
+          "trois"
+        ],
+        "answer": [
+          "les trois dernières semaines"
+        ],
+        "en": "the last three weeks",
+        "note": "Numbers come before dernier."
+      },
+      {
+        "prompt": "blanche / maison / jolie / une",
+        "options": [
+          "blanche",
+          "maison",
+          "jolie",
+          "une"
+        ],
+        "answer": [
+          "une jolie maison blanche"
+        ],
+        "en": "a pretty white house",
+        "note": "Joli goes before the noun and colours after it."
+      },
+      {
+        "prompt": "grave / crise / une / économique",
+        "options": [
+          "grave",
+          "crise",
+          "une",
+          "économique"
+        ],
+        "answer": [
+          "une crise économique grave",
+          "une grave crise économique"
+        ],
+        "en": "a serious economic crisis",
+        "note": "A classifying adjective like économique stays right next to the noun."
+      },
+      {
+        "prompt": "film / allemand / un / vieux",
+        "options": [
+          "film",
+          "allemand",
+          "un",
+          "vieux"
+        ],
+        "answer": [
+          "un vieux film allemand"
+        ],
+        "en": "an old German film",
+        "note": "Vieux goes before the noun and nationality after it."
+      },
+      {
+        "prompt": "drôle / femme / et / une / intelligente",
+        "options": [
+          "drôle",
+          "femme",
+          "et",
+          "une",
+          "intelligente"
+        ],
+        "answer": [
+          "une femme intelligente et drôle",
+          "une femme drôle et intelligente"
+        ],
+        "en": "an intelligent, funny woman",
+        "note": "Two descriptive adjectives after the noun are joined with et."
+      },
+      {
+        "prompt": "autres / nos / amis / deux",
+        "options": [
+          "autres",
+          "nos",
+          "amis",
+          "deux"
+        ],
+        "answer": [
+          "nos deux autres amis"
+        ],
+        "en": "our two other friends",
+        "note": "Numbers come before autre."
+      },
+      {
+        "prompt": "ciel / bleu / un / grand",
+        "options": [
+          "ciel",
+          "bleu",
+          "un",
+          "grand"
+        ],
+        "answer": [
+          "un grand ciel bleu"
+        ],
+        "en": "a big blue sky",
+        "note": "Grand goes before the noun and colours after it."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the position of an adjective. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "C'est mon élève ancien : je lui ai fait cours en 2015.",
+        "answer": [
+          "C'est mon ancien élève : je lui ai fait cours en 2015."
+        ],
+        "en": "He's my former pupil: I taught him in 2015.",
+        "note": "Ancien meaning former goes before the noun."
+      },
+      {
+        "prompt": "Nous partons en vacances la prochaine semaine.",
+        "answer": [
+          "Nous partons en vacances la semaine prochaine."
+        ],
+        "en": "We're going on holiday next week.",
+        "note": "Counted from now, prochain follows a unit of time."
+      },
+      {
+        "prompt": "Le jour dernier des soldes, il y a moins de choix.",
+        "answer": [
+          "Le dernier jour des soldes, il y a moins de choix."
+        ],
+        "en": "On the last day of the sales there's less choice.",
+        "note": "The last in a series takes dernier before the noun."
+      },
+      {
+        "prompt": "Pasteur était un homme grand : on se souvient encore de ses découvertes.",
+        "answer": [
+          "Pasteur était un grand homme : on se souvient encore de ses découvertes."
+        ],
+        "en": "Pasteur was a great man: his discoveries are still remembered.",
+        "note": "Grand meaning great, important goes before homme."
+      },
+      {
+        "prompt": "Elle a acheté sa voiture propre avec son premier salaire.",
+        "answer": [
+          "Elle a acheté sa propre voiture avec son premier salaire."
+        ],
+        "en": "She bought her own car with her first salary.",
+        "note": "Propre meaning own goes before the noun."
+      },
+      {
+        "prompt": "Il pleut depuis dix jours, quel temps sale !",
+        "answer": [
+          "Il pleut depuis dix jours, quel sale temps !"
+        ],
+        "en": "It's been raining for ten days, what foul weather!",
+        "note": "Sale meaning nasty goes before the noun."
+      },
+      {
+        "prompt": "Les premiers trois jours, il a fait beau.",
+        "answer": [
+          "Les trois premiers jours, il a fait beau."
+        ],
+        "en": "The first three days the weather was fine.",
+        "note": "Numbers come before premier."
+      },
+      {
+        "prompt": "C'est une vraie histoire : tout ce que raconte le film s'est passé en 1944.",
+        "answer": [
+          "C'est une histoire vraie : tout ce que raconte le film s'est passé en 1944."
+        ],
+        "en": "It's a true story: everything in the film happened in 1944.",
+        "note": "Vrai meaning true, factual goes after the noun."
+      },
+      {
+        "prompt": "Notre voisin est un homme brave : il rend toujours service.",
+        "answer": [
+          "Notre voisin est un brave homme : il rend toujours service."
+        ],
+        "en": "Our neighbour is a decent man: he's always helping out.",
+        "note": "Brave meaning kind, decent goes before the noun."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "an antique piece of furniture",
+        "answer": [
+          "un meuble ancien"
+        ],
+        "note": "Ancien meaning old, antique follows the noun."
+      },
+      {
+        "prompt": "my own room",
+        "answer": [
+          "ma propre chambre",
+          "ma propre pièce"
+        ],
+        "note": "Propre meaning own precedes the noun."
+      },
+      {
+        "prompt": "a clean towel",
+        "answer": [
+          "une serviette propre"
+        ],
+        "note": "Propre meaning clean follows the noun."
+      },
+      {
+        "prompt": "the poor child! (unlucky)",
+        "answer": [
+          "le pauvre enfant !",
+          "la pauvre enfant !",
+          "pauvre enfant !"
+        ],
+        "note": "Pauvre expressing pity precedes the noun."
+      },
+      {
+        "prompt": "the only solution",
+        "answer": [
+          "la seule solution"
+        ],
+        "note": "Seul meaning only precedes the noun."
+      },
+      {
+        "prompt": "last week",
+        "answer": [
+          "la semaine dernière"
+        ],
+        "note": "Counted from now, dernier follows a unit of time."
+      },
+      {
+        "prompt": "the last week of the holidays",
+        "answer": [
+          "la dernière semaine des vacances"
+        ],
+        "note": "The last in a series takes dernier before the noun."
+      },
+      {
+        "prompt": "a mere detail",
+        "answer": [
+          "un simple détail"
+        ],
+        "note": "Simple meaning mere precedes the noun."
+      },
+      {
+        "prompt": "the first two chapters",
+        "answer": [
+          "les deux premiers chapitres"
+        ],
+        "note": "Numbers come before premier."
+      }
+    ]
+  }
+]

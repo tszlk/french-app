@@ -1,0 +1,438 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right indefinite word.",
+    "items": [
+      {
+        "prompt": "___ élève a reçu un livre de grammaire. (chaque / chacun)",
+        "answer": ["Chaque"],
+        "en": "Every pupil got a grammar book.",
+        "note": "Chaque goes before a singular noun; chacun stands alone."
+      },
+      {
+        "prompt": "Les enfants ont reçu un cadeau, et ___ a ouvert le sien. (chacun / chacune)",
+        "answer": ["chacun"],
+        "en": "The children got a present, and each one opened theirs.",
+        "note": "Chacun replaces a masculine or mixed group; chacune a feminine one."
+      },
+      {
+        "prompt": "Les filles sont arrivées et ___ a dit bonjour. (chacun / chacune)",
+        "answer": ["chacune"],
+        "en": "The girls arrived and each of them said hello.",
+        "note": "Chacune replaces a feminine noun or group."
+      },
+      {
+        "prompt": "J'ai lu ___ romans de cet auteur. (a few — quelques / quelques-uns)",
+        "answer": ["quelques"],
+        "en": "I've read a few novels by this author.",
+        "note": "Quelques goes before a plural noun; quelques-uns stands alone."
+      },
+      {
+        "prompt": "Ses romans ? J'en ai lu ___. (a few — quelques / quelques-uns)",
+        "answer": ["quelques-uns"],
+        "en": "His novels? I've read a few of them.",
+        "note": "Without a noun, a few is quelques-uns (masculine), usually with en."
+      },
+      {
+        "prompt": "Ses chansons ? J'en connais ___. (a few — quelques-uns / quelques-unes)",
+        "answer": ["quelques-unes"],
+        "en": "Her songs? I know a few of them.",
+        "note": "Quelques-unes replaces a feminine plural noun."
+      },
+      {
+        "prompt": "Pendant notre séjour, nous avons visité ___ musées. (several)",
+        "answer": ["plusieurs"],
+        "en": "During our stay, we visited several museums.",
+        "note": "Several is plusieurs, which never changes."
+      },
+      {
+        "prompt": "___ personnes pensent que le loyer est trop cher. (some — certains / certaines)",
+        "answer": ["Certaines"],
+        "en": "Some people think the rent is too expensive.",
+        "note": "Certain agrees with its noun, and personne is feminine."
+      },
+      {
+        "prompt": "Paul est déjà là, mais où sont ___ ? (the others)",
+        "answer": ["les autres"],
+        "en": "Paul's already here, but where are the others?",
+        "note": "The others, the rest of a known group, is les autres."
+      },
+      {
+        "prompt": "Ces biscuits sont délicieux. Tu en veux ___ ? (some more — d'autres / les autres)",
+        "answer": ["d'autres"],
+        "en": "These biscuits are delicious. Do you want some more?",
+        "note": "Some other(s), more of them, is d'autres, never des autres."
+      },
+      {
+        "prompt": "Les deux frères s'aident ___ l'autre. (each other)",
+        "answer": ["l'un"],
+        "en": "The two brothers help each other.",
+        "note": "Each other is l'un l'autre after a reflexive verb."
+      },
+      {
+        "prompt": "Ne t'inquiète pas, tu peux m'appeler ___. (any time)",
+        "answer": ["n'importe quand"],
+        "en": "Don't worry, you can call me any time.",
+        "note": "N'importe + question word means 'any … at all'; quand is about time."
+      },
+      {
+        "prompt": "N'ouvre pas la porte à ___ ! (just anyone)",
+        "answer": ["n'importe qui"],
+        "en": "Don't open the door to just anyone!",
+        "note": "N'importe + question word means 'any … at all'; qui is about people."
+      },
+      {
+        "prompt": "Ne l'écoute pas, il raconte ___. (nonsense, anything at all)",
+        "answer": ["n'importe quoi"],
+        "en": "Don't listen to him, he's talking nonsense.",
+        "note": "N'importe quoi means anything at all, and often nonsense."
+      },
+      {
+        "prompt": "Pose ton sac ___, ça n'a pas d'importance. (anywhere)",
+        "answer": ["n'importe où"],
+        "en": "Put your bag down anywhere, it doesn't matter.",
+        "note": "N'importe + question word means 'any … at all'; où is about place."
+      },
+      {
+        "prompt": "Quel stylo je prends ? — ___, ils marchent tous. (any one — masculine)",
+        "answer": ["N'importe lequel"],
+        "en": "Which pen shall I take? — Any one, they all work.",
+        "note": "Any one of them is n'importe lequel / laquelle, agreeing with the noun replaced."
+      },
+      {
+        "prompt": "___ de mes amis a apporté un plat. (each — chaque / chacun)",
+        "answer": ["Chacun"],
+        "en": "Each of my friends brought a dish.",
+        "note": "Each of + noun is chacun de, with a singular verb."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "___ jour, je fais une promenade dans le parc.",
+        "options": ["Chacun", "Chaque", "Tout"],
+        "answer": ["Chaque"],
+        "en": "Every day I go for a walk in the park.",
+        "note": "Chaque goes directly before a singular noun."
+      },
+      {
+        "prompt": "Ces livres coûtent dix euros ___.",
+        "options": ["chaque", "chacune", "chacun"],
+        "answer": ["chacun"],
+        "en": "These books cost ten euros each.",
+        "note": "Each, standing alone, is chacun or chacune; livre is masculine."
+      },
+      {
+        "prompt": "Pour la fête, j'ai acheté ___ fleurs.",
+        "options": ["quelques", "quelques-unes", "quelque"],
+        "answer": ["quelques"],
+        "en": "For the party, I bought a few flowers.",
+        "note": "Before a plural noun, a few is quelques, with an s."
+      },
+      {
+        "prompt": "Vous avez des timbres ? — Oui, il m'en reste ___.",
+        "options": ["quelques", "quelques-unes", "quelques-uns"],
+        "answer": ["quelques-uns"],
+        "en": "Do you have any stamps? — Yes, I have a few left.",
+        "note": "Without a noun, use quelques-uns for a masculine noun like timbre."
+      },
+      {
+        "prompt": "___ étudiants ont réussi l'examen, d'autres non.",
+        "options": ["Certaines", "Certains", "Chaque"],
+        "answer": ["Certains"],
+        "en": "Some students passed the exam, others didn't.",
+        "note": "Certain agrees with its noun, and étudiants is masculine plural."
+      },
+      {
+        "prompt": "Ma tante a ___ voitures.",
+        "options": ["plusieures", "chaque", "plusieurs"],
+        "answer": ["plusieurs"],
+        "en": "My aunt has several cars.",
+        "note": "Plusieurs never changes, even before a feminine noun."
+      },
+      {
+        "prompt": "Il y a trois portes : celle-ci est fermée, ___ sont ouvertes.",
+        "options": ["d'autres", "les autres", "des autres"],
+        "answer": ["les autres"],
+        "en": "There are three doors: this one is shut, the others are open.",
+        "note": "The rest of a known group is les autres."
+      },
+      {
+        "prompt": "Choisis ___ carte, je vais la deviner.",
+        "options": ["n'importe lequel", "n'importe quelle", "n'importe quoi"],
+        "answer": ["n'importe quelle"],
+        "en": "Pick any card, I'll guess it.",
+        "note": "Before a noun, any is n'importe quel / quelle, agreeing with the noun."
+      },
+      {
+        "prompt": "___ trouvera mon portefeuille recevra une récompense.",
+        "options": ["Chacun", "N'importe", "Quiconque"],
+        "answer": ["Quiconque"],
+        "en": "Whoever finds my wallet will get a reward.",
+        "note": "Quiconque means whoever, anyone who, and is followed by a verb."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the word in brackets.",
+    "items": [
+      {
+        "prompt": "Chaque invité a apporté un dessert. (chacun)",
+        "answer": ["Chacun a apporté un dessert."],
+        "en": "Each one brought a dessert.",
+        "note": "Chacun replaces chaque + noun and takes a singular verb."
+      },
+      {
+        "prompt": "Chaque fille a reçu une médaille. (chacune)",
+        "answer": ["Chacune a reçu une médaille."],
+        "en": "Each one got a medal.",
+        "note": "Chacune replaces chaque + feminine noun."
+      },
+      {
+        "prompt": "J'ai quelques amis à Paris. (en + quelques-uns)",
+        "answer": ["J'en ai quelques-uns à Paris."],
+        "en": "I have a few in Paris.",
+        "note": "En replaces the noun, and quelques becomes quelques-uns."
+      },
+      {
+        "prompt": "J'ai pris quelques photos. (en + quelques-unes)",
+        "answer": ["J'en ai pris quelques-unes."],
+        "en": "I took a few.",
+        "note": "En replaces the noun, and quelques becomes quelques-unes for a feminine noun."
+      },
+      {
+        "prompt": "Mon voisin a plusieurs motos. (en + plusieurs)",
+        "answer": ["Mon voisin en a plusieurs."],
+        "en": "My neighbour has several.",
+        "note": "Plusieurs works both as adjective and pronoun; en replaces the noun."
+      },
+      {
+        "prompt": "Certains collègues sont partis tôt. (certains, without the noun)",
+        "answer": ["Certains sont partis tôt."],
+        "en": "Some left early.",
+        "note": "Certains can stand alone as a pronoun, meaning some people."
+      },
+      {
+        "prompt": "Pierre aide Marie et Marie aide Pierre. (l'un l'autre)",
+        "answer": ["Ils s'aident l'un l'autre.", "Pierre et Marie s'aident l'un l'autre."],
+        "en": "They help each other.",
+        "note": "Each other is a reflexive verb + l'un l'autre."
+      },
+      {
+        "prompt": "Tu peux choisir une place, ça n'a pas d'importance. (n'importe quelle)",
+        "answer": ["Tu peux choisir n'importe quelle place."],
+        "en": "You can choose any seat.",
+        "note": "N'importe quel / quelle + noun means any … at all."
+      },
+      {
+        "prompt": "Il mange à toute heure, quand il veut. (n'importe quand)",
+        "answer": ["Il mange n'importe quand."],
+        "en": "He eats at any time.",
+        "note": "N'importe quand means at any time at all."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "propre / Chacun / bureau / a / son",
+        "options": ["propre", "Chacun", "bureau", "a", "son"],
+        "answer": ["Chacun a son propre bureau."],
+        "en": "Everyone has their own office.",
+        "note": "Chacun is a singular subject and goes with son, sa, ses."
+      },
+      {
+        "prompt": "quelques-uns / J'en / lu / ai",
+        "options": ["quelques-uns", "J'en", "lu", "ai"],
+        "answer": ["J'en ai lu quelques-uns."],
+        "en": "I've read a few of them.",
+        "note": "En goes before the verb, and quelques-uns after it."
+      },
+      {
+        "prompt": "où / Elle / n'importe / dormir / peut",
+        "options": ["où", "Elle", "n'importe", "dormir", "peut"],
+        "answer": ["Elle peut dormir n'importe où."],
+        "en": "She can sleep anywhere.",
+        "note": "N'importe où means anywhere at all."
+      },
+      {
+        "prompt": "l'autre / se / Ils / l'un / regardent",
+        "options": ["l'autre", "se", "Ils", "l'un", "regardent"],
+        "answer": ["Ils se regardent l'un l'autre."],
+        "en": "They look at each other.",
+        "note": "Each other is a reflexive verb + l'un l'autre."
+      },
+      {
+        "prompt": "absents / élèves / Plusieurs / aujourd'hui / sont",
+        "options": ["absents", "élèves", "Plusieurs", "aujourd'hui", "sont"],
+        "answer": ["Plusieurs élèves sont absents aujourd'hui.", "Aujourd'hui plusieurs élèves sont absents."],
+        "en": "Several pupils are absent today.",
+        "note": "Plusieurs goes directly before a plural noun and never changes."
+      },
+      {
+        "prompt": "lundi / boutiques / le / Certaines / ferment",
+        "options": ["lundi", "boutiques", "le", "Certaines", "ferment"],
+        "answer": ["Certaines boutiques ferment le lundi.", "Le lundi certaines boutiques ferment."],
+        "en": "Some shops close on Mondays.",
+        "note": "Certain agrees with its noun: boutiques is feminine plural."
+      },
+      {
+        "prompt": "quoi / pas / Ne / n'importe / dis",
+        "options": ["quoi", "pas", "Ne", "n'importe", "dis"],
+        "answer": ["Ne dis pas n'importe quoi."],
+        "en": "Don't talk nonsense.",
+        "note": "N'importe quoi works as one object after the verb."
+      },
+      {
+        "prompt": "café / chaque / boit / matin / Elle / un",
+        "options": ["café", "chaque", "boit", "matin", "Elle", "un"],
+        "answer": ["Elle boit un café chaque matin.", "Chaque matin elle boit un café."],
+        "en": "She drinks a coffee every morning.",
+        "note": "Chaque goes directly before a singular noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Chacun étudiant a un ordinateur.",
+        "answer": ["Chaque étudiant a un ordinateur."],
+        "en": "Every student has a computer.",
+        "note": "Before a noun, use chaque; chacun stands alone."
+      },
+      {
+        "prompt": "Chaque a son avis sur la question.",
+        "answer": ["Chacun a son avis sur la question."],
+        "en": "Everyone has their own opinion on the matter.",
+        "note": "Without a noun, use chacun; chaque must be followed by a noun."
+      },
+      {
+        "prompt": "J'ai quelque amis en Espagne.",
+        "answer": ["J'ai quelques amis en Espagne."],
+        "en": "I have a few friends in Spain.",
+        "note": "Before a plural noun, a few is quelques, with an s."
+      },
+      {
+        "prompt": "Des pommes ? J'en ai acheté quelques.",
+        "answer": ["Des pommes ? J'en ai acheté quelques-unes."],
+        "en": "Apples? I bought a few.",
+        "note": "Without a noun, quelques becomes quelques-uns or quelques-unes."
+      },
+      {
+        "prompt": "Il a plusieures sœurs.",
+        "answer": ["Il a plusieurs sœurs."],
+        "en": "He has several sisters.",
+        "note": "Plusieurs never changes, even with a feminine noun."
+      },
+      {
+        "prompt": "Chacune des garçons a gagné un prix.",
+        "answer": ["Chacun des garçons a gagné un prix."],
+        "en": "Each of the boys won a prize.",
+        "note": "Chacun agrees with the group it refers to: garçons is masculine."
+      },
+      {
+        "prompt": "Il y a des autres solutions.",
+        "answer": ["Il y a d'autres solutions."],
+        "en": "There are other solutions.",
+        "note": "Some other(s) is d'autres, never des autres."
+      },
+      {
+        "prompt": "Tu peux prendre n'importe lequel chaise.",
+        "answer": ["Tu peux prendre n'importe quelle chaise."],
+        "en": "You can take any chair.",
+        "note": "Before a noun, use n'importe quel / quelle; lequel stands alone."
+      },
+      {
+        "prompt": "Certains filles sont venues.",
+        "answer": ["Certaines filles sont venues."],
+        "en": "Some girls came.",
+        "note": "Certain agrees with its noun: filles is feminine plural."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "Each room has a bathroom.",
+        "answer": [
+          "Chaque chambre a une salle de bains.",
+          "Chaque chambre a une salle de bain.",
+          "Chaque chambre a sa salle de bains.",
+          "Chaque chambre a sa salle de bain."
+        ],
+        "note": "Each + noun is chaque, which never changes."
+      },
+      {
+        "prompt": "Each of them has a key.",
+        "answer": [
+          "Chacun a une clé.",
+          "Chacun d'eux a une clé.",
+          "Chacune a une clé.",
+          "Chacune d'elles a une clé.",
+          "Chacun a une clef.",
+          "Chacun d'eux a une clef.",
+          "Chacune a une clef.",
+          "Chacune d'elles a une clef."
+        ],
+        "note": "Each one is chacun or chacune, with a singular verb."
+      },
+      {
+        "prompt": "I have several questions.",
+        "answer": ["J'ai plusieurs questions."],
+        "note": "Several is plusieurs, which never changes."
+      },
+      {
+        "prompt": "Some people don't like the cold.",
+        "answer": [
+          "Certaines personnes n'aiment pas le froid.",
+          "Certains n'aiment pas le froid."
+        ],
+        "note": "Some, meaning certain ones, is certains / certaines, agreeing with the noun."
+      },
+      {
+        "prompt": "He's talking nonsense.",
+        "answer": [
+          "Il dit n'importe quoi.",
+          "Il raconte n'importe quoi."
+        ],
+        "note": "N'importe quoi means anything at all, and often nonsense."
+      },
+      {
+        "prompt": "Come any time!",
+        "answer": ["Viens n'importe quand !", "Venez n'importe quand !"],
+        "note": "Any time is n'importe quand."
+      },
+      {
+        "prompt": "The others are waiting outside.",
+        "answer": ["Les autres attendent dehors."],
+        "note": "The others, the rest of a known group, is les autres."
+      },
+      {
+        "prompt": "I've read a few of his books.",
+        "answer": ["J'ai lu quelques-uns de ses livres."],
+        "note": "A few of + noun is quelques-uns de / quelques-unes de."
+      },
+      {
+        "prompt": "Anyone can do it.",
+        "answer": ["N'importe qui peut le faire.", "N'importe qui peut faire ça."],
+        "note": "Anyone at all is n'importe qui."
+      }
+    ]
+  }
+]

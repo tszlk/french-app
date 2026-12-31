@@ -1,0 +1,572 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the present indicative, the future or the present subjunctive, as the sentence requires.",
+    "items": [
+      {
+        "prompt": "Je pense que tu ___ raison sur ce point. (avoir)",
+        "answer": [
+          "as"
+        ],
+        "en": "I think you're right on this point.",
+        "note": "Penser que in the affirmative presents a belief as true, so it takes the indicative."
+      },
+      {
+        "prompt": "Je ne pense pas que tu ___ raison sur ce point. (avoir)",
+        "answer": [
+          "aies"
+        ],
+        "en": "I don't think you're right on this point.",
+        "note": "Penser que in the negative expresses doubt, so it takes the subjunctive."
+      },
+      {
+        "prompt": "Je crois qu'il ___ absent aujourd'hui. (être)",
+        "answer": [
+          "est"
+        ],
+        "en": "I think he is absent today.",
+        "note": "Croire que in the affirmative takes the indicative."
+      },
+      {
+        "prompt": "Je ne crois pas que ce restaurant ___ ouvert le lundi. (être)",
+        "answer": [
+          "soit"
+        ],
+        "en": "I don't think this restaurant is open on Mondays.",
+        "note": "Croire que in the negative takes the subjunctive."
+      },
+      {
+        "prompt": "Il est évident que vous ___ la réponse. (connaître)",
+        "answer": [
+          "connaissez"
+        ],
+        "en": "It's obvious that you know the answer.",
+        "note": "Il est évident que expresses certainty, so it takes the indicative."
+      },
+      {
+        "prompt": "Il n'est pas sûr que le musée ___ ouvert dimanche. (être)",
+        "answer": [
+          "soit"
+        ],
+        "en": "It isn't certain that the museum is open on Sunday.",
+        "note": "Il n'est pas sûr que expresses doubt, so it takes the subjunctive."
+      },
+      {
+        "prompt": "J'espère qu'il ___ beau pour notre randonnée demain. (faire)",
+        "answer": [
+          "fera"
+        ],
+        "en": "I hope the weather will be nice for our hike tomorrow.",
+        "note": "Espérer que takes the indicative, in the future for a future event."
+      },
+      {
+        "prompt": "Il semble que la situation ___ plus grave que prévu. (être)",
+        "answer": [
+          "soit"
+        ],
+        "en": "It seems that the situation is more serious than expected.",
+        "note": "Il semble que (without a pronoun) takes the subjunctive."
+      },
+      {
+        "prompt": "Il me semble que tu ___ fatigué ces jours-ci. (être)",
+        "answer": [
+          "es"
+        ],
+        "en": "It seems to me that you are tired these days.",
+        "note": "Il me semble que means \"I think\", so it takes the indicative."
+      },
+      {
+        "prompt": "C'est le plus beau pays que je ___. (connaître)",
+        "answer": [
+          "connaisse"
+        ],
+        "en": "It's the most beautiful country I know.",
+        "note": "After a superlative expressing a personal judgement, the relative clause takes the subjunctive."
+      },
+      {
+        "prompt": "Tu es la seule personne qui ___ mes problèmes. (comprendre)",
+        "answer": [
+          "comprenne"
+        ],
+        "en": "You're the only person who understands my problems.",
+        "note": "After la seule personne qui, a personal judgement takes the subjunctive."
+      },
+      {
+        "prompt": "Il est probable que le vol ___ du retard. (avoir)",
+        "answer": [
+          "a",
+          "aura"
+        ],
+        "en": "The flight will probably be delayed.",
+        "note": "Il est probable que expresses likelihood, so it takes the indicative."
+      },
+      {
+        "prompt": "Il est possible que nous ___ en retard ce soir. (être)",
+        "answer": [
+          "soyons"
+        ],
+        "en": "We may be late this evening.",
+        "note": "Il est possible que expresses mere possibility, so it takes the subjunctive."
+      },
+      {
+        "prompt": "Trouves-tu que ce film ___ intéressant ? (être)",
+        "answer": [
+          "soit"
+        ],
+        "en": "Do you find this film interesting?",
+        "note": "An opinion verb in an inverted question takes the subjunctive."
+      },
+      {
+        "prompt": "Je suis sûr que nous ___ le bon chemin. (prendre)",
+        "answer": [
+          "prenons"
+        ],
+        "en": "I'm sure we're taking the right path.",
+        "note": "Être sûr que in the affirmative takes the indicative."
+      },
+      {
+        "prompt": "Je doute qu'elle ___ venir ce soir. (pouvoir)",
+        "answer": [
+          "puisse"
+        ],
+        "en": "I doubt she can come tonight.",
+        "note": "Douter que always takes the subjunctive."
+      },
+      {
+        "prompt": "Il est vrai que je ___ un peu têtu. (être)",
+        "answer": [
+          "suis"
+        ],
+        "en": "It's true that I'm a bit stubborn.",
+        "note": "Il est vrai que presents a fact, so it takes the indicative."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the indicative or the subjunctive.",
+    "items": [
+      {
+        "prompt": "Je trouve que ce livre ___ passionnant.",
+        "options": [
+          "est",
+          "soit"
+        ],
+        "answer": [
+          "est"
+        ],
+        "en": "I find this book fascinating.",
+        "note": "Trouver que in the affirmative takes the indicative."
+      },
+      {
+        "prompt": "Je ne trouve pas que ce livre ___ passionnant.",
+        "options": [
+          "est",
+          "soit"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "I don't find this book fascinating.",
+        "note": "Trouver que in the negative takes the subjunctive."
+      },
+      {
+        "prompt": "Il semble que Paul ___ quitter son travail.",
+        "options": [
+          "veuille",
+          "veut"
+        ],
+        "answer": [
+          "veuille"
+        ],
+        "en": "It seems that Paul wants to leave his job.",
+        "note": "Il semble que takes the subjunctive."
+      },
+      {
+        "prompt": "Il me semble que Paul ___ quitter son travail.",
+        "options": [
+          "veuille",
+          "veut"
+        ],
+        "answer": [
+          "veut"
+        ],
+        "en": "It seems to me that Paul wants to leave his job.",
+        "note": "Il me semble que takes the indicative."
+      },
+      {
+        "prompt": "J'espère que vous ___ bientôt nous voir.",
+        "options": [
+          "reviendrez",
+          "reveniez"
+        ],
+        "answer": [
+          "reviendrez"
+        ],
+        "en": "I hope you will come back to see us soon.",
+        "note": "Espérer que takes the indicative, usually the future."
+      },
+      {
+        "prompt": "C'est le meilleur gâteau que j'___ jamais mangé.",
+        "options": [
+          "ai",
+          "aie"
+        ],
+        "answer": [
+          "aie"
+        ],
+        "en": "It's the best cake I've ever eaten.",
+        "note": "After a superlative with a personal judgement, use the subjunctive."
+      },
+      {
+        "prompt": "Il est certain que nous ___ gagner ce match.",
+        "options": [
+          "pouvons",
+          "puissions"
+        ],
+        "answer": [
+          "pouvons"
+        ],
+        "en": "It's certain that we can win this match.",
+        "note": "Il est certain que takes the indicative."
+      },
+      {
+        "prompt": "Je ne suis pas certain qu'elle ___ la vérité.",
+        "options": [
+          "dit",
+          "dise"
+        ],
+        "answer": [
+          "dise"
+        ],
+        "en": "I'm not certain she's telling the truth.",
+        "note": "Ne pas être certain que expresses doubt, so it takes the subjunctive."
+      },
+      {
+        "prompt": "Crois-tu qu'il ___ possible de finir ce soir ?",
+        "options": [
+          "est",
+          "soit"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "Do you think it is possible to finish tonight?",
+        "note": "An opinion verb in an inverted question takes the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the present indicative, the future or the present subjunctive, as the sentence requires.",
+    "items": [
+      {
+        "prompt": "Je ne pense pas que nous (avoir) ___ assez de temps.",
+        "answer": [
+          "ayons"
+        ],
+        "en": "I don't think we have enough time.",
+        "note": "Penser que in the negative takes the subjunctive."
+      },
+      {
+        "prompt": "Il est clair que tu (faire) ___ des progrès.",
+        "answer": [
+          "fais"
+        ],
+        "en": "It's clear that you're making progress.",
+        "note": "Il est clair que expresses certainty, so it takes the indicative."
+      },
+      {
+        "prompt": "Je ne suis pas sûre que ce (être) ___ une bonne idée.",
+        "answer": [
+          "soit"
+        ],
+        "en": "I'm not sure it's a good idea.",
+        "note": "Ne pas être sûr que takes the subjunctive."
+      },
+      {
+        "prompt": "C'est la seule chose qui me (faire) ___ peur.",
+        "answer": [
+          "fasse"
+        ],
+        "en": "It's the only thing that frightens me.",
+        "note": "After la seule chose qui, a personal judgement takes the subjunctive."
+      },
+      {
+        "prompt": "Il est probable que Marc (savoir) ___ déjà la nouvelle.",
+        "answer": [
+          "sait"
+        ],
+        "en": "Marc probably already knows the news.",
+        "note": "Il est probable que takes the indicative."
+      },
+      {
+        "prompt": "Penses-tu que nous (pouvoir) ___ réussir ?",
+        "answer": [
+          "puissions"
+        ],
+        "en": "Do you think we can succeed?",
+        "note": "An opinion verb in an inverted question takes the subjunctive."
+      },
+      {
+        "prompt": "Il semble que les prix (aller) ___ augmenter.",
+        "answer": [
+          "aillent"
+        ],
+        "en": "It seems that prices are going to rise.",
+        "note": "Il semble que takes the subjunctive; aller has the stem aill- except with nous and vous."
+      },
+      {
+        "prompt": "J'espère que tu (aller) ___ mieux demain.",
+        "answer": [
+          "iras"
+        ],
+        "en": "I hope you will feel better tomorrow.",
+        "note": "Espérer que takes the indicative, in the future for tomorrow."
+      },
+      {
+        "prompt": "C'est la meilleure solution que nous (avoir) ___.",
+        "answer": [
+          "ayons"
+        ],
+        "en": "It's the best solution we have.",
+        "note": "After a superlative with a personal judgement, use the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make the main verb negative and change the mood of the second verb.",
+    "items": [
+      {
+        "prompt": "Je pense qu'elle a raison.",
+        "answer": [
+          "Je ne pense pas qu'elle ait raison."
+        ],
+        "en": "I don't think she's right.",
+        "note": "In the negative, penser que takes the subjunctive."
+      },
+      {
+        "prompt": "Je crois que c'est vrai.",
+        "answer": [
+          "Je ne crois pas que ce soit vrai."
+        ],
+        "en": "I don't think it's true.",
+        "note": "In the negative, croire que takes the subjunctive; c'est becomes ce soit."
+      },
+      {
+        "prompt": "Il est sûr que nous pouvons venir.",
+        "answer": [
+          "Il n'est pas sûr que nous puissions venir."
+        ],
+        "en": "It isn't certain that we can come.",
+        "note": "Il n'est pas sûr que expresses doubt and takes the subjunctive."
+      },
+      {
+        "prompt": "Je trouve que tu fais assez d'efforts.",
+        "answer": [
+          "Je ne trouve pas que tu fasses assez d'efforts."
+        ],
+        "en": "I don't think you make enough effort.",
+        "note": "In the negative, trouver que takes the subjunctive."
+      },
+      {
+        "prompt": "Il est certain qu'il sait conduire.",
+        "answer": [
+          "Il n'est pas certain qu'il sache conduire."
+        ],
+        "en": "It isn't certain that he can drive.",
+        "note": "Il n'est pas certain que takes the subjunctive."
+      },
+      {
+        "prompt": "Je suis sûre que vous comprenez.",
+        "answer": [
+          "Je ne suis pas sûre que vous compreniez."
+        ],
+        "en": "I'm not sure you understand.",
+        "note": "Ne pas être sûr que takes the subjunctive."
+      },
+      {
+        "prompt": "Nous pensons que le magasin est ouvert.",
+        "answer": [
+          "Nous ne pensons pas que le magasin soit ouvert."
+        ],
+        "en": "We don't think the shop is open.",
+        "note": "In the negative, penser que takes the subjunctive."
+      },
+      {
+        "prompt": "Il est évident qu'elle veut partir.",
+        "answer": [
+          "Il n'est pas évident qu'elle veuille partir."
+        ],
+        "en": "It isn't obvious that she wants to leave.",
+        "note": "Il n'est pas évident que takes the subjunctive."
+      },
+      {
+        "prompt": "Ils croient que nous allons gagner.",
+        "answer": [
+          "Ils ne croient pas que nous allions gagner."
+        ],
+        "en": "They don't think we're going to win.",
+        "note": "In the negative, croire que takes the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the mood. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je ne pense pas qu'il a compris.",
+        "answer": [
+          "Je ne pense pas qu'il ait compris."
+        ],
+        "en": "I don't think he understood.",
+        "note": "Penser que in the negative takes the subjunctive."
+      },
+      {
+        "prompt": "Je pense qu'il soit malade.",
+        "answer": [
+          "Je pense qu'il est malade."
+        ],
+        "en": "I think he is ill.",
+        "note": "Penser que in the affirmative takes the indicative."
+      },
+      {
+        "prompt": "J'espère que tu viennes ce week-end.",
+        "answer": [
+          "J'espère que tu viendras ce week-end.",
+          "J'espère que tu viens ce week-end."
+        ],
+        "en": "I hope you come this weekend.",
+        "note": "Espérer que takes the indicative, not the subjunctive."
+      },
+      {
+        "prompt": "Il me semble que tu sois triste.",
+        "answer": [
+          "Il me semble que tu es triste."
+        ],
+        "en": "It seems to me that you are sad.",
+        "note": "Il me semble que takes the indicative."
+      },
+      {
+        "prompt": "Il semble qu'elle est déçue.",
+        "answer": [
+          "Il semble qu'elle soit déçue."
+        ],
+        "en": "It seems that she is disappointed.",
+        "note": "Il semble que, without a pronoun, takes the subjunctive."
+      },
+      {
+        "prompt": "C'est le meilleur restaurant que je connais.",
+        "answer": [
+          "C'est le meilleur restaurant que je connaisse."
+        ],
+        "en": "It's the best restaurant I know.",
+        "note": "After a superlative with a personal judgement, use the subjunctive."
+      },
+      {
+        "prompt": "Il est possible qu'elle vient demain.",
+        "answer": [
+          "Il est possible qu'elle vienne demain."
+        ],
+        "en": "She may come tomorrow.",
+        "note": "Il est possible que takes the subjunctive."
+      },
+      {
+        "prompt": "Il est probable qu'il pleuve ce soir.",
+        "answer": [
+          "Il est probable qu'il pleuvra ce soir."
+        ],
+        "en": "It will probably rain this evening.",
+        "note": "Il est probable que takes the indicative, unlike il est possible que."
+      },
+      {
+        "prompt": "Je suis certain qu'il dise la vérité.",
+        "answer": [
+          "Je suis certain qu'il dit la vérité."
+        ],
+        "en": "I'm certain he's telling the truth.",
+        "note": "Être certain que in the affirmative takes the indicative."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Choose the indicative or the subjunctive.",
+    "items": [
+      {
+        "prompt": "I don't think she's right.",
+        "answer": [
+          "Je ne pense pas qu'elle ait raison.",
+          "Je ne crois pas qu'elle ait raison."
+        ],
+        "note": "An opinion verb in the negative takes the subjunctive."
+      },
+      {
+        "prompt": "I think she's right.",
+        "answer": [
+          "Je pense qu'elle a raison.",
+          "Je crois qu'elle a raison."
+        ],
+        "note": "An opinion verb in the affirmative takes the indicative."
+      },
+      {
+        "prompt": "It's possible that they're lost.",
+        "answer": [
+          "Il est possible qu'ils soient perdus.",
+          "Il est possible qu'elles soient perdues.",
+          "Il se peut qu'ils soient perdus.",
+          "Il se peut qu'elles soient perdues."
+        ],
+        "note": "Il est possible que and il se peut que take the subjunctive."
+      },
+      {
+        "prompt": "It seems to me that it is too expensive.",
+        "answer": [
+          "Il me semble que c'est trop cher."
+        ],
+        "note": "Il me semble que takes the indicative."
+      },
+      {
+        "prompt": "It's the most beautiful city I know.",
+        "answer": [
+          "C'est la plus belle ville que je connaisse."
+        ],
+        "note": "After a superlative with a personal judgement, use the subjunctive."
+      },
+      {
+        "prompt": "I hope you'll come tomorrow.",
+        "answer": [
+          "J'espère que tu viendras demain.",
+          "J'espère que vous viendrez demain."
+        ],
+        "note": "Espérer que takes the indicative, in the future for a future event."
+      },
+      {
+        "prompt": "I'm not sure it's a good idea.",
+        "answer": [
+          "Je ne suis pas sûr que ce soit une bonne idée.",
+          "Je ne suis pas sûre que ce soit une bonne idée.",
+          "Je ne suis pas certain que ce soit une bonne idée.",
+          "Je ne suis pas certaine que ce soit une bonne idée."
+        ],
+        "note": "Ne pas être sûr que expresses doubt and takes the subjunctive."
+      },
+      {
+        "prompt": "You're the only person who understands me.",
+        "answer": [
+          "Tu es la seule personne qui me comprenne.",
+          "Vous êtes la seule personne qui me comprenne."
+        ],
+        "note": "After la seule personne qui, a personal judgement takes the subjunctive."
+      }
+    ]
+  }
+]

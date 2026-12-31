@@ -1,0 +1,469 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the gérondif (en + present participle) of the verb.",
+    "items": [
+      {
+        "prompt": "Elle écoute la radio ___ la cuisine. (faire)",
+        "answer": ["en faisant"],
+        "en": "She listens to the radio while doing the cooking.",
+        "note": "The participle is the nous stem + -ant: nous faisons gives fais-."
+      },
+      {
+        "prompt": "Je me suis brûlé ___ le dîner. (préparer)",
+        "answer": ["en préparant"],
+        "en": "I burnt myself while making dinner.",
+        "note": "En + -ant shows two actions at the same time by the same subject."
+      },
+      {
+        "prompt": "Il a appris l'anglais ___ des séries. (regarder)",
+        "answer": ["en regardant"],
+        "en": "He learnt English by watching series.",
+        "note": "The gérondif can say how something is done: by …ing."
+      },
+      {
+        "prompt": "Ne parle pas ___ ! (manger)",
+        "answer": ["en mangeant"],
+        "en": "Don't talk while eating!",
+        "note": "Keep the e of nous mangeons before -ant."
+      },
+      {
+        "prompt": "Vous trouverez la gare ___ à gauche. (tourner)",
+        "answer": ["en tournant"],
+        "en": "You'll find the station if you turn left.",
+        "note": "The gérondif can express a condition: if you …"
+      },
+      {
+        "prompt": "Nous avons rencontré nos voisins ___ du marché. (revenir)",
+        "answer": ["en revenant"],
+        "en": "We met our neighbours on our way back from the market.",
+        "note": "Take the nous form, nous revenons, drop -ons and add -ant."
+      },
+      {
+        "prompt": "Tout ___ malade, elle est allée travailler. (être)",
+        "answer": ["en étant"],
+        "en": "Although she was ill, she went to work.",
+        "note": "Être has an irregular participle, and tout en + participle marks a contrast."
+      },
+      {
+        "prompt": "Il est parti ___ au revoir. (ne pas dire)",
+        "answer": ["en ne disant pas"],
+        "en": "He left without saying goodbye.",
+        "note": "Ne goes after en and pas after the participle; nous disons gives dis-."
+      },
+      {
+        "prompt": "On progresse vite ___ tous les jours. (lire)",
+        "answer": ["en lisant"],
+        "en": "You make quick progress by reading every day.",
+        "note": "Lire: nous lisons gives the stem lis- + -ant."
+      },
+      {
+        "prompt": "Elle a souri ___ la bonne nouvelle. (apprendre)",
+        "answer": ["en apprenant"],
+        "en": "She smiled on hearing the good news.",
+        "note": "Apprendre: nous apprenons gives the stem appren- + -ant."
+      },
+      {
+        "prompt": "___ le train de 8 heures, vous arriverez à midi. (prendre)",
+        "answer": ["En prenant"],
+        "en": "If you take the 8 o'clock train, you'll arrive at noon.",
+        "note": "At the start of a sentence, the gérondif often means 'if'; nous prenons gives pren-."
+      },
+      {
+        "prompt": "Il s'est endormi ___ le bus. (attendre)",
+        "answer": ["en attendant"],
+        "en": "He fell asleep while waiting for the bus.",
+        "note": "En + -ant shows what was going on at the same time."
+      },
+      {
+        "prompt": "Tout ___ la vérité, il n'a rien dit. (savoir)",
+        "answer": ["en sachant"],
+        "en": "Although he knew the truth, he said nothing.",
+        "note": "Savoir has an irregular participle that doesn't come from nous savons."
+      },
+      {
+        "prompt": "Elle s'est fait mal au dos ___ ses cartons. (porter)",
+        "answer": ["en portant"],
+        "en": "She hurt her back carrying her boxes.",
+        "note": "The gérondif refers to the subject of the main verb: she was carrying."
+      },
+      {
+        "prompt": "___ un peu de patience, tu y arriveras. (avoir)",
+        "answer": ["En ayant"],
+        "en": "If you're a little patient, you'll manage.",
+        "note": "Avoir has an irregular participle that doesn't come from nous avons."
+      },
+      {
+        "prompt": "Nous parlions ___ dans le parc. (se promener, nous)",
+        "answer": ["en nous promenant"],
+        "en": "We were talking while walking in the park.",
+        "note": "With a reflexive verb, the pronoun after en matches the subject."
+      },
+      {
+        "prompt": "Ils ont fini à temps ___ à 6 heures. (commencer)",
+        "answer": ["en commençant"],
+        "en": "They finished on time by starting at 6.",
+        "note": "Keep the ç of nous commençons before -ant."
+      },
+      {
+        "prompt": "Il a eu son bac ___ beaucoup. (travailler)",
+        "answer": ["en travaillant"],
+        "en": "He passed his baccalaureate by working hard.",
+        "note": "The gérondif says how something was achieved: by …ing."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Elle s'est blessée en ___ du vélo.",
+        "options": ["faisant", "faire", "fait"],
+        "answer": ["faisant"],
+        "en": "She hurt herself cycling.",
+        "note": "After en, use the present participle in -ant, never the infinitive."
+      },
+      {
+        "prompt": "En ___ tôt, tu auras le temps de déjeuner.",
+        "options": ["partant", "partent", "partir"],
+        "answer": ["partant"],
+        "en": "If you leave early, you'll have time for lunch.",
+        "note": "En is followed by the present participle, ending in -ant."
+      },
+      {
+        "prompt": "___ malade, il n'est pas venu à la réunion.",
+        "options": ["Étant", "Être", "Ayant"],
+        "answer": ["Étant"],
+        "en": "Being ill, he didn't come to the meeting.",
+        "note": "Être's participle is irregular; alone at the start, it gives a reason."
+      },
+      {
+        "prompt": "Tout en ___ beaucoup d'argent, il vit simplement.",
+        "options": ["ayant", "avant", "avoir"],
+        "answer": ["ayant"],
+        "en": "Although he has a lot of money, he lives simply.",
+        "note": "Avoir's participle is irregular, and tout en + participle marks a contrast."
+      },
+      {
+        "prompt": "On cherche une assistante ___ l'espagnol.",
+        "options": ["parlant", "en parlant", "parlante"],
+        "answer": ["parlant"],
+        "en": "We're looking for an assistant who speaks Spanish.",
+        "note": "Without en, the participle replaces qui + verb after a noun and never agrees."
+      },
+      {
+        "prompt": "J'ai aperçu Marie ___ du métro. (Marie was coming out)",
+        "options": ["en sortant", "qui sortait"],
+        "answer": ["qui sortait"],
+        "en": "I caught sight of Marie coming out of the metro.",
+        "note": "The gérondif always refers to the subject of the main verb; for someone else, use qui + verb."
+      },
+      {
+        "prompt": "Il est tombé en ___ l'escalier.",
+        "options": ["descendant", "descendre", "descendu"],
+        "answer": ["descendant"],
+        "en": "He fell going down the stairs.",
+        "note": "After en, use the present participle in -ant, not the past participle."
+      },
+      {
+        "prompt": "En ___, elle a renversé son café.",
+        "options": ["se levant", "nous levant", "levant"],
+        "answer": ["se levant"],
+        "en": "As she got up, she spilled her coffee.",
+        "note": "With a reflexive verb, the pronoun matches the subject of the main verb."
+      },
+      {
+        "prompt": "Les enfants ___ nager peuvent aller dans le grand bassin.",
+        "options": ["sachant", "savant", "en sachant"],
+        "answer": ["sachant"],
+        "en": "Children who can swim may go in the big pool.",
+        "note": "Savoir's participle is irregular; without en it replaces qui + verb."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join or rewrite the sentences using a gérondif (en + -ant or tout en + -ant).",
+    "items": [
+      {
+        "prompt": "Je fais mes devoirs. J'écoute de la musique.",
+        "answer": [
+          "Je fais mes devoirs en écoutant de la musique.",
+          "J'écoute de la musique en faisant mes devoirs."
+        ],
+        "en": "I do my homework while listening to music.",
+        "note": "Same subject, two actions at once: keep one verb and turn the other into en + -ant."
+      },
+      {
+        "prompt": "Il est tombé. Il courait.",
+        "answer": ["Il est tombé en courant."],
+        "en": "He fell while running.",
+        "note": "The background action becomes en + -ant: nous courons gives cour-."
+      },
+      {
+        "prompt": "Elle a perdu ses clés. Elle sortait du bus.",
+        "answer": ["Elle a perdu ses clés en sortant du bus."],
+        "en": "She lost her keys getting off the bus.",
+        "note": "The action going on at the time becomes en + -ant: nous sortons gives sort-."
+      },
+      {
+        "prompt": "Si tu prends le métro, tu iras plus vite.",
+        "answer": [
+          "En prenant le métro, tu iras plus vite.",
+          "Tu iras plus vite en prenant le métro."
+        ],
+        "en": "If you take the metro, you'll get there faster.",
+        "note": "Si + present with the same subject can become en + -ant (a condition)."
+      },
+      {
+        "prompt": "Nous économisons de l'argent parce que nous mangeons à la maison.",
+        "answer": ["Nous économisons de l'argent en mangeant à la maison."],
+        "en": "We save money by eating at home.",
+        "note": "The means of doing something becomes en + -ant, keeping the e of mangeons."
+      },
+      {
+        "prompt": "Il est sympathique, mais il est un peu timide.",
+        "answer": [
+          "Tout en étant sympathique, il est un peu timide.",
+          "Il est sympathique tout en étant un peu timide."
+        ],
+        "en": "While being friendly, he's a bit shy.",
+        "note": "Tout en + participle shows a contrast between two facts about the same subject."
+      },
+      {
+        "prompt": "Quand j'ai ouvert la porte, j'ai vu le chat.",
+        "answer": [
+          "En ouvrant la porte, j'ai vu le chat.",
+          "J'ai vu le chat en ouvrant la porte."
+        ],
+        "en": "When I opened the door, I saw the cat.",
+        "note": "Quand + the same subject can become en + -ant."
+      },
+      {
+        "prompt": "Elle lit le journal pendant qu'elle boit son café.",
+        "answer": [
+          "Elle lit le journal en buvant son café.",
+          "Elle boit son café en lisant le journal."
+        ],
+        "en": "She reads the paper while drinking her coffee.",
+        "note": "Pendant que + the same subject can become en + -ant; nous buvons gives buv-."
+      },
+      {
+        "prompt": "Il a trouvé un travail parce qu'il a lu les petites annonces.",
+        "answer": ["Il a trouvé un travail en lisant les petites annonces."],
+        "en": "He found a job by reading the classified ads.",
+        "note": "The way something was achieved becomes en + -ant, whatever the tense of the main verb."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "douche / chante / prenant / il / sa / en",
+        "options": ["douche", "chante", "prenant", "il", "sa", "en"],
+        "answer": ["Il chante en prenant sa douche.", "En prenant sa douche il chante."],
+        "en": "He sings while having his shower.",
+        "note": "En comes directly before the participle in -ant."
+      },
+      {
+        "prompt": "film / s'est / regardant / un / elle / endormie / en",
+        "options": ["film", "s'est", "regardant", "un", "elle", "endormie", "en"],
+        "answer": ["Elle s'est endormie en regardant un film.", "En regardant un film elle s'est endormie."],
+        "en": "She fell asleep watching a film.",
+        "note": "The gérondif refers to the subject of the main verb: she was watching."
+      },
+      {
+        "prompt": "erreurs / apprend / faisant / on / des / en",
+        "options": ["erreurs", "apprend", "faisant", "on", "des", "en"],
+        "answer": ["On apprend en faisant des erreurs.", "En faisant des erreurs on apprend."],
+        "en": "You learn by making mistakes.",
+        "note": "En + -ant says how: by …ing."
+      },
+      {
+        "prompt": "conduisant / pas / téléphone / en / ne",
+        "options": ["conduisant", "pas", "téléphone", "en", "ne"],
+        "answer": ["Ne téléphone pas en conduisant."],
+        "en": "Don't phone while driving.",
+        "note": "Ne ... pas goes around the imperative; the gérondif follows."
+      },
+      {
+        "prompt": "porte / est / la / claquant / parti / il / en",
+        "options": ["porte", "est", "la", "claquant", "parti", "il", "en"],
+        "answer": ["Il est parti en claquant la porte."],
+        "en": "He left, slamming the door.",
+        "note": "The gérondif can describe the manner of an action."
+      },
+      {
+        "prompt": "anglais / cherchons / vendeur / nous / parlant / un",
+        "options": ["anglais", "cherchons", "vendeur", "nous", "parlant", "un"],
+        "answer": ["Nous cherchons un vendeur parlant anglais."],
+        "en": "We're looking for a salesman who speaks English.",
+        "note": "Without en, the participle comes right after the noun it describes."
+      },
+      {
+        "prompt": "riche / vit / tout / il / étant / simplement / en",
+        "options": ["riche", "vit", "tout", "il", "étant", "simplement", "en"],
+        "answer": ["Il vit simplement tout en étant riche."],
+        "en": "He lives simply despite being rich.",
+        "note": "Tout comes before en to mark a contrast."
+      },
+      {
+        "prompt": "soirs / a / travaillant / elle / les / réussi / tous / en",
+        "options": ["soirs", "a", "travaillant", "elle", "les", "réussi", "tous", "en"],
+        "answer": ["Elle a réussi en travaillant tous les soirs.", "En travaillant tous les soirs elle a réussi."],
+        "en": "She succeeded by working every evening.",
+        "note": "En + -ant says how something was achieved."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il lit le journal en mange son petit-déjeuner.",
+        "answer": ["Il lit le journal en mangeant son petit-déjeuner."],
+        "en": "He reads the paper while eating his breakfast.",
+        "note": "After en, the verb must be a present participle in -ant."
+      },
+      {
+        "prompt": "En avant de la patience, tu réussiras.",
+        "answer": ["En ayant de la patience, tu réussiras."],
+        "en": "If you're patient, you'll succeed.",
+        "note": "Avoir has an irregular participle that doesn't come from nous avons."
+      },
+      {
+        "prompt": "Tout en savant la vérité, elle n'a rien dit.",
+        "answer": ["Tout en sachant la vérité, elle n'a rien dit."],
+        "en": "Although she knew the truth, she said nothing.",
+        "note": "Savoir has an irregular participle that doesn't come from nous savons."
+      },
+      {
+        "prompt": "Il a fini à l'heure en commencant très tôt.",
+        "answer": ["Il a fini à l'heure en commençant très tôt."],
+        "en": "He finished on time by starting very early.",
+        "note": "C needs a cedilla before a to keep the soft s sound."
+      },
+      {
+        "prompt": "En se promenant, nous avons vu un renard.",
+        "answer": ["En nous promenant, nous avons vu un renard."],
+        "en": "While walking, we saw a fox.",
+        "note": "With a reflexive verb, the pronoun after en matches the subject of the main verb."
+      },
+      {
+        "prompt": "Elle est entrée en souriante.",
+        "answer": ["Elle est entrée en souriant."],
+        "en": "She came in smiling.",
+        "note": "The present participle never agrees."
+      },
+      {
+        "prompt": "On cherche une serveuse parlante italien.",
+        "answer": ["On cherche une serveuse parlant italien."],
+        "en": "We're looking for a waitress who speaks Italian.",
+        "note": "A participle replacing qui + verb never agrees, unlike adjectives ending in -ant."
+      },
+      {
+        "prompt": "Il fait ses devoirs en écouter de la musique.",
+        "answer": ["Il fait ses devoirs en écoutant de la musique."],
+        "en": "He does his homework while listening to music.",
+        "note": "En is never followed by an infinitive, only by a participle in -ant."
+      },
+      {
+        "prompt": "En finisant tôt, on pourra sortir.",
+        "answer": ["En finissant tôt, on pourra sortir."],
+        "en": "If we finish early, we'll be able to go out.",
+        "note": "Finir-type verbs keep the -iss- of nous finissons."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use a gérondif or a present participle.",
+    "items": [
+      {
+        "prompt": "She sings while she works.",
+        "answer": ["Elle chante en travaillant.", "Elle chante tout en travaillant."],
+        "note": "Same subject, two actions at once: en + -ant."
+      },
+      {
+        "prompt": "I learned French by reading books.",
+        "answer": [
+          "J'ai appris le français en lisant des livres.",
+          "J'ai appris le français en lisant."
+        ],
+        "note": "By …ing is en + -ant; nous lisons gives lis-."
+      },
+      {
+        "prompt": "Don't use your phone while you're driving.",
+        "answer": [
+          "N'utilise pas ton téléphone en conduisant.",
+          "N'utilisez pas votre téléphone en conduisant.",
+          "N'utilise pas ton portable en conduisant.",
+          "N'utilisez pas votre portable en conduisant."
+        ],
+        "note": "While …ing with the same subject is en + -ant; nous conduisons gives conduis-."
+      },
+      {
+        "prompt": "If you take the bus, you'll arrive on time.",
+        "answer": [
+          "En prenant le bus, tu arriveras à l'heure.",
+          "En prenant le bus, vous arriverez à l'heure.",
+          "Tu arriveras à l'heure en prenant le bus.",
+          "Vous arriverez à l'heure en prenant le bus."
+        ],
+        "note": "If + same subject can be en + -ant, with the future in the main clause."
+      },
+      {
+        "prompt": "He fell asleep while watching TV.",
+        "answer": [
+          "Il s'est endormi en regardant la télé.",
+          "Il s'est endormi en regardant la télévision."
+        ],
+        "note": "While …ing is en + -ant, after a main verb in the passé composé."
+      },
+      {
+        "prompt": "While being very busy, she always finds time for her friends.",
+        "answer": [
+          "Tout en étant très occupée, elle trouve toujours du temps pour ses amis.",
+          "Tout en étant très occupée, elle trouve toujours le temps pour ses amis.",
+          "Tout en étant très occupée, elle trouve toujours du temps pour ses amies.",
+          "Tout en étant très occupée, elle trouve toujours le temps pour ses amies."
+        ],
+        "note": "A contrast is tout en + participle; être's participle is irregular."
+      },
+      {
+        "prompt": "We're looking for a nurse who speaks Spanish.",
+        "answer": [
+          "Nous cherchons une infirmière parlant espagnol.",
+          "Nous cherchons un infirmier parlant espagnol.",
+          "On cherche une infirmière parlant espagnol.",
+          "On cherche un infirmier parlant espagnol.",
+          "Nous cherchons une infirmière parlant l'espagnol.",
+          "Nous cherchons un infirmier parlant l'espagnol.",
+          "On cherche une infirmière parlant l'espagnol.",
+          "On cherche un infirmier parlant l'espagnol."
+        ],
+        "note": "Without en, the participle replaces qui + verb after a noun and doesn't agree."
+      },
+      {
+        "prompt": "I met Sophie as I was leaving the office.",
+        "answer": [
+          "J'ai rencontré Sophie en sortant du bureau.",
+          "J'ai croisé Sophie en sortant du bureau.",
+          "En sortant du bureau, j'ai rencontré Sophie.",
+          "En sortant du bureau, j'ai croisé Sophie."
+        ],
+        "note": "The gérondif refers to the subject of the main verb, so it's the speaker who was leaving."
+      }
+    ]
+  }
+]

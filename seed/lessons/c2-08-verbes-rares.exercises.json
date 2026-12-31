@@ -1,0 +1,433 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the form given.",
+    "items": [
+      {
+        "prompt": "Je vous ___ dès que j'ai les résultats. (rappeler, présent)",
+        "answer": ["rappelle"],
+        "en": "I'll call you back as soon as I have the results.",
+        "note": "Appeler and its compounds double the l before a silent e."
+      },
+      {
+        "prompt": "Mon voisin ___ son pain à la boulangerie du coin. (acheter, présent)",
+        "answer": ["achète"],
+        "en": "My neighbour buys his bread at the bakery on the corner.",
+        "note": "Acheter takes a grave accent before a silent e: il achète."
+      },
+      {
+        "prompt": "Tu ___ ton loyer le premier du mois ? (payer, présent)",
+        "answer": ["paies", "payes"],
+        "en": "Do you pay your rent on the first of the month?",
+        "note": "Verbs in -ayer can keep y or change it to i before a silent e."
+      },
+      {
+        "prompt": "Les ingénieurs ont enfin ___ le problème technique. (résoudre, participe passé)",
+        "answer": ["résolu"],
+        "en": "The engineers have finally solved the technical problem.",
+        "note": "The past participle of résoudre is résolu."
+      },
+      {
+        "prompt": "Chaque jour, j'___ un peu plus d'expérience. (acquérir, présent)",
+        "answer": ["acquiers"],
+        "en": "Every day I gain a little more experience.",
+        "note": "Acquérir changes its stem to acquier- in the singular: j'acquiers."
+      },
+      {
+        "prompt": "Ensemble, nous ___ nos peurs. (vaincre, présent)",
+        "answer": ["vainquons"],
+        "en": "Together, we overcome our fears.",
+        "note": "Vaincre changes c to qu before a vowel: nous vainquons."
+      },
+      {
+        "prompt": "Peu à peu, elle ___ sa timidité. (vaincre, présent)",
+        "answer": ["vainc"],
+        "en": "Little by little, she is overcoming her shyness.",
+        "note": "The il/elle form of vaincre ends in c, with no t: elle vainc."
+      },
+      {
+        "prompt": "Dans cet atelier, nous ___ nos propres costumes. (coudre, présent)",
+        "answer": ["cousons"],
+        "en": "In this workshop, we sew our own costumes.",
+        "note": "Coudre uses the stem cous- in the plural: nous cousons."
+      },
+      {
+        "prompt": "Nous ___ le café juste avant de le préparer. (moudre, présent)",
+        "answer": ["moulons"],
+        "en": "We grind the coffee just before making it.",
+        "note": "Moudre uses the stem moul- in the plural: nous moulons."
+      },
+      {
+        "prompt": "Au niveau de la mer, l'eau ___ à cent degrés. (bouillir, présent)",
+        "answer": ["bout"],
+        "en": "At sea level, water boils at a hundred degrees.",
+        "note": "Bouillir drops its ill in the singular: je bous, il bout."
+      },
+      {
+        "prompt": "Sur le verglas, j'ai ___ tomber. (faillir, participe passé)",
+        "answer": ["failli"],
+        "en": "On the ice, I nearly fell.",
+        "note": "Avoir failli + infinitive means to nearly do something."
+      },
+      {
+        "prompt": "Je ___ l'hypocrisie sous toutes ses formes. (haïr, présent)",
+        "answer": ["hais"],
+        "en": "I hate hypocrisy in all its forms.",
+        "note": "Haïr has no tréma in the singular of the present: je hais."
+      },
+      {
+        "prompt": "Nous ___ l'injustice. (haïr, présent)",
+        "answer": ["haïssons"],
+        "en": "We hate injustice.",
+        "note": "Haïr keeps its tréma in the plural: nous haïssons."
+      },
+      {
+        "prompt": "Au café, je m'___ toujours près de la fenêtre. (s'asseoir, présent)",
+        "answer": ["assieds", "assois"],
+        "en": "In the café, I always sit by the window.",
+        "note": "S'asseoir has two correct present forms: je m'assieds and je m'assois."
+      },
+      {
+        "prompt": "Ce n'est pas grave, ça ne ___ pas la peine de s'énerver. (valoir, présent)",
+        "answer": ["vaut"],
+        "en": "It's not serious, it's not worth getting worked up.",
+        "note": "Valoir has the stem vau- in the singular: il vaut."
+      },
+      {
+        "prompt": "Il ___ que tu partes avant la nuit. (falloir, présent)",
+        "answer": ["faut"],
+        "en": "You must leave before nightfall.",
+        "note": "Falloir exists only with impersonal il: il faut."
+      },
+      {
+        "prompt": "Vous ___ ce colis en recommandé ? (envoyer, futur)",
+        "answer": ["enverrez"],
+        "en": "Will you send this parcel by registered post?",
+        "note": "Envoyer has an irregular future stem: enverr-."
+      },
+      {
+        "prompt": "L'accusée a été ___ par le tribunal. (absoudre, participe passé, agreed)",
+        "answer": ["absoute"],
+        "en": "The accused woman was acquitted by the court.",
+        "note": "Absoudre has an irregular past participle: absous, feminine absoute."
+      },
+      {
+        "prompt": "Les dépenses ont ___ de cinq pour cent. (croître, participe passé)",
+        "answer": ["crû"],
+        "en": "Spending has grown by five per cent.",
+        "note": "The masculine singular participle of croître takes a circumflex to tell it from cru (croire)."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form.",
+    "items": [
+      {
+        "prompt": "Il ne ___ pas un mot de ce qu'elle raconte.",
+        "options": ["croit", "croît"],
+        "answer": ["croit"],
+        "en": "He doesn't believe a word of what she says.",
+        "note": "Croire (to believe) has no circumflex; croître (to grow) does: il croît."
+      },
+      {
+        "prompt": "Elle ___ ses lunettes avec un chiffon doux.",
+        "options": ["essuie", "essuye", "essuit"],
+        "answer": ["essuie"],
+        "en": "She wipes her glasses with a soft cloth.",
+        "note": "Verbs in -uyer change y to i before a silent e: elle essuie."
+      },
+      {
+        "prompt": "Ils ___ de nouvelles compétences grâce à ce stage.",
+        "options": ["acquièrent", "acquérent", "acquirent"],
+        "answer": ["acquièrent"],
+        "en": "They're acquiring new skills thanks to this course.",
+        "note": "Acquérir takes the stem acquièr- with ils: ils acquièrent."
+      },
+      {
+        "prompt": "Ma grand-mère ___ encore tous ses rideaux à la main.",
+        "options": ["coud", "cout", "cousse"],
+        "answer": ["coud"],
+        "en": "My grandmother still sews all her curtains by hand.",
+        "note": "Coudre keeps its d in the singular: je couds, il coud."
+      },
+      {
+        "prompt": "L'incident est ___ : n'en parlons plus.",
+        "options": ["clos", "clot", "clôt"],
+        "answer": ["clos"],
+        "en": "The matter is closed: let's not mention it again.",
+        "note": "The past participle of clore is clos."
+      },
+      {
+        "prompt": "Sans eau, cette plante ___ en quelques jours.",
+        "options": ["mourra", "mourira", "meurera"],
+        "answer": ["mourra"],
+        "en": "Without water, this plant will die in a few days.",
+        "note": "Mourir has a future stem with double r: il mourra."
+      },
+      {
+        "prompt": "Le lait ___ : baisse le feu !",
+        "options": ["bout", "bouille", "bouillit"],
+        "answer": ["bout"],
+        "en": "The milk is boiling: turn down the heat!",
+        "note": "Bouillir is short in the present singular: il bout."
+      },
+      {
+        "prompt": "Il ___ que nous trouvions une solution avant lundi.",
+        "options": ["faudra", "fallera", "faura"],
+        "answer": ["faudra"],
+        "en": "We'll have to find a solution before Monday.",
+        "note": "Falloir has the future stem faudr-: il faudra."
+      },
+      {
+        "prompt": "Le printemps venu, la rivière ___ entre les rochers.",
+        "options": ["ruisselle", "ruissèlle", "ruissele"],
+        "answer": ["ruisselle"],
+        "en": "When spring comes, the river streams between the rocks.",
+        "note": "Ruisseler doubles the l before a silent e, or since 1990 takes è with one l (ruissèle)."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the tense given.",
+    "items": [
+      {
+        "prompt": "Ces soldats (conquérir, passé composé) ___ la ville en trois jours.",
+        "answer": ["ont conquis"],
+        "en": "These soldiers conquered the city in three days.",
+        "note": "The past participle of conquérir is conquis."
+      },
+      {
+        "prompt": "Si tout va bien, j'(acquérir, futur) ___ la nationalité française l'an prochain.",
+        "answer": ["acquerrai"],
+        "en": "If all goes well, I'll acquire French nationality next year.",
+        "note": "Acquérir has a future stem with double r and no accent: acquerr-."
+      },
+      {
+        "prompt": "Ils (vaincre, présent) ___ toujours leurs adversaires à domicile.",
+        "answer": ["vainquent"],
+        "en": "They always beat their opponents at home.",
+        "note": "Vaincre changes c to qu before a vowel: ils vainquent."
+      },
+      {
+        "prompt": "Comment (résoudre, présent) ___-vous ce genre de conflit ?",
+        "answer": ["résolvez"],
+        "en": "How do you resolve this kind of conflict?",
+        "note": "Résoudre uses the stem résolv- in the plural: vous résolvez."
+      },
+      {
+        "prompt": "Le chef (jeter, présent) ___ les pâtes dans l'eau bouillante.",
+        "answer": ["jette"],
+        "en": "The chef throws the pasta into the boiling water.",
+        "note": "Jeter doubles the t before a silent e: il jette."
+      },
+      {
+        "prompt": "En hiver, il (geler, présent) ___ souvent la nuit.",
+        "answer": ["gèle"],
+        "en": "In winter it often freezes at night.",
+        "note": "Geler takes a grave accent before a silent e: il gèle."
+      },
+      {
+        "prompt": "Nous nous (asseoir, présent) ___ au premier rang.",
+        "answer": ["asseyons", "assoyons"],
+        "en": "We sit in the front row.",
+        "note": "S'asseoir has two plural forms: nous nous asseyons or nous nous assoyons."
+      },
+      {
+        "prompt": "Elle (haïr, imparfait) ___ les longues soirées d'hiver.",
+        "answer": ["haïssait"],
+        "en": "She hated the long winter evenings.",
+        "note": "Haïr keeps its tréma and the stem haïss- outside the present singular."
+      },
+      {
+        "prompt": "Je doute que cette maison (valoir, subjonctif présent) ___ ce prix.",
+        "answer": ["vaille"],
+        "en": "I doubt this house is worth that price.",
+        "note": "Valoir has an irregular subjunctive stem: que je vaille, qu'il vaille."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the plural (je → nous, il/elle → ils/elles), keeping the tense.",
+    "items": [
+      {
+        "prompt": "Je couds un bouton sur ma veste.",
+        "answer": ["Nous cousons un bouton sur notre veste.", "Nous cousons un bouton sur nos vestes."],
+        "en": "I'm sewing a button on my jacket.",
+        "note": "Coudre uses the stem cous- in the plural: nous cousons."
+      },
+      {
+        "prompt": "Il moud le poivre au dernier moment.",
+        "answer": ["Ils moulent le poivre au dernier moment."],
+        "en": "He grinds the pepper at the last moment.",
+        "note": "Moudre uses the stem moul- in the plural: ils moulent."
+      },
+      {
+        "prompt": "Elle envoie une carte à ses amis.",
+        "answer": ["Elles envoient une carte à leurs amis."],
+        "en": "She sends a card to her friends.",
+        "note": "Envoyer keeps i before the silent ending -ent: elles envoient."
+      },
+      {
+        "prompt": "Je résous un problème de logique.",
+        "answer": ["Nous résolvons un problème de logique."],
+        "en": "I'm solving a logic puzzle.",
+        "note": "Résoudre uses the stem résolv- in the plural: nous résolvons."
+      },
+      {
+        "prompt": "Il hait le mensonge.",
+        "answer": ["Ils haïssent le mensonge."],
+        "en": "He hates lying.",
+        "note": "Haïr takes a tréma and the stem haïss- in the plural: ils haïssent."
+      },
+      {
+        "prompt": "Je bous d'impatience.",
+        "answer": ["Nous bouillons d'impatience."],
+        "en": "I'm bursting with impatience.",
+        "note": "Bouillir keeps its full stem bouill- in the plural: nous bouillons."
+      },
+      {
+        "prompt": "Elle meurt de soif.",
+        "answer": ["Elles meurent de soif."],
+        "en": "She's dying of thirst.",
+        "note": "Mourir has the stem meur- with ils/elles, but mour- with nous and vous."
+      },
+      {
+        "prompt": "Je commence à comprendre.",
+        "answer": ["Nous commençons à comprendre."],
+        "en": "I'm beginning to understand.",
+        "note": "Verbs in -cer take ç before o to keep the soft sound: nous commençons."
+      },
+      {
+        "prompt": "Il s'assied sur le banc.",
+        "answer": ["Ils s'asseyent sur le banc.", "Ils s'assoient sur le banc."],
+        "en": "He sits down on the bench.",
+        "note": "S'asseoir has two plural forms: ils s'asseyent or ils s'assoient."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one conjugation or spelling mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le meilleur vainct toujours à la fin.",
+        "answer": ["Le meilleur vainc toujours à la fin."],
+        "en": "The best always wins in the end.",
+        "note": "The il form of vaincre ends in c, with no t: il vainc."
+      },
+      {
+        "prompt": "Je m'appele Hugo et j'habite à Nantes.",
+        "answer": ["Je m'appelle Hugo et j'habite à Nantes."],
+        "en": "My name is Hugo and I live in Nantes.",
+        "note": "Appeler doubles the l before a silent e: je m'appelle."
+      },
+      {
+        "prompt": "Nous avons résous le problème sans aide.",
+        "answer": ["Nous avons résolu le problème sans aide."],
+        "en": "We solved the problem without help.",
+        "note": "The past participle of résoudre is résolu; résous is the present."
+      },
+      {
+        "prompt": "Il a acquéri une solide réputation.",
+        "answer": ["Il a acquis une solide réputation."],
+        "en": "He acquired a solid reputation.",
+        "note": "The past participle of acquérir is acquis."
+      },
+      {
+        "prompt": "Je haïs les embouteillages du lundi.",
+        "answer": ["Je hais les embouteillages du lundi."],
+        "en": "I hate Monday traffic jams.",
+        "note": "Haïr has no tréma in the present singular: je hais."
+      },
+      {
+        "prompt": "Nous mangons au restaurant le vendredi.",
+        "answer": ["Nous mangeons au restaurant le vendredi."],
+        "en": "We eat at the restaurant on Fridays.",
+        "note": "Verbs in -ger keep an e before o: nous mangeons."
+      },
+      {
+        "prompt": "Je n'ai jamais crû à ses promesses.",
+        "answer": ["Je n'ai jamais cru à ses promesses."],
+        "en": "I never believed his promises.",
+        "note": "The participle of croire is cru; crû with a circumflex belongs to croître."
+      },
+      {
+        "prompt": "Elle a failli de tomber dans l'escalier.",
+        "answer": ["Elle a failli tomber dans l'escalier."],
+        "en": "She nearly fell down the stairs.",
+        "note": "Avoir failli is followed directly by the infinitive, without de."
+      },
+      {
+        "prompt": "Si tu continues, tu mouriras de fatigue.",
+        "answer": ["Si tu continues, tu mourras de fatigue."],
+        "en": "If you carry on, you'll die of exhaustion.",
+        "note": "Mourir has the future stem mourr-: tu mourras."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I nearly missed the train.",
+        "answer": ["J'ai failli rater le train.", "J'ai failli manquer le train.", "J'ai failli louper le train."],
+        "note": "Avoir failli + infinitive means to nearly do something."
+      },
+      {
+        "prompt": "We overcome every obstacle.",
+        "answer": [
+          "Nous vainquons tous les obstacles.",
+          "Nous vainquons chaque obstacle.",
+          "On vainc tous les obstacles.",
+          "On vainc chaque obstacle."
+        ],
+        "note": "Vaincre: nous vainquons (c → qu before a vowel), on vainc (no t)."
+      },
+      {
+        "prompt": "The water is boiling.",
+        "answer": ["L'eau bout.", "L'eau est en train de bouillir."],
+        "note": "Bouillir is short in the present singular: il bout."
+      },
+      {
+        "prompt": "They have solved the mystery.",
+        "answer": ["Ils ont résolu le mystère.", "Elles ont résolu le mystère.", "Ils ont résolu l'énigme.", "Elles ont résolu l'énigme."],
+        "note": "The past participle of résoudre is résolu."
+      },
+      {
+        "prompt": "I hate waiting. (haïr)",
+        "answer": ["Je hais attendre.", "Je hais l'attente."],
+        "note": "Haïr has no tréma in je hais, and je does not elide before its aspirate h."
+      },
+      {
+        "prompt": "Sit down, please. (vous)",
+        "answer": [
+          "Asseyez-vous, s'il vous plaît.",
+          "Assoyez-vous, s'il vous plaît.",
+          "Asseyez-vous, je vous en prie.",
+          "Assoyez-vous, je vous en prie."
+        ],
+        "note": "S'asseoir has two imperative forms: asseyez-vous and assoyez-vous."
+      },
+      {
+        "prompt": "The population has grown a lot. (croître)",
+        "answer": ["La population a beaucoup crû."],
+        "note": "Croître has the participle crû, with a circumflex to distinguish it from cru."
+      },
+      {
+        "prompt": "She is paying for the coffees.",
+        "answer": ["Elle paie les cafés.", "Elle paye les cafés.", "C'est elle qui paie les cafés.", "C'est elle qui paye les cafés."],
+        "note": "Payer can keep y or change it to i before a silent e: elle paie or elle paye."
+      }
+    ]
+  }
+]

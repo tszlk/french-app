@@ -1,0 +1,449 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the missing word or verb form.",
+    "items": [
+      {
+        "prompt": "C'est Marie ___ a gagné la course. (qui / que)",
+        "answer": ["qui"],
+        "en": "It's Marie who won the race.",
+        "note": "Use qui when the stressed element is the subject of the verb that follows."
+      },
+      {
+        "prompt": "C'est demain ___ je pars en vacances. (qui / que)",
+        "answer": ["que"],
+        "en": "It's tomorrow that I'm going on holiday.",
+        "note": "Use que when the stressed element is not the subject: a time, place, object or phrase."
+      },
+      {
+        "prompt": "C'est à toi ___ je parle ! (qui / que)",
+        "answer": ["que"],
+        "en": "I'm talking to you!",
+        "note": "A stressed phrase with a preposition is followed by que."
+      },
+      {
+        "prompt": "C'est moi qui ___ raison. (avoir)",
+        "answer": ["ai"],
+        "en": "I'm the one who's right.",
+        "note": "After c'est … qui, the verb agrees with the stressed pronoun, not with c'est."
+      },
+      {
+        "prompt": "C'est toi qui ___ appelé hier soir ? (avoir)",
+        "answer": ["as"],
+        "en": "Was it you who called last night?",
+        "note": "The verb after qui takes the person of the pronoun before it."
+      },
+      {
+        "prompt": "C'est nous qui ___ arrivés les premiers. (être)",
+        "answer": ["sommes"],
+        "en": "We were the ones who arrived first.",
+        "note": "The verb after qui agrees with the stressed pronoun before it."
+      },
+      {
+        "prompt": "___ mes voisins qui ont trouvé le chat. (c'est / ce sont)",
+        "answer": ["Ce sont"],
+        "en": "It was my neighbours who found the cat.",
+        "note": "In careful French, a plural noun after the frame takes the plural form of c'est."
+      },
+      {
+        "prompt": "___ me plaît, c'est le calme de la campagne. (ce qui / ce que)",
+        "answer": ["Ce qui"],
+        "en": "What I like is the peace and quiet of the countryside.",
+        "note": "Use ce qui when it is the subject of the verb that follows."
+      },
+      {
+        "prompt": "___ j'aime, c'est voyager. (ce qui / ce que)",
+        "answer": ["Ce que"],
+        "en": "What I love is travelling.",
+        "note": "Use ce que when it is the object of the verb that follows, which already has a subject."
+      },
+      {
+        "prompt": "Ton frère, je ___ connais bien. (pronoun)",
+        "answer": ["le"],
+        "en": "Your brother, I know him well.",
+        "note": "When a noun is detached at the front, a pronoun takes its place in the sentence."
+      },
+      {
+        "prompt": "Je ___ trouve très belle, ta robe. (pronoun)",
+        "answer": ["la"],
+        "en": "I think your dress is really beautiful.",
+        "note": "A noun detached at the end is announced by a pronoun of the same gender and number."
+      },
+      {
+        "prompt": "Voilà deux heures ___ je t'attends ! (que / depuis)",
+        "answer": ["que"],
+        "en": "I've been waiting for you for two hours!",
+        "note": "Voilà + length of time is followed by que and a present-tense verb."
+      },
+      {
+        "prompt": "C'est vous qui ___ ce gâteau ? (faire, passé composé)",
+        "answer": ["avez fait"],
+        "en": "Was it you who made this cake?",
+        "note": "After c'est … qui, the auxiliary agrees with the stressed pronoun."
+      },
+      {
+        "prompt": "___ j'ai besoin, c'est de repos. (ce que / ce dont)",
+        "answer": ["Ce dont"],
+        "en": "What I need is rest.",
+        "note": "A verb built with de, like avoir besoin de, needs ce dont."
+      },
+      {
+        "prompt": "Ce n'est pas lui ___ a cassé le vase. (qui / que)",
+        "answer": ["qui"],
+        "en": "It wasn't him who broke the vase.",
+        "note": "The negative frame works the same way: qui when the stressed element is the subject."
+      },
+      {
+        "prompt": "C'est en 2010 ___ nous nous sommes mariés. (qui / que)",
+        "answer": ["que"],
+        "en": "It was in 2010 that we got married.",
+        "note": "A stressed time expression is followed by que."
+      },
+      {
+        "prompt": "Le chocolat, j'adore ___. (pronoun)",
+        "answer": ["ça"],
+        "en": "Chocolate, I love it.",
+        "note": "With aimer, adorer or détester and a noun in a general sense, the detached noun is picked up by ça."
+      },
+      {
+        "prompt": "Mes lunettes, tu ___ as vues ? (pronoun)",
+        "answer": ["les"],
+        "en": "My glasses, have you seen them?",
+        "note": "A detached plural noun is picked up by a plural object pronoun."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the word or form that fits.",
+    "items": [
+      {
+        "prompt": "C'est lui qui ___ la clé du garage.",
+        "options": ["a", "ont", "as"],
+        "answer": ["a"],
+        "en": "He's the one who has the garage key.",
+        "note": "The verb after qui agrees with the stressed pronoun before it."
+      },
+      {
+        "prompt": "Ce soir, c'est moi qui ___ la vaisselle.",
+        "options": ["fais", "fait", "font"],
+        "answer": ["fais"],
+        "en": "Tonight I'm the one doing the washing-up.",
+        "note": "After c'est moi qui, the verb takes the je form."
+      },
+      {
+        "prompt": "C'est vous qui ___ choisi ce restaurant ?",
+        "options": ["a", "avez", "ont"],
+        "answer": ["avez"],
+        "en": "Was it you who chose this restaurant?",
+        "note": "After c'est vous qui, the verb takes the vous form."
+      },
+      {
+        "prompt": "___ m'énerve, c'est son retard.",
+        "options": ["Ce que", "Ce qui", "Ce dont"],
+        "answer": ["Ce qui"],
+        "en": "What annoys me is his lateness.",
+        "note": "The verb that follows has no other subject, so the frame needs its subject form."
+      },
+      {
+        "prompt": "___ je rêve, c'est d'une maison au bord de la mer.",
+        "options": ["Ce dont", "Ce que", "Ce qui"],
+        "answer": ["Ce dont"],
+        "en": "What I dream of is a house by the sea.",
+        "note": "Rêver is built with de, so the frame needs the form that includes de."
+      },
+      {
+        "prompt": "C'est pour toi ___ j'ai acheté ces fleurs.",
+        "options": ["qui", "que", "dont"],
+        "answer": ["que"],
+        "en": "It's for you that I bought these flowers.",
+        "note": "A stressed phrase with a preposition is followed by que."
+      },
+      {
+        "prompt": "Paris, j'___ vais chaque été.",
+        "options": ["y", "en", "le"],
+        "answer": ["y"],
+        "en": "Paris, I go there every summer.",
+        "note": "A detached place you go to is picked up by the pronoun meaning there."
+      },
+      {
+        "prompt": "Du thé ? J'___ bois trop.",
+        "options": ["en", "le", "y"],
+        "answer": ["en"],
+        "en": "Tea? I drink too much of it.",
+        "note": "A noun with du, de la or des is picked up by en."
+      },
+      {
+        "prompt": "Ce sont eux qui ___ gagné le match.",
+        "options": ["a", "ont", "avons"],
+        "answer": ["ont"],
+        "en": "They're the ones who won the match.",
+        "note": "After ce sont eux qui, the verb takes the ils form."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence to stress the part in brackets, using the frame shown.",
+    "items": [
+      {
+        "prompt": "Paul a cassé la fenêtre. (Paul)",
+        "answer": ["C'est Paul qui a cassé la fenêtre."],
+        "en": "It was Paul who broke the window.",
+        "note": "A stressed subject goes between c'est and qui, and the rest follows unchanged."
+      },
+      {
+        "prompt": "Je pars demain matin. (demain matin)",
+        "answer": ["C'est demain matin que je pars."],
+        "en": "It's tomorrow morning that I'm leaving.",
+        "note": "A stressed time expression goes between c'est and que."
+      },
+      {
+        "prompt": "Je parle à ta sœur. (à ta sœur)",
+        "answer": ["C'est à ta sœur que je parle."],
+        "en": "It's your sister I'm talking to.",
+        "note": "The preposition stays with the stressed element, followed by que."
+      },
+      {
+        "prompt": "J'ai raison, pas toi. (je)",
+        "answer": ["C'est moi qui ai raison, pas toi."],
+        "en": "I'm the one who's right, not you.",
+        "note": "Je becomes moi after c'est, and the verb after qui keeps the je form."
+      },
+      {
+        "prompt": "Mes amis ont organisé la fête. (mes amis)",
+        "answer": ["Ce sont mes amis qui ont organisé la fête."],
+        "en": "It was my friends who organised the party.",
+        "note": "In careful French, a plural noun takes ce sont … qui."
+      },
+      {
+        "prompt": "J'aime voyager. (ce que … c'est)",
+        "answer": ["Ce que j'aime, c'est voyager."],
+        "en": "What I love is travelling.",
+        "note": "Ce que opens the sentence, and the key information comes after the comma and c'est."
+      },
+      {
+        "prompt": "Son silence m'inquiète. (ce qui … c'est)",
+        "answer": ["Ce qui m'inquiète, c'est son silence."],
+        "en": "What worries me is his silence.",
+        "note": "Ce qui replaces the subject, and the subject itself moves after c'est."
+      },
+      {
+        "prompt": "Je connais bien ton frère. (ton frère, at the front)",
+        "answer": ["Ton frère, je le connais bien."],
+        "en": "Your brother, I know him well.",
+        "note": "A detached noun at the front is replaced by a pronoun before the verb."
+      },
+      {
+        "prompt": "J'attends le bus depuis une heure. (voilà … que)",
+        "answer": ["Voilà une heure que j'attends le bus."],
+        "en": "I've been waiting for the bus for an hour.",
+        "note": "Voilà + time + que replaces depuis, and the verb stays in the present."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "as / C'est / gagné / qui / toi",
+        "options": ["as", "C'est", "gagné", "qui", "toi"],
+        "answer": ["C'est toi qui as gagné."],
+        "en": "You're the one who won.",
+        "note": "The stressed pronoun sits between c'est and qui, and the verb agrees with it."
+      },
+      {
+        "prompt": "que / lui / C'est / travaille / avec / je",
+        "options": ["que", "lui", "C'est", "travaille", "avec", "je"],
+        "answer": ["C'est avec lui que je travaille."],
+        "en": "It's with him that I work.",
+        "note": "The preposition stays with the stressed pronoun, and que introduces the rest."
+      },
+      {
+        "prompt": "payé / parents / Ce / qui / mes / ont / sont",
+        "options": ["payé", "parents", "Ce", "qui", "mes", "ont", "sont"],
+        "answer": ["Ce sont mes parents qui ont payé."],
+        "en": "It was my parents who paid.",
+        "note": "A plural noun takes ce sont … qui, and the verb after qui is plural."
+      },
+      {
+        "prompt": "ai / gâteau / C'est / fait / moi / ce / qui",
+        "options": ["ai", "gâteau", "C'est", "fait", "moi", "ce", "qui"],
+        "answer": ["C'est moi qui ai fait ce gâteau."],
+        "en": "I'm the one who made this cake.",
+        "note": "After c'est moi qui, the auxiliary takes the je form."
+      },
+      {
+        "prompt": "ici / que / habitons / Voilà / nous / dix / ans",
+        "options": ["ici", "que", "habitons", "Voilà", "nous", "dix", "ans"],
+        "answer": ["Voilà dix ans que nous habitons ici."],
+        "en": "We've been living here for ten years.",
+        "note": "Voilà comes first, then the length of time, then que and a present-tense clause."
+      },
+      {
+        "prompt": "menti / pas / qui / Ce / elle / a / n'est",
+        "options": ["menti", "pas", "qui", "Ce", "elle", "a", "n'est"],
+        "answer": ["Ce n'est pas elle qui a menti."],
+        "en": "It wasn't her who lied.",
+        "note": "In the negative frame, ne … pas goes around est, before the stressed pronoun."
+      },
+      {
+        "prompt": "venu / ça / que / C'est / suis / pour / je",
+        "options": ["venu", "ça", "que", "C'est", "suis", "pour", "je"],
+        "answer": ["C'est pour ça que je suis venu."],
+        "en": "That's why I came.",
+        "note": "C'est pour ça que is a common way to stress the reason."
+      },
+      {
+        "prompt": "m'adresse / que / vous / C'est / je / à",
+        "options": ["m'adresse", "que", "vous", "C'est", "je", "à"],
+        "answer": ["C'est à vous que je m'adresse."],
+        "en": "It's you I'm speaking to.",
+        "note": "S'adresser takes à, and the preposition stays with the stressed pronoun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "C'est moi qui a raison, pas lui.",
+        "answer": ["C'est moi qui ai raison, pas lui."],
+        "en": "I'm the one who's right, not him.",
+        "note": "After c'est … qui, the verb agrees with the stressed pronoun, not with c'est."
+      },
+      {
+        "prompt": "C'est la semaine prochaine qui je pars.",
+        "answer": ["C'est la semaine prochaine que je pars."],
+        "en": "It's next week that I'm leaving.",
+        "note": "A stressed time expression is not the subject, so it is followed by que."
+      },
+      {
+        "prompt": "C'est toi que as appelé ce matin ?",
+        "answer": ["C'est toi qui as appelé ce matin ?"],
+        "en": "Was it you who called this morning?",
+        "note": "When the stressed pronoun is the subject of the next verb, the frame uses qui."
+      },
+      {
+        "prompt": "Ce que me plaît, c'est la musique.",
+        "answer": ["Ce qui me plaît, c'est la musique."],
+        "en": "What I like is the music.",
+        "note": "When the verb that follows has no other subject, use ce qui."
+      },
+      {
+        "prompt": "Ce qui j'aime, c'est cuisiner.",
+        "answer": ["Ce que j'aime, c'est cuisiner."],
+        "en": "What I love is cooking.",
+        "note": "When the verb that follows already has a subject, use ce que."
+      },
+      {
+        "prompt": "C'est nous qui ont gagné le tournoi.",
+        "answer": ["C'est nous qui avons gagné le tournoi."],
+        "en": "We're the ones who won the tournament.",
+        "note": "After c'est nous qui, the verb takes the nous form."
+      },
+      {
+        "prompt": "C'est ce film que je t'ai parlé.",
+        "answer": ["C'est de ce film que je t'ai parlé.", "C'est ce film dont je t'ai parlé."],
+        "en": "That's the film I told you about.",
+        "note": "Parler is built with de, so de must stay with the stressed element."
+      },
+      {
+        "prompt": "Ce que j'ai envie ce soir, c'est d'une pizza.",
+        "answer": ["Ce dont j'ai envie ce soir, c'est d'une pizza."],
+        "en": "What I feel like tonight is a pizza.",
+        "note": "Avoir envie is built with de, so the frame needs the form that includes de."
+      },
+      {
+        "prompt": "Ton cousin, je connais depuis longtemps.",
+        "answer": ["Ton cousin, je le connais depuis longtemps."],
+        "en": "Your cousin, I've known him for a long time.",
+        "note": "A detached noun must be picked up by a pronoun in the sentence."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using a structure of emphasis.",
+    "items": [
+      {
+        "prompt": "It's Marie who won.",
+        "answer": [
+          "C'est Marie qui a gagné."
+        ],
+        "note": "A stressed subject goes between c'est and qui."
+      },
+      {
+        "prompt": "It's tomorrow that I'm leaving.",
+        "answer": [
+          "C'est demain que je pars."
+        ],
+        "note": "A stressed time expression goes between c'est and que."
+      },
+      {
+        "prompt": "I'm the one who's right.",
+        "answer": [
+          "C'est moi qui ai raison."
+        ],
+        "note": "After c'est moi qui, the verb keeps the je form."
+      },
+      {
+        "prompt": "What I like is travelling.",
+        "answer": [
+          "Ce que j'aime, c'est voyager.",
+          "Ce que j'aime c'est voyager.",
+          "Ce que j'aime, c'est les voyages.",
+          "Ce que j'aime, ce sont les voyages."
+        ],
+        "note": "What I like … is ce que j'aime, c'est …, with an infinitive for -ing."
+      },
+      {
+        "prompt": "What worries me is the price.",
+        "answer": [
+          "Ce qui m'inquiète, c'est le prix.",
+          "Ce qui m'inquiète c'est le prix.",
+          "Ce qui me préoccupe, c'est le prix."
+        ],
+        "note": "When what is the subject of the verb, use ce qui."
+      },
+      {
+        "prompt": "Your brother, I know him.",
+        "answer": [
+          "Ton frère, je le connais.",
+          "Votre frère, je le connais.",
+          "Je le connais, ton frère.",
+          "Je le connais, votre frère."
+        ],
+        "note": "A detached noun is picked up by an object pronoun before the verb."
+      },
+      {
+        "prompt": "I've been waiting for you for an hour!",
+        "answer": [
+          "Voilà une heure que je t'attends !",
+          "Voilà une heure que je vous attends !",
+          "Ça fait une heure que je t'attends !",
+          "Ça fait une heure que je vous attends !",
+          "Il y a une heure que je t'attends !",
+          "Il y a une heure que je vous attends !"
+        ],
+        "note": "Voilà, ça fait or il y a + time + que is followed by the present."
+      },
+      {
+        "prompt": "It's my parents who paid.",
+        "answer": [
+          "Ce sont mes parents qui ont payé.",
+          "C'est mes parents qui ont payé."
+        ],
+        "note": "A plural noun takes ce sont … qui in careful French, and the verb after qui is plural."
+      }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 ---
 level: A1
 unit: 4
-order: 3
+order: 6
 title: Avoir — to have (present tense)
 ---
 # Avoir — to have

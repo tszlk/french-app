@@ -1,0 +1,646 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right form of the verb in brackets.",
+    "items": [
+      {
+        "prompt": "Tu ___ où est la gare ? (savoir)",
+        "answer": [
+          "sais"
+        ],
+        "en": "Do you know where the station is?",
+        "note": "With je or tu, savoir is sais."
+      },
+      {
+        "prompt": "Je ___ bien cette ville. (connaître)",
+        "answer": [
+          "connais"
+        ],
+        "en": "I know this town well.",
+        "note": "With je or tu, connaître is connais, with no circumflex."
+      },
+      {
+        "prompt": "Elle ___ parler trois langues. (savoir)",
+        "answer": [
+          "sait"
+        ],
+        "en": "She can speak three languages.",
+        "note": "With il or elle, savoir ends in -t."
+      },
+      {
+        "prompt": "Nous ___ un bon restaurant près d'ici. (connaître)",
+        "answer": [
+          "connaissons"
+        ],
+        "en": "We know a good restaurant near here.",
+        "note": "The plural forms of connaître use the stem connaiss-."
+      },
+      {
+        "prompt": "Vous ___ mon frère ? (connaître)",
+        "answer": [
+          "connaissez"
+        ],
+        "en": "Do you know my brother?",
+        "note": "With vous, connaître is connaiss- + -ez."
+      },
+      {
+        "prompt": "Nous ne ___ pas pourquoi le magasin est fermé. (savoir)",
+        "answer": [
+          "savons"
+        ],
+        "en": "We don't know why the shop is closed.",
+        "note": "With nous, savoir keeps the stem sav-."
+      },
+      {
+        "prompt": "Mon père ___ tous les voisins. (connaître)",
+        "answer": [
+          "connaît",
+          "connait"
+        ],
+        "en": "My father knows all the neighbours.",
+        "note": "With il or elle, connaître takes a circumflex before the t."
+      },
+      {
+        "prompt": "Est-ce que vous ___ à quelle heure part le train ? (savoir)",
+        "answer": [
+          "savez"
+        ],
+        "en": "Do you know what time the train leaves?",
+        "note": "With vous, savoir is sav- + -ez."
+      },
+      {
+        "prompt": "Les enfants ___ déjà lire. (savoir)",
+        "answer": [
+          "savent"
+        ],
+        "en": "The children can already read.",
+        "note": "With a plural subject, savoir is savent."
+      },
+      {
+        "prompt": "Mes parents ___ bien la Bretagne. (connaître)",
+        "answer": [
+          "connaissent"
+        ],
+        "en": "My parents know Brittany well.",
+        "note": "With a plural subject, connaître is connaissent."
+      },
+      {
+        "prompt": "Je ___ que tu es fatigué. (savoir or connaître)",
+        "answer": [
+          "sais"
+        ],
+        "en": "I know you're tired.",
+        "note": "Before que, use savoir."
+      },
+      {
+        "prompt": "Tu ___ ce film ? Il est super. (savoir or connaître)",
+        "answer": [
+          "connais"
+        ],
+        "en": "Do you know this film? It's great.",
+        "note": "Before a thing such as a film, a book or a song, use connaître."
+      },
+      {
+        "prompt": "On ___ si le musée est ouvert le lundi ? (savoir or connaître)",
+        "answer": [
+          "sait"
+        ],
+        "en": "Do we know whether the museum is open on Mondays?",
+        "note": "Before si or a question word, use savoir."
+      },
+      {
+        "prompt": "Elle ___ Paris comme sa poche. (savoir or connaître)",
+        "answer": [
+          "connaît",
+          "connait"
+        ],
+        "en": "She knows Paris like the back of her hand.",
+        "note": "Before a place, use connaître."
+      },
+      {
+        "prompt": "Ton fils ___ faire du vélo ? (savoir or connaître)",
+        "answer": [
+          "sait"
+        ],
+        "en": "Can your son ride a bike?",
+        "note": "Before an infinitive, use savoir: know how to."
+      },
+      {
+        "prompt": "J'ai ___ la nouvelle hier soir. (savoir, participe passé)",
+        "answer": [
+          "su"
+        ],
+        "en": "I found out the news last night.",
+        "note": "The past participle of savoir is short and irregular; in the passé composé it often means 'found out'."
+      },
+      {
+        "prompt": "Nous avons ___ Pierre à l'université. (connaître, participe passé)",
+        "answer": [
+          "connu"
+        ],
+        "en": "We met Pierre at university.",
+        "note": "The past participle of connaître ends in -u; in the passé composé it often means 'met'."
+      },
+      {
+        "prompt": "Je ne ___ pas cette chanson. (reconnaître)",
+        "answer": [
+          "reconnais"
+        ],
+        "en": "I don't recognise this song.",
+        "note": "Reconnaître is conjugated like connaître."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose savoir or connaître.",
+    "items": [
+      {
+        "prompt": "Tu ___ Marie ?",
+        "options": [
+          "sais",
+          "connais"
+        ],
+        "answer": [
+          "connais"
+        ],
+        "en": "Do you know Marie?",
+        "note": "Before a person, use connaître."
+      },
+      {
+        "prompt": "Je ___ cuisiner.",
+        "options": [
+          "sais",
+          "connais"
+        ],
+        "answer": [
+          "sais"
+        ],
+        "en": "I can cook.",
+        "note": "Before an infinitive, use savoir."
+      },
+      {
+        "prompt": "Elle ___ où j'habite.",
+        "options": [
+          "sait",
+          "connaît"
+        ],
+        "answer": [
+          "sait"
+        ],
+        "en": "She knows where I live.",
+        "note": "Before a question word like où, use savoir."
+      },
+      {
+        "prompt": "Nous ___ très bien Marseille.",
+        "options": [
+          "savons",
+          "connaissons"
+        ],
+        "answer": [
+          "connaissons"
+        ],
+        "en": "We know Marseille very well.",
+        "note": "Before a place, use connaître."
+      },
+      {
+        "prompt": "Vous ___ si Paul vient ce soir ?",
+        "options": [
+          "savez",
+          "connaissez"
+        ],
+        "answer": [
+          "savez"
+        ],
+        "en": "Do you know if Paul is coming tonight?",
+        "note": "Before si, use savoir."
+      },
+      {
+        "prompt": "Ils ___ ce quartier ?",
+        "options": [
+          "savent",
+          "connaissent"
+        ],
+        "answer": [
+          "connaissent"
+        ],
+        "en": "Do they know this neighbourhood?",
+        "note": "Before a place, use connaître."
+      },
+      {
+        "prompt": "Je ___ qu'elle a raison.",
+        "options": [
+          "sais",
+          "connais"
+        ],
+        "answer": [
+          "sais"
+        ],
+        "en": "I know she's right.",
+        "note": "Before que, use savoir."
+      },
+      {
+        "prompt": "Tu ___ ce livre ?",
+        "options": [
+          "sais",
+          "connais"
+        ],
+        "answer": [
+          "connais"
+        ],
+        "en": "Do you know this book?",
+        "note": "Before a thing such as a book or a film, use connaître."
+      },
+      {
+        "prompt": "Ils se ___ depuis dix ans.",
+        "options": [
+          "savent",
+          "connaissent"
+        ],
+        "answer": [
+          "connaissent"
+        ],
+        "en": "They've known each other for ten years.",
+        "note": "Se connaître means 'to know each other'."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the tense given (present if no tense is given).",
+    "items": [
+      {
+        "prompt": "Ils (savoir) ___ jouer du piano.",
+        "answer": [
+          "savent"
+        ],
+        "en": "They can play the piano.",
+        "note": "With ils, savoir is savent."
+      },
+      {
+        "prompt": "Je (ne pas / connaître) ___ ses parents.",
+        "answer": [
+          "ne connais pas"
+        ],
+        "en": "I don't know his parents.",
+        "note": "Ne ... pas goes around the verb; with je, connaître is connais."
+      },
+      {
+        "prompt": "Elle (reconnaître) ___ toujours ma voix au téléphone.",
+        "answer": [
+          "reconnaît",
+          "reconnait"
+        ],
+        "en": "She always recognises my voice on the phone.",
+        "note": "Reconnaître is conjugated like connaître, with a circumflex before t."
+      },
+      {
+        "prompt": "Nous (savoir) ___ que c'est difficile.",
+        "answer": [
+          "savons"
+        ],
+        "en": "We know it's difficult.",
+        "note": "With nous, savoir is savons."
+      },
+      {
+        "prompt": "Tu (ne pas / savoir) ___ quand il arrive ?",
+        "answer": [
+          "ne sais pas"
+        ],
+        "en": "Don't you know when he's arriving?",
+        "note": "Ne ... pas goes around the verb; with tu, savoir is sais."
+      },
+      {
+        "prompt": "Il (connaître, passé composé) ___ sa femme au travail.",
+        "answer": [
+          "a connu"
+        ],
+        "en": "He met his wife at work.",
+        "note": "Connaître takes avoir in the passé composé, and its participle is connu."
+      },
+      {
+        "prompt": "Vous (reconnaître, passé composé) ___ le chanteur ?",
+        "answer": [
+          "avez reconnu"
+        ],
+        "en": "Did you recognise the singer?",
+        "note": "Reconnaître takes avoir, and its participle is reconnu."
+      },
+      {
+        "prompt": "Elles (savoir, passé composé) ___ la vérité trop tard.",
+        "answer": [
+          "ont su"
+        ],
+        "en": "They found out the truth too late.",
+        "note": "Savoir takes avoir in the passé composé, and its participle is su."
+      },
+      {
+        "prompt": "Mes amis (connaître) ___ un bon garage.",
+        "answer": [
+          "connaissent"
+        ],
+        "en": "My friends know a good garage.",
+        "note": "With a plural subject, connaître is connaissent."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "où / sais / il / je / habite / ne / pas",
+        "options": [
+          "où",
+          "sais",
+          "il",
+          "je",
+          "habite",
+          "ne",
+          "pas"
+        ],
+        "answer": [
+          "Je ne sais pas où il habite."
+        ],
+        "en": "I don't know where he lives.",
+        "note": "Savoir can be followed by a question word and a whole clause."
+      },
+      {
+        "prompt": "restaurant / tu / ce / connais",
+        "options": [
+          "restaurant",
+          "tu",
+          "ce",
+          "connais"
+        ],
+        "answer": [
+          "Tu connais ce restaurant ?"
+        ],
+        "en": "Do you know this restaurant?",
+        "note": "Connaître is followed directly by a noun."
+      },
+      {
+        "prompt": "tu / sait / là / elle / que / es",
+        "options": [
+          "tu",
+          "sait",
+          "là",
+          "elle",
+          "que",
+          "es"
+        ],
+        "answer": [
+          "Elle sait que tu es là."
+        ],
+        "en": "She knows you're here.",
+        "note": "Savoir + que introduces a fact."
+      },
+      {
+        "prompt": "personne / nous / ici / connaissons / ne",
+        "options": [
+          "personne",
+          "nous",
+          "ici",
+          "connaissons",
+          "ne"
+        ],
+        "answer": [
+          "Nous ne connaissons personne ici."
+        ],
+        "en": "We don't know anyone here.",
+        "note": "Connaître is used for people, even with ne ... personne."
+      },
+      {
+        "prompt": "est / vous / l'heure / si / train / savez / le / à",
+        "options": [
+          "est",
+          "vous",
+          "l'heure",
+          "si",
+          "train",
+          "savez",
+          "le",
+          "à"
+        ],
+        "answer": [
+          "Vous savez si le train est à l'heure ?"
+        ],
+        "en": "Do you know if the train is on time?",
+        "note": "Savoir + si means 'know whether'."
+      },
+      {
+        "prompt": "reconnu / l'ai / je / pas / ne",
+        "options": [
+          "reconnu",
+          "l'ai",
+          "je",
+          "pas",
+          "ne"
+        ],
+        "answer": [
+          "Je ne l'ai pas reconnu."
+        ],
+        "en": "I didn't recognise him.",
+        "note": "In the passé composé, the object pronoun and ne ... pas go around the auxiliary."
+      },
+      {
+        "prompt": "aller / la / savent / gare / comment / ils / à",
+        "options": [
+          "aller",
+          "la",
+          "savent",
+          "gare",
+          "comment",
+          "ils",
+          "à"
+        ],
+        "answer": [
+          "Ils savent comment aller à la gare."
+        ],
+        "en": "They know how to get to the station.",
+        "note": "Savoir can be followed by comment + infinitive."
+      },
+      {
+        "prompt": "Lyon / bien / connaît / frère / mon",
+        "options": [
+          "Lyon",
+          "bien",
+          "connaît",
+          "frère",
+          "mon"
+        ],
+        "answer": [
+          "Mon frère connaît bien Lyon."
+        ],
+        "en": "My brother knows Lyon well.",
+        "note": "Bien usually goes straight after the conjugated verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je connais nager.",
+        "answer": [
+          "Je sais nager."
+        ],
+        "en": "I can swim.",
+        "note": "Before an infinitive, use savoir, not connaître."
+      },
+      {
+        "prompt": "Tu sais Paul ?",
+        "answer": [
+          "Tu connais Paul ?"
+        ],
+        "en": "Do you know Paul?",
+        "note": "Before a person, use connaître, not savoir."
+      },
+      {
+        "prompt": "Elle connaît où est la poste.",
+        "answer": [
+          "Elle sait où est la poste.",
+          "Elle sait où se trouve la poste."
+        ],
+        "en": "She knows where the post office is.",
+        "note": "Before a question word like où, use savoir."
+      },
+      {
+        "prompt": "Nous savons bien ce quartier.",
+        "answer": [
+          "Nous connaissons bien ce quartier."
+        ],
+        "en": "We know this neighbourhood well.",
+        "note": "Before a place, use connaître."
+      },
+      {
+        "prompt": "Je connais qu'il est malade.",
+        "answer": [
+          "Je sais qu'il est malade."
+        ],
+        "en": "I know he's ill.",
+        "note": "Before que, use savoir."
+      },
+      {
+        "prompt": "Ils connaisent mes parents.",
+        "answer": [
+          "Ils connaissent mes parents."
+        ],
+        "en": "They know my parents.",
+        "note": "The plural stem of connaître has a double s: connaiss-."
+      },
+      {
+        "prompt": "Il a savu la nouvelle ce matin.",
+        "answer": [
+          "Il a su la nouvelle ce matin."
+        ],
+        "en": "He found out the news this morning.",
+        "note": "The past participle of savoir is irregular and very short."
+      },
+      {
+        "prompt": "Tu as connaissé ma sœur à l'école ?",
+        "answer": [
+          "Tu as connu ma sœur à l'école ?"
+        ],
+        "en": "Did you meet my sister at school?",
+        "note": "The past participle of connaître ends in -u."
+      },
+      {
+        "prompt": "Je ne reconnaîs pas cette rue.",
+        "answer": [
+          "Je ne reconnais pas cette rue."
+        ],
+        "en": "I don't recognise this street.",
+        "note": "The circumflex in (re)connaître appears only before a t."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Choose savoir or connaître.",
+    "items": [
+      {
+        "prompt": "Do you know where he lives?",
+        "answer": [
+          "Tu sais où il habite ?",
+          "Est-ce que tu sais où il habite ?",
+          "Sais-tu où il habite ?",
+          "Vous savez où il habite ?",
+          "Est-ce que vous savez où il habite ?",
+          "Savez-vous où il habite ?"
+        ],
+        "note": "Before a question word like où, use savoir."
+      },
+      {
+        "prompt": "I know her brother.",
+        "answer": [
+          "Je connais son frère."
+        ],
+        "note": "Before a person, use connaître."
+      },
+      {
+        "prompt": "She can't swim.",
+        "answer": [
+          "Elle ne sait pas nager."
+        ],
+        "note": "A skill (know how to) takes savoir + infinitive."
+      },
+      {
+        "prompt": "We know Rome well.",
+        "answer": [
+          "Nous connaissons bien Rome.",
+          "On connaît bien Rome.",
+          "On connait bien Rome."
+        ],
+        "note": "Before a place, use connaître."
+      },
+      {
+        "prompt": "I don't know if he's coming.",
+        "answer": [
+          "Je ne sais pas s'il vient.",
+          "Je ne sais pas s'il va venir."
+        ],
+        "note": "Before si, use savoir; si becomes s' before il."
+      },
+      {
+        "prompt": "Do you know this song?",
+        "answer": [
+          "Tu connais cette chanson ?",
+          "Est-ce que tu connais cette chanson ?",
+          "Connais-tu cette chanson ?",
+          "Vous connaissez cette chanson ?",
+          "Est-ce que vous connaissez cette chanson ?",
+          "Connaissez-vous cette chanson ?"
+        ],
+        "note": "Before a thing such as a song, use connaître."
+      },
+      {
+        "prompt": "I didn't recognise you.",
+        "answer": [
+          "Je ne t'ai pas reconnu.",
+          "Je ne t'ai pas reconnue.",
+          "Je ne vous ai pas reconnu.",
+          "Je ne vous ai pas reconnue.",
+          "Je ne vous ai pas reconnus.",
+          "Je ne vous ai pas reconnues."
+        ],
+        "note": "Reconnaître takes avoir, its participle is reconnu, and it agrees with an object pronoun placed before it."
+      },
+      {
+        "prompt": "They know that it's late.",
+        "answer": [
+          "Ils savent qu'il est tard.",
+          "Elles savent qu'il est tard."
+        ],
+        "note": "Before que, use savoir."
+      }
+    ]
+  }
+]

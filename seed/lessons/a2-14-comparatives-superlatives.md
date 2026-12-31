@@ -1,7 +1,7 @@
 ---
 level: A2
 unit: 33
-order: 14
+order: 18
 title: Comparatives and superlatives
 ---
 # Comparing: plus, moins, aussi … que

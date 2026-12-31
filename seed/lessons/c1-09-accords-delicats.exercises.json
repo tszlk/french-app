@@ -1,0 +1,594 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the word in brackets with the correct agreement, or unchanged if it is invariable.",
+    "items": [
+      {
+        "prompt": "Elle porte toujours des chaussures ___ . (marron)",
+        "answer": [
+          "marron"
+        ],
+        "en": "She always wears brown shoes.",
+        "note": "Colours named after a thing, like a chestnut or an orange, are invariable."
+      },
+      {
+        "prompt": "Il a les yeux ___ , comme sa mère. (bleu clair)",
+        "answer": [
+          "bleu clair"
+        ],
+        "en": "He has light blue eyes, like his mother.",
+        "note": "A colour made of two words stays invariable."
+      },
+      {
+        "prompt": "Ma fille veut des rideaux ___ pour sa chambre. (rose)",
+        "answer": [
+          "roses"
+        ],
+        "en": "My daughter wants pink curtains for her room.",
+        "note": "Rose, mauve, fauve, écarlate and pourpre are exceptions: they agree."
+      },
+      {
+        "prompt": "Il a acheté deux pantalons ___ pour l'hiver. (vert foncé)",
+        "answer": [
+          "vert foncé"
+        ],
+        "en": "He bought two dark green pairs of trousers for the winter.",
+        "note": "Compound colours like light blue or dark green never agree."
+      },
+      {
+        "prompt": "Le bus avait une ___-heure de retard. (demi)",
+        "answer": [
+          "demi"
+        ],
+        "en": "The bus was half an hour late.",
+        "note": "Demi before a noun, joined with a hyphen, never changes."
+      },
+      {
+        "prompt": "Le film commence à huit heures et ___ . (demi)",
+        "answer": [
+          "demie"
+        ],
+        "en": "The film starts at half past eight.",
+        "note": "After the noun, demi agrees in gender only with that noun."
+      },
+      {
+        "prompt": "Rendez-vous à midi et ___ devant la gare. (demi)",
+        "answer": [
+          "demi"
+        ],
+        "en": "Let's meet at half past twelve in front of the station.",
+        "note": "After the noun, demi takes its gender, and midi is masculine."
+      },
+      {
+        "prompt": "Les enfants couraient pieds ___ sur la plage. (nu)",
+        "answer": [
+          "nus"
+        ],
+        "en": "The children were running barefoot on the beach.",
+        "note": "Nu after the noun agrees with it."
+      },
+      {
+        "prompt": "Il est sorti ___-tête sous la pluie. (nu)",
+        "answer": [
+          "nu"
+        ],
+        "en": "He went out bare-headed in the rain.",
+        "note": "Nu before the noun, joined with a hyphen, is invariable."
+      },
+      {
+        "prompt": "Ma grand-mère est ___ petite. (tout)",
+        "answer": [
+          "toute"
+        ],
+        "en": "My grandmother is very small.",
+        "note": "Adverb tout agrees before a feminine adjective starting with a consonant or aspirated h."
+      },
+      {
+        "prompt": "Elle était ___ heureuse de nous revoir. (tout)",
+        "answer": [
+          "tout"
+        ],
+        "en": "She was really happy to see us again.",
+        "note": "Adverb tout stays invariable before a vowel or a mute h."
+      },
+      {
+        "prompt": "Les fillettes étaient ___ honteuses de leur mensonge. (tout)",
+        "answer": [
+          "toutes"
+        ],
+        "en": "The little girls were thoroughly ashamed of their lie.",
+        "note": "The h of honteux is aspirated, so it counts as a consonant for tout."
+      },
+      {
+        "prompt": "La ville ___ entière était dans la rue. (tout)",
+        "answer": [
+          "tout"
+        ],
+        "en": "The entire town was out in the street.",
+        "note": "Adverb tout stays invariable before a feminine adjective starting with a vowel."
+      },
+      {
+        "prompt": "Nos ___ nous racontent souvent la guerre. (grand-mère)",
+        "answer": [
+          "grands-mères",
+          "grand-mères"
+        ],
+        "en": "Our grandmothers often tell us about the war.",
+        "note": "In adjective + noun compounds, both parts usually take the plural."
+      },
+      {
+        "prompt": "Le musée expose plusieurs ___ de Monet. (chef-d'œuvre)",
+        "answer": [
+          "chefs-d'œuvre"
+        ],
+        "en": "The museum is showing several masterpieces by Monet.",
+        "note": "In noun + preposition + noun compounds, only the first noun takes -s."
+      },
+      {
+        "prompt": "J'ai perdu deux ___ cette année ! (porte-monnaie)",
+        "answer": [
+          "porte-monnaie",
+          "porte-monnaies"
+        ],
+        "en": "I've lost two purses this year!",
+        "note": "In verb + noun compounds the verb never changes; since 1990 the noun may take -s in the plural."
+      },
+      {
+        "prompt": "Mon frère et ma sœur sont ___ hier. (parti)",
+        "answer": [
+          "partis"
+        ],
+        "en": "My brother and sister left yesterday.",
+        "note": "With a masculine and a feminine subject, the agreement is masculine plural."
+      },
+      {
+        "prompt": "Des bébés ___ dormaient dans la maternité. (nouveau-né)",
+        "answer": [
+          "nouveau-nés"
+        ],
+        "en": "Newborn babies were sleeping in the maternity ward.",
+        "note": "In nouveau-né, nouveau works as an adverb (newly), so only né agrees."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form.",
+    "items": [
+      {
+        "prompt": "Elle a acheté une jupe ___ .",
+        "options": [
+          "bleu marine",
+          "bleue marine",
+          "bleus marine"
+        ],
+        "answer": [
+          "bleu marine"
+        ],
+        "en": "She bought a navy blue skirt.",
+        "note": "Compound colours stay invariable, even with a feminine noun."
+      },
+      {
+        "prompt": "Ce sont des personnes ___ placées.",
+        "options": [
+          "haut",
+          "hautes"
+        ],
+        "answer": [
+          "haut"
+        ],
+        "en": "They are people in high positions.",
+        "note": "An adjective used as an adverb before a participle does not agree."
+      },
+      {
+        "prompt": "Le magasin vend des ___ .",
+        "options": [
+          "ouvres-boîtes",
+          "ouvre-boîtes"
+        ],
+        "answer": [
+          "ouvre-boîtes"
+        ],
+        "en": "The shop sells tin openers.",
+        "note": "In verb + noun compounds, the verb part never takes -s."
+      },
+      {
+        "prompt": "Paul ou Marc ___ élu président du club.",
+        "options": [
+          "sera",
+          "seront"
+        ],
+        "answer": [
+          "sera"
+        ],
+        "en": "Paul or Marc will be elected president of the club.",
+        "note": "With ou, the verb is singular when only one of the subjects can be concerned."
+      },
+      {
+        "prompt": "Ton frère et toi ___ en retard.",
+        "options": [
+          "êtes",
+          "sont",
+          "sommes"
+        ],
+        "answer": [
+          "êtes"
+        ],
+        "en": "You and your brother are late.",
+        "note": "Toi + another person is the same as vous."
+      },
+      {
+        "prompt": "Elle a pris trois ___ de congé.",
+        "options": [
+          "demi-journées",
+          "demies-journées",
+          "demi-journée"
+        ],
+        "answer": [
+          "demi-journées"
+        ],
+        "en": "She took three half-days off.",
+        "note": "Demi joined with a hyphen stays invariable, but the noun after it takes the plural."
+      },
+      {
+        "prompt": "Les volets étaient à ___ fermés.",
+        "options": [
+          "demi",
+          "demis"
+        ],
+        "answer": [
+          "demi"
+        ],
+        "en": "The shutters were half closed.",
+        "note": "À demi is an adverb and never changes."
+      },
+      {
+        "prompt": "Elle est ___ émue par ta lettre.",
+        "options": [
+          "tout",
+          "toute"
+        ],
+        "answer": [
+          "tout"
+        ],
+        "en": "She's very moved by your letter.",
+        "note": "Adverb tout does not change before a vowel."
+      },
+      {
+        "prompt": "Une femme et un homme ___ attendaient devant la porte.",
+        "options": [
+          "inquiets",
+          "inquiètes"
+        ],
+        "answer": [
+          "inquiets"
+        ],
+        "en": "A worried woman and man were waiting at the door.",
+        "note": "An adjective describing a feminine and a masculine noun is masculine plural."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in the plural.",
+    "items": [
+      {
+        "prompt": "Il a une chemise orange.",
+        "answer": [
+          "Il a des chemises orange."
+        ],
+        "en": "He has orange shirts.",
+        "note": "Colours named after a fruit stay invariable."
+      },
+      {
+        "prompt": "J'ai vu un arc-en-ciel.",
+        "answer": [
+          "J'ai vu des arcs-en-ciel."
+        ],
+        "en": "I saw rainbows.",
+        "note": "In noun + preposition + noun compounds, only the first noun takes -s."
+      },
+      {
+        "prompt": "Elle porte une robe vert clair.",
+        "answer": [
+          "Elle porte des robes vert clair."
+        ],
+        "en": "She wears light green dresses.",
+        "note": "Compound colours stay invariable."
+      },
+      {
+        "prompt": "C'est un chou-fleur bien frais.",
+        "answer": [
+          "Ce sont des choux-fleurs bien frais."
+        ],
+        "en": "They're very fresh cauliflowers.",
+        "note": "In noun + noun compounds, both nouns take the plural."
+      },
+      {
+        "prompt": "La fleur est rose.",
+        "answer": [
+          "Les fleurs sont roses."
+        ],
+        "en": "The flowers are pink.",
+        "note": "Rose is one of the few colours from a thing that agrees."
+      },
+      {
+        "prompt": "Le tire-bouchon est dans le tiroir.",
+        "answer": [
+          "Les tire-bouchons sont dans le tiroir."
+        ],
+        "en": "The corkscrews are in the drawer.",
+        "note": "In verb + noun compounds, only the noun can take -s."
+      },
+      {
+        "prompt": "L'enfant est nu-pieds.",
+        "answer": [
+          "Les enfants sont nu-pieds."
+        ],
+        "en": "The children are barefoot.",
+        "note": "Nu joined to the noun with a hyphen stays invariable."
+      },
+      {
+        "prompt": "La petite fille est toute rouge.",
+        "answer": [
+          "Les petites filles sont toutes rouges."
+        ],
+        "en": "The little girls are bright red.",
+        "note": "Adverb tout agrees like an adjective before a feminine adjective starting with a consonant."
+      },
+      {
+        "prompt": "Il a pris une pomme de terre.",
+        "answer": [
+          "Il a pris des pommes de terre."
+        ],
+        "en": "He took some potatoes.",
+        "note": "In noun + de + noun compounds, only the first noun changes."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Conjugate the verb so that it agrees with all its subjects.",
+    "items": [
+      {
+        "prompt": "Toi et moi ___ ensemble demain. (partir, futur)",
+        "answer": [
+          "partirons"
+        ],
+        "en": "You and I will leave together tomorrow.",
+        "note": "Moi + anyone else is the same as nous."
+      },
+      {
+        "prompt": "Ton père et toi ___ trop vite. (conduire, présent)",
+        "answer": [
+          "conduisez"
+        ],
+        "en": "You and your father drive too fast.",
+        "note": "Toi + a third person is the same as vous."
+      },
+      {
+        "prompt": "Le froid et la fatigue ___ les randonneurs. (épuiser, passé composé)",
+        "answer": [
+          "ont épuisé"
+        ],
+        "en": "The cold and tiredness exhausted the hikers.",
+        "note": "Two subjects joined by et take a plural verb."
+      },
+      {
+        "prompt": "Pierre ou Jean ___ le prochain capitaine de l'équipe. (être, futur)",
+        "answer": [
+          "sera"
+        ],
+        "en": "Pierre or Jean will be the team's next captain.",
+        "note": "With ou, the verb is singular when only one subject can be concerned."
+      },
+      {
+        "prompt": "Le directeur, ainsi que ses collègues, ___ à la fête. (venir, passé composé)",
+        "answer": [
+          "est venu"
+        ],
+        "en": "The director, as well as his colleagues, came to the party.",
+        "note": "Ainsi que between commas does not add a subject, so the verb agrees with the first noun."
+      },
+      {
+        "prompt": "Ma sœur et mon cousin ___ hier soir. (arriver, passé composé)",
+        "answer": [
+          "sont arrivés"
+        ],
+        "en": "My sister and my cousin arrived last night.",
+        "note": "With être, the participle agrees with all the subjects, and the masculine wins."
+      },
+      {
+        "prompt": "Lui et moi ___ d'accord sur tout. (être, présent)",
+        "answer": [
+          "sommes"
+        ],
+        "en": "He and I agree on everything.",
+        "note": "Moi + another person is the same as nous."
+      },
+      {
+        "prompt": "Elle et son mari ___ très inquiets. (sembler, imparfait)",
+        "answer": [
+          "semblaient"
+        ],
+        "en": "She and her husband seemed very worried.",
+        "note": "Two third-person subjects take the ils form."
+      },
+      {
+        "prompt": "Ni ma mère ni ma tante ne ___ venues au mariage. (être, présent)",
+        "answer": [
+          "sont"
+        ],
+        "en": "Neither my mother nor my aunt came to the wedding.",
+        "note": "Ni … ni normally takes a plural verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one agreement mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Elle a acheté des chaussures marrons.",
+        "answer": [
+          "Elle a acheté des chaussures marron."
+        ],
+        "en": "She bought brown shoes.",
+        "note": "Colours named after a thing stay invariable."
+      },
+      {
+        "prompt": "Il a les yeux bleus clairs.",
+        "answer": [
+          "Il a les yeux bleu clair."
+        ],
+        "en": "He has light blue eyes.",
+        "note": "A compound colour stays invariable."
+      },
+      {
+        "prompt": "Nous avons attendu une heure et demi.",
+        "answer": [
+          "Nous avons attendu une heure et demie."
+        ],
+        "en": "We waited an hour and a half.",
+        "note": "After the noun, demi agrees in gender with it."
+      },
+      {
+        "prompt": "Elle est tout petite pour son âge.",
+        "answer": [
+          "Elle est toute petite pour son âge."
+        ],
+        "en": "She's very small for her age.",
+        "note": "Adverb tout agrees before a feminine adjective starting with a consonant."
+      },
+      {
+        "prompt": "Les enfants marchaient pieds nu sur le sable.",
+        "answer": [
+          "Les enfants marchaient pieds nus sur le sable."
+        ],
+        "en": "The children were walking barefoot on the sand.",
+        "note": "Nu after the noun agrees with it."
+      },
+      {
+        "prompt": "J'adore les arc-en-ciels.",
+        "answer": [
+          "J'adore les arcs-en-ciel."
+        ],
+        "en": "I love rainbows.",
+        "note": "In noun + preposition + noun compounds, only the first noun takes -s."
+      },
+      {
+        "prompt": "Ma mère et mon père sont très fières de toi.",
+        "answer": [
+          "Ma mère et mon père sont très fiers de toi."
+        ],
+        "en": "My mother and father are very proud of you.",
+        "note": "With a feminine and a masculine subject, the adjective is masculine plural."
+      },
+      {
+        "prompt": "Les personnes hautes placées ne prennent pas le métro.",
+        "answer": [
+          "Les personnes haut placées ne prennent pas le métro."
+        ],
+        "en": "People in high positions don't take the underground.",
+        "note": "An adjective used as an adverb before a participle stays invariable."
+      },
+      {
+        "prompt": "Ces chefs-d'œuvres sont au Louvre.",
+        "answer": [
+          "Ces chefs-d'œuvre sont au Louvre."
+        ],
+        "en": "These masterpieces are in the Louvre.",
+        "note": "In noun + preposition + noun compounds, the noun after the preposition does not change."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "She bought navy blue shoes.",
+        "answer": [
+          "Elle a acheté des chaussures bleu marine."
+        ],
+        "note": "Compound colours stay invariable."
+      },
+      {
+        "prompt": "The shop sells orange T-shirts.",
+        "answer": [
+          "Le magasin vend des tee-shirts orange.",
+          "Le magasin vend des t-shirts orange.",
+          "La boutique vend des tee-shirts orange.",
+          "La boutique vend des t-shirts orange."
+        ],
+        "note": "Orange is named after a fruit, so it stays invariable."
+      },
+      {
+        "prompt": "We waited for half an hour.",
+        "answer": [
+          "Nous avons attendu une demi-heure.",
+          "On a attendu une demi-heure.",
+          "Nous avons attendu pendant une demi-heure.",
+          "On a attendu pendant une demi-heure."
+        ],
+        "note": "Demi before the noun takes a hyphen and does not change."
+      },
+      {
+        "prompt": "The train leaves at half past two.",
+        "answer": [
+          "Le train part à deux heures et demie."
+        ],
+        "note": "After heures, demi agrees in gender only."
+      },
+      {
+        "prompt": "My grandmothers were born in Italy.",
+        "answer": [
+          "Mes grands-mères sont nées en Italie.",
+          "Mes grand-mères sont nées en Italie."
+        ],
+        "note": "In adjective + noun compounds, both words usually take the plural."
+      },
+      {
+        "prompt": "He came back with pink roses.",
+        "answer": [
+          "Il est revenu avec des roses roses.",
+          "Il est rentré avec des roses roses."
+        ],
+        "note": "Rose is one of the colours named after a thing that does agree."
+      },
+      {
+        "prompt": "You and I will go together.",
+        "answer": [
+          "Toi et moi, nous irons ensemble.",
+          "Toi et moi irons ensemble.",
+          "Vous et moi, nous irons ensemble.",
+          "Vous et moi irons ensemble."
+        ],
+        "note": "Moi + another person takes the nous form."
+      },
+      {
+        "prompt": "The walls are light grey.",
+        "answer": [
+          "Les murs sont gris clair."
+        ],
+        "note": "A colour made of two words stays invariable."
+      },
+      {
+        "prompt": "They walked barefoot.",
+        "answer": [
+          "Ils ont marché pieds nus.",
+          "Elles ont marché pieds nus.",
+          "Ils ont marché nu-pieds.",
+          "Elles ont marché nu-pieds."
+        ],
+        "note": "Nu agrees after the noun but not when joined to it with a hyphen."
+      }
+    ]
+  }
+]

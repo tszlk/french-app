@@ -1,0 +1,440 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the negative word(s) given by the cue.",
+    "items": [
+      {
+        "prompt": "Je n'ai ___ dix euros sur moi. (only)",
+        "answer": ["que"],
+        "en": "I've only got ten euros on me.",
+        "note": "Only is ne … que, with que just before what is restricted."
+      },
+      {
+        "prompt": "Je ne bois ___ thé ni café. (neither)",
+        "answer": ["ni"],
+        "en": "I drink neither tea nor coffee.",
+        "note": "Neither … nor is ne … ni … ni, with ni before each item."
+      },
+      {
+        "prompt": "Elle n'a ___ idée de l'heure. (no — aucun / aucune)",
+        "answer": ["aucune"],
+        "en": "She has no idea what time it is.",
+        "note": "Aucun agrees with its noun, and idée is feminine."
+      },
+      {
+        "prompt": "Je n'ai ___ problème avec ça. (no — aucun / aucune)",
+        "answer": ["aucun"],
+        "en": "I have no problem with that.",
+        "note": "Aucun agrees with its noun, and problème is masculine."
+      },
+      {
+        "prompt": "___ élève n'a répondu à la question. (not a single — aucun / aucune)",
+        "answer": ["Aucun"],
+        "en": "Not a single pupil answered the question.",
+        "note": "As a subject, aucun comes first and takes ne, but never pas."
+      },
+      {
+        "prompt": "J'ai cherché mes lunettes, mais je ne les trouve ___. (nowhere)",
+        "answer": ["nulle part"],
+        "en": "I've looked for my glasses, but I can't find them anywhere.",
+        "note": "Nowhere / not anywhere is ne … nulle part."
+      },
+      {
+        "prompt": "Tu n'as ___ changé depuis le lycée ! (not at all)",
+        "answer": ["pas du tout"],
+        "en": "You haven't changed at all since secondary school!",
+        "note": "Not at all is ne … pas du tout."
+      },
+      {
+        "prompt": "Après ce voyage, je ne prendrai ___ le bateau. (never again)",
+        "answer": ["plus jamais"],
+        "en": "After this trip, I'll never take the boat again.",
+        "note": "Never again is ne … plus jamais, with plus before jamais."
+      },
+      {
+        "prompt": "Mon voisin ne dit ___ rien. (never)",
+        "answer": ["jamais"],
+        "en": "My neighbour never says anything.",
+        "note": "Jamais comes before rien when two negatives share one ne."
+      },
+      {
+        "prompt": "Il n'y a ___ personne dans ce vieux village. (no longer)",
+        "answer": ["plus"],
+        "en": "There's nobody left in this old village.",
+        "note": "Plus comes before personne when two negatives share one ne."
+      },
+      {
+        "prompt": "Ce magasin n'ouvre ___ le matin. (only)",
+        "answer": ["que"],
+        "en": "This shop only opens in the morning.",
+        "note": "Only is ne … que, with que just before what is restricted."
+      },
+      {
+        "prompt": "Je n'aime ___ le thé ni le café. (neither)",
+        "answer": ["ni"],
+        "en": "I like neither tea nor coffee.",
+        "note": "Ne … ni … ni drops un, des and du, but le, la and les stay."
+      },
+      {
+        "prompt": "Il n'a ___ ami dans cette ville. (not a single — aucun / aucune)",
+        "answer": ["aucun"],
+        "en": "He hasn't got a single friend in this town.",
+        "note": "Aucun agrees with its noun, and ami is masculine."
+      },
+      {
+        "prompt": "Je ne suis allé ___ pendant les vacances. (nowhere)",
+        "answer": ["nulle part"],
+        "en": "I didn't go anywhere during the holidays.",
+        "note": "In the passé composé, nulle part goes after the past participle."
+      },
+      {
+        "prompt": "Je n'ai ___ rien vu de pareil. (never)",
+        "answer": ["jamais"],
+        "en": "I've never seen anything like it.",
+        "note": "Jamais comes before rien when two negatives share one ne."
+      },
+      {
+        "prompt": "À cette heure-ci, il ne reste ___ trois croissants. (only)",
+        "answer": ["que"],
+        "en": "At this time of day, there are only three croissants left.",
+        "note": "Only is ne … que, with que just before what is restricted."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Le matin, je ne bois ni ___ ni café.",
+        "options": ["thé", "le thé", "du thé"],
+        "answer": ["thé"],
+        "en": "In the morning I drink neither tea nor coffee.",
+        "note": "After ni, du, de la, un and des disappear."
+      },
+      {
+        "prompt": "Mon mari n'aime ni ___ ni le café.",
+        "options": ["du thé", "thé", "le thé"],
+        "answer": ["le thé"],
+        "en": "My husband likes neither tea nor coffee.",
+        "note": "After ni, le, la and les stay, as they do after aimer."
+      },
+      {
+        "prompt": "Il n'a ___ envie de sortir ce soir.",
+        "options": ["aucun", "aucune", "aucuns"],
+        "answer": ["aucune"],
+        "en": "He has no wish at all to go out tonight.",
+        "note": "Aucun agrees with its noun and stays singular; envie is feminine."
+      },
+      {
+        "prompt": "___ de mes amis n'est venu à la fête.",
+        "options": ["Personne", "Aucuns", "Aucun"],
+        "answer": ["Aucun"],
+        "en": "None of my friends came to the party.",
+        "note": "None of is aucun de, singular, with ne before the verb."
+      },
+      {
+        "prompt": "Elle ne mange ___ légumes.",
+        "options": ["que de", "que des", "que"],
+        "answer": ["que des"],
+        "en": "She only eats vegetables.",
+        "note": "Ne … que is not truly negative, so des stays."
+      },
+      {
+        "prompt": "Il ne parle ni anglais ___ espagnol.",
+        "options": ["ou", "ni", "et"],
+        "answer": ["ni"],
+        "en": "He speaks neither English nor Spanish.",
+        "note": "Each item in ne … ni … ni needs its own ni."
+      },
+      {
+        "prompt": "Ils sont partis en voyage sans ___.",
+        "options": ["d'argent", "de l'argent", "argent"],
+        "answer": ["argent"],
+        "en": "They went travelling without money.",
+        "note": "After sans, a noun usually takes no article."
+      },
+      {
+        "prompt": "Il est tard : il n'y a ___ dans les rues.",
+        "options": ["personne plus", "plus personne", "pas plus personne"],
+        "answer": ["plus personne"],
+        "en": "It's late: there's nobody left in the streets.",
+        "note": "Plus comes before personne, and pas is never added."
+      },
+      {
+        "prompt": "Je n'ai vu ___ film de ce réalisateur.",
+        "options": ["pas aucun", "aucune", "aucun"],
+        "answer": ["aucun"],
+        "en": "I haven't seen a single film by this director.",
+        "note": "Aucun agrees with its noun (film is masculine) and never goes with pas."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the structure in brackets.",
+    "items": [
+      {
+        "prompt": "J'ai seulement deux frères. (ne … que)",
+        "answer": ["Je n'ai que deux frères."],
+        "en": "I only have two brothers.",
+        "note": "Ne goes before the verb and que before what is restricted."
+      },
+      {
+        "prompt": "Il boit seulement de l'eau. (ne … que)",
+        "answer": ["Il ne boit que de l'eau."],
+        "en": "He only drinks water.",
+        "note": "Ne … que keeps the partitive article: que de l'eau."
+      },
+      {
+        "prompt": "Je ne mange pas de viande et je ne mange pas de poisson. (ni … ni)",
+        "answer": ["Je ne mange ni viande ni poisson."],
+        "en": "I eat neither meat nor fish.",
+        "note": "After ni, de and the indefinite articles disappear."
+      },
+      {
+        "prompt": "Elle n'a pas de frère et elle n'a pas de sœur. (ni … ni)",
+        "answer": ["Elle n'a ni frère ni sœur."],
+        "en": "She has neither a brother nor a sister.",
+        "note": "Ne goes before the verb, and ni goes before each noun with no article."
+      },
+      {
+        "prompt": "Je n'ai pas de question. (aucun / aucune)",
+        "answer": ["Je n'ai aucune question."],
+        "en": "I have no questions.",
+        "note": "Aucun replaces pas de and agrees with its noun: question is feminine."
+      },
+      {
+        "prompt": "Pas un seul train n'est parti. (aucun / aucune)",
+        "answer": ["Aucun train n'est parti."],
+        "en": "Not a single train left.",
+        "note": "As a subject, aucun + noun comes first and is followed by ne."
+      },
+      {
+        "prompt": "Il ne va pas au cinéma, pas au café, pas ailleurs. (ne … nulle part)",
+        "answer": ["Il ne va nulle part."],
+        "en": "He doesn't go anywhere.",
+        "note": "Nowhere is ne … nulle part, with nulle part after the verb."
+      },
+      {
+        "prompt": "Elle ne sort plus. Elle ne voit personne. (ne … plus personne)",
+        "answer": ["Elle ne voit plus personne."],
+        "en": "She doesn't see anyone any more.",
+        "note": "Two negatives can share one ne, with plus before personne."
+      },
+      {
+        "prompt": "Il fait du sport seulement le week-end. (ne … que)",
+        "answer": ["Il ne fait du sport que le week-end."],
+        "en": "He only does sport at the weekend.",
+        "note": "Que goes just before the restricted part, here le week-end."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "café / ni / Je / bois / ne / thé / ni",
+        "options": ["café", "ni", "Je", "bois", "ne", "thé", "ni"],
+        "answer": ["Je ne bois ni thé ni café.", "Je ne bois ni café ni thé."],
+        "en": "I drink neither tea nor coffee.",
+        "note": "Ne goes before the verb, and ni before each noun."
+      },
+      {
+        "prompt": "envie / n'a / Il / travailler / aucune / de",
+        "options": ["envie", "n'a", "Il", "travailler", "aucune", "de"],
+        "answer": ["Il n'a aucune envie de travailler."],
+        "en": "He has no desire at all to work.",
+        "note": "Aucune goes straight before its noun, after the verb."
+      },
+      {
+        "prompt": "part / Nous / allés / ne / nulle / sommes",
+        "options": ["part", "Nous", "allés", "ne", "nulle", "sommes"],
+        "answer": ["Nous ne sommes allés nulle part."],
+        "en": "We didn't go anywhere.",
+        "note": "In the passé composé, nulle part goes after the past participle."
+      },
+      {
+        "prompt": "légumes / ne / Elle / des / mange / que",
+        "options": ["légumes", "ne", "Elle", "des", "mange", "que"],
+        "answer": ["Elle ne mange que des légumes."],
+        "en": "She only eats vegetables.",
+        "note": "Ne … que keeps des, and que goes before the restricted part."
+      },
+      {
+        "prompt": "jamais / le / Je / plus / ne / ferai",
+        "options": ["jamais", "le", "Je", "plus", "ne", "ferai"],
+        "answer": ["Je ne le ferai plus jamais.", "Je ne le ferai jamais plus."],
+        "en": "I'll never do it again.",
+        "note": "Ne goes before the pronoun and verb; plus jamais follows the verb."
+      },
+      {
+        "prompt": "matin / client / ce / n'est / Aucun / venu",
+        "options": ["matin", "client", "ce", "n'est", "Aucun", "venu"],
+        "answer": ["Aucun client n'est venu ce matin.", "Ce matin aucun client n'est venu."],
+        "en": "Not a single customer came this morning.",
+        "note": "As a subject, aucun + noun comes first and is followed by ne, without pas."
+      },
+      {
+        "prompt": "froid / n'aime / Il / tout / le / pas / du",
+        "options": ["froid", "n'aime", "Il", "tout", "le", "pas", "du"],
+        "answer": ["Il n'aime pas du tout le froid."],
+        "en": "He doesn't like the cold at all.",
+        "note": "Pas du tout goes straight after the verb, like pas."
+      },
+      {
+        "prompt": "personne / On / rue / voit / la / plus / dans / ne",
+        "options": ["personne", "On", "rue", "voit", "la", "plus", "dans", "ne"],
+        "answer": ["On ne voit plus personne dans la rue.", "Dans la rue on ne voit plus personne."],
+        "en": "You don't see anyone in the street any more.",
+        "note": "Plus comes before personne when they share one ne."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je ne bois ni du thé ni du café.",
+        "answer": ["Je ne bois ni thé ni café."],
+        "en": "I drink neither tea nor coffee.",
+        "note": "After ni, the partitive articles du and de la disappear."
+      },
+      {
+        "prompt": "Il n'a pas aucun ami.",
+        "answer": ["Il n'a aucun ami."],
+        "en": "He hasn't got a single friend.",
+        "note": "Aucun already completes the negative, so pas must go."
+      },
+      {
+        "prompt": "Aucun élève a compris l'exercice.",
+        "answer": ["Aucun élève n'a compris l'exercice."],
+        "en": "Not a single pupil understood the exercise.",
+        "note": "Aucun as a subject still needs ne before the verb."
+      },
+      {
+        "prompt": "Il ne mange que de légumes.",
+        "answer": ["Il ne mange que des légumes."],
+        "en": "He only eats vegetables.",
+        "note": "Ne … que is not truly negative, so des does not become de."
+      },
+      {
+        "prompt": "Je ne suis nulle part allé.",
+        "answer": ["Je ne suis allé nulle part."],
+        "en": "I didn't go anywhere.",
+        "note": "Nulle part goes after the past participle, not before it."
+      },
+      {
+        "prompt": "Il est parti sans de bagages.",
+        "answer": ["Il est parti sans bagages."],
+        "en": "He left without luggage.",
+        "note": "After sans, a noun takes no article and no de."
+      },
+      {
+        "prompt": "Elle n'a aucun idée.",
+        "answer": ["Elle n'a aucune idée."],
+        "en": "She has no idea.",
+        "note": "Aucun agrees with its noun, and idée is feminine."
+      },
+      {
+        "prompt": "Je ne vois personne plus.",
+        "answer": ["Je ne vois plus personne."],
+        "en": "I don't see anyone any more.",
+        "note": "When negatives combine, plus comes before personne."
+      },
+      {
+        "prompt": "Je n'ai rien jamais dit.",
+        "answer": ["Je n'ai jamais rien dit."],
+        "en": "I've never said anything.",
+        "note": "When negatives combine, jamais comes before rien."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the negatives from this lesson.",
+    "items": [
+      {
+        "prompt": "I only have one sister.",
+        "answer": ["Je n'ai qu'une sœur.", "Je n'ai qu'une seule sœur."],
+        "note": "Only is ne … que, and que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "He has neither a car nor a bike.",
+        "answer": [
+          "Il n'a ni voiture ni vélo.",
+          "Il n'a ni voiture ni bicyclette.",
+          "Il n'a ni vélo ni voiture."
+        ],
+        "note": "Ne … ni … ni drops the articles un and une."
+      },
+      {
+        "prompt": "I have no idea.",
+        "answer": ["Je n'ai aucune idée."],
+        "note": "Aucun agrees with its noun: idée is feminine."
+      },
+      {
+        "prompt": "We didn't go anywhere.",
+        "answer": [
+          "Nous ne sommes allés nulle part.",
+          "Nous ne sommes allées nulle part.",
+          "On n'est allés nulle part.",
+          "On n'est allées nulle part.",
+          "On n'est allé nulle part."
+        ],
+        "note": "In the passé composé, nulle part goes after the past participle."
+      },
+      {
+        "prompt": "I don't like that at all.",
+        "answer": [
+          "Je n'aime pas du tout ça.",
+          "Je n'aime pas ça du tout.",
+          "Ça ne me plaît pas du tout.",
+          "Je n'aime pas du tout cela.",
+          "Je n'aime pas cela du tout.",
+          "Cela ne me plaît pas du tout."
+        ],
+        "note": "Not at all is ne … pas du tout."
+      },
+      {
+        "prompt": "Nobody lives here any more.",
+        "answer": [
+          "Plus personne n'habite ici.",
+          "Personne n'habite plus ici.",
+          "Plus personne ne vit ici.",
+          "Personne ne vit plus ici.",
+          "Il n'y a plus personne qui habite ici."
+        ],
+        "note": "Plus and personne can share one ne; as a subject, plus personne comes first."
+      },
+      {
+        "prompt": "She never says anything.",
+        "answer": ["Elle ne dit jamais rien."],
+        "note": "When negatives combine, jamais comes before rien."
+      },
+      {
+        "prompt": "Not a single shop is open.",
+        "answer": [
+          "Aucun magasin n'est ouvert.",
+          "Aucune boutique n'est ouverte.",
+          "Pas un seul magasin n'est ouvert.",
+          "Pas une seule boutique n'est ouverte."
+        ],
+        "note": "As a subject, aucun + noun comes first and takes ne without pas."
+      },
+      {
+        "prompt": "He drinks his coffee without sugar.",
+        "answer": ["Il boit son café sans sucre."],
+        "note": "After sans, a noun usually takes no article."
+      }
+    ]
+  }
+]

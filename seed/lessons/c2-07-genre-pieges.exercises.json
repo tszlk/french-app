@@ -1,0 +1,421 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the article or form in brackets that fits the meaning.",
+    "items": [
+      {
+        "prompt": "Au marché, j'ai acheté ___ livre de fraises. (un or une)",
+        "answer": ["une"],
+        "en": "At the market, I bought a pound of strawberries.",
+        "note": "Une livre is a pound in weight; un livre is a book."
+      },
+      {
+        "prompt": "Du haut de ___ tour, on voit toute la ville. (le or la)",
+        "answer": ["la"],
+        "en": "From the top of the tower, you can see the whole city.",
+        "note": "La tour is a tower; le tour is a turn or a trip round."
+      },
+      {
+        "prompt": "Le dimanche, nous faisons ___ tour du lac à vélo. (le or la)",
+        "answer": ["le"],
+        "en": "On Sundays, we cycle round the lake.",
+        "note": "Faire le tour de means to go round; la tour is a building."
+      },
+      {
+        "prompt": "Il a une tache d'encre sur ___ manche de sa chemise. (le or la)",
+        "answer": ["la"],
+        "en": "He has an ink stain on the sleeve of his shirt.",
+        "note": "La manche is a sleeve; le manche is a handle."
+      },
+      {
+        "prompt": "Tiens bien le couteau par ___ manche. (le or la)",
+        "answer": ["le"],
+        "en": "Hold the knife firmly by the handle.",
+        "note": "Le manche is the handle of a tool; la manche is a sleeve."
+      },
+      {
+        "prompt": "Je passe à ___ poste envoyer un colis recommandé. (le or la)",
+        "answer": ["la"],
+        "en": "I'm stopping at the post office to send a registered parcel.",
+        "note": "La poste is the post office; le poste is a job or a set."
+      },
+      {
+        "prompt": "Elle a obtenu ___ poste de directrice financière. (le or la)",
+        "answer": ["le"],
+        "en": "She got the job of finance director.",
+        "note": "Le poste is a job or position; la poste is the post office."
+      },
+      {
+        "prompt": "Mon grand-père a ___ mémoire d'éléphant. (le or la)",
+        "answer": ["la"],
+        "en": "My grandfather has a memory like an elephant.",
+        "note": "La mémoire is the faculty of memory; le mémoire is a dissertation."
+      },
+      {
+        "prompt": "Elle rédige ___ mémoire de master sur Proust. (un or une)",
+        "answer": ["un"],
+        "en": "She's writing a master's dissertation on Proust.",
+        "note": "Un mémoire is a dissertation or report; la mémoire is memory."
+      },
+      {
+        "prompt": "Ils ont dépensé ___ somme considérable pour la rénovation. (un or une)",
+        "answer": ["une"],
+        "en": "They spent a considerable sum on the renovation.",
+        "note": "Une somme is a sum of money; un somme is a nap."
+      },
+      {
+        "prompt": "Mon père fait ___ somme après le déjeuner. (un or une)",
+        "answer": ["un"],
+        "en": "My father takes a nap after lunch.",
+        "note": "Un somme is a nap; une somme is an amount."
+      },
+      {
+        "prompt": "Ce jardin public est ___ oasis de calme en pleine ville. (un or une)",
+        "answer": ["une"],
+        "en": "This public garden is an oasis of calm in the middle of the city.",
+        "note": "Oasis is feminine: une oasis."
+      },
+      {
+        "prompt": "L'agence cherche ___ espace de travail plus lumineux. (un or une)",
+        "answer": ["un"],
+        "en": "The agency is looking for a brighter workspace.",
+        "note": "Espace is masculine: un espace."
+      },
+      {
+        "prompt": "Le lynx est ___ espèce en voie de disparition en France. (un or une)",
+        "answer": ["une"],
+        "en": "The lynx is an endangered species in France.",
+        "note": "Espèce is feminine, whatever the animal: une espèce."
+      },
+      {
+        "prompt": "___ incendie a détruit la forêt l'été dernier. (un or une)",
+        "answer": ["Un"],
+        "en": "A fire destroyed the forest last summer.",
+        "note": "Incendie is masculine despite its -ie ending: un incendie."
+      },
+      {
+        "prompt": "Pour imprimer, cliquez sur ___ icône en haut à droite. (un or une)",
+        "answer": ["une"],
+        "en": "To print, click on an icon at the top right.",
+        "note": "Icône is feminine: une icône."
+      },
+      {
+        "prompt": "Elle verse la pâte dans ___ moule à cake. (le or la)",
+        "answer": ["le"],
+        "en": "She pours the batter into the loaf tin.",
+        "note": "Le moule is a mould or baking tin; la moule is a mussel."
+      },
+      {
+        "prompt": "Dans ce village vivent de ___ gens très accueillants. (vieux, agreed)",
+        "answer": ["vieilles"],
+        "en": "Very welcoming old people live in this village.",
+        "note": "An adjective placed directly before gens takes the feminine form."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the option that fits the meaning.",
+    "items": [
+      {
+        "prompt": "Le subjonctif est ___ de l'incertitude et du désir.",
+        "options": ["le mode", "la mode"],
+        "answer": ["le mode"],
+        "en": "The subjunctive is the mood of uncertainty and desire.",
+        "note": "Le mode is a grammatical mood or a method; la mode is fashion."
+      },
+      {
+        "prompt": "Le vent s'est levé et les marins ont hissé ___.",
+        "options": ["la voile", "le voile"],
+        "answer": ["la voile"],
+        "en": "The wind rose and the sailors hoisted the sail.",
+        "note": "La voile is a sail; le voile is a veil."
+      },
+      {
+        "prompt": "La mariée portait ___ de dentelle.",
+        "options": ["un long voile", "une longue voile"],
+        "answer": ["un long voile"],
+        "en": "The bride wore a long lace veil.",
+        "note": "Le voile is a veil; la voile is a sail."
+      },
+      {
+        "prompt": "Le journal a publié ___ très sévère du film.",
+        "options": ["une critique", "un critique"],
+        "answer": ["une critique"],
+        "en": "The paper published a very harsh review of the film.",
+        "note": "La critique is a review or criticism; le critique is the (male) critic."
+      },
+      {
+        "prompt": "J'ai mis les tulipes dans ___ en cristal.",
+        "options": ["un vase", "une vase"],
+        "answer": ["un vase"],
+        "en": "I put the tulips in a crystal vase.",
+        "note": "Le vase is a vase; la vase is mud at the bottom of water."
+      },
+      {
+        "prompt": "Nos bottes s'enfonçaient dans ___ de l'étang.",
+        "options": ["la vase", "le vase"],
+        "answer": ["la vase"],
+        "en": "Our boots sank into the mud of the pond.",
+        "note": "La vase is mud or silt; le vase holds flowers."
+      },
+      {
+        "prompt": "Ce gâteau au chocolat est ___ délice !",
+        "options": ["un vrai", "une vraie"],
+        "answer": ["un vrai"],
+        "en": "This chocolate cake is a real delight!",
+        "note": "Délice is masculine in the singular and feminine in the plural."
+      },
+      {
+        "prompt": "L'organiste a joué sur les ___ orgues de la cathédrale.",
+        "options": ["grandes", "grands"],
+        "answer": ["grandes"],
+        "en": "The organist played the great organ of the cathedral.",
+        "note": "Orgue is masculine in the singular, but les grandes orgues is feminine plural."
+      },
+      {
+        "prompt": "Au printemps, la rose a perdu ___ pétale.",
+        "options": ["son premier", "sa première"],
+        "answer": ["son premier"],
+        "en": "In spring, the rose lost its first petal.",
+        "note": "Pétale is masculine: un pétale."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence as instructed in brackets, making every agreement.",
+    "items": [
+      {
+        "prompt": "Ce sont des gens méchants. (put the adjective before gens)",
+        "answer": ["Ce sont de méchantes gens."],
+        "en": "They are wicked people.",
+        "note": "An adjective directly before gens is feminine, and des becomes de before it."
+      },
+      {
+        "prompt": "Le ministre est arrivé en retard. (a woman)",
+        "answer": ["La ministre est arrivée en retard."],
+        "en": "The (female) minister arrived late.",
+        "note": "Titles ending in -e just change the article, and the participle agrees."
+      },
+      {
+        "prompt": "Cet auteur est très connu en Belgique. (a woman)",
+        "answer": [
+          "Cette autrice est très connue en Belgique.",
+          "Cette auteure est très connue en Belgique."
+        ],
+        "en": "This (female) author is very well known in Belgium.",
+        "note": "Auteur becomes autrice or auteure, and everything around it agrees."
+      },
+      {
+        "prompt": "Le professeur de chimie est absent aujourd'hui. (a woman)",
+        "answer": ["La professeure de chimie est absente aujourd'hui."],
+        "en": "The (female) chemistry teacher is absent today.",
+        "note": "Professeur takes -e in the feminine: la professeure."
+      },
+      {
+        "prompt": "Il a passé un après-midi agréable. (feminine après-midi)",
+        "answer": ["Il a passé une après-midi agréable."],
+        "en": "He spent a pleasant afternoon.",
+        "note": "Après-midi can be masculine or feminine; both are correct."
+      },
+      {
+        "prompt": "Le maire a inauguré la médiathèque. (a woman)",
+        "answer": ["La maire a inauguré la médiathèque."],
+        "en": "The (female) mayor opened the media library.",
+        "note": "Maire ends in -e, so only the article changes: la maire."
+      },
+      {
+        "prompt": "Un écrivain célèbre est venu signer ses livres. (a woman)",
+        "answer": ["Une écrivaine célèbre est venue signer ses livres."],
+        "en": "A famous (female) writer came to sign her books.",
+        "note": "Écrivain becomes écrivaine, and the participle agrees."
+      },
+      {
+        "prompt": "Les gens âgés sont souvent méfiants. (replace âgés with vieux before gens)",
+        "answer": ["Les vieilles gens sont souvent méfiants."],
+        "en": "Old people are often wary.",
+        "note": "Only an adjective directly before gens is feminine; one elsewhere in the sentence stays masculine."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "orgues / a / grandes / joué / les / Il / sur",
+        "options": ["orgues", "a", "grandes", "joué", "les", "Il", "sur"],
+        "answer": ["Il a joué sur les grandes orgues."],
+        "en": "He played the great organ.",
+        "note": "In the plural, orgues referring to one grand instrument is feminine."
+      },
+      {
+        "prompt": "gens / sont / vieilles / Ce / de",
+        "options": ["gens", "sont", "vieilles", "Ce", "de"],
+        "answer": ["Ce sont de vieilles gens."],
+        "en": "They are old people.",
+        "note": "An adjective directly before gens takes the feminine form."
+      },
+      {
+        "prompt": "agréable / avons / une / Nous / après-midi / passé",
+        "options": ["agréable", "avons", "une", "Nous", "après-midi", "passé"],
+        "answer": ["Nous avons passé une après-midi agréable."],
+        "en": "We spent a pleasant afternoon.",
+        "note": "Après-midi can be feminine or masculine."
+      },
+      {
+        "prompt": "parole / a / ministre / la / pris / La",
+        "options": ["parole", "a", "ministre", "la", "pris", "La"],
+        "answer": ["La ministre a pris la parole."],
+        "en": "The (female) minister took the floor.",
+        "note": "For a woman, ministre simply takes the feminine article."
+      },
+      {
+        "prompt": "sévère / a / critique / Elle / une / écrit",
+        "options": ["sévère", "a", "critique", "Elle", "une", "écrit"],
+        "answer": ["Elle a écrit une critique sévère."],
+        "en": "She wrote a harsh review.",
+        "note": "Une critique is a review; un critique is a critic."
+      },
+      {
+        "prompt": "chaque / fait / somme / Il / après-midi / un",
+        "options": ["chaque", "fait", "somme", "Il", "après-midi", "un"],
+        "answer": ["Il fait un somme chaque après-midi.", "Chaque après-midi il fait un somme."],
+        "en": "He takes a nap every afternoon.",
+        "note": "Un somme is a nap; une somme is an amount."
+      },
+      {
+        "prompt": "dans / Cette / protégé / vit / espèce / un / espace",
+        "options": ["dans", "Cette", "protégé", "vit", "espèce", "un", "espace"],
+        "answer": ["Cette espèce vit dans un espace protégé."],
+        "en": "This species lives in a protected area.",
+        "note": "Espèce is feminine and espace is masculine."
+      },
+      {
+        "prompt": "a / forêt / incendie / ravagé / Un / la",
+        "options": ["a", "forêt", "incendie", "ravagé", "Un", "la"],
+        "answer": ["Un incendie a ravagé la forêt."],
+        "en": "A fire ravaged the forest.",
+        "note": "Incendie is masculine despite its -ie ending."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one gender mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le vent a arraché une pétale de la rose.",
+        "answer": ["Le vent a arraché un pétale de la rose."],
+        "en": "The wind tore a petal from the rose.",
+        "note": "Pétale is masculine: un pétale."
+      },
+      {
+        "prompt": "Les pompiers ont éteint une incendie dans la nuit.",
+        "answer": ["Les pompiers ont éteint un incendie dans la nuit."],
+        "en": "The firefighters put out a fire during the night.",
+        "note": "Incendie is masculine: un incendie."
+      },
+      {
+        "prompt": "Cet icône est trop petite sur l'écran.",
+        "answer": ["Cette icône est trop petite sur l'écran."],
+        "en": "This icon is too small on the screen.",
+        "note": "Icône is feminine: cette icône."
+      },
+      {
+        "prompt": "C'est un espèce rare de papillon.",
+        "answer": ["C'est une espèce rare de papillon."],
+        "en": "It's a rare species of butterfly.",
+        "note": "Espèce is feminine even before a masculine noun: une espèce."
+      },
+      {
+        "prompt": "Il y a une grand espace entre les deux maisons.",
+        "answer": ["Il y a un grand espace entre les deux maisons."],
+        "en": "There's a large space between the two houses.",
+        "note": "Espace is masculine: un grand espace."
+      },
+      {
+        "prompt": "Ce sont de vieux gens très sympathiques.",
+        "answer": ["Ce sont de vieilles gens très sympathiques."],
+        "en": "They are very friendly old people.",
+        "note": "An adjective directly before gens takes the feminine form."
+      },
+      {
+        "prompt": "Le skipper a hissé le voile du bateau.",
+        "answer": ["Le skipper a hissé la voile du bateau."],
+        "en": "The skipper hoisted the boat's sail.",
+        "note": "A boat's sail is la voile; le voile is a veil."
+      },
+      {
+        "prompt": "La pieuvre a perdu une tentacule.",
+        "answer": ["La pieuvre a perdu un tentacule."],
+        "en": "The octopus lost a tentacle.",
+        "note": "Tentacule is masculine: un tentacule."
+      },
+      {
+        "prompt": "Les voyageurs ont enfin atteint un oasis.",
+        "answer": ["Les voyageurs ont enfin atteint une oasis."],
+        "en": "The travellers finally reached an oasis.",
+        "note": "Oasis is feminine: une oasis."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, paying attention to gender.",
+    "items": [
+      {
+        "prompt": "He bought a pound of butter.",
+        "answer": ["Il a acheté une livre de beurre."],
+        "note": "A pound in weight is une livre; un livre is a book."
+      },
+      {
+        "prompt": "She works at the post office.",
+        "answer": ["Elle travaille à la poste.", "Elle travaille au bureau de poste."],
+        "note": "The post office is la poste; le poste is a job."
+      },
+      {
+        "prompt": "Fashion changes every year.",
+        "answer": ["La mode change chaque année.", "La mode change tous les ans."],
+        "note": "Fashion is la mode; le mode is a method or mood."
+      },
+      {
+        "prompt": "He took a nap after lunch.",
+        "answer": [
+          "Il a fait un somme après le déjeuner.",
+          "Il a fait un petit somme après le déjeuner.",
+          "Il a fait un somme après le repas.",
+          "Il a fait un petit somme après le repas."
+        ],
+        "note": "A nap is un somme; une somme is an amount."
+      },
+      {
+        "prompt": "The (female) minister is tired.",
+        "answer": ["La ministre est fatiguée."],
+        "note": "For a woman, ministre takes la, and the adjective agrees."
+      },
+      {
+        "prompt": "They are good people. (bon before gens)",
+        "answer": ["Ce sont de bonnes gens.", "Ce sont des bonnes gens."],
+        "note": "An adjective directly before gens takes the feminine form."
+      },
+      {
+        "prompt": "Click on this icon.",
+        "answer": ["Cliquez sur cette icône.", "Clique sur cette icône."],
+        "note": "Icône is feminine: cette icône."
+      },
+      {
+        "prompt": "The fire was very violent.",
+        "answer": ["L'incendie était très violent.", "L'incendie a été très violent."],
+        "note": "Incendie is masculine, so the adjective stays masculine."
+      }
+    ]
+  }
+]

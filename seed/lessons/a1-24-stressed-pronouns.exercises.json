@@ -1,0 +1,637 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with a stressed pronoun, aussi or plus.",
+    "items": [
+      {
+        "prompt": "Tu viens au cinéma avec ___ ? (me)",
+        "answer": [
+          "moi"
+        ],
+        "en": "Are you coming to the cinema with me?",
+        "note": "After a preposition like avec, use a stressed pronoun, not je."
+      },
+      {
+        "prompt": "Ce soir, je reste chez ___. (me)",
+        "answer": [
+          "moi"
+        ],
+        "en": "Tonight I'm staying at home.",
+        "note": "After chez, use a stressed pronoun: chez + pronoun means at someone's home."
+      },
+      {
+        "prompt": "Ces fleurs sont pour ___. (her)",
+        "answer": [
+          "elle"
+        ],
+        "en": "These flowers are for her.",
+        "note": "After a preposition like pour, use a stressed pronoun; for a woman it looks like the subject pronoun."
+      },
+      {
+        "prompt": "Je travaille avec Paul et je mange avec ___ à midi. (him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "I work with Paul and I have lunch with him.",
+        "note": "After a preposition, the stressed pronoun for a man is not il."
+      },
+      {
+        "prompt": "On va chez ___ samedi ? (you, tu)",
+        "answer": [
+          "toi"
+        ],
+        "en": "Shall we go to your place on Saturday?",
+        "note": "After chez, use a stressed pronoun, not tu."
+      },
+      {
+        "prompt": "Les garçons sont là : ce gâteau est pour ___. (them, m.)",
+        "answer": [
+          "eux"
+        ],
+        "en": "The boys are here: this cake is for them.",
+        "note": "After a preposition, the stressed pronoun for men or a mixed group is not ils."
+      },
+      {
+        "prompt": "Mes sœurs ? Je pars en vacances avec ___. (them, f.)",
+        "answer": [
+          "elles"
+        ],
+        "en": "My sisters? I'm going on holiday with them.",
+        "note": "For a group of women only, the stressed pronoun looks like the subject pronoun."
+      },
+      {
+        "prompt": "___, je préfère le thé. (me, for emphasis)",
+        "answer": [
+          "moi"
+        ],
+        "en": "Me, I prefer tea.",
+        "note": "For emphasis, put the stressed pronoun first; the subject pronoun stays before the verb."
+      },
+      {
+        "prompt": "J'adore le chocolat. — Moi ___ ! (too)",
+        "answer": [
+          "aussi"
+        ],
+        "en": "I love chocolate. — Me too!",
+        "note": "To agree with a positive sentence, add aussi to the stressed pronoun."
+      },
+      {
+        "prompt": "Je n'aime pas le froid. — Moi non ___. (neither)",
+        "answer": [
+          "plus"
+        ],
+        "en": "I don't like the cold. — Me neither.",
+        "note": "To agree with a negative sentence, use non plus, not aussi."
+      },
+      {
+        "prompt": "Je vais bien, et ___ ? (you, tu)",
+        "answer": [
+          "toi"
+        ],
+        "en": "I'm fine, and you?",
+        "note": "In a short question with no verb, use a stressed pronoun."
+      },
+      {
+        "prompt": "Qui est-ce ? — C'est ___. (him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "Who is it? — It's him.",
+        "note": "After c'est, use a stressed pronoun."
+      },
+      {
+        "prompt": "Mon frère est plus grand que ___. (me)",
+        "answer": [
+          "moi"
+        ],
+        "en": "My brother is taller than me.",
+        "note": "After que in a comparison, use a stressed pronoun."
+      },
+      {
+        "prompt": "Nous partons sans ___. (you, vous)",
+        "answer": [
+          "vous"
+        ],
+        "en": "We're leaving without you.",
+        "note": "Nous and vous are the same as stressed pronouns and subject pronouns."
+      },
+      {
+        "prompt": "Ma femme et ___, nous habitons à Lyon. (me)",
+        "answer": [
+          "moi"
+        ],
+        "en": "My wife and I live in Lyon.",
+        "note": "With et, a person in a double subject is a stressed pronoun, never je."
+      },
+      {
+        "prompt": "___, ils sont toujours en retard ! (them, m.)",
+        "answer": [
+          "eux"
+        ],
+        "en": "Them, they're always late!",
+        "note": "For emphasis, put the stressed pronoun first; for men it is not ils."
+      },
+      {
+        "prompt": "Sophie est aussi grande que ___. (him)",
+        "answer": [
+          "lui"
+        ],
+        "en": "Sophie is as tall as him.",
+        "note": "After que in a comparison, use a stressed pronoun."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun or word.",
+    "items": [
+      {
+        "prompt": "Je joue au tennis avec ___.",
+        "options": [
+          "il",
+          "lui",
+          "le"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "I play tennis with him.",
+        "note": "After a preposition, use a stressed pronoun."
+      },
+      {
+        "prompt": "Qui a mangé le gâteau ? — ___ !",
+        "options": [
+          "Je",
+          "Moi",
+          "Me"
+        ],
+        "answer": [
+          "Moi"
+        ],
+        "en": "Who ate the cake? — Me!",
+        "note": "A one-word answer with no verb needs a stressed pronoun."
+      },
+      {
+        "prompt": "Ce livre est à ___.",
+        "options": [
+          "tu",
+          "toi",
+          "te"
+        ],
+        "answer": [
+          "toi"
+        ],
+        "en": "This book is yours.",
+        "note": "After à, use a stressed pronoun to say whose it is."
+      },
+      {
+        "prompt": "Les filles ? Je dîne chez ___ ce soir.",
+        "options": [
+          "elles",
+          "eux",
+          "les"
+        ],
+        "answer": [
+          "elles"
+        ],
+        "en": "The girls? I'm having dinner at their place tonight.",
+        "note": "For a group of women only, the stressed pronoun looks like the subject pronoun."
+      },
+      {
+        "prompt": "Paul et Luc ? Je travaille avec ___.",
+        "options": [
+          "ils",
+          "eux",
+          "leur"
+        ],
+        "answer": [
+          "eux"
+        ],
+        "en": "Paul and Luc? I work with them.",
+        "note": "For men or a mixed group, the stressed pronoun after a preposition is not ils."
+      },
+      {
+        "prompt": "Je n'ai pas faim. — Moi ___.",
+        "options": [
+          "aussi",
+          "non plus"
+        ],
+        "answer": [
+          "non plus"
+        ],
+        "en": "I'm not hungry. — Me neither.",
+        "note": "Aussi agrees with a positive sentence; a negative sentence needs a different answer."
+      },
+      {
+        "prompt": "J'ai soif. — Moi ___.",
+        "options": [
+          "aussi",
+          "non plus"
+        ],
+        "answer": [
+          "aussi"
+        ],
+        "en": "I'm thirsty. — Me too.",
+        "note": "Non plus agrees with a negative sentence; a positive sentence needs a different answer."
+      },
+      {
+        "prompt": "___, tu es toujours gentil.",
+        "options": [
+          "Toi",
+          "Tu",
+          "Te"
+        ],
+        "answer": [
+          "Toi"
+        ],
+        "en": "You're always kind.",
+        "note": "For emphasis, put the stressed pronoun first, then the subject pronoun."
+      },
+      {
+        "prompt": "Nous, ___ aimons la mer.",
+        "options": [
+          "nous",
+          "vous",
+          "on"
+        ],
+        "answer": [
+          "nous"
+        ],
+        "en": "We love the sea.",
+        "note": "After an emphatic pronoun, the matching subject pronoun still comes before the verb."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the person or people in each sentence with a stressed pronoun.",
+    "items": [
+      {
+        "prompt": "Je vais au cinéma avec Marc.",
+        "answer": [
+          "Je vais au cinéma avec lui."
+        ],
+        "en": "I'm going to the cinema with him.",
+        "note": "After a preposition, a man becomes lui."
+      },
+      {
+        "prompt": "Ce cadeau est pour Sophie.",
+        "answer": [
+          "Ce cadeau est pour elle."
+        ],
+        "en": "This present is for her.",
+        "note": "After a preposition, a woman becomes elle."
+      },
+      {
+        "prompt": "Nous dînons chez nos parents.",
+        "answer": [
+          "Nous dînons chez eux."
+        ],
+        "en": "We're having dinner at their place.",
+        "note": "After a preposition, a mixed group becomes eux."
+      },
+      {
+        "prompt": "Elle habite à côté de Julie et Léa.",
+        "answer": [
+          "Elle habite à côté d'elles."
+        ],
+        "en": "She lives next to them.",
+        "note": "A group of women becomes elles, and de becomes d' before a vowel."
+      },
+      {
+        "prompt": "Tu travailles avec Paul et Marie ?",
+        "answer": [
+          "Tu travailles avec eux ?"
+        ],
+        "en": "Do you work with them?",
+        "note": "A mixed group of men and women takes the masculine plural stressed pronoun."
+      },
+      {
+        "prompt": "Il part sans son frère.",
+        "answer": [
+          "Il part sans lui."
+        ],
+        "en": "He's leaving without him.",
+        "note": "After a preposition, a man becomes lui."
+      },
+      {
+        "prompt": "Je pense souvent à ma grand-mère.",
+        "answer": [
+          "Je pense souvent à elle."
+        ],
+        "en": "I often think about her.",
+        "note": "After penser à, a person becomes a stressed pronoun."
+      },
+      {
+        "prompt": "Le chien court derrière les enfants.",
+        "answer": [
+          "Le chien court derrière eux."
+        ],
+        "en": "The dog is running behind them.",
+        "note": "After a preposition, a group of children becomes eux."
+      },
+      {
+        "prompt": "C'est Pierre.",
+        "answer": [
+          "C'est lui."
+        ],
+        "en": "It's him.",
+        "note": "After c'est, a man becomes lui."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "moi / viens / avec / tu",
+        "options": [
+          "moi",
+          "viens",
+          "avec",
+          "tu"
+        ],
+        "answer": [
+          "Tu viens avec moi ?"
+        ],
+        "en": "Are you coming with me?",
+        "note": "The stressed pronoun goes right after the preposition."
+      },
+      {
+        "prompt": "toi / cadeau / pour / est / ce",
+        "options": [
+          "toi",
+          "cadeau",
+          "pour",
+          "est",
+          "ce"
+        ],
+        "answer": [
+          "Ce cadeau est pour toi."
+        ],
+        "en": "This present is for you.",
+        "note": "The stressed pronoun goes right after the preposition."
+      },
+      {
+        "prompt": "eux / soir / dînons / chez / nous / ce",
+        "options": [
+          "eux",
+          "soir",
+          "dînons",
+          "chez",
+          "nous",
+          "ce"
+        ],
+        "answer": [
+          "Nous dînons chez eux ce soir.",
+          "Ce soir nous dînons chez eux."
+        ],
+        "en": "We're having dinner at their place tonight.",
+        "note": "After chez, use a stressed pronoun."
+      },
+      {
+        "prompt": "grand / moi / est / il / que / plus",
+        "options": [
+          "grand",
+          "moi",
+          "est",
+          "il",
+          "que",
+          "plus"
+        ],
+        "answer": [
+          "Il est plus grand que moi."
+        ],
+        "en": "He is taller than me.",
+        "note": "After que in a comparison, use a stressed pronoun."
+      },
+      {
+        "prompt": "rouge / elle / voiture / est / la / à",
+        "options": [
+          "rouge",
+          "elle",
+          "voiture",
+          "est",
+          "la",
+          "à"
+        ],
+        "answer": [
+          "La voiture rouge est à elle."
+        ],
+        "en": "The red car is hers.",
+        "note": "Être à + stressed pronoun says whose something is."
+      },
+      {
+        "prompt": "partent / elles / ils / sans",
+        "options": [
+          "partent",
+          "elles",
+          "ils",
+          "sans"
+        ],
+        "answer": [
+          "Ils partent sans elles."
+        ],
+        "en": "They're leaving without them.",
+        "note": "The subject pronoun goes before the verb and the stressed pronoun after the preposition."
+      },
+      {
+        "prompt": "souvent / toi / je / à / pense",
+        "options": [
+          "souvent",
+          "toi",
+          "je",
+          "à",
+          "pense"
+        ],
+        "answer": [
+          "Je pense souvent à toi."
+        ],
+        "en": "I often think about you.",
+        "note": "After penser à, a person becomes a stressed pronoun."
+      },
+      {
+        "prompt": "nous / près / habitez / vous / de",
+        "options": [
+          "nous",
+          "près",
+          "habitez",
+          "vous",
+          "de"
+        ],
+        "answer": [
+          "Vous habitez près de nous."
+        ],
+        "en": "You live near us.",
+        "note": "Vous is the subject before the verb, and the stressed pronoun follows près de."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Tu viens avec je ?",
+        "answer": [
+          "Tu viens avec moi ?"
+        ],
+        "en": "Are you coming with me?",
+        "note": "After a preposition, je can't be used: you need a stressed pronoun."
+      },
+      {
+        "prompt": "Ce cadeau est pour il.",
+        "answer": [
+          "Ce cadeau est pour lui."
+        ],
+        "en": "This present is for him.",
+        "note": "After a preposition, il can't be used: you need a stressed pronoun."
+      },
+      {
+        "prompt": "Je dîne chez ils ce soir.",
+        "answer": [
+          "Je dîne chez eux ce soir."
+        ],
+        "en": "I'm having dinner at their place tonight.",
+        "note": "After chez, ils can't be used: you need a stressed pronoun."
+      },
+      {
+        "prompt": "Elle est plus grande que je.",
+        "answer": [
+          "Elle est plus grande que moi."
+        ],
+        "en": "She is taller than me.",
+        "note": "After que in a comparison, use a stressed pronoun."
+      },
+      {
+        "prompt": "Je, je préfère le café.",
+        "answer": [
+          "Moi, je préfère le café.",
+          "Moi je préfère le café."
+        ],
+        "en": "Me, I prefer coffee.",
+        "note": "For emphasis, the first pronoun must be a stressed pronoun."
+      },
+      {
+        "prompt": "Mes frères ? Je joue au foot avec elles.",
+        "answer": [
+          "Mes frères ? Je joue au foot avec eux."
+        ],
+        "en": "My brothers? I play football with them.",
+        "note": "Elles is only for women; men take a different stressed pronoun."
+      },
+      {
+        "prompt": "Il habite à côté de elle.",
+        "answer": [
+          "Il habite à côté d'elle."
+        ],
+        "en": "He lives next to her.",
+        "note": "De becomes d' before elle, elles and eux."
+      },
+      {
+        "prompt": "Je vais bien, et tu ?",
+        "answer": [
+          "Je vais bien, et toi ?"
+        ],
+        "en": "I'm fine, and you?",
+        "note": "In a short question with no verb, use a stressed pronoun."
+      },
+      {
+        "prompt": "Le petit déjeuner est pour te.",
+        "answer": [
+          "Le petit déjeuner est pour toi."
+        ],
+        "en": "The breakfast is for you.",
+        "note": "After a preposition, te can't be used: you need a stressed pronoun."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "Are you coming with me?",
+        "answer": [
+          "Tu viens avec moi ?",
+          "Vous venez avec moi ?",
+          "Est-ce que tu viens avec moi ?",
+          "Est-ce que vous venez avec moi ?",
+          "Viens-tu avec moi ?",
+          "Venez-vous avec moi ?"
+        ],
+        "note": "After a preposition, me is a stressed pronoun."
+      },
+      {
+        "prompt": "This present is for her.",
+        "answer": [
+          "Ce cadeau est pour elle."
+        ],
+        "note": "After a preposition, her is a stressed pronoun."
+      },
+      {
+        "prompt": "Me too!",
+        "answer": [
+          "Moi aussi !"
+        ],
+        "note": "To agree with a positive sentence, add aussi to the stressed pronoun."
+      },
+      {
+        "prompt": "It's him.",
+        "answer": [
+          "C'est lui."
+        ],
+        "note": "After c'est, use a stressed pronoun."
+      },
+      {
+        "prompt": "She is taller than me.",
+        "answer": [
+          "Elle est plus grande que moi."
+        ],
+        "note": "After que in a comparison, use a stressed pronoun."
+      },
+      {
+        "prompt": "I'm going home.",
+        "answer": [
+          "Je rentre chez moi.",
+          "Je vais chez moi.",
+          "Je rentre à la maison.",
+          "Je vais à la maison."
+        ],
+        "note": "Chez + stressed pronoun means at or to someone's home."
+      },
+      {
+        "prompt": "I work with them.",
+        "answer": [
+          "Je travaille avec eux.",
+          "Je travaille avec elles."
+        ],
+        "note": "After a preposition, them is a stressed pronoun: one form for men or mixed groups, one for women."
+      },
+      {
+        "prompt": "I'm fine, and you?",
+        "answer": [
+          "Je vais bien, et toi ?",
+          "Je vais bien, et vous ?",
+          "Ça va bien, et toi ?",
+          "Ça va bien, et vous ?"
+        ],
+        "note": "In a short question with no verb, use a stressed pronoun."
+      },
+      {
+        "prompt": "Me neither.",
+        "answer": [
+          "Moi non plus."
+        ],
+        "note": "To agree with a negative sentence, add non plus to the stressed pronoun."
+      }
+    ]
+  }
+]

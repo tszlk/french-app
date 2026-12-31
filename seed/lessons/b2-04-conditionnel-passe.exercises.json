@@ -1,0 +1,642 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the conditionnel passé (auxiliary + past participle).",
+    "items": [
+      {
+        "prompt": "J'___ te prévenir plus tôt. (devoir, conditionnel passé)",
+        "answer": [
+          "aurais dû"
+        ],
+        "en": "I should have warned you earlier.",
+        "note": "Regret: the conditionnel passé of devoir + infinitive means \"should have\"."
+      },
+      {
+        "prompt": "Tu ___ me le dire avant ! (pouvoir, conditionnel passé)",
+        "answer": [
+          "aurais pu"
+        ],
+        "en": "You could have told me before!",
+        "note": "Reproach: the conditionnel passé of pouvoir + infinitive means \"could have\"."
+      },
+      {
+        "prompt": "Nous ___ venir, mais nous étions malades. (aimer, conditionnel passé)",
+        "answer": [
+          "aurions aimé"
+        ],
+        "en": "We would have liked to come, but we were ill.",
+        "note": "Aimer takes avoir; with nous the conditional of avoir is aurions."
+      },
+      {
+        "prompt": "Sans GPS, ils se ___ dans la forêt. (perdre, conditionnel passé)",
+        "answer": [
+          "seraient perdus"
+        ],
+        "en": "Without GPS, they would have got lost in the forest.",
+        "note": "Pronominal verbs take être and agree with the subject."
+      },
+      {
+        "prompt": "À ta place, je ___ plus tôt. (partir, conditionnel passé)",
+        "answer": [
+          "serais parti",
+          "serais partie"
+        ],
+        "en": "In your place, I would have left earlier.",
+        "note": "Partir takes être: the conditional of être (je serais …) + the participle."
+      },
+      {
+        "prompt": "Selon les médias, l'incendie ___ trois victimes. (faire, conditionnel passé)",
+        "answer": [
+          "aurait fait"
+        ],
+        "en": "According to the media, the fire claimed three victims.",
+        "note": "The news uses the conditionnel passé for past facts that are not confirmed."
+      },
+      {
+        "prompt": "D'après la police, le voleur ___ par le garage. (entrer, conditionnel passé)",
+        "answer": [
+          "serait entré"
+        ],
+        "en": "According to the police, the thief apparently got in through the garage.",
+        "note": "Entrer takes être; the conditional marks an unconfirmed report."
+      },
+      {
+        "prompt": "Vous ___ voir sa tête ! (devoir, conditionnel passé)",
+        "answer": [
+          "auriez dû"
+        ],
+        "en": "You should have seen his face!",
+        "note": "With vous, the conditional of avoir is auriez."
+      },
+      {
+        "prompt": "Elle ___ devenir chanteuse. (vouloir, conditionnel passé)",
+        "answer": [
+          "aurait voulu"
+        ],
+        "en": "She would have liked to become a singer.",
+        "note": "The conditionnel passé of vouloir expresses a wish that was not fulfilled."
+      },
+      {
+        "prompt": "Avec un peu plus de temps, nous ___ le travail. (finir, conditionnel passé)",
+        "answer": [
+          "aurions fini"
+        ],
+        "en": "With a bit more time, we would have finished the work.",
+        "note": "An unrealised past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Ils ___ appeler les pompiers. (pouvoir, conditionnel passé)",
+        "answer": [
+          "auraient pu"
+        ],
+        "en": "They could have called the fire brigade.",
+        "note": "With ils or elles, the conditional of avoir is auraient."
+      },
+      {
+        "prompt": "D'après le journal, le ministre ___ hier soir. (démissionner, conditionnel passé)",
+        "answer": [
+          "aurait démissionné"
+        ],
+        "en": "According to the paper, the minister resigned last night.",
+        "note": "The conditionnel passé reports a past event without confirming it."
+      },
+      {
+        "prompt": "Elles ___ à l'heure sans les bouchons. (arriver, conditionnel passé)",
+        "answer": [
+          "seraient arrivées"
+        ],
+        "en": "They would have arrived on time without the traffic jams.",
+        "note": "Arriver takes être and agrees with a feminine plural subject."
+      },
+      {
+        "prompt": "Tu ___ ce concert, c'était génial ! (adorer, conditionnel passé)",
+        "answer": [
+          "aurais adoré"
+        ],
+        "en": "You would have loved that concert, it was great!",
+        "note": "With tu, the conditional of avoir is aurais."
+      },
+      {
+        "prompt": "Sans ton aide, j'___ mon permis. (rater, conditionnel passé)",
+        "answer": [
+          "aurais raté"
+        ],
+        "en": "Without your help, I would have failed my driving test.",
+        "note": "Sans + noun can replace a condition; the result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Le suspect ___ la ville dimanche. (quitter, conditionnel passé)",
+        "answer": [
+          "aurait quitté"
+        ],
+        "en": "The suspect reportedly left the town on Sunday.",
+        "note": "Quitter takes avoir; the conditional marks unconfirmed information."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Hier, j'___ dû rester à la maison.",
+        "options": [
+          "aurais",
+          "serais",
+          "aurai"
+        ],
+        "answer": [
+          "aurais"
+        ],
+        "en": "Yesterday I should have stayed at home.",
+        "note": "Devoir takes avoir; the conditional ends in -ais with je."
+      },
+      {
+        "prompt": "Elle ___ venue avec plaisir.",
+        "options": [
+          "aurait",
+          "serait",
+          "aurais"
+        ],
+        "answer": [
+          "serait"
+        ],
+        "en": "She would have come with pleasure.",
+        "note": "Venir takes être in every compound tense."
+      },
+      {
+        "prompt": "Nous nous ___ trompés de route.",
+        "options": [
+          "aurions",
+          "serions",
+          "serons"
+        ],
+        "answer": [
+          "serions"
+        ],
+        "en": "We would have taken the wrong road.",
+        "note": "Pronominal verbs take être."
+      },
+      {
+        "prompt": "Selon la police, les voleurs ___ partis en voiture.",
+        "options": [
+          "seraient",
+          "auraient",
+          "serait"
+        ],
+        "answer": [
+          "seraient"
+        ],
+        "en": "According to the police, the thieves reportedly left by car.",
+        "note": "Partir takes être; with a plural subject the conditional ends in -aient."
+      },
+      {
+        "prompt": "Ma sœur serait ___ avec nous.",
+        "options": [
+          "venu",
+          "venue",
+          "venus"
+        ],
+        "answer": [
+          "venue"
+        ],
+        "en": "My sister would have come with us.",
+        "note": "With être, the participle agrees with the subject."
+      },
+      {
+        "prompt": "Les clés ? Je les aurais ___ sur la table.",
+        "options": [
+          "laissé",
+          "laissées",
+          "laissés"
+        ],
+        "answer": [
+          "laissées"
+        ],
+        "en": "The keys? I apparently left them on the table.",
+        "note": "With avoir, the participle agrees with a direct object placed before it (les = les clés)."
+      },
+      {
+        "prompt": "J'aurais aimé ___ avec vous.",
+        "options": [
+          "partir",
+          "parti",
+          "partais"
+        ],
+        "answer": [
+          "partir"
+        ],
+        "en": "I would have liked to leave with you.",
+        "note": "After j'aurais aimé, the next verb is an infinitive."
+      },
+      {
+        "prompt": "Hier soir, nous ___ aller au cinéma, mais il pleuvait.",
+        "options": [
+          "voudrions",
+          "aurions voulu"
+        ],
+        "answer": [
+          "aurions voulu"
+        ],
+        "en": "Last night we would have liked to go to the cinema, but it was raining.",
+        "note": "An unfulfilled wish in the past takes the conditionnel passé."
+      },
+      {
+        "prompt": "Tu ___ dû me demander avant de prendre ma voiture.",
+        "options": [
+          "aurais",
+          "auras",
+          "aurait"
+        ],
+        "answer": [
+          "aurais"
+        ],
+        "en": "You should have asked me before taking my car.",
+        "note": "A reproach about the past: conditional of avoir + dû."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the conditionnel passé.",
+    "items": [
+      {
+        "prompt": "Vous (devoir) ___ réserver une table.",
+        "answer": [
+          "auriez dû"
+        ],
+        "en": "You should have booked a table.",
+        "note": "Devoir takes avoir; its participle dû keeps its accent."
+      },
+      {
+        "prompt": "Nous (vouloir) ___ vous aider.",
+        "answer": [
+          "aurions voulu"
+        ],
+        "en": "We would have liked to help you.",
+        "note": "Vouloir takes avoir; its participle is voulu."
+      },
+      {
+        "prompt": "À votre place, elles (refuser) ___.",
+        "answer": [
+          "auraient refusé"
+        ],
+        "en": "In your place, they would have refused.",
+        "note": "Refuser takes avoir; with elles the conditional of avoir is auraient."
+      },
+      {
+        "prompt": "D'après les témoins, le conducteur (s'endormir) ___ au volant.",
+        "answer": [
+          "se serait endormi"
+        ],
+        "en": "According to witnesses, the driver fell asleep at the wheel.",
+        "note": "Pronominal verbs take être; keep the pronoun before the auxiliary."
+      },
+      {
+        "prompt": "Je (ne pas / accepter) ___ cette offre.",
+        "answer": [
+          "n'aurais pas accepté"
+        ],
+        "en": "I wouldn't have accepted this offer.",
+        "note": "Ne ... pas goes round the auxiliary."
+      },
+      {
+        "prompt": "Sans la pluie, nous (aller) ___ à la plage.",
+        "answer": [
+          "serions allés",
+          "serions allées"
+        ],
+        "en": "Without the rain, we would have gone to the beach.",
+        "note": "Aller takes être, and the participle agrees with the subject."
+      },
+      {
+        "prompt": "Tu (pouvoir) ___ te blesser !",
+        "answer": [
+          "aurais pu"
+        ],
+        "en": "You could have hurt yourself!",
+        "note": "Pouvoir takes avoir; its participle is pu."
+      },
+      {
+        "prompt": "L'avion (atterrir) ___ en urgence à Lyon.",
+        "answer": [
+          "aurait atterri"
+        ],
+        "en": "The plane reportedly made an emergency landing in Lyon.",
+        "note": "Atterrir takes avoir; the conditional marks an unconfirmed report."
+      },
+      {
+        "prompt": "Mes grands-parents (aimer) ___ me voir plus souvent.",
+        "answer": [
+          "auraient aimé"
+        ],
+        "en": "My grandparents would have liked to see me more often.",
+        "note": "With a plural subject, the conditional of avoir is auraient."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "venir / j'aurais / dû",
+        "options": [
+          "venir",
+          "j'aurais",
+          "dû"
+        ],
+        "answer": [
+          "J'aurais dû venir."
+        ],
+        "en": "I should have come.",
+        "note": "Conditional of avoir + dû + infinitive."
+      },
+      {
+        "prompt": "me / pu / tu / dire / aurais / le",
+        "options": [
+          "me",
+          "pu",
+          "tu",
+          "dire",
+          "aurais",
+          "le"
+        ],
+        "answer": [
+          "Tu aurais pu me le dire !"
+        ],
+        "en": "You could have told me!",
+        "note": "Object pronouns go before the infinitive, after aurais pu."
+      },
+      {
+        "prompt": "aimé / avec / nous / venir / aurions / vous",
+        "options": [
+          "aimé",
+          "avec",
+          "nous",
+          "venir",
+          "aurions",
+          "vous"
+        ],
+        "answer": [
+          "Nous aurions aimé venir avec vous."
+        ],
+        "en": "We would have liked to come with you.",
+        "note": "Auxiliary + aimé, then the infinitive."
+      },
+      {
+        "prompt": "trois / l'incendie / victimes / aurait / fait",
+        "options": [
+          "trois",
+          "l'incendie",
+          "victimes",
+          "aurait",
+          "fait"
+        ],
+        "answer": [
+          "L'incendie aurait fait trois victimes."
+        ],
+        "en": "The fire is reported to have claimed three victims.",
+        "note": "Subject + aurait + participle for an unconfirmed fact."
+      },
+      {
+        "prompt": "entré / la / voleur / serait / par / le / fenêtre",
+        "options": [
+          "entré",
+          "la",
+          "voleur",
+          "serait",
+          "par",
+          "le",
+          "fenêtre"
+        ],
+        "answer": [
+          "Le voleur serait entré par la fenêtre."
+        ],
+        "en": "The thief apparently got in through the window.",
+        "note": "Entrer takes être: serait + entré."
+      },
+      {
+        "prompt": "tôt / auriez / partir / vous / plus / dû",
+        "options": [
+          "tôt",
+          "auriez",
+          "partir",
+          "vous",
+          "plus",
+          "dû"
+        ],
+        "answer": [
+          "Vous auriez dû partir plus tôt."
+        ],
+        "en": "You should have left earlier.",
+        "note": "Auxiliary + dû, then the infinitive, then the adverb."
+      },
+      {
+        "prompt": "fait / jamais / je / ça / n'aurais",
+        "options": [
+          "fait",
+          "jamais",
+          "je",
+          "ça",
+          "n'aurais"
+        ],
+        "answer": [
+          "Je n'aurais jamais fait ça."
+        ],
+        "en": "I would never have done that.",
+        "note": "Ne ... jamais goes round the auxiliary."
+      },
+      {
+        "prompt": "hier / aurait / le / démissionné / ministre",
+        "options": [
+          "hier",
+          "aurait",
+          "le",
+          "démissionné",
+          "ministre"
+        ],
+        "answer": [
+          "Le ministre aurait démissionné hier.",
+          "Hier le ministre aurait démissionné."
+        ],
+        "en": "The minister reportedly resigned yesterday.",
+        "note": "Subject + aurait + participle; a time word goes at the start or the end."
+      },
+      {
+        "prompt": "plaisir / venue / elle / avec / serait",
+        "options": [
+          "plaisir",
+          "venue",
+          "elle",
+          "avec",
+          "serait"
+        ],
+        "answer": [
+          "Elle serait venue avec plaisir."
+        ],
+        "en": "She would have come with pleasure.",
+        "note": "Venir takes être and agrees with elle."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'aurais du te le dire.",
+        "answer": [
+          "J'aurais dû te le dire."
+        ],
+        "en": "I should have told you.",
+        "note": "The participle of devoir is written with a circumflex."
+      },
+      {
+        "prompt": "Elle aurait venue plus tôt.",
+        "answer": [
+          "Elle serait venue plus tôt."
+        ],
+        "en": "She would have come earlier.",
+        "note": "Venir takes être, not avoir."
+      },
+      {
+        "prompt": "Ils seraient parti sans nous.",
+        "answer": [
+          "Ils seraient partis sans nous."
+        ],
+        "en": "They would have left without us.",
+        "note": "With être, the participle agrees with a plural subject."
+      },
+      {
+        "prompt": "Hier, tu pourrais m'aider !",
+        "answer": [
+          "Hier, tu aurais pu m'aider !"
+        ],
+        "en": "Yesterday you could have helped me!",
+        "note": "A reproach about the past needs the conditionnel passé, not the present."
+      },
+      {
+        "prompt": "Selon la police, les cambrioleurs s'auraient enfuis par le toit.",
+        "answer": [
+          "Selon la police, les cambrioleurs se seraient enfuis par le toit."
+        ],
+        "en": "According to the police, the burglars apparently escaped over the roof.",
+        "note": "Pronominal verbs take être."
+      },
+      {
+        "prompt": "Ces chaussures ? Je les aurais acheté, mais elles étaient trop chères.",
+        "answer": [
+          "Ces chaussures ? Je les aurais achetées, mais elles étaient trop chères."
+        ],
+        "en": "Those shoes? I would have bought them, but they were too expensive.",
+        "note": "With avoir, the participle agrees with a direct object placed before it."
+      },
+      {
+        "prompt": "Vous auriez dû appelé avant de venir.",
+        "answer": [
+          "Vous auriez dû appeler avant de venir."
+        ],
+        "en": "You should have called before coming.",
+        "note": "After auriez dû, the verb is an infinitive."
+      },
+      {
+        "prompt": "J'aurai aimé te voir hier soir.",
+        "answer": [
+          "J'aurais aimé te voir hier soir."
+        ],
+        "en": "I would have liked to see you last night.",
+        "note": "The conditional ends in -ais with je; -ai is the future."
+      },
+      {
+        "prompt": "Elles se seraient trompé de jour.",
+        "answer": [
+          "Elles se seraient trompées de jour."
+        ],
+        "en": "They would have got the wrong day.",
+        "note": "Pronominal verbs agree with the subject."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the conditionnel passé.",
+    "items": [
+      {
+        "prompt": "I should have listened to you.",
+        "answer": [
+          "J'aurais dû t'écouter.",
+          "J'aurais dû vous écouter."
+        ],
+        "note": "Should have = conditional of avoir + dû + infinitive."
+      },
+      {
+        "prompt": "You could have told me!",
+        "answer": [
+          "Tu aurais pu me le dire !",
+          "Vous auriez pu me le dire !"
+        ],
+        "note": "Could have = conditional of avoir + pu + infinitive."
+      },
+      {
+        "prompt": "We would have liked to come.",
+        "answer": [
+          "Nous aurions aimé venir.",
+          "Nous aurions voulu venir.",
+          "On aurait aimé venir.",
+          "On aurait voulu venir."
+        ],
+        "note": "Would have liked = conditional of avoir + aimé or voulu."
+      },
+      {
+        "prompt": "The fire is said to have killed two people.",
+        "answer": [
+          "L'incendie aurait fait deux morts.",
+          "L'incendie aurait fait deux victimes.",
+          "L'incendie aurait tué deux personnes."
+        ],
+        "note": "An unconfirmed past fact in the news takes the conditionnel passé."
+      },
+      {
+        "prompt": "In your place, I would have refused.",
+        "answer": [
+          "À ta place, j'aurais refusé.",
+          "À votre place, j'aurais refusé."
+        ],
+        "note": "An unrealised past takes the conditionnel passé."
+      },
+      {
+        "prompt": "She would have come with pleasure.",
+        "answer": [
+          "Elle serait venue avec plaisir.",
+          "Elle serait venue volontiers."
+        ],
+        "note": "Venir takes être, and the participle agrees with elle."
+      },
+      {
+        "prompt": "Without you, I would have got lost.",
+        "answer": [
+          "Sans toi, je me serais perdu.",
+          "Sans toi, je me serais perdue.",
+          "Sans vous, je me serais perdu.",
+          "Sans vous, je me serais perdue."
+        ],
+        "note": "Pronominal verbs take être and agree with the subject."
+      },
+      {
+        "prompt": "They should have left earlier.",
+        "answer": [
+          "Ils auraient dû partir plus tôt.",
+          "Elles auraient dû partir plus tôt."
+        ],
+        "note": "Should have = conditional of avoir + dû + infinitive."
+      }
+    ]
+  }
+]

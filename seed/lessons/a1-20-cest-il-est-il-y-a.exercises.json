@@ -1,0 +1,625 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with c'est, il est, elle est, ce sont or il y a.",
+    "items": [
+      {
+        "prompt": "___ un livre de cuisine. (c'est / il est)",
+        "answer": [
+          "C'est"
+        ],
+        "en": "It's a cookery book.",
+        "note": "Use c'est before a determiner + noun."
+      },
+      {
+        "prompt": "Paul ? ___ très grand. (c'est / il est)",
+        "answer": [
+          "Il est"
+        ],
+        "en": "Paul? He's very tall.",
+        "note": "Use il est or elle est before an adjective on its own."
+      },
+      {
+        "prompt": "___ Marie, ma voisine. (c'est / elle est)",
+        "answer": [
+          "C'est"
+        ],
+        "en": "It's Marie, my neighbour.",
+        "note": "Use c'est before a name."
+      },
+      {
+        "prompt": "Ma sœur ? ___ médecin. (c'est / elle est)",
+        "answer": [
+          "Elle est"
+        ],
+        "en": "My sister? She's a doctor.",
+        "note": "A job with no article works like an adjective: il est, elle est."
+      },
+      {
+        "prompt": "Mon oncle ? ___ un bon cuisinier. (c'est / il est)",
+        "answer": [
+          "C'est"
+        ],
+        "en": "My uncle? He's a good cook.",
+        "note": "As soon as there is an article (un, une), use c'est."
+      },
+      {
+        "prompt": "Regarde la mer ! ___ beau ! (c'est / elle est)",
+        "answer": [
+          "C'est"
+        ],
+        "en": "Look at the sea! It's beautiful!",
+        "note": "For a general comment, use c'est + masculine adjective."
+      },
+      {
+        "prompt": "___ un chat dans le jardin. (there is)",
+        "answer": [
+          "Il y a"
+        ],
+        "en": "There's a cat in the garden.",
+        "note": "Il y a means there is or there are."
+      },
+      {
+        "prompt": "___ pas de pain à la maison. (there isn't)",
+        "answer": [
+          "Il n'y a"
+        ],
+        "en": "There's no bread at home.",
+        "note": "The negative of il y a is il n'y a pas de."
+      },
+      {
+        "prompt": "Qu'est-ce qu'___ ? Tu pleures ? (what's the matter?)",
+        "answer": [
+          "il y a"
+        ],
+        "en": "What's the matter? Are you crying?",
+        "note": "Qu'est-ce qu'il y a ? asks what's the matter."
+      },
+      {
+        "prompt": "Thomas ? ___ français. (c'est / il est)",
+        "answer": [
+          "Il est"
+        ],
+        "en": "Thomas? He's French.",
+        "note": "A nationality works like an adjective: il est, elle est."
+      },
+      {
+        "prompt": "___ mes parents. (c'est / ce sont)",
+        "answer": [
+          "Ce sont"
+        ],
+        "en": "They are my parents.",
+        "note": "Before a plural noun, written French uses ce sont instead of c'est."
+      },
+      {
+        "prompt": "___ des pommes sur la table. (there are)",
+        "answer": [
+          "Il y a"
+        ],
+        "en": "There are apples on the table.",
+        "note": "Il y a never changes, even for plural things."
+      },
+      {
+        "prompt": "La cuisine ? ___ petite. (c'est / elle est)",
+        "answer": [
+          "Elle est"
+        ],
+        "en": "The kitchen? It's small.",
+        "note": "For a feminine noun + adjective on its own, use elle est."
+      },
+      {
+        "prompt": "Apprendre le français ? ___ difficile ! (c'est / il est)",
+        "answer": [
+          "C'est"
+        ],
+        "en": "Learning French? It's difficult!",
+        "note": "To comment on an idea or an activity, use c'est + masculine adjective."
+      },
+      {
+        "prompt": "Mon père ? ___ professeur. (c'est / il est)",
+        "answer": [
+          "Il est"
+        ],
+        "en": "My father? He's a teacher.",
+        "note": "A job with no article works like an adjective: il est, elle est."
+      },
+      {
+        "prompt": "Mon père ? ___ un professeur sympa. (c'est / il est)",
+        "answer": [
+          "C'est"
+        ],
+        "en": "My father? He's a nice teacher.",
+        "note": "As soon as there is an article (un, une), use c'est."
+      },
+      {
+        "prompt": "Est-ce qu'___ une pharmacie près d'ici ? (there is)",
+        "answer": [
+          "il y a"
+        ],
+        "en": "Is there a chemist near here?",
+        "note": "Il y a means there is or there are."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right words.",
+    "items": [
+      {
+        "prompt": "___ une belle maison.",
+        "options": [
+          "C'est",
+          "Elle est"
+        ],
+        "answer": [
+          "C'est"
+        ],
+        "en": "It's a beautiful house.",
+        "note": "Use c'est before a determiner + noun."
+      },
+      {
+        "prompt": "Sophie ? ___ infirmière.",
+        "options": [
+          "C'est",
+          "Elle est"
+        ],
+        "answer": [
+          "Elle est"
+        ],
+        "en": "Sophie? She's a nurse.",
+        "note": "A job with no article works like an adjective: il est, elle est."
+      },
+      {
+        "prompt": "Tu as un chien ? ___ génial !",
+        "options": [
+          "C'est",
+          "Il est"
+        ],
+        "answer": [
+          "C'est"
+        ],
+        "en": "You have a dog? That's great!",
+        "note": "To comment on a situation, use c'est + masculine adjective."
+      },
+      {
+        "prompt": "___ trois chambres dans l'appartement.",
+        "options": [
+          "Il y a",
+          "C'est",
+          "Ce sont"
+        ],
+        "answer": [
+          "Il y a"
+        ],
+        "en": "There are three bedrooms in the flat.",
+        "note": "Il y a says what there is somewhere."
+      },
+      {
+        "prompt": "Qui est-ce ? — ___ mon cousin Luc.",
+        "options": [
+          "C'est",
+          "Il est"
+        ],
+        "answer": [
+          "C'est"
+        ],
+        "en": "Who's that? — It's my cousin Luc.",
+        "note": "Use c'est before a determiner like mon + noun."
+      },
+      {
+        "prompt": "Luc ? ___ très drôle.",
+        "options": [
+          "C'est",
+          "Il est"
+        ],
+        "answer": [
+          "Il est"
+        ],
+        "en": "Luc? He's very funny.",
+        "note": "Use il est or elle est before an adjective on its own."
+      },
+      {
+        "prompt": "Dans ma rue, ___ une boulangerie.",
+        "options": [
+          "il y a",
+          "c'est",
+          "elle est"
+        ],
+        "answer": [
+          "il y a"
+        ],
+        "en": "In my street there's a bakery.",
+        "note": "Il y a says what there is somewhere."
+      },
+      {
+        "prompt": "Regarde ces chaussures. ___ jolies !",
+        "options": [
+          "Ce sont",
+          "Elles sont",
+          "C'est"
+        ],
+        "answer": [
+          "Elles sont"
+        ],
+        "en": "Look at these shoes. They are pretty!",
+        "note": "For a plural noun + adjective on its own, use ils sont or elles sont."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make each sentence negative.",
+    "items": [
+      {
+        "prompt": "C'est mon livre.",
+        "answer": [
+          "Ce n'est pas mon livre."
+        ],
+        "en": "It's not my book.",
+        "note": "The negative of c'est is ce n'est pas."
+      },
+      {
+        "prompt": "Il y a du pain.",
+        "answer": [
+          "Il n'y a pas de pain."
+        ],
+        "en": "There's no bread.",
+        "note": "The negative of il y a is il n'y a pas de."
+      },
+      {
+        "prompt": "Il est médecin.",
+        "answer": [
+          "Il n'est pas médecin."
+        ],
+        "en": "He's not a doctor.",
+        "note": "Ne becomes n' before est, and the job still has no article."
+      },
+      {
+        "prompt": "C'est facile.",
+        "answer": [
+          "Ce n'est pas facile."
+        ],
+        "en": "It's not easy.",
+        "note": "The negative of c'est is ce n'est pas."
+      },
+      {
+        "prompt": "Il y a une banque ici.",
+        "answer": [
+          "Il n'y a pas de banque ici."
+        ],
+        "en": "There's no bank here.",
+        "note": "After il n'y a pas, un and une become de."
+      },
+      {
+        "prompt": "Elle est italienne.",
+        "answer": [
+          "Elle n'est pas italienne."
+        ],
+        "en": "She's not Italian.",
+        "note": "Ne becomes n' before est."
+      },
+      {
+        "prompt": "Ce sont mes clés.",
+        "answer": [
+          "Ce ne sont pas mes clés."
+        ],
+        "en": "They're not my keys.",
+        "note": "The negative of ce sont is ce ne sont pas."
+      },
+      {
+        "prompt": "Il y a des œufs dans le frigo.",
+        "answer": [
+          "Il n'y a pas d'œufs dans le frigo."
+        ],
+        "en": "There are no eggs in the fridge.",
+        "note": "After il n'y a pas, des becomes de, or d' before a vowel."
+      },
+      {
+        "prompt": "C'est un bon restaurant.",
+        "answer": [
+          "Ce n'est pas un bon restaurant."
+        ],
+        "en": "It's not a good restaurant.",
+        "note": "After ce n'est pas, un and une don't change."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "ingénieur / il / est",
+        "options": [
+          "ingénieur",
+          "il",
+          "est"
+        ],
+        "answer": [
+          "Il est ingénieur."
+        ],
+        "en": "He's an engineer.",
+        "note": "A job with no article works like an adjective: il est, elle est."
+      },
+      {
+        "prompt": "frère / c'est / Julien / mon",
+        "options": [
+          "frère",
+          "c'est",
+          "Julien",
+          "mon"
+        ],
+        "answer": [
+          "C'est mon frère Julien."
+        ],
+        "en": "It's my brother Julien.",
+        "note": "Use c'est before a determiner + noun."
+      },
+      {
+        "prompt": "a / table / il / un / sous / y / chat / la",
+        "options": [
+          "a",
+          "table",
+          "il",
+          "un",
+          "sous",
+          "y",
+          "chat",
+          "la"
+        ],
+        "answer": [
+          "Il y a un chat sous la table.",
+          "Sous la table il y a un chat."
+        ],
+        "en": "There's a cat under the table.",
+        "note": "Il y a says what there is somewhere."
+      },
+      {
+        "prompt": "y / qu'est-ce / a / qu'il",
+        "options": [
+          "y",
+          "qu'est-ce",
+          "a",
+          "qu'il"
+        ],
+        "answer": [
+          "Qu'est-ce qu'il y a ?"
+        ],
+        "en": "What's the matter?",
+        "note": "Qu'est-ce qu'il y a ? asks what's the matter."
+      },
+      {
+        "prompt": "cher / ce / pas / n'est",
+        "options": [
+          "cher",
+          "ce",
+          "pas",
+          "n'est"
+        ],
+        "answer": [
+          "Ce n'est pas cher."
+        ],
+        "en": "It's not expensive.",
+        "note": "The negative of c'est is ce n'est pas."
+      },
+      {
+        "prompt": "sympa / est / très / elle",
+        "options": [
+          "sympa",
+          "est",
+          "très",
+          "elle"
+        ],
+        "answer": [
+          "Elle est très sympa."
+        ],
+        "en": "She's very nice.",
+        "note": "Use il est or elle est before an adjective on its own."
+      },
+      {
+        "prompt": "sucre / il / de / n'y / pas / a",
+        "options": [
+          "sucre",
+          "il",
+          "de",
+          "n'y",
+          "pas",
+          "a"
+        ],
+        "answer": [
+          "Il n'y a pas de sucre."
+        ],
+        "en": "There's no sugar.",
+        "note": "The negative of il y a is il n'y a pas de."
+      },
+      {
+        "prompt": "voisins / sont / nos / ce",
+        "options": [
+          "voisins",
+          "sont",
+          "nos",
+          "ce"
+        ],
+        "answer": [
+          "Ce sont nos voisins."
+        ],
+        "en": "They're our neighbours.",
+        "note": "Before a plural noun, written French uses ce sont."
+      },
+      {
+        "prompt": "médecin / un / bon / c'est",
+        "options": [
+          "médecin",
+          "un",
+          "bon",
+          "c'est"
+        ],
+        "answer": [
+          "C'est un bon médecin."
+        ],
+        "en": "He's a good doctor.",
+        "note": "As soon as there is an article (un, une), use c'est."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il est un bon professeur.",
+        "answer": [
+          "C'est un bon professeur."
+        ],
+        "en": "He's a good teacher.",
+        "note": "As soon as there is an article (un, une), use c'est."
+      },
+      {
+        "prompt": "Ma mère ? C'est infirmière.",
+        "answer": [
+          "Ma mère ? Elle est infirmière."
+        ],
+        "en": "My mother? She's a nurse.",
+        "note": "A job with no article works like an adjective: il est, elle est."
+      },
+      {
+        "prompt": "Elle est une amie de Léa.",
+        "answer": [
+          "C'est une amie de Léa."
+        ],
+        "en": "She's a friend of Léa's.",
+        "note": "As soon as there is an article (un, une), use c'est."
+      },
+      {
+        "prompt": "Il est Paul, mon voisin.",
+        "answer": [
+          "C'est Paul, mon voisin."
+        ],
+        "en": "It's Paul, my neighbour.",
+        "note": "Use c'est before a name."
+      },
+      {
+        "prompt": "Il y a pas de café.",
+        "answer": [
+          "Il n'y a pas de café."
+        ],
+        "en": "There's no coffee.",
+        "note": "Written French keeps the ne: il n'y a pas."
+      },
+      {
+        "prompt": "Il n'y a pas des tomates.",
+        "answer": [
+          "Il n'y a pas de tomates."
+        ],
+        "en": "There are no tomatoes.",
+        "note": "After il n'y a pas, un, une and des become de."
+      },
+      {
+        "prompt": "Ils sont mes cousins.",
+        "answer": [
+          "Ce sont mes cousins."
+        ],
+        "en": "They're my cousins.",
+        "note": "Before a determiner + plural noun, use ce sont."
+      },
+      {
+        "prompt": "Le cinéma ce soir ? Il est une bonne idée.",
+        "answer": [
+          "Le cinéma ce soir ? C'est une bonne idée."
+        ],
+        "en": "The cinema tonight? That's a good idea.",
+        "note": "Use c'est before a determiner + noun."
+      },
+      {
+        "prompt": "Il y ont des enfants dans le parc.",
+        "answer": [
+          "Il y a des enfants dans le parc."
+        ],
+        "en": "There are children in the park.",
+        "note": "Il y a never changes, even for plural things."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "He's a doctor.",
+        "answer": [
+          "Il est médecin.",
+          "C'est un médecin."
+        ],
+        "note": "Use il est + job with no article, or c'est un + job."
+      },
+      {
+        "prompt": "It's beautiful!",
+        "answer": [
+          "C'est beau !"
+        ],
+        "note": "For a general comment, use c'est + masculine adjective."
+      },
+      {
+        "prompt": "There's a cat in the kitchen.",
+        "answer": [
+          "Il y a un chat dans la cuisine."
+        ],
+        "note": "Il y a means there is or there are."
+      },
+      {
+        "prompt": "What's the matter?",
+        "answer": [
+          "Qu'est-ce qu'il y a ?",
+          "Qu'y a-t-il ?"
+        ],
+        "note": "Qu'est-ce qu'il y a ? asks what's the matter."
+      },
+      {
+        "prompt": "She's very nice.",
+        "answer": [
+          "Elle est très sympa.",
+          "Elle est très gentille.",
+          "Elle est très sympathique."
+        ],
+        "note": "Use il est or elle est before an adjective on its own."
+      },
+      {
+        "prompt": "There's no bread.",
+        "answer": [
+          "Il n'y a pas de pain."
+        ],
+        "note": "The negative of il y a is il n'y a pas de."
+      },
+      {
+        "prompt": "It's my sister.",
+        "answer": [
+          "C'est ma sœur."
+        ],
+        "note": "Use c'est before a determiner like ma + noun."
+      },
+      {
+        "prompt": "They're my friends.",
+        "answer": [
+          "Ce sont mes amis.",
+          "Ce sont mes amies."
+        ],
+        "note": "Before a determiner + plural noun, written French uses ce sont."
+      },
+      {
+        "prompt": "Is there a bank near here?",
+        "answer": [
+          "Est-ce qu'il y a une banque près d'ici ?",
+          "Il y a une banque près d'ici ?",
+          "Y a-t-il une banque près d'ici ?"
+        ],
+        "note": "Il y a means there is; ask with est-ce qu'il y a or y a-t-il."
+      }
+    ]
+  }
+]

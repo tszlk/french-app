@@ -1,0 +1,461 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the past participle of the verb in brackets, with agreement if needed.",
+    "items": [
+      {
+        "prompt": "La lettre que j'ai ___ est arrivée ? (écrire)",
+        "answer": ["écrite"],
+        "en": "Has the letter I wrote arrived?",
+        "note": "With avoir, the participle agrees with a direct object placed before it, here que standing for a feminine noun."
+      },
+      {
+        "prompt": "Tes cousins ? Je les ai ___ samedi. (voir)",
+        "answer": ["vus"],
+        "en": "Your cousins? I saw them on Saturday.",
+        "note": "An object pronoun before avoir makes the participle agree with the noun it replaces."
+      },
+      {
+        "prompt": "Quelle robe as-tu ___ pour le mariage ? (choisir)",
+        "answer": ["choisie"],
+        "en": "Which dress did you choose for the wedding?",
+        "note": "In a question with quel, the object comes first, so the participle agrees with it."
+      },
+      {
+        "prompt": "Des pommes ? J'en ai ___ trois. (manger)",
+        "answer": ["mangé"],
+        "en": "Apples? I ate three.",
+        "note": "En never makes the participle agree, even though it comes before the verb."
+      },
+      {
+        "prompt": "Hier soir, j'ai ___ une longue lettre à ma grand-mère. (écrire)",
+        "answer": ["écrit"],
+        "en": "Last night I wrote a long letter to my grandmother.",
+        "note": "When the direct object comes after avoir, the participle does not change."
+      },
+      {
+        "prompt": "Ta clé ? Je l'ai ___ sur la table. (mettre)",
+        "answer": ["mise"],
+        "en": "Your key? I put it on the table.",
+        "note": "L' before avoir stands for a noun, and the participle takes that noun's gender."
+      },
+      {
+        "prompt": "Les photos que tu as ___ sont superbes. (prendre)",
+        "answer": ["prises"],
+        "en": "The photos you took are superb.",
+        "note": "Que placed before avoir carries the gender and number of the noun it refers to."
+      },
+      {
+        "prompt": "Avant de partir, Claire s'est ___. (laver)",
+        "answer": ["lavée"],
+        "en": "Before leaving, Claire washed.",
+        "note": "When the reflexive pronoun is the direct object (washed whom? herself), the participle agrees with it."
+      },
+      {
+        "prompt": "Avant de manger, Claire s'est ___ les mains. (laver)",
+        "answer": ["lavé"],
+        "en": "Before eating, Claire washed her hands.",
+        "note": "When a direct object follows a pronominal verb, the reflexive pronoun is indirect and there is no agreement."
+      },
+      {
+        "prompt": "Mes parents se sont ___ au téléphone hier. (parler)",
+        "answer": ["parlé"],
+        "en": "My parents spoke to each other on the phone yesterday.",
+        "note": "With a verb built with à + person, the reflexive pronoun is indirect, so the participle never agrees."
+      },
+      {
+        "prompt": "Les lettres qu'ils se sont ___ sont dans ce tiroir. (écrire)",
+        "answer": ["écrites"],
+        "en": "The letters they wrote to each other are in this drawer.",
+        "note": "In a pronominal verb, a direct object placed before through que makes the participle agree with it."
+      },
+      {
+        "prompt": "Marie et Julie se sont ___ à la fac. (rencontrer)",
+        "answer": ["rencontrées"],
+        "en": "Marie and Julie met at university.",
+        "note": "Rencontrer quelqu'un takes a direct object, so the reflexive pronoun is that object and the participle agrees."
+      },
+      {
+        "prompt": "Combien de livres as-tu ___ cet été ? (lire)",
+        "answer": ["lus"],
+        "en": "How many books did you read this summer?",
+        "note": "With combien de, the object comes before avoir, so the participle agrees with it."
+      },
+      {
+        "prompt": "Les deux sœurs se sont ___ en se voyant. (sourire)",
+        "answer": ["souri"],
+        "en": "The two sisters smiled at each other when they saw each other.",
+        "note": "Sourire à quelqu'un takes à, so the reflexive pronoun is indirect and the participle stays unchanged."
+      },
+      {
+        "prompt": "Ma sœur s'est ___ la jambe au ski. (casser)",
+        "answer": ["cassé"],
+        "en": "My sister broke her leg skiing.",
+        "note": "The direct object follows the verb, so the participle of the pronominal verb does not agree."
+      },
+      {
+        "prompt": "Ces chansons, je les ai ___ cent fois. (entendre)",
+        "answer": ["entendues"],
+        "en": "These songs, I've heard them a hundred times.",
+        "note": "Les before avoir carries the gender and number of the noun it replaces."
+      },
+      {
+        "prompt": "Mes voisins ? Je leur ai ___ la vérité. (dire)",
+        "answer": ["dit"],
+        "en": "My neighbours? I told them the truth.",
+        "note": "Lui and leur are indirect objects, so they never make the participle agree."
+      },
+      {
+        "prompt": "Heureusement, ma mère s'est ___ de mon anniversaire. (souvenir)",
+        "answer": ["souvenue"],
+        "en": "Luckily, my mother remembered my birthday.",
+        "note": "A verb that only exists in pronominal form agrees with its subject."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form of the past participle.",
+    "items": [
+      {
+        "prompt": "Les fleurs que Paul m'a ___ sont magnifiques.",
+        "options": ["offert", "offerte", "offertes"],
+        "answer": ["offertes"],
+        "en": "The flowers Paul gave me are magnificent.",
+        "note": "Que before avoir refers to a noun, and the participle takes its gender and number."
+      },
+      {
+        "prompt": "Des fraises ? Nous en avons ___ deux kilos.",
+        "options": ["acheté", "achetées", "achetés"],
+        "answer": ["acheté"],
+        "en": "Strawberries? We bought two kilos.",
+        "note": "En never triggers agreement of the past participle."
+      },
+      {
+        "prompt": "Paul et moi, nous nous sommes ___ très tôt.",
+        "options": ["levé", "levés", "levées"],
+        "answer": ["levés"],
+        "en": "Paul and I got up very early.",
+        "note": "The reflexive pronoun is the direct object here, and a mixed group takes the masculine plural."
+      },
+      {
+        "prompt": "À Noël, les deux amies se sont ___ des livres.",
+        "options": ["offert", "offerts", "offertes"],
+        "answer": ["offert"],
+        "en": "At Christmas, the two friends gave each other books.",
+        "note": "A direct object after the verb means the reflexive pronoun is indirect, so there is no agreement."
+      },
+      {
+        "prompt": "Les livres que les deux amies se sont ___ étaient chers.",
+        "options": ["offert", "offerts", "offertes"],
+        "answer": ["offerts"],
+        "en": "The books the two friends gave each other were expensive.",
+        "note": "The participle agrees with the direct object que when it comes before, not with the subject."
+      },
+      {
+        "prompt": "Mes amies se sont ___ pendant des heures.",
+        "options": ["téléphoné", "téléphonés", "téléphonées"],
+        "answer": ["téléphoné"],
+        "en": "My friends phoned each other for hours.",
+        "note": "Téléphoner à quelqu'un takes à, so the participle never agrees."
+      },
+      {
+        "prompt": "Quelle décision a-t-il ___ ?",
+        "options": ["pris", "prise", "prises"],
+        "answer": ["prise"],
+        "en": "What decision did he make?",
+        "note": "In a question with quel, the object comes first and the participle agrees with it."
+      },
+      {
+        "prompt": "La vieille voiture ? Mon père l'a ___ hier.",
+        "options": ["vendu", "vendue", "vendus"],
+        "answer": ["vendue"],
+        "en": "The old car? My father sold it yesterday.",
+        "note": "L' before avoir stands for a noun, and the participle takes that noun's gender."
+      },
+      {
+        "prompt": "Ce matin, Léa s'est ___ les cheveux toute seule.",
+        "options": ["coupé", "coupée", "coupés"],
+        "answer": ["coupé"],
+        "en": "This morning Léa cut her hair all by herself.",
+        "note": "When the body part follows the verb, it is the direct object and the participle does not agree."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the direct object with le, la, l', les or en, and make the participle agree if needed.",
+    "items": [
+      {
+        "prompt": "J'ai lu tes romans.",
+        "answer": ["Je les ai lus."],
+        "en": "I've read your novels.",
+        "note": "An object pronoun goes before avoir, and the participle then agrees with the noun it replaces."
+      },
+      {
+        "prompt": "Nous avons ouvert la fenêtre.",
+        "answer": ["Nous l'avons ouverte."],
+        "en": "We opened the window.",
+        "note": "La becomes l' before avoir, and the participle takes the feminine -e."
+      },
+      {
+        "prompt": "Il a mangé des cerises.",
+        "answer": ["Il en a mangé."],
+        "en": "He ate some cherries.",
+        "note": "Des + noun is replaced by en, which never makes the participle agree."
+      },
+      {
+        "prompt": "Elle a mis ses lunettes de soleil.",
+        "answer": ["Elle les a mises."],
+        "en": "She put on her sunglasses.",
+        "note": "Les placed before avoir gives the participle the gender and number of the noun it replaces."
+      },
+      {
+        "prompt": "Vous avez pris les billets de train ?",
+        "answer": ["Vous les avez pris ?", "Les avez-vous pris ?", "Est-ce que vous les avez pris ?"],
+        "en": "Did you take the train tickets?",
+        "note": "A masculine plural object before avoir adds -s, which pris already ends in."
+      },
+      {
+        "prompt": "J'ai écrit trois lettres.",
+        "answer": ["J'en ai écrit trois."],
+        "en": "I wrote three letters.",
+        "note": "With a number, the noun is replaced by en and the number stays after the verb; en never triggers agreement."
+      },
+      {
+        "prompt": "On a fait la vaisselle.",
+        "answer": ["On l'a faite."],
+        "en": "We did the washing-up.",
+        "note": "L' standing for a feminine noun before avoir makes the participle feminine."
+      },
+      {
+        "prompt": "Ils ont vendu leur maison de campagne.",
+        "answer": ["Ils l'ont vendue."],
+        "en": "They sold their country house.",
+        "note": "The pronoun goes before the auxiliary, and the participle agrees with the feminine noun it replaces."
+      },
+      {
+        "prompt": "Tu as invité tes voisines ?",
+        "answer": ["Tu les as invitées ?", "Les as-tu invitées ?", "Est-ce que tu les as invitées ?"],
+        "en": "Did you invite your neighbours?",
+        "note": "Les before avoir standing for a feminine plural noun adds -es to the participle."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "choisie / Quelle / as-tu / robe",
+        "options": ["choisie", "Quelle", "as-tu", "robe"],
+        "answer": ["Quelle robe as-tu choisie ?"],
+        "en": "Which dress did you choose?",
+        "note": "In a question with quel, the object comes first, which is why the participle agrees."
+      },
+      {
+        "prompt": "vus / pas / Je / encore / les / ai / ne",
+        "options": ["vus", "pas", "Je", "encore", "les", "ai", "ne"],
+        "answer": ["Je ne les ai pas encore vus."],
+        "en": "I haven't seen them yet.",
+        "note": "Ne goes before the object pronoun, and pas encore goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "perdues / qu'ils / Les / sont / écrites / lettres / se / sont",
+        "options": ["perdues", "qu'ils", "Les", "sont", "écrites", "lettres", "se", "sont"],
+        "answer": ["Les lettres qu'ils se sont écrites sont perdues."],
+        "en": "The letters they wrote to each other are lost.",
+        "note": "The relative clause follows the noun, and its participle agrees with que placed before it."
+      },
+      {
+        "prompt": "bras / cassé / Elle / le / s'est",
+        "options": ["bras", "cassé", "Elle", "le", "s'est"],
+        "answer": ["Elle s'est cassé le bras."],
+        "en": "She broke her arm.",
+        "note": "The body part comes after the verb as the direct object, so the participle does not agree."
+      },
+      {
+        "prompt": "deux / avons / Nous / acheté / en",
+        "options": ["deux", "avons", "Nous", "acheté", "en"],
+        "answer": ["Nous en avons acheté deux."],
+        "en": "We bought two of them.",
+        "note": "En goes before the auxiliary, the number goes at the end, and the participle stays unchanged."
+      },
+      {
+        "prompt": "rien / se / dire / souri / Ils / sans / sont",
+        "options": ["rien", "se", "dire", "souri", "Ils", "sans", "sont"],
+        "answer": ["Ils se sont souri sans rien dire."],
+        "en": "They smiled at each other without saying anything.",
+        "note": "Sourire takes à, so the reflexive pronoun is indirect and souri stays unchanged."
+      },
+      {
+        "prompt": "achetée / la / avons / Voici / que / maison / nous",
+        "options": ["achetée", "la", "avons", "Voici", "que", "maison", "nous"],
+        "answer": ["Voici la maison que nous avons achetée."],
+        "en": "Here is the house we bought.",
+        "note": "Que comes straight after the noun it replaces and makes the participle agree with it."
+      },
+      {
+        "prompt": "mains / lavé / se / les / Elles / sont",
+        "options": ["mains", "lavé", "se", "les", "Elles", "sont"],
+        "answer": ["Elles se sont lavé les mains."],
+        "en": "They washed their hands.",
+        "note": "Les mains follows the verb as its direct object, so lavé does not agree with elles."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in past participle agreement. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "La chanson que j'ai entendu à la radio était triste.",
+        "answer": ["La chanson que j'ai entendue à la radio était triste."],
+        "en": "The song I heard on the radio was sad.",
+        "note": "Que placed before avoir stands for a noun, and the participle takes that noun's gender."
+      },
+      {
+        "prompt": "Mes cousins se sont téléphonés hier soir.",
+        "answer": ["Mes cousins se sont téléphoné hier soir."],
+        "en": "My cousins phoned each other last night.",
+        "note": "Téléphoner à quelqu'un takes à, so the reflexive pronoun is indirect and there is no agreement."
+      },
+      {
+        "prompt": "Des framboises ? J'en ai mangées beaucoup.",
+        "answer": ["Des framboises ? J'en ai mangé beaucoup."],
+        "en": "Raspberries? I ate lots.",
+        "note": "En never triggers agreement of the past participle."
+      },
+      {
+        "prompt": "Elle s'est lavée les cheveux ce matin.",
+        "answer": ["Elle s'est lavé les cheveux ce matin."],
+        "en": "She washed her hair this morning.",
+        "note": "When the direct object comes after the verb, the reflexive pronoun is indirect and the participle does not agree."
+      },
+      {
+        "prompt": "Tes clés ? Je les ai mis dans ton sac.",
+        "answer": ["Tes clés ? Je les ai mises dans ton sac."],
+        "en": "Your keys? I put them in your bag.",
+        "note": "An object pronoun before avoir gives the participle the gender and number of the noun it replaces."
+      },
+      {
+        "prompt": "Quelles villes avez-vous visité en Italie ?",
+        "answer": ["Quelles villes avez-vous visitées en Italie ?"],
+        "en": "Which cities did you visit in Italy?",
+        "note": "In a question with quel, the object comes before avoir, so the participle agrees with it."
+      },
+      {
+        "prompt": "Mes grands-parents se sont rencontré en 1960.",
+        "answer": ["Mes grands-parents se sont rencontrés en 1960."],
+        "en": "My grandparents met in 1960.",
+        "note": "Rencontrer takes a direct object, so the reflexive pronoun is that object and the participle agrees with it."
+      },
+      {
+        "prompt": "Les cartes qu'elles se sont envoyé sont enfin arrivées.",
+        "answer": ["Les cartes qu'elles se sont envoyées sont enfin arrivées."],
+        "en": "The cards they sent each other have finally arrived.",
+        "note": "In a pronominal verb, a direct object placed before through que makes the participle agree with it."
+      },
+      {
+        "prompt": "Ma tante s'est souvenu de notre rendez-vous.",
+        "answer": ["Ma tante s'est souvenue de notre rendez-vous."],
+        "en": "My aunt remembered our appointment.",
+        "note": "A verb that only exists in pronominal form agrees with its subject."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Watch the agreement of the past participle.",
+    "items": [
+      {
+        "prompt": "The letter I wrote is on the table.",
+        "answer": [
+          "La lettre que j'ai écrite est sur la table."
+        ],
+        "note": "Que placed before avoir makes the participle agree with the noun it refers to."
+      },
+      {
+        "prompt": "My friends? I saw them yesterday.",
+        "answer": [
+          "Mes amis ? Je les ai vus hier.",
+          "Mes amies ? Je les ai vues hier.",
+          "Mes amis, je les ai vus hier.",
+          "Mes amies, je les ai vues hier.",
+          "Mes amis ? Je les ai vus hier soir.",
+          "Mes copains ? Je les ai vus hier.",
+          "Mes copines ? Je les ai vues hier."
+        ],
+        "note": "Les before avoir gives the participle the gender and number of the people it stands for."
+      },
+      {
+        "prompt": "She broke her arm.",
+        "answer": [
+          "Elle s'est cassé le bras."
+        ],
+        "note": "French uses a pronominal verb with le for body parts, and the direct object after the verb blocks agreement."
+      },
+      {
+        "prompt": "The two girls phoned each other every day.",
+        "answer": [
+          "Les deux filles se sont téléphoné tous les jours.",
+          "Les deux filles se sont téléphoné chaque jour.",
+          "Les deux filles se téléphonaient tous les jours.",
+          "Les deux filles se téléphonaient chaque jour."
+        ],
+        "note": "Téléphoner à quelqu'un takes à, so the participle of se téléphoner never agrees."
+      },
+      {
+        "prompt": "Which films have you seen this year?",
+        "answer": [
+          "Quels films as-tu vus cette année ?",
+          "Quels films avez-vous vus cette année ?",
+          "Quels films est-ce que tu as vus cette année ?",
+          "Quels films est-ce que vous avez vus cette année ?",
+          "Tu as vu quels films cette année ?",
+          "Vous avez vu quels films cette année ?"
+        ],
+        "note": "Quel + noun placed before avoir makes the participle agree; placed after the verb, it does not."
+      },
+      {
+        "prompt": "Pears? I ate two.",
+        "answer": [
+          "Des poires ? J'en ai mangé deux."
+        ],
+        "note": "En replaces des + noun and never makes the participle agree."
+      },
+      {
+        "prompt": "This morning Sophie got up at seven.",
+        "answer": [
+          "Ce matin, Sophie s'est levée à sept heures.",
+          "Ce matin, Sophie s'est levée à 7 heures.",
+          "Ce matin, Sophie s'est levée à 7h.",
+          "Ce matin, Sophie s'est levée à 7 h.",
+          "Ce matin Sophie s'est levée à sept heures.",
+          "Sophie s'est levée à sept heures ce matin.",
+          "Sophie s'est levée à 7 heures ce matin.",
+          "Sophie s'est levée à 7h ce matin."
+        ],
+        "note": "Se lever: the reflexive pronoun is the direct object, so the participle agrees with the subject it refers to."
+      },
+      {
+        "prompt": "The photos we took are beautiful.",
+        "answer": [
+          "Les photos que nous avons prises sont belles.",
+          "Les photos qu'on a prises sont belles.",
+          "Les photos que nous avons prises sont magnifiques.",
+          "Les photos qu'on a prises sont magnifiques.",
+          "Les photos que nous avons prises sont très belles.",
+          "Les photos qu'on a prises sont très belles."
+        ],
+        "note": "Que before avoir carries the gender and number of the noun it refers to."
+      }
+    ]
+  }
+]

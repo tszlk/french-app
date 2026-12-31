@@ -1,0 +1,422 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete the reported speech with the missing word.",
+    "items": [
+      {
+        "prompt": "« Le film commence à 8 heures. » → Il dit ___ le film commence à 8 heures.",
+        "answer": ["que"],
+        "en": "He says (that) the film starts at 8.",
+        "note": "A reported statement is introduced by a linking word that can never be left out, unlike English 'that'."
+      },
+      {
+        "prompt": "« Tu viens avec nous ? » → Elle me demande ___ je viens avec eux.",
+        "answer": ["si"],
+        "en": "She asks me if I'm coming with them.",
+        "note": "A yes/no question is reported with the word for 'if', then normal word order."
+      },
+      {
+        "prompt": "« Où est-ce que tu habites ? » → Il me demande ___ j'habite.",
+        "answer": ["où"],
+        "en": "He asks me where I live.",
+        "note": "A question word like 'where' stays; est-ce que disappears."
+      },
+      {
+        "prompt": "« Qu'est-ce que tu veux pour ton anniversaire ? » → Ma mère me demande ___ je veux pour mon anniversaire.",
+        "answer": ["ce que"],
+        "en": "My mother asks me what I want for my birthday.",
+        "note": "'What' as the object (que, qu'est-ce que) becomes ce que in reported speech."
+      },
+      {
+        "prompt": "« Qu'est-ce qui ne va pas ? » → Le médecin demande ___ ne va pas.",
+        "answer": ["ce qui"],
+        "en": "The doctor asks what's wrong.",
+        "note": "'What' as the subject (qu'est-ce qui) becomes ce qui in reported speech."
+      },
+      {
+        "prompt": "« Ferme la fenêtre ! » → Le professeur me dit ___ fermer la fenêtre.",
+        "answer": ["de"],
+        "en": "The teacher tells me to close the window.",
+        "note": "A reported command is dire + a preposition + infinitive."
+      },
+      {
+        "prompt": "« Ne parlez pas pendant le film ! » → Il nous dit de ___ parler pendant le film.",
+        "answer": ["ne pas"],
+        "en": "He tells us not to talk during the film.",
+        "note": "In a negative command, both parts of the negation go together before the infinitive."
+      },
+      {
+        "prompt": "« J'aime mon travail. » → Sophie dit qu'elle aime ___ travail.",
+        "answer": ["son"],
+        "en": "Sophie says she likes her job.",
+        "note": "Possessives change to fit the person reporting: Sophie's job is her job."
+      },
+      {
+        "prompt": "« Nous avons vendu notre voiture. » → Ils disent qu'ils ont vendu ___ voiture.",
+        "answer": ["leur"],
+        "en": "They say they've sold their car.",
+        "note": "Notre becomes the possessive for ils, with no s for one thing owned."
+      },
+      {
+        "prompt": "« Pourquoi est-ce que vous partez si tôt ? » → Elle nous demande ___ nous partons si tôt.",
+        "answer": ["pourquoi"],
+        "en": "She asks us why we're leaving so early.",
+        "note": "The question word stays, followed by subject + verb with no est-ce que."
+      },
+      {
+        "prompt": "« Il est malade ? » → Je te demande ___ il est malade.",
+        "answer": ["s'"],
+        "en": "I'm asking you if he's ill.",
+        "note": "Si elides before il and ils only."
+      },
+      {
+        "prompt": "« Quand est-ce que le train arrive ? » → Elle demande ___ le train arrive.",
+        "answer": ["quand"],
+        "en": "She asks when the train arrives.",
+        "note": "The question word stays, followed by subject + verb with no est-ce que."
+      },
+      {
+        "prompt": "« Tu peux m'aider ? » → Mon frère me demande si je peux ___ aider.",
+        "answer": ["l'"],
+        "en": "My brother asks me if I can help him.",
+        "note": "Pronouns change to fit the reporter: me (the brother speaking) becomes 'him'."
+      },
+      {
+        "prompt": "« Je passe chez toi ce soir. » → Léa me dit qu'elle passe chez ___ ce soir.",
+        "answer": ["moi"],
+        "en": "Léa tells me she's coming round to my place tonight.",
+        "note": "Toi (the person spoken to, me) becomes the stressed pronoun for 'me'."
+      },
+      {
+        "prompt": "« Combien est-ce que ça coûte ? » → La cliente demande ___ ça coûte.",
+        "answer": ["combien"],
+        "en": "The customer asks how much it costs.",
+        "note": "The question word stays, followed by subject + verb with no est-ce que."
+      },
+      {
+        "prompt": "« Qui a pris mon stylo ? » → Julie demande ___ a pris son stylo.",
+        "answer": ["qui"],
+        "en": "Julie asks who took her pen.",
+        "note": "'Who' stays the same in an indirect question."
+      },
+      {
+        "prompt": "« Asseyez-vous ! » → Le médecin nous dit de ___ asseoir.",
+        "answer": ["nous"],
+        "en": "The doctor tells us to sit down.",
+        "note": "In dire de + infinitive, a reflexive pronoun matches the people told."
+      },
+      {
+        "prompt": "« Vos enfants vont bien ? » → Elle me demande si ___ enfants vont bien.",
+        "answer": ["mes"],
+        "en": "She asks me if my children are well.",
+        "note": "Possessives change too: the listener's children become the reporter's own."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word or form.",
+    "items": [
+      {
+        "prompt": "« Est-ce que tu as faim ? » → Il me demande ___ j'ai faim.",
+        "options": ["si", "est-ce que", "que"],
+        "answer": ["si"],
+        "en": "He asks me if I'm hungry.",
+        "note": "A yes/no question becomes si + normal word order; est-ce que disappears."
+      },
+      {
+        "prompt": "« Que fais-tu ? » → Elle me demande ___ je fais.",
+        "options": ["que", "ce que", "qu'est-ce que"],
+        "answer": ["ce que"],
+        "en": "She asks me what I'm doing.",
+        "note": "'What' as the object becomes ce que in an indirect question."
+      },
+      {
+        "prompt": "« Qu'est-ce qui t'intéresse ? » → Il me demande ___ m'intéresse.",
+        "options": ["ce que", "ce qui", "qu'est-ce qui"],
+        "answer": ["ce qui"],
+        "en": "He asks me what interests me.",
+        "note": "'What' as the subject becomes ce qui in an indirect question."
+      },
+      {
+        "prompt": "« Range ta chambre ! » → Ma mère me dit ___ ranger ma chambre.",
+        "options": ["de", "que", "à"],
+        "answer": ["de"],
+        "en": "My mother tells me to tidy my room.",
+        "note": "A reported command is dire de + infinitive."
+      },
+      {
+        "prompt": "« Où vas-tu ? » → Il me demande ___.",
+        "options": ["où vais-je", "où je vais", "où est-ce que je vais"],
+        "answer": ["où je vais"],
+        "en": "He asks me where I'm going.",
+        "note": "An indirect question has normal word order: no inversion, no est-ce que."
+      },
+      {
+        "prompt": "« Elle est française ? » → Je demande ___ elle est française.",
+        "options": ["si", "s'"],
+        "answer": ["si"],
+        "en": "I'm asking if she's French.",
+        "note": "Si elides only before il and ils, never before elle."
+      },
+      {
+        "prompt": "« Je n'ai pas le temps. » → Il répond ___ il n'a pas le temps.",
+        "options": ["qu'", "si", "ce qu'"],
+        "answer": ["qu'"],
+        "en": "He replies that he doesn't have time.",
+        "note": "A reported statement uses que, which elides before a vowel."
+      },
+      {
+        "prompt": "« Ne touchez pas ! » → Le gardien nous dit ___ toucher.",
+        "options": ["de ne pas", "ne pas de", "de pas"],
+        "answer": ["de ne pas"],
+        "en": "The guard tells us not to touch.",
+        "note": "De comes first, then ne pas together before the infinitive."
+      },
+      {
+        "prompt": "« J'ai oublié mes clés. » → Thomas dit qu'il a oublié ___ clés.",
+        "options": ["mes", "ses", "leurs"],
+        "answer": ["ses"],
+        "en": "Thomas says he's forgotten his keys.",
+        "note": "Possessives change to fit the reporter: Thomas's keys are his keys."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Report what each person says or asks. Start with the words given.",
+    "items": [
+      {
+        "prompt": "Paul : « Je suis fatigué. » (Paul dit …)",
+        "answer": ["Paul dit qu'il est fatigué."],
+        "en": "Paul says he's tired.",
+        "note": "Dire que + statement; je becomes il, and que elides before il."
+      },
+      {
+        "prompt": "Léa : « Tu aimes le chocolat ? » (Léa me demande …)",
+        "answer": ["Léa me demande si j'aime le chocolat."],
+        "en": "Léa asks me if I like chocolate.",
+        "note": "A yes/no question becomes si + normal word order; tu becomes je."
+      },
+      {
+        "prompt": "Le serveur : « Qu'est-ce que vous voulez boire ? » (Le serveur nous demande …)",
+        "answer": ["Le serveur nous demande ce que nous voulons boire.", "Le serveur nous demande ce qu'on veut boire."],
+        "en": "The waiter asks us what we want to drink.",
+        "note": "Qu'est-ce que becomes ce que; vous becomes nous."
+      },
+      {
+        "prompt": "Ma mère : « Mets ton manteau ! » (Ma mère me dit …)",
+        "answer": ["Ma mère me dit de mettre mon manteau."],
+        "en": "My mother tells me to put my coat on.",
+        "note": "A command becomes de + infinitive; ton becomes mon."
+      },
+      {
+        "prompt": "Le professeur : « Pourquoi êtes-vous en retard ? » (Le professeur nous demande …)",
+        "answer": ["Le professeur nous demande pourquoi nous sommes en retard.", "Le professeur nous demande pourquoi on est en retard."],
+        "en": "The teacher asks us why we're late.",
+        "note": "The question word stays and the inversion goes: subject + verb."
+      },
+      {
+        "prompt": "Les enfants : « Nous avons fini nos devoirs. » (Les enfants disent …)",
+        "answer": ["Les enfants disent qu'ils ont fini leurs devoirs."],
+        "en": "The children say they've finished their homework.",
+        "note": "Nous becomes ils and nos becomes leurs."
+      },
+      {
+        "prompt": "Mon voisin : « Qu'est-ce qui fait ce bruit ? » (Mon voisin demande …)",
+        "answer": ["Mon voisin demande ce qui fait ce bruit."],
+        "en": "My neighbour asks what's making that noise.",
+        "note": "Qu'est-ce qui (what as subject) becomes ce qui."
+      },
+      {
+        "prompt": "Julie : « Ne m'attendez pas ! » (Julie nous dit …)",
+        "answer": ["Julie nous dit de ne pas l'attendre."],
+        "en": "Julie tells us not to wait for her.",
+        "note": "A negative command becomes de ne pas + infinitive; me (Julie) becomes la."
+      },
+      {
+        "prompt": "Marc : « Où as-tu acheté ta veste ? » (Marc me demande …)",
+        "answer": ["Marc me demande où j'ai acheté ma veste."],
+        "en": "Marc asks me where I bought my jacket.",
+        "note": "The question word stays, the inversion goes, and ta becomes ma."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "libre / demande / suis / il / soir / si / me / je / ce",
+        "options": ["libre", "demande", "suis", "il", "soir", "si", "me", "je", "ce"],
+        "answer": ["Il me demande si je suis libre ce soir."],
+        "en": "He asks me if I'm free tonight.",
+        "note": "Si is followed by subject + verb, in normal order."
+      },
+      {
+        "prompt": "habitons / savoir / elle / où / veut / nous",
+        "options": ["habitons", "savoir", "elle", "où", "veut", "nous"],
+        "answer": ["Elle veut savoir où nous habitons."],
+        "en": "She wants to know where we live.",
+        "note": "After the question word, subject + verb with no inversion."
+      },
+      {
+        "prompt": "fait / me / je / qu'il / ce / demande",
+        "options": ["fait", "me", "je", "qu'il", "ce", "demande"],
+        "answer": ["Je me demande ce qu'il fait."],
+        "en": "I wonder what he's doing.",
+        "note": "Se demander works like demander: 'what' as object becomes ce que."
+      },
+      {
+        "prompt": "lit / médecin / de / au / lui / rester / le / dit",
+        "options": ["lit", "médecin", "de", "au", "lui", "rester", "le", "dit"],
+        "answer": ["Le médecin lui dit de rester au lit."],
+        "en": "The doctor tells him to stay in bed.",
+        "note": "Dire à quelqu'un de + infinitive: the person told is an indirect object pronoun."
+      },
+      {
+        "prompt": "passe / ils / qui / demandent / se / ce",
+        "options": ["passe", "ils", "qui", "demandent", "se", "ce"],
+        "answer": ["Ils demandent ce qui se passe."],
+        "en": "They're asking what's happening.",
+        "note": "'What' as the subject becomes ce qui, followed directly by the verb."
+      },
+      {
+        "prompt": "venir / dit / ne / qu'elle / pas / elle / peut",
+        "options": ["venir", "dit", "ne", "qu'elle", "pas", "elle", "peut"],
+        "answer": ["Elle dit qu'elle ne peut pas venir."],
+        "en": "She says she can't come.",
+        "note": "Que + the reported statement, keeping its own tense."
+      },
+      {
+        "prompt": "tard / parents / de / nous / pas / rentrer / nos / ne / disent",
+        "options": ["tard", "parents", "de", "nous", "pas", "rentrer", "nos", "ne", "disent"],
+        "answer": ["Nos parents nous disent de ne pas rentrer tard."],
+        "en": "Our parents tell us not to come home late.",
+        "note": "De ne pas comes before the infinitive in a negative command."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il me demande est-ce que je viens.",
+        "answer": ["Il me demande si je viens."],
+        "en": "He asks me if I'm coming.",
+        "note": "Est-ce que is never used in an indirect yes/no question."
+      },
+      {
+        "prompt": "Elle demande où habites-tu.",
+        "answer": ["Elle demande où tu habites."],
+        "en": "She asks where you live.",
+        "note": "An indirect question has no inversion: subject + verb."
+      },
+      {
+        "prompt": "Je me demande qu'est-ce qu'il veut.",
+        "answer": ["Je me demande ce qu'il veut."],
+        "en": "I wonder what he wants.",
+        "note": "In an indirect question, qu'est-ce que becomes ce que."
+      },
+      {
+        "prompt": "Ma mère me dit que ranger ma chambre.",
+        "answer": ["Ma mère me dit de ranger ma chambre."],
+        "en": "My mother tells me to tidy my room.",
+        "note": "A reported command is dire de + infinitive, not que."
+      },
+      {
+        "prompt": "Il dit il est malade.",
+        "answer": ["Il dit qu'il est malade."],
+        "en": "He says he's ill.",
+        "note": "Que can never be left out after dire, even though English drops 'that'."
+      },
+      {
+        "prompt": "Je ne sais pas si il viendra.",
+        "answer": ["Je ne sais pas s'il viendra."],
+        "en": "I don't know if he'll come.",
+        "note": "Si elides before il and ils."
+      },
+      {
+        "prompt": "Elle me dit de ne fumer pas.",
+        "answer": ["Elle me dit de ne pas fumer."],
+        "en": "She tells me not to smoke.",
+        "note": "With an infinitive, ne pas go together before the verb."
+      },
+      {
+        "prompt": "Le guide demande ce que s'est passé.",
+        "answer": ["Le guide demande ce qui s'est passé."],
+        "en": "The guide asks what happened.",
+        "note": "'What' as the subject of the verb becomes ce qui."
+      },
+      {
+        "prompt": "Je te demande quand est-ce que tu pars.",
+        "answer": ["Je te demande quand tu pars."],
+        "en": "I'm asking you when you're leaving.",
+        "note": "Est-ce que disappears in an indirect question."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Keep the reporting verb in the present.",
+    "items": [
+      {
+        "prompt": "He says he is tired.",
+        "answer": ["Il dit qu'il est fatigué."],
+        "note": "Que can't be dropped, and it elides before il."
+      },
+      {
+        "prompt": "She asks me if I'm hungry.",
+        "answer": ["Elle me demande si j'ai faim."],
+        "note": "A yes/no question is reported with si + normal word order."
+      },
+      {
+        "prompt": "They're asking what we want.",
+        "answer": [
+          "Ils demandent ce que nous voulons.",
+          "Ils demandent ce qu'on veut.",
+          "Elles demandent ce que nous voulons.",
+          "Elles demandent ce qu'on veut."
+        ],
+        "note": "'What' as the object becomes ce que in an indirect question."
+      },
+      {
+        "prompt": "The teacher tells us to close our books.",
+        "answer": [
+          "Le professeur nous dit de fermer nos livres.",
+          "La professeure nous dit de fermer nos livres.",
+          "Le prof nous dit de fermer nos livres.",
+          "La prof nous dit de fermer nos livres."
+        ],
+        "note": "A reported command is dire de + infinitive, with the person told as an indirect object."
+      },
+      {
+        "prompt": "I wonder where she lives.",
+        "answer": ["Je me demande où elle habite.", "Je me demande où elle vit."],
+        "note": "Se demander + question word + subject + verb, with no inversion."
+      },
+      {
+        "prompt": "My mother asks me why I'm sad.",
+        "answer": ["Ma mère me demande pourquoi je suis triste."],
+        "note": "The question word stays, followed by subject + verb."
+      },
+      {
+        "prompt": "He asks what's happening.",
+        "answer": ["Il demande ce qui se passe."],
+        "note": "'What' as the subject becomes ce qui in an indirect question."
+      },
+      {
+        "prompt": "She tells them not to wait.",
+        "answer": ["Elle leur dit de ne pas attendre."],
+        "note": "Dire à quelqu'un de ne pas + infinitive; 'them' is the indirect object leur."
+      }
+    ]
+  }
+]

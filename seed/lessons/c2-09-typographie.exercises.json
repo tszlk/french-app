@@ -1,0 +1,410 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence following French typography: abbreviations, ordinals, figures and accented capitals.",
+    "items": [
+      {
+        "prompt": "La machine à vapeur se répand au ___ siècle. (18th, Roman numerals + ordinal ending)",
+        "answer": ["XVIIIe"],
+        "en": "The steam engine spreads in the 18th century.",
+        "note": "Centuries take Roman numerals followed by a small e, never -ème."
+      },
+      {
+        "prompt": "Le ___ janvier est un jour férié. (1st, figure + ordinal ending)",
+        "answer": ["1er"],
+        "en": "The first of January is a public holiday.",
+        "note": "Only the first day of the month is an ordinal, abbreviated with -er in the masculine."
+      },
+      {
+        "prompt": "Elle est arrivée ___ au marathon de Paris. (3rd, figure + ordinal ending)",
+        "answer": ["3e"],
+        "en": "She came third in the Paris marathon.",
+        "note": "Ordinals from second onwards add a single e after the figure, not -ème or -è."
+      },
+      {
+        "prompt": "C'est sa ___ victoire en Coupe du monde. (1st, feminine, figure + ordinal ending)",
+        "answer": ["1re"],
+        "en": "It's her first World Cup victory.",
+        "note": "The feminine of premier is abbreviated with -re, not -ère."
+      },
+      {
+        "prompt": "Les écrans ont transformé le ___ siècle. (21st, Roman numerals + ordinal ending)",
+        "answer": ["XXIe"],
+        "en": "Screens have transformed the 21st century.",
+        "note": "Centuries take Roman numerals followed by a small e."
+      },
+      {
+        "prompt": "___ est notre nouvelle directrice. (Madame Martin, abbreviated)",
+        "answer": ["Mme Martin"],
+        "en": "Mrs Martin is our new director.",
+        "note": "An abbreviation that ends with the word's last letter takes no full stop."
+      },
+      {
+        "prompt": "___ vous recevra à dix heures. (Monsieur Durand, abbreviated)",
+        "answer": ["M. Durand"],
+        "en": "Mr Durand will see you at ten.",
+        "note": "Monsieur is cut short to its first letter, so it takes a full stop; Mr is English."
+      },
+      {
+        "prompt": "Le ___ consulte le mardi et le jeudi. (docteur Lefèvre, abbreviated)",
+        "answer": ["Dr Lefèvre"],
+        "en": "Dr Lefèvre sees patients on Tuesdays and Thursdays.",
+        "note": "Docteur keeps its last letter in the abbreviation, so there is no full stop."
+      },
+      {
+        "prompt": "___ est absente aujourd'hui. (Mademoiselle Roux, abbreviated)",
+        "answer": ["Mlle Roux"],
+        "en": "Miss Roux is absent today.",
+        "note": "Mademoiselle keeps its last letter in the abbreviation, so there is no full stop."
+      },
+      {
+        "prompt": "___ Dupont et Leroy sont associées. (Mesdames, abbreviated)",
+        "answer": ["Mmes"],
+        "en": "Mrs Dupont and Mrs Leroy are partners.",
+        "note": "The plural of a title abbreviation adds s and still takes no full stop."
+      },
+      {
+        "prompt": "___ Dubois et Garnier ont signé le contrat. (Messieurs, abbreviated)",
+        "answer": ["MM."],
+        "en": "Mr Dubois and Mr Garnier have signed the contract.",
+        "note": "Messieurs doubles the initial letter and keeps the full stop of the singular."
+      },
+      {
+        "prompt": "L'___ doit garantir l'accès aux soins. (State, written with its capital)",
+        "answer": ["État"],
+        "en": "The State must guarantee access to healthcare.",
+        "note": "Capital letters keep their accents in French."
+      },
+      {
+        "prompt": "___ demain, et bon courage ! (until — the preposition at the start of the sentence)",
+        "answer": ["À"],
+        "en": "See you tomorrow, and good luck!",
+        "note": "A capital keeps its grave accent, which also tells the preposition apart from the verb avoir."
+      },
+      {
+        "prompt": "___ ne fait rien, je reviendrai. (that — at the start of the sentence)",
+        "answer": ["Ça"],
+        "en": "Never mind, I'll come back.",
+        "note": "A capital keeps its cedilla, which marks the soft s sound."
+      },
+      {
+        "prompt": "Sur la façade, on lit : ___ PRIMAIRE. (school, in capitals)",
+        "answer": ["ÉCOLE"],
+        "en": "On the front of the building it says: PRIMARY SCHOOL.",
+        "note": "Words written entirely in capitals keep all their accents."
+      },
+      {
+        "prompt": "Le taux d'intérêt est de ___ %. (two point five, in figures)",
+        "answer": ["2,5"],
+        "en": "The interest rate is 2.5%.",
+        "note": "French marks decimals with a comma, never a point."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Capital or lower-case letter? Choose for the missing first letter.",
+    "items": [
+      {
+        "prompt": "Les ___rançais boivent moins de vin qu'avant. (f)",
+        "options": ["capital", "lower case"],
+        "answer": ["capital"],
+        "en": "French people drink less wine than they used to.",
+        "note": "A noun naming the people of a nation takes a capital."
+      },
+      {
+        "prompt": "Mon voisin japonais apprend le ___rançais. (f)",
+        "options": ["capital", "lower case"],
+        "answer": ["lower case"],
+        "en": "My Japanese neighbour is learning French.",
+        "note": "Names of languages are written in lower case."
+      },
+      {
+        "prompt": "C'est un fromage ___rançais au lait cru. (f)",
+        "options": ["capital", "lower case"],
+        "answer": ["lower case"],
+        "en": "It's a French raw-milk cheese.",
+        "note": "Nationality adjectives are written in lower case."
+      },
+      {
+        "prompt": "Une ___llemande s'est installée au troisième étage. (a)",
+        "options": ["capital", "lower case"],
+        "answer": ["capital"],
+        "en": "A German woman has moved in on the third floor.",
+        "note": "A noun naming a person by nationality takes a capital, in the feminine too."
+      },
+      {
+        "prompt": "Le conseil se réunit chaque ___ercredi matin. (m)",
+        "options": ["capital", "lower case"],
+        "answer": ["lower case"],
+        "en": "The council meets every Wednesday morning.",
+        "note": "Days of the week are common nouns in French and take no capital."
+      },
+      {
+        "prompt": "Ils se sont mariés le 12 ___uillet. (j)",
+        "options": ["capital", "lower case"],
+        "answer": ["lower case"],
+        "en": "They got married on 12 July.",
+        "note": "Months are common nouns in French and take no capital."
+      },
+      {
+        "prompt": "La ___évolution française a commencé en 1789. (r)",
+        "options": ["capital", "lower case"],
+        "answer": ["capital"],
+        "en": "The French Revolution began in 1789.",
+        "note": "The noun naming a historic event takes a capital, but its adjective does not."
+      },
+      {
+        "prompt": "Le ___résident de la République a parlé hier soir. (p)",
+        "options": ["capital", "lower case"],
+        "answer": ["lower case"],
+        "en": "The President of the Republic spoke last night.",
+        "note": "Titles and functions are lower case; only the institution named takes a capital."
+      },
+      {
+        "prompt": "Nous avons longé la mer ___éditerranée en voilier. (m)",
+        "options": ["capital", "lower case"],
+        "answer": ["capital"],
+        "en": "We sailed along the Mediterranean Sea.",
+        "note": "In a place name the generic word is lower case and the specific name takes a capital."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 2,
+    "instruction": "Choose the version that follows French typography.",
+    "items": [
+      {
+        "prompt": "Warning: slippery road. (road sign)",
+        "options": ["Attention : route glissante.", "Attention: route glissante.", "Attention :route glissante."],
+        "answer": ["Attention : route glissante."],
+        "note": "A colon has a space before it and a space after it."
+      },
+      {
+        "prompt": "It was raining; we stayed at home. (semicolon)",
+        "options": ["Il pleuvait; nous sommes restés à la maison.", "Il pleuvait ; nous sommes restés à la maison.", "Il pleuvait ;nous sommes restés à la maison."],
+        "answer": ["Il pleuvait ; nous sommes restés à la maison."],
+        "note": "A semicolon takes a non-breaking space before it and a normal space after it."
+      },
+      {
+        "prompt": "'Are you coming?' she asked. (question in guillemets)",
+        "options": ["« Tu viens? » a-t-elle demandé.", "«Tu viens ?» a-t-elle demandé.", "« Tu viens ? » a-t-elle demandé."],
+        "answer": ["« Tu viens ? » a-t-elle demandé."],
+        "note": "Guillemets have a space inside on both sides, and a question mark has a space before it."
+      },
+      {
+        "prompt": "He answered 'no'. (quoted word)",
+        "options": ["Il a répondu « non ».", "Il a répondu «non».", "Il a répondu \"non\"."],
+        "answer": ["Il a répondu « non »."],
+        "note": "French quotes with guillemets, separated from the words inside by a space."
+      },
+      {
+        "prompt": "What a surprise! I wasn't expecting you. (exclamation)",
+        "options": ["Quelle surprise! Je ne t'attendais pas.", "Quelle surprise ! Je ne t'attendais pas.", "Quelle surprise !Je ne t'attendais pas."],
+        "answer": ["Quelle surprise ! Je ne t'attendais pas."],
+        "note": "An exclamation mark has a non-breaking space before it and a space after it."
+      },
+      {
+        "prompt": "Unemployment fell by 3.5%. (percentage)",
+        "options": ["Le chômage a baissé de 3,5 %.", "Le chômage a baissé de 3.5 %.", "Le chômage a baissé de 3,5%."],
+        "answer": ["Le chômage a baissé de 3,5 %."],
+        "note": "Decimals take a comma, and the % sign is separated from the number by a space."
+      },
+      {
+        "prompt": "Meeting at 2:30 pm. (time of day)",
+        "options": ["Rendez-vous à 14:30.", "Rendez-vous à 14 h 30.", "Rendez-vous à 14.30."],
+        "answer": ["Rendez-vous à 14 h 30."],
+        "note": "Written times use the 24-hour clock with h between spaced hours and minutes."
+      },
+      {
+        "prompt": "The stadium holds 45,000 people. (large number)",
+        "options": ["Le stade compte 45,000 places.", "Le stade compte 45.000 places.", "Le stade compte 45 000 places."],
+        "answer": ["Le stade compte 45 000 places."],
+        "note": "Large numbers are split into groups of three digits by a space, never a comma or a point."
+      },
+      {
+        "prompt": "She sells apples, pears, etc. (list)",
+        "options": ["Elle vend des pommes, des poires, etc.", "Elle vend des pommes, des poires etc…", "Elle vend des pommes, des poires, ect."],
+        "answer": ["Elle vend des pommes, des poires, etc."],
+        "note": "Etc. follows a comma, ends with a full stop and is never followed by suspension points."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence the way French typography prefers: abbreviate the titles and write the numbers in figures (centuries in Roman numerals).",
+    "items": [
+      {
+        "prompt": "Madame Leroy habite au deuxième étage.",
+        "answer": ["Mme Leroy habite au 2e étage."],
+        "en": "Mrs Leroy lives on the second floor.",
+        "note": "Madame becomes an abbreviation without a full stop, and ordinals take a single e after the figure."
+      },
+      {
+        "prompt": "Monsieur Petit collectionne des meubles du dix-huitième siècle.",
+        "answer": ["M. Petit collectionne des meubles du XVIIIe siècle."],
+        "en": "Mr Petit collects eighteenth-century furniture.",
+        "note": "Monsieur is cut short with a full stop, and centuries take Roman numerals with a small e."
+      },
+      {
+        "prompt": "Le premier mai, on offre du muguet.",
+        "answer": ["Le 1er mai, on offre du muguet."],
+        "en": "On the first of May, people give lily of the valley.",
+        "note": "The first of the month is the only date written as an ordinal, with -er."
+      },
+      {
+        "prompt": "Le docteur Simon a soigné la première patiente.",
+        "answer": ["Le Dr Simon a soigné la 1re patiente."],
+        "en": "Dr Simon treated the first patient.",
+        "note": "Docteur keeps its last letter, so no full stop, and the feminine ordinal ending is -re."
+      },
+      {
+        "prompt": "La population a augmenté de trois virgule deux pour cent.",
+        "answer": ["La population a augmenté de 3,2 %."],
+        "en": "The population grew by 3.2%.",
+        "note": "Decimals take a comma, and the % sign is separated from the number by a space."
+      },
+      {
+        "prompt": "La séance commence à vingt heures quinze.",
+        "answer": ["La séance commence à 20 h 15."],
+        "en": "The showing starts at 8.15 pm.",
+        "note": "Written times use h with a space on each side between the hours and the minutes."
+      },
+      {
+        "prompt": "Mademoiselle Blanc a gagné douze mille euros.",
+        "answer": ["Mlle Blanc a gagné 12 000 euros.", "Mlle Blanc a gagné 12 000 €."],
+        "en": "Miss Blanc won twelve thousand euros.",
+        "note": "Mademoiselle keeps its last letter, so no full stop, and thousands are split off by a space."
+      },
+      {
+        "prompt": "Napoléon est mort au dix-neuvième siècle.",
+        "answer": ["Napoléon est mort au XIXe siècle."],
+        "en": "Napoleon died in the nineteenth century.",
+        "note": "Centuries take Roman numerals followed by a small e."
+      },
+      {
+        "prompt": "Messieurs Martin et Roy sont arrivés à neuf heures.",
+        "answer": ["MM. Martin et Roy sont arrivés à 9 h."],
+        "en": "Mr Martin and Mr Roy arrived at nine o'clock.",
+        "note": "Messieurs doubles the initial and keeps the full stop, and a time on the hour is just the figure and h."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one typographical mistake (spelling of an abbreviation or ordinal, an accent, or punctuation). Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ce château a été construit au XVIème siècle.",
+        "answer": ["Ce château a été construit au XVIe siècle."],
+        "en": "This castle was built in the 16th century.",
+        "note": "Ordinal endings are a single small e, never -ème."
+      },
+      {
+        "prompt": "L'Etat doit réduire ses dépenses.",
+        "answer": ["L'État doit réduire ses dépenses."],
+        "en": "The State must cut its spending.",
+        "note": "Capital letters keep their accents in French."
+      },
+      {
+        "prompt": "Le taux de croissance atteint 4.5 %.",
+        "answer": ["Le taux de croissance atteint 4,5 %."],
+        "en": "The growth rate reaches 4.5%.",
+        "note": "French marks decimals with a comma, never a point."
+      },
+      {
+        "prompt": "Mr Dupont est en réunion jusqu'à midi.",
+        "answer": ["M. Dupont est en réunion jusqu'à midi."],
+        "en": "Mr Dupont is in a meeting until noon.",
+        "note": "The French abbreviation of monsieur is its initial followed by a full stop."
+      },
+      {
+        "prompt": "Mme. Girard vous attend à l'accueil.",
+        "answer": ["Mme Girard vous attend à l'accueil."],
+        "en": "Mrs Girard is waiting for you at reception.",
+        "note": "An abbreviation that ends with the word's last letter takes no full stop."
+      },
+      {
+        "prompt": "C'est la 1ère fois que je viens à Lyon.",
+        "answer": ["C'est la 1re fois que je viens à Lyon."],
+        "en": "It's the first time I've come to Lyon.",
+        "note": "The feminine of premier is abbreviated with -re, without an accent."
+      },
+      {
+        "prompt": "Le Dr. Morel est en congé cette semaine.",
+        "answer": ["Le Dr Morel est en congé cette semaine."],
+        "en": "Dr Morel is on leave this week.",
+        "note": "Docteur keeps its last letter in the abbreviation, so there is no full stop."
+      },
+      {
+        "prompt": "Ca commence à 9 h précises.",
+        "answer": ["Ça commence à 9 h précises."],
+        "en": "It starts at 9 o'clock sharp.",
+        "note": "A capital keeps its cedilla."
+      },
+      {
+        "prompt": "Le ministre a déclaré: « Nous ne céderons pas. »",
+        "answer": ["Le ministre a déclaré : « Nous ne céderons pas. »"],
+        "en": "The minister declared: 'We will not give in.'",
+        "note": "A colon has a space before it as well as after it."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Write numbers and dates in figures (centuries in Roman numerals) and abbreviate the titles.",
+    "items": [
+      {
+        "prompt": "Mrs Dubois was born on 1 May 1950.",
+        "answer": ["Mme Dubois est née le 1er mai 1950."],
+        "note": "Madame is abbreviated without a full stop, and only the first of the month is an ordinal."
+      },
+      {
+        "prompt": "Inflation reached 2.5% last year.",
+        "answer": ["L'inflation a atteint 2,5 % l'année dernière.", "L'inflation a atteint 2,5 % l'an dernier.", "L'inflation a atteint 2,5 % l'année passée.", "L'année dernière, l'inflation a atteint 2,5 %.", "L'an dernier, l'inflation a atteint 2,5 %."],
+        "note": "Decimals take a comma, and the % sign is separated from the number by a space."
+      },
+      {
+        "prompt": "The meeting is at 9:15 am.",
+        "answer": ["La réunion est à 9 h 15.", "La réunion a lieu à 9 h 15.", "La réunion commence à 9 h 15."],
+        "note": "Written times use h with a space on each side between the hours and the minutes."
+      },
+      {
+        "prompt": "Dr Martin lives on the 3rd floor.",
+        "answer": ["Le Dr Martin habite au 3e étage.", "Le Dr Martin vit au 3e étage."],
+        "note": "Docteur is abbreviated without a full stop and needs le; ordinals take a single e."
+      },
+      {
+        "prompt": "The town has 50,000 inhabitants.",
+        "answer": ["La ville compte 50 000 habitants.", "La ville a 50 000 habitants.", "La commune compte 50 000 habitants.", "La commune a 50 000 habitants."],
+        "note": "Large numbers are split into groups of three digits by a space, never a comma."
+      },
+      {
+        "prompt": "Voltaire was born in the 17th century.",
+        "answer": ["Voltaire est né au XVIIe siècle."],
+        "note": "Centuries take Roman numerals followed by a small e."
+      },
+      {
+        "prompt": "Mr and Mrs Lambert have arrived.",
+        "answer": ["M. et Mme Lambert sont arrivés."],
+        "note": "Monsieur is cut short with a full stop, while madame keeps its last letter and takes none."
+      },
+      {
+        "prompt": "It's the first time she has won.",
+        "answer": ["C'est la 1re fois qu'elle gagne.", "C'est la 1re fois qu'elle a gagné.", "C'est la 1re fois qu'elle remporte la victoire."],
+        "note": "The feminine of premier is abbreviated with -re, without an accent."
+      },
+      {
+        "prompt": "The French love their cheese.",
+        "answer": ["Les Français adorent leur fromage.", "Les Français aiment leur fromage.", "Les Français adorent leurs fromages.", "Les Français aiment leurs fromages."],
+        "note": "A noun naming the people of a nation takes a capital, unlike the language or the adjective."
+      }
+    ]
+  }
+]

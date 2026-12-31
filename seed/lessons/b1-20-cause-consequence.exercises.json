@@ -1,0 +1,478 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with one of the two words in brackets.",
+    "items": [
+      {
+        "prompt": "J'ai trouvé du travail ___ mon oncle. (grâce à / à cause de)",
+        "answer": ["grâce à"],
+        "en": "I found a job thanks to my uncle.",
+        "note": "Grâce à + noun gives the cause of a good result."
+      },
+      {
+        "prompt": "Nous sommes arrivés en retard ___ la neige. (grâce à / à cause de)",
+        "answer": ["à cause de"],
+        "en": "We arrived late because of the snow.",
+        "note": "À cause de + noun gives the cause of a bad result."
+      },
+      {
+        "prompt": "___ tu es là, aide-moi à mettre la table. (Puisque / Parce que)",
+        "answer": ["Puisque"],
+        "en": "Since you're here, help me set the table.",
+        "note": "Puisque gives a reason that is already known or obvious, often at the start."
+      },
+      {
+        "prompt": "Pourquoi tu ris ? — ___ ton chapeau est ridicule ! (Parce que / Puisque)",
+        "answer": ["Parce que"],
+        "en": "Why are you laughing? — Because your hat is ridiculous!",
+        "note": "Parce que answers the question pourquoi."
+      },
+      {
+        "prompt": "___ il faisait beau, nous avons mangé dans le jardin. (Comme / Car)",
+        "answer": ["Comme"],
+        "en": "As the weather was nice, we ate in the garden.",
+        "note": "Comme gives a cause at the start of a sentence; car never starts one."
+      },
+      {
+        "prompt": "Je ne viendrai pas ce soir, ___ je dois travailler. (car / comme)",
+        "answer": ["car"],
+        "en": "I won't come tonight, because I have to work.",
+        "note": "Car (because) joins two clauses and comes after the main clause."
+      },
+      {
+        "prompt": "Il a beaucoup révisé, ___ il a réussi son examen. (donc / car)",
+        "answer": ["donc"],
+        "en": "He revised a lot, so he passed his exam.",
+        "note": "Donc introduces a consequence; car introduces a cause."
+      },
+      {
+        "prompt": "Elle parlait ___ vite que je n'ai rien compris. (si / tant)",
+        "answer": ["si"],
+        "en": "She was speaking so fast that I didn't understand anything.",
+        "note": "So + adjective or adverb is si (or tellement) … que."
+      },
+      {
+        "prompt": "Il y avait ___ de monde au marché que nous sommes partis. (tant / si)",
+        "answer": ["tant"],
+        "en": "There were so many people at the market that we left.",
+        "note": "So much / so many + noun is tant de (or tellement de) … que."
+      },
+      {
+        "prompt": "J'étais ___ fatigué que je me suis endormi dans le bus. (tellement / tant)",
+        "answer": ["tellement"],
+        "en": "I was so tired that I fell asleep on the bus.",
+        "note": "Tellement can go before an adjective, but tant cannot."
+      },
+      {
+        "prompt": "Il a ___ mangé qu'il a été malade. (tellement / si)",
+        "answer": ["tellement"],
+        "en": "He ate so much that he was ill.",
+        "note": "So much after a verb is tellement (or tant), never si."
+      },
+      {
+        "prompt": "Le vol est annulé ___ mauvais temps. (en raison du / grâce au)",
+        "answer": ["en raison du"],
+        "en": "The flight is cancelled owing to bad weather.",
+        "note": "En raison de is a formal, neutral way to give a cause; de + le becomes du."
+      },
+      {
+        "prompt": "Il a perdu son travail, ___ il cherche un nouvel emploi. (c'est pourquoi / parce que)",
+        "answer": ["c'est pourquoi"],
+        "en": "He lost his job; that's why he's looking for a new one.",
+        "note": "C'est pourquoi (that's why) introduces a consequence."
+      },
+      {
+        "prompt": "Il a plu toute la journée, ___ le match a été annulé. (si bien que / parce que)",
+        "answer": ["si bien que"],
+        "en": "It rained all day, so the match was cancelled.",
+        "note": "Si bien que introduces a result and is followed by the indicative."
+      },
+      {
+        "prompt": "Les prix ont augmenté ; ___, les ventes ont baissé. (par conséquent / grâce à)",
+        "answer": ["par conséquent"],
+        "en": "Prices went up; consequently, sales fell.",
+        "note": "Par conséquent is a formal way to introduce a consequence."
+      },
+      {
+        "prompt": "J'ai raté le dernier bus, ___ je suis rentré à pied. (alors / car)",
+        "answer": ["alors"],
+        "en": "I missed the last bus, so I walked home.",
+        "note": "Alors (so) introduces a consequence in everyday speech."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right option.",
+    "items": [
+      {
+        "prompt": "Je suis tombé ___ chien du voisin.",
+        "options": ["à cause de le", "à cause du", "grâce au"],
+        "answer": ["à cause du"],
+        "en": "I fell because of the neighbour's dog.",
+        "note": "À cause de + noun for a bad result, and de + le contracts to du."
+      },
+      {
+        "prompt": "Nous avons gagné le championnat ___ entraîneur.",
+        "options": ["à cause de notre", "car notre", "grâce à notre"],
+        "answer": ["grâce à notre"],
+        "en": "We won the championship thanks to our coach.",
+        "note": "Grâce à + noun gives the cause of a good result."
+      },
+      {
+        "prompt": "Mon collègue est absent ___ malade.",
+        "options": ["parce qu'il est", "à cause d'il est", "grâce à il est"],
+        "answer": ["parce qu'il est"],
+        "en": "My colleague is absent because he's ill.",
+        "note": "Before a clause (subject + verb), use parce que, not à cause de."
+      },
+      {
+        "prompt": "Ma collègue est absente ___.",
+        "options": ["parce que sa maladie", "à cause de sa maladie", "car sa maladie"],
+        "answer": ["à cause de sa maladie"],
+        "en": "My colleague is absent because of her illness.",
+        "note": "Before a noun alone, use à cause de, not parce que."
+      },
+      {
+        "prompt": "___ tu ne veux pas venir, je pars seul.",
+        "options": ["Car", "Puisque", "Donc"],
+        "answer": ["Puisque"],
+        "en": "Since you don't want to come, I'm leaving on my own.",
+        "note": "Puisque can start a sentence with a known reason; car cannot."
+      },
+      {
+        "prompt": "Il faisait ___ froid qu'on est restés à l'intérieur.",
+        "options": ["tant", "si", "tant de"],
+        "answer": ["si"],
+        "en": "It was so cold that we stayed inside.",
+        "note": "So + adjective is si (or tellement) … que."
+      },
+      {
+        "prompt": "Elle a ___ amis qu'elle ne s'ennuie jamais.",
+        "options": ["si", "tant d'", "tellement"],
+        "answer": ["tant d'"],
+        "en": "She has so many friends that she's never bored.",
+        "note": "So many + noun is tant de (or tellement de), with d' before a vowel."
+      },
+      {
+        "prompt": "Je pense, ___ je suis.",
+        "options": ["car", "donc", "comme"],
+        "answer": ["donc"],
+        "en": "I think, therefore I am.",
+        "note": "Donc introduces a logical consequence."
+      },
+      {
+        "prompt": "La route est fermée ___ accident.",
+        "options": ["en raison un", "grâce à un", "en raison d'un"],
+        "answer": ["en raison d'un"],
+        "en": "The road is closed owing to an accident.",
+        "note": "En raison de + noun gives a cause formally; de becomes d' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two sentences using the word(s) in brackets.",
+    "items": [
+      {
+        "prompt": "Il pleut. Nous restons à la maison. (comme)",
+        "answer": ["Comme il pleut, nous restons à la maison."],
+        "en": "As it's raining, we're staying at home.",
+        "note": "Comme introduces the cause at the start of the sentence."
+      },
+      {
+        "prompt": "Je suis fatigué. Je vais me coucher. (donc)",
+        "answer": [
+          "Je suis fatigué, donc je vais me coucher.",
+          "Je suis fatigué donc je vais me coucher.",
+          "Je suis fatigué, je vais donc me coucher.",
+          "Je suis fatigué. Je vais donc me coucher."
+        ],
+        "en": "I'm tired, so I'm going to bed.",
+        "note": "Donc introduces the consequence, between the clauses or after the verb."
+      },
+      {
+        "prompt": "Elle est partie. Elle était en colère. (parce que)",
+        "answer": ["Elle est partie parce qu'elle était en colère."],
+        "en": "She left because she was angry.",
+        "note": "Parce que introduces the cause, and que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "Le pique-nique est annulé. Il y a de l'orage. (à cause de)",
+        "answer": ["Le pique-nique est annulé à cause de l'orage."],
+        "en": "The picnic is cancelled because of the storm.",
+        "note": "À cause de is followed by a noun, not by a clause."
+      },
+      {
+        "prompt": "J'ai trouvé un appartement. Une amie m'a aidé. (grâce à)",
+        "answer": [
+          "J'ai trouvé un appartement grâce à une amie.",
+          "Grâce à une amie, j'ai trouvé un appartement."
+        ],
+        "en": "I found a flat thanks to a friend.",
+        "note": "Grâce à is followed by a noun and gives the cause of a good result."
+      },
+      {
+        "prompt": "Il est très gentil. Tout le monde l'aime. (si … que)",
+        "answer": ["Il est si gentil que tout le monde l'aime."],
+        "en": "He's so kind that everybody loves him.",
+        "note": "Si goes before the adjective, and que introduces the result."
+      },
+      {
+        "prompt": "Il a beaucoup de livres. Il ne sait plus où les mettre. (tant de … que)",
+        "answer": ["Il a tant de livres qu'il ne sait plus où les mettre."],
+        "en": "He has so many books that he doesn't know where to put them any more.",
+        "note": "Tant de replaces beaucoup de before a noun, and que introduces the result."
+      },
+      {
+        "prompt": "Elle a beaucoup couru. Elle est épuisée. (tellement … que)",
+        "answer": ["Elle a tellement couru qu'elle est épuisée."],
+        "en": "She ran so much that she's exhausted.",
+        "note": "Tellement replaces beaucoup after the verb, and que introduces the result."
+      },
+      {
+        "prompt": "Le bus n'est pas venu. Nous sommes arrivés en retard. (si bien que)",
+        "answer": [
+          "Le bus n'est pas venu, si bien que nous sommes arrivés en retard.",
+          "Le bus n'est pas venu si bien que nous sommes arrivés en retard."
+        ],
+        "en": "The bus didn't come, so we arrived late.",
+        "note": "Si bien que comes between the cause and its result."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "appelé / suis / que / Je / m'as / venu / tu / parce",
+        "options": ["appelé", "suis", "que", "Je", "m'as", "venu", "tu", "parce"],
+        "answer": [
+          "Je suis venu parce que tu m'as appelé.",
+          "Parce que tu m'as appelé je suis venu."
+        ],
+        "en": "I came because you called me.",
+        "note": "Parce que is followed by a full clause."
+      },
+      {
+        "prompt": "à / gagné / Nous / toi / grâce / avons",
+        "options": ["à", "gagné", "Nous", "toi", "grâce", "avons"],
+        "answer": ["Nous avons gagné grâce à toi.", "Grâce à toi nous avons gagné."],
+        "en": "We won thanks to you.",
+        "note": "Grâce à is followed by a noun or a stressed pronoun like toi."
+      },
+      {
+        "prompt": "dort / est / qu'il / Il / fatigué / debout / si",
+        "options": ["dort", "est", "qu'il", "Il", "fatigué", "debout", "si"],
+        "answer": ["Il est si fatigué qu'il dort debout."],
+        "en": "He's so tired he's asleep on his feet.",
+        "note": "Si goes before the adjective, and que introduces the result."
+      },
+      {
+        "prompt": "travail / tard / Elle / de / reste / a / qu'elle / tant",
+        "options": ["travail", "tard", "Elle", "de", "reste", "a", "qu'elle", "tant"],
+        "answer": ["Elle a tant de travail qu'elle reste tard."],
+        "en": "She has so much work that she stays late.",
+        "note": "Tant de goes before a noun, and que introduces the result."
+      },
+      {
+        "prompt": "la / annulé / concert / de / à / Le / pluie / est / cause",
+        "options": ["la", "annulé", "concert", "de", "à", "Le", "pluie", "est", "cause"],
+        "answer": ["Le concert est annulé à cause de la pluie."],
+        "en": "The concert is cancelled because of the rain.",
+        "note": "À cause de is followed by a noun and gives the cause of a bad result."
+      },
+      {
+        "prompt": "insistes / viens / Je / tu / puisque",
+        "options": ["insistes", "viens", "Je", "tu", "puisque"],
+        "answer": ["Je viens puisque tu insistes.", "Puisque tu insistes je viens."],
+        "en": "I'll come, since you insist.",
+        "note": "Puisque gives a reason the other person already knows."
+      },
+      {
+        "prompt": "donc / match / annulé / Le / est",
+        "options": ["donc", "match", "annulé", "Le", "est"],
+        "answer": ["Le match est donc annulé."],
+        "en": "So the match is cancelled.",
+        "note": "Donc can go straight after the verb."
+      },
+      {
+        "prompt": "de / pourquoi / travail / il / C'est / changé / a",
+        "options": ["de", "pourquoi", "travail", "il", "C'est", "changé", "a"],
+        "answer": ["C'est pourquoi il a changé de travail."],
+        "en": "That's why he changed jobs.",
+        "note": "C'est pourquoi introduces a consequence and is followed by a normal clause."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il est absent à cause d'il est malade.",
+        "answer": ["Il est absent parce qu'il est malade.", "Il est absent car il est malade."],
+        "en": "He's absent because he's ill.",
+        "note": "Before a clause, use parce que or car, not à cause de."
+      },
+      {
+        "prompt": "Je suis arrivé en retard parce que la grève.",
+        "answer": [
+          "Je suis arrivé en retard à cause de la grève.",
+          "Je suis arrivé en retard en raison de la grève."
+        ],
+        "en": "I arrived late because of the strike.",
+        "note": "Before a noun alone, use à cause de (or en raison de), not parce que."
+      },
+      {
+        "prompt": "Car il pleuvait, nous sommes restés chez nous.",
+        "answer": [
+          "Comme il pleuvait, nous sommes restés chez nous.",
+          "Puisqu'il pleuvait, nous sommes restés chez nous."
+        ],
+        "en": "As it was raining, we stayed at home.",
+        "note": "Car can never start a sentence; use comme for a cause at the start."
+      },
+      {
+        "prompt": "Elle a réussi à cause de ses efforts.",
+        "answer": ["Elle a réussi grâce à ses efforts."],
+        "en": "She succeeded thanks to her efforts.",
+        "note": "For a good result, use grâce à rather than à cause de."
+      },
+      {
+        "prompt": "Nous avons perdu grâce à une erreur de l'arbitre.",
+        "answer": ["Nous avons perdu à cause d'une erreur de l'arbitre."],
+        "en": "We lost because of a referee's mistake.",
+        "note": "For a bad result, use à cause de rather than grâce à."
+      },
+      {
+        "prompt": "Il était tant fatigué qu'il s'est endormi.",
+        "answer": [
+          "Il était si fatigué qu'il s'est endormi.",
+          "Il était tellement fatigué qu'il s'est endormi."
+        ],
+        "en": "He was so tired that he fell asleep.",
+        "note": "Before an adjective, use si or tellement, never tant."
+      },
+      {
+        "prompt": "Il y avait si de bruit que je n'ai pas dormi.",
+        "answer": [
+          "Il y avait tant de bruit que je n'ai pas dormi.",
+          "Il y avait tellement de bruit que je n'ai pas dormi."
+        ],
+        "en": "There was so much noise that I didn't sleep.",
+        "note": "Before a noun, use tant de or tellement de, never si."
+      },
+      {
+        "prompt": "La banque est fermée à cause de le jour férié.",
+        "answer": [
+          "La banque est fermée à cause du jour férié.",
+          "La banque est fermée en raison du jour férié."
+        ],
+        "en": "The bank is closed because of the public holiday.",
+        "note": "De + le always contracts to du, also in à cause de and en raison de."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I stayed at home because I was ill.",
+        "answer": [
+          "Je suis resté à la maison parce que j'étais malade.",
+          "Je suis restée à la maison parce que j'étais malade.",
+          "Je suis resté chez moi parce que j'étais malade.",
+          "Je suis restée chez moi parce que j'étais malade.",
+          "Je suis resté à la maison car j'étais malade.",
+          "Je suis restée à la maison car j'étais malade.",
+          "Je suis resté chez moi car j'étais malade.",
+          "Je suis restée chez moi car j'étais malade."
+        ],
+        "note": "Because + clause is parce que (or car)."
+      },
+      {
+        "prompt": "Thanks to you, I found my keys.",
+        "answer": [
+          "Grâce à toi, j'ai trouvé mes clés.",
+          "Grâce à vous, j'ai trouvé mes clés.",
+          "Grâce à toi, j'ai retrouvé mes clés.",
+          "Grâce à vous, j'ai retrouvé mes clés.",
+          "J'ai trouvé mes clés grâce à toi.",
+          "J'ai trouvé mes clés grâce à vous.",
+          "J'ai retrouvé mes clés grâce à toi.",
+          "J'ai retrouvé mes clés grâce à vous."
+        ],
+        "note": "Thanks to is grâce à, followed by a noun or a stressed pronoun."
+      },
+      {
+        "prompt": "The flight was cancelled because of the fog.",
+        "answer": [
+          "Le vol a été annulé à cause du brouillard.",
+          "Le vol a été annulé en raison du brouillard."
+        ],
+        "note": "Because of + noun is à cause de (or en raison de); de + le becomes du."
+      },
+      {
+        "prompt": "Since you're here, stay for dinner.",
+        "answer": [
+          "Puisque tu es là, reste dîner.",
+          "Puisque vous êtes là, restez dîner.",
+          "Puisque tu es là, reste pour le dîner.",
+          "Puisque vous êtes là, restez pour le dîner.",
+          "Puisque tu es ici, reste dîner.",
+          "Puisque vous êtes ici, restez dîner.",
+          "Comme tu es là, reste dîner.",
+          "Comme vous êtes là, restez dîner."
+        ],
+        "note": "Since, for a reason both people know, is puisque."
+      },
+      {
+        "prompt": "It was so hot that we went swimming.",
+        "answer": [
+          "Il faisait si chaud que nous sommes allés nager.",
+          "Il faisait tellement chaud que nous sommes allés nager.",
+          "Il faisait si chaud qu'on est allés nager.",
+          "Il faisait tellement chaud qu'on est allés nager.",
+          "Il faisait si chaud que nous sommes allés nous baigner.",
+          "Il faisait tellement chaud que nous sommes allés nous baigner.",
+          "Il faisait si chaud qu'on est allés se baigner.",
+          "Il faisait tellement chaud qu'on est allés se baigner"
+        ],
+        "note": "So + adjective + that is si (or tellement) … que."
+      },
+      {
+        "prompt": "As it was late, I took a taxi.",
+        "answer": ["Comme il était tard, j'ai pris un taxi."],
+        "note": "As, giving a cause at the start of a sentence, is comme."
+      },
+      {
+        "prompt": "I'm hungry, so I'm going to eat.",
+        "answer": [
+          "J'ai faim, donc je vais manger.",
+          "J'ai faim, alors je vais manger.",
+          "J'ai faim donc je vais manger.",
+          "J'ai faim alors je vais manger.",
+          "J'ai faim, je vais donc manger."
+        ],
+        "note": "So, introducing a consequence, is donc or alors."
+      },
+      {
+        "prompt": "He has so many friends that he's never alone.",
+        "answer": [
+          "Il a tant d'amis qu'il n'est jamais seul.",
+          "Il a tellement d'amis qu'il n'est jamais seul."
+        ],
+        "note": "So many + noun is tant de (or tellement de), with d' before a vowel."
+      }
+    ]
+  }
+]

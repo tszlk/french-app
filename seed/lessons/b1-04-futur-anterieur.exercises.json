@@ -1,0 +1,605 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the futur antérieur.",
+    "items": [
+      {
+        "prompt": "Je te téléphonerai dès que je ___ à la gare. (arriver, futur antérieur)",
+        "answer": [
+          "serai arrivé",
+          "serai arrivée"
+        ],
+        "en": "I'll phone you as soon as I've arrived at the station.",
+        "note": "Arriver takes être; the futur antérieur puts être in the futur."
+      },
+      {
+        "prompt": "Quand tu ___ tes devoirs, tu pourras jouer. (finir, futur antérieur)",
+        "answer": [
+          "auras fini"
+        ],
+        "en": "When you've finished your homework, you'll be able to play.",
+        "note": "An action finished before another future one takes the futur antérieur: auras + participle."
+      },
+      {
+        "prompt": "Demain soir, nous ___ toute la maison. (nettoyer, futur antérieur)",
+        "answer": [
+          "aurons nettoyé"
+        ],
+        "en": "By tomorrow evening, we'll have cleaned the whole house.",
+        "note": "With nous, avoir in the futur is aurons."
+      },
+      {
+        "prompt": "Une fois qu'elle ___ son diplôme, elle cherchera du travail. (obtenir, futur antérieur)",
+        "answer": [
+          "aura obtenu"
+        ],
+        "en": "Once she's got her degree, she'll look for work.",
+        "note": "After une fois que, the action finished first takes the futur antérieur."
+      },
+      {
+        "prompt": "Aussitôt que les invités ___, nous passerons à table. (arriver, futur antérieur)",
+        "answer": [
+          "seront arrivés"
+        ],
+        "en": "As soon as the guests have arrived, we'll sit down to eat.",
+        "note": "Arriver takes être, and the participle agrees with the plural subject."
+      },
+      {
+        "prompt": "Lorsque vous ___ le formulaire, rendez-le à l'accueil. (remplir, futur antérieur)",
+        "answer": [
+          "aurez rempli"
+        ],
+        "en": "When you've filled in the form, hand it in at reception.",
+        "note": "After lorsque about the future, a finished action takes the futur antérieur, even before an imperative."
+      },
+      {
+        "prompt": "D'ici la fin de l'année, j'___ trois kilos. (perdre, futur antérieur)",
+        "answer": [
+          "aurai perdu"
+        ],
+        "en": "By the end of the year, I'll have lost three kilos.",
+        "note": "D'ici + a deadline goes with the futur antérieur."
+      },
+      {
+        "prompt": "Marc n'est pas encore là ? Il ___ son train. (rater, futur antérieur)",
+        "answer": [
+          "aura raté"
+        ],
+        "en": "Marc isn't here yet? He must have missed his train.",
+        "note": "The futur antérieur can express a guess about the past: 'must have'."
+      },
+      {
+        "prompt": "Dans une heure, le spectacle ___. (commencer, futur antérieur)",
+        "answer": [
+          "aura commencé"
+        ],
+        "en": "In an hour, the show will have started.",
+        "note": "Dans + a length of time can mark a future deadline for a finished action."
+      },
+      {
+        "prompt": "Quand nous ___, nous t'enverrons des photos. (s'installer, futur antérieur)",
+        "answer": [
+          "nous serons installés",
+          "nous serons installées"
+        ],
+        "en": "When we've settled in, we'll send you some photos.",
+        "note": "Reflexive verbs take être; keep the reflexive pronoun nous before serons."
+      },
+      {
+        "prompt": "Elle ne répond pas ; elle ___ son téléphone à la maison. (laisser, futur antérieur)",
+        "answer": [
+          "aura laissé"
+        ],
+        "en": "She isn't answering; she must have left her phone at home.",
+        "note": "A guess about what probably happened takes the futur antérieur."
+      },
+      {
+        "prompt": "Tu me rendras mon livre quand tu l'___ ? (lire, futur antérieur)",
+        "answer": [
+          "auras lu"
+        ],
+        "en": "Will you give me my book back when you've read it?",
+        "note": "The reading will be finished before the giving back, so it takes the futur antérieur."
+      },
+      {
+        "prompt": "Dès que la neige ___, on pourra sortir la voiture. (fondre, futur antérieur)",
+        "answer": [
+          "aura fondu"
+        ],
+        "en": "As soon as the snow has melted, we'll be able to get the car out.",
+        "note": "After dès que about the future, French uses a future tense, not the présent."
+      },
+      {
+        "prompt": "Les enfants ___ avant notre retour. (se coucher, futur antérieur)",
+        "answer": [
+          "se seront couchés"
+        ],
+        "en": "The children will have gone to bed before we get back.",
+        "note": "Reflexive verbs take être, and the participle agrees with the subject."
+      },
+      {
+        "prompt": "Vous ___ avant six heures ? (rentrer, futur antérieur)",
+        "answer": [
+          "serez rentrés",
+          "serez rentré",
+          "serez rentrée",
+          "serez rentrées"
+        ],
+        "en": "Will you have got back before six?",
+        "note": "Rentrer takes être; with vous, être in the futur is serez."
+      },
+      {
+        "prompt": "Une fois que j'___ le loyer, il ne me restera plus rien. (payer, futur antérieur)",
+        "answer": [
+          "aurai payé"
+        ],
+        "en": "Once I've paid the rent, I'll have nothing left.",
+        "note": "After une fois que, the action done first takes avoir in the futur plus the participle."
+      },
+      {
+        "prompt": "Il y a des bouteilles partout : les voisins ___ une fête hier soir. (faire, futur antérieur)",
+        "answer": [
+          "auront fait"
+        ],
+        "en": "There are bottles everywhere: the neighbours must have had a party last night.",
+        "note": "A guess about the past takes the futur antérieur, here 'must have'."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Je t'appellerai quand j'___ à Lyon.",
+        "options": [
+          "arrive",
+          "arriverai",
+          "arrivais"
+        ],
+        "answer": [
+          "arriverai"
+        ],
+        "en": "I'll call you when I arrive in Lyon.",
+        "note": "After quand about the future, French uses a future tense, where English uses the present."
+      },
+      {
+        "prompt": "Dès que tu ___ ton travail, tu pourras partir.",
+        "options": [
+          "finis",
+          "auras fini",
+          "as fini"
+        ],
+        "answer": [
+          "auras fini"
+        ],
+        "en": "As soon as you've finished your work, you'll be able to leave.",
+        "note": "The work will be done before the leaving, so it takes the futur antérieur."
+      },
+      {
+        "prompt": "Lorsque vous serez à Rome, vous ___ le Colisée.",
+        "options": [
+          "visiterez",
+          "aurez visité",
+          "visitiez"
+        ],
+        "answer": [
+          "visiterez"
+        ],
+        "en": "When you're in Rome, you'll visit the Colosseum.",
+        "note": "Two things at the same time in the future both take the futur simple."
+      },
+      {
+        "prompt": "Paul est en retard. Il ___ le bus.",
+        "options": [
+          "aura raté",
+          "ratera",
+          "raterait"
+        ],
+        "answer": [
+          "aura raté"
+        ],
+        "en": "Paul is late. He must have missed the bus.",
+        "note": "A guess about what probably happened takes the futur antérieur."
+      },
+      {
+        "prompt": "Une fois que nous ___ la maison, nous ferons une grande fête.",
+        "options": [
+          "achetons",
+          "aurons acheté",
+          "avions acheté"
+        ],
+        "answer": [
+          "aurons acheté"
+        ],
+        "en": "Once we've bought the house, we'll throw a big party.",
+        "note": "After une fois que, the earlier future action takes the futur antérieur."
+      },
+      {
+        "prompt": "D'ici lundi, elle ___ sa décision.",
+        "options": [
+          "aura pris",
+          "prendrait",
+          "avait pris"
+        ],
+        "answer": [
+          "aura pris"
+        ],
+        "en": "By Monday, she'll have made her decision.",
+        "note": "D'ici + a future deadline takes the futur antérieur."
+      },
+      {
+        "prompt": "Aussitôt qu'ils ___, nous fermerons la porte à clé.",
+        "options": [
+          "seront partis",
+          "sont partis",
+          "partaient"
+        ],
+        "answer": [
+          "seront partis"
+        ],
+        "en": "As soon as they've left, we'll lock the door.",
+        "note": "After aussitôt que about the future, a finished action takes the futur antérieur."
+      },
+      {
+        "prompt": "Ne t'inquiète pas : je ___ avant minuit.",
+        "options": [
+          "serai rentré",
+          "suis rentré",
+          "rentrais"
+        ],
+        "answer": [
+          "serai rentré"
+        ],
+        "en": "Don't worry: I'll be back before midnight.",
+        "note": "Avant + a future time marks a deadline, so the action takes the futur antérieur."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the futur antérieur, with any words in the brackets in the right place.",
+    "items": [
+      {
+        "prompt": "Quand tu (recevoir) ___ le colis, envoie-moi un message.",
+        "answer": [
+          "auras reçu"
+        ],
+        "en": "When you've received the parcel, send me a message.",
+        "note": "Recevoir takes avoir; its participle is reçu, with ç."
+      },
+      {
+        "prompt": "Elles (partir) ___ avant ton arrivée.",
+        "answer": [
+          "seront parties"
+        ],
+        "en": "They'll have left before you arrive.",
+        "note": "Partir takes être, so the participle agrees with elles."
+      },
+      {
+        "prompt": "Dès que nous (manger) ___, nous irons nous promener.",
+        "answer": [
+          "aurons mangé"
+        ],
+        "en": "As soon as we've eaten, we'll go for a walk.",
+        "note": "With nous, avoir in the futur is aurons."
+      },
+      {
+        "prompt": "Je (ne pas encore / terminer) ___ à cette heure-là.",
+        "answer": [
+          "n'aurai pas encore terminé"
+        ],
+        "en": "I won't have finished yet by then.",
+        "note": "Ne goes before the auxiliary, pas encore between it and the participle."
+      },
+      {
+        "prompt": "Personne n'ouvre la porte : on (se tromper) ___ d'adresse.",
+        "answer": [
+          "se sera trompé",
+          "se sera trompés"
+        ],
+        "en": "Nobody's opening the door: we must have got the wrong address.",
+        "note": "A guess about the past takes the futur antérieur; reflexive verbs use être."
+      },
+      {
+        "prompt": "Vous (voir) ___ tous les monuments avant la fin du voyage.",
+        "answer": [
+          "aurez vu"
+        ],
+        "en": "You'll have seen all the monuments before the end of the trip.",
+        "note": "With vous, avoir in the futur is aurez; voir's participle is vu."
+      },
+      {
+        "prompt": "Lorsque les enfants (s'endormir) ___, nous regarderons un film.",
+        "answer": [
+          "se seront endormis"
+        ],
+        "en": "When the children have fallen asleep, we'll watch a film.",
+        "note": "Reflexive verbs take être; the participle agrees with the plural subject."
+      },
+      {
+        "prompt": "Une fois que tu (prendre) ___ ta décision, dis-le-moi.",
+        "answer": [
+          "auras pris"
+        ],
+        "en": "Once you've made your decision, tell me.",
+        "note": "Prendre takes avoir; its participle is pris."
+      },
+      {
+        "prompt": "Il y a un paquet devant la porte : le facteur (passer) ___ ce matin.",
+        "answer": [
+          "sera passé"
+        ],
+        "en": "There's a parcel at the door: the postman must have come by this morning.",
+        "note": "Passer meaning 'come by' takes être; the guess about the past uses the futur antérieur."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "The action after the conjunction will be finished first: put it into the futur antérieur.",
+    "items": [
+      {
+        "prompt": "Je te prêterai ce roman quand je le lirai.",
+        "answer": [
+          "Je te prêterai ce roman quand je l'aurai lu."
+        ],
+        "en": "I'll lend you this novel when I've read it.",
+        "note": "The reading comes first, so it takes the futur antérieur; le becomes l' before aurai."
+      },
+      {
+        "prompt": "Dès qu'elle arrivera, nous commencerons la réunion.",
+        "answer": [
+          "Dès qu'elle sera arrivée, nous commencerons la réunion."
+        ],
+        "en": "As soon as she's arrived, we'll start the meeting.",
+        "note": "Arriver takes être, and the participle agrees with elle."
+      },
+      {
+        "prompt": "Une fois que tu mangeras, tu te sentiras mieux.",
+        "answer": [
+          "Une fois que tu auras mangé, tu te sentiras mieux."
+        ],
+        "en": "Once you've eaten, you'll feel better.",
+        "note": "Avoir in the futur plus the participle shows the eating is finished first."
+      },
+      {
+        "prompt": "Quand ils partiront, nous rangerons la cuisine.",
+        "answer": [
+          "Quand ils seront partis, nous rangerons la cuisine."
+        ],
+        "en": "When they've left, we'll tidy the kitchen.",
+        "note": "Partir takes être; with ils, être in the futur is seront."
+      },
+      {
+        "prompt": "Aussitôt que vous signerez le contrat, vous recevrez les clés.",
+        "answer": [
+          "Aussitôt que vous aurez signé le contrat, vous recevrez les clés."
+        ],
+        "en": "As soon as you've signed the contract, you'll get the keys.",
+        "note": "With vous, avoir in the futur is aurez."
+      },
+      {
+        "prompt": "Lorsque je finirai mes études, je voyagerai.",
+        "answer": [
+          "Lorsque j'aurai fini mes études, je voyagerai."
+        ],
+        "en": "When I've finished my studies, I'll travel.",
+        "note": "Je becomes j' before aurai."
+      },
+      {
+        "prompt": "Quand nous nous reposerons, nous repartirons.",
+        "answer": [
+          "Quand nous nous serons reposés, nous repartirons.",
+          "Quand nous nous serons reposées, nous repartirons."
+        ],
+        "en": "When we've had a rest, we'll set off again.",
+        "note": "Reflexive verbs take être, and the participle agrees with nous."
+      },
+      {
+        "prompt": "Dès que le soleil se couchera, il fera froid.",
+        "answer": [
+          "Dès que le soleil se sera couché, il fera froid."
+        ],
+        "en": "As soon as the sun has set, it'll be cold.",
+        "note": "Se coucher is reflexive, so it takes être in the futur: se sera couché."
+      },
+      {
+        "prompt": "Tu m'appelleras quand tu verras le médecin.",
+        "answer": [
+          "Tu m'appelleras quand tu auras vu le médecin."
+        ],
+        "en": "You'll call me when you've seen the doctor.",
+        "note": "Voir takes avoir; its participle is vu."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je t'appellerai quand j'arrive à l'hôtel.",
+        "answer": [
+          "Je t'appellerai quand j'arriverai à l'hôtel.",
+          "Je t'appellerai quand je serai arrivé à l'hôtel.",
+          "Je t'appellerai quand je serai arrivée à l'hôtel."
+        ],
+        "en": "I'll call you when I get to the hotel.",
+        "note": "After quand about the future, French needs a future tense, never the présent."
+      },
+      {
+        "prompt": "Dès que tu as fini tes devoirs, tu pourras regarder la télé.",
+        "answer": [
+          "Dès que tu auras fini tes devoirs, tu pourras regarder la télé."
+        ],
+        "en": "As soon as you've finished your homework, you'll be able to watch TV.",
+        "note": "After dès que about the future, the action finished first takes the futur antérieur."
+      },
+      {
+        "prompt": "Elle sera parti avant midi.",
+        "answer": [
+          "Elle sera partie avant midi."
+        ],
+        "en": "She'll have left before noon.",
+        "note": "With être, the participle agrees with the subject."
+      },
+      {
+        "prompt": "Quand nous aurons arrivés, nous dînerons.",
+        "answer": [
+          "Quand nous serons arrivés, nous dînerons.",
+          "Quand nous serons arrivées, nous dînerons."
+        ],
+        "en": "When we've arrived, we'll have dinner.",
+        "note": "Arriver takes être, in the futur antérieur as in the passé composé."
+      },
+      {
+        "prompt": "Une fois que vous aurez lus le texte, répondez aux questions.",
+        "answer": [
+          "Une fois que vous aurez lu le texte, répondez aux questions."
+        ],
+        "en": "Once you've read the text, answer the questions.",
+        "note": "With avoir, the participle doesn't agree with the subject."
+      },
+      {
+        "prompt": "Ils se auront couchés avant minuit.",
+        "answer": [
+          "Ils se seront couchés avant minuit."
+        ],
+        "en": "They'll have gone to bed before midnight.",
+        "note": "Reflexive verbs always take être."
+      },
+      {
+        "prompt": "Lorsque j'aurai finir, je te rejoindrai.",
+        "answer": [
+          "Lorsque j'aurai fini, je te rejoindrai."
+        ],
+        "en": "When I've finished, I'll join you.",
+        "note": "The futur antérieur needs the past participle, not the infinitive."
+      },
+      {
+        "prompt": "D'ici demain, j'aurais fini le rapport.",
+        "answer": [
+          "D'ici demain, j'aurai fini le rapport."
+        ],
+        "en": "By tomorrow, I'll have finished the report.",
+        "note": "The futur antérieur uses avoir in the futur (-rai), not the conditionnel (-rais)."
+      },
+      {
+        "prompt": "Aussitôt qu'il aura reçu l'argent, il te le rendrait.",
+        "answer": [
+          "Aussitôt qu'il aura reçu l'argent, il te le rendra."
+        ],
+        "en": "As soon as he's received the money, he'll give it back to you.",
+        "note": "The main half of a future sentence takes the futur simple, not the conditionnel."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the futur antérieur.",
+    "items": [
+      {
+        "prompt": "I'll call you when I've arrived.",
+        "answer": [
+          "Je t'appellerai quand je serai arrivé.",
+          "Je t'appellerai quand je serai arrivée.",
+          "Je vous appellerai quand je serai arrivé.",
+          "Je vous appellerai quand je serai arrivée.",
+          "Je t'appellerai lorsque je serai arrivé.",
+          "Je t'appellerai lorsque je serai arrivée.",
+          "Je vous appellerai lorsque je serai arrivé.",
+          "Je vous appellerai lorsque je serai arrivée."
+        ],
+        "note": "'When I've arrived' is quand + futur antérieur, with être for arriver."
+      },
+      {
+        "prompt": "By tomorrow, I will have finished.",
+        "answer": [
+          "D'ici demain, j'aurai fini.",
+          "D'ici demain, j'aurai terminé.",
+          "J'aurai fini d'ici demain.",
+          "J'aurai terminé d'ici demain."
+        ],
+        "note": "'By' a future time is d'ici, with the futur antérieur."
+      },
+      {
+        "prompt": "As soon as you have eaten, we'll leave.",
+        "answer": [
+          "Dès que tu auras mangé, nous partirons.",
+          "Dès que tu auras mangé, on partira.",
+          "Dès que vous aurez mangé, nous partirons.",
+          "Dès que vous aurez mangé, on partira.",
+          "Aussitôt que tu auras mangé, nous partirons.",
+          "Aussitôt que tu auras mangé, on partira.",
+          "Aussitôt que vous aurez mangé, nous partirons.",
+          "Aussitôt que vous aurez mangé, on partira.",
+          "Nous partirons dès que tu auras mangé.",
+          "On partira dès que tu auras mangé.",
+          "Nous partirons dès que vous aurez mangé.",
+          "On partira dès que vous aurez mangé."
+        ],
+        "note": "English 'have eaten' after 'as soon as' becomes the futur antérieur in French."
+      },
+      {
+        "prompt": "She must have forgotten.",
+        "answer": [
+          "Elle aura oublié."
+        ],
+        "note": "A guess about the past ('must have') can be the futur antérieur."
+      },
+      {
+        "prompt": "Once they have left, we'll tidy up.",
+        "answer": [
+          "Une fois qu'ils seront partis, nous rangerons.",
+          "Une fois qu'ils seront partis, on rangera.",
+          "Une fois qu'elles seront parties, nous rangerons.",
+          "Une fois qu'elles seront parties, on rangera.",
+          "Nous rangerons une fois qu'ils seront partis.",
+          "On rangera une fois qu'ils seront partis.",
+          "Nous rangerons une fois qu'elles seront parties.",
+          "On rangera une fois qu'elles seront parties."
+        ],
+        "note": "Une fois que + futur antérieur; partir takes être and agrees."
+      },
+      {
+        "prompt": "In two hours, the plane will have landed.",
+        "answer": [
+          "Dans deux heures, l'avion aura atterri.",
+          "L'avion aura atterri dans deux heures."
+        ],
+        "note": "Dans + a time marks the deadline; atterrir takes avoir."
+      },
+      {
+        "prompt": "When you have read the letter, you will understand.",
+        "answer": [
+          "Quand tu auras lu la lettre, tu comprendras.",
+          "Lorsque tu auras lu la lettre, tu comprendras.",
+          "Quand vous aurez lu la lettre, vous comprendrez.",
+          "Lorsque vous aurez lu la lettre, vous comprendrez.",
+          "Tu comprendras quand tu auras lu la lettre.",
+          "Vous comprendrez quand vous aurez lu la lettre."
+        ],
+        "note": "Quand + futur antérieur for what is finished first, futur simple for what follows."
+      },
+      {
+        "prompt": "They will have moved by the end of the year.",
+        "answer": [
+          "Ils auront déménagé d'ici la fin de l'année.",
+          "Elles auront déménagé d'ici la fin de l'année.",
+          "D'ici la fin de l'année, ils auront déménagé.",
+          "D'ici la fin de l'année, elles auront déménagé.",
+          "Ils auront déménagé avant la fin de l'année.",
+          "Elles auront déménagé avant la fin de l'année."
+        ],
+        "note": "Déménager takes avoir: ils auront déménagé."
+      }
+    ]
+  }
+]

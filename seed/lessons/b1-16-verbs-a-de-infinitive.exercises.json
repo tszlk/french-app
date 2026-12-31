@@ -1,0 +1,436 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with à or de.",
+    "items": [
+      {
+        "prompt": "Il a commencé ___ pleuvoir vers midi. (à or de)",
+        "answer": ["à"],
+        "en": "It started to rain around midday.",
+        "note": "Commencer is followed by à before an infinitive."
+      },
+      {
+        "prompt": "J'ai décidé ___ changer de travail. (à or de)",
+        "answer": ["de"],
+        "en": "I decided to change jobs.",
+        "note": "Décider is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Elle a réussi ___ trouver un appartement. (à or de)",
+        "answer": ["à"],
+        "en": "She managed to find a flat.",
+        "note": "Réussir is followed by à before an infinitive."
+      },
+      {
+        "prompt": "Nous essayons ___ parler français à la maison. (à or de)",
+        "answer": ["de"],
+        "en": "We try to speak French at home.",
+        "note": "Essayer is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Tu m'aides ___ porter ces cartons ? (à or de)",
+        "answer": ["à"],
+        "en": "Will you help me carry these boxes?",
+        "note": "Aider quelqu'un is followed by à before an infinitive."
+      },
+      {
+        "prompt": "J'ai fini ___ lire ce roman hier soir. (à or de)",
+        "answer": ["de"],
+        "en": "I finished reading this novel last night.",
+        "note": "Finir is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Mon fils apprend ___ nager cet été. (à or de)",
+        "answer": ["à"],
+        "en": "My son is learning to swim this summer.",
+        "note": "Apprendre is followed by à before an infinitive."
+      },
+      {
+        "prompt": "N'oublie pas ___ fermer la porte à clé ! (à or de)",
+        "answer": ["de"],
+        "en": "Don't forget to lock the door!",
+        "note": "Oublier is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Le professeur nous a dit ___ lire le chapitre trois. (à or de)",
+        "answer": ["de"],
+        "en": "The teacher told us to read chapter three.",
+        "note": "Dire à quelqu'un takes de before the action: dire à quelqu'un de faire."
+      },
+      {
+        "prompt": "Le directeur a refusé ___ répondre aux questions. (à or de)",
+        "answer": ["de"],
+        "en": "The manager refused to answer the questions.",
+        "note": "Refuser is followed by de before an infinitive."
+      },
+      {
+        "prompt": "N'hésitez pas ___ poser des questions. (à or de)",
+        "answer": ["à"],
+        "en": "Don't hesitate to ask questions.",
+        "note": "Hésiter is followed by à before an infinitive."
+      },
+      {
+        "prompt": "Mon père a arrêté ___ fumer il y a deux ans. (à or de)",
+        "answer": ["de"],
+        "en": "My father stopped smoking two years ago.",
+        "note": "Arrêter is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Je commence ___ m'habituer à mon nouveau quartier. (à or de)",
+        "answer": ["à"],
+        "en": "I'm starting to get used to my new neighbourhood.",
+        "note": "Commencer is followed by à before an infinitive, even a reflexive one."
+      },
+      {
+        "prompt": "Ce soir, j'ai envie ___ rester tranquille. (à or de)",
+        "answer": ["de"],
+        "en": "Tonight I feel like staying in quietly.",
+        "note": "Avoir envie is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Dépêche-toi ___ finir ton petit-déjeuner ! (à or de)",
+        "answer": ["de"],
+        "en": "Hurry up and finish your breakfast!",
+        "note": "Se dépêcher is followed by de before an infinitive."
+      },
+      {
+        "prompt": "Elle s'habitue ___ vivre seule. (à or de)",
+        "answer": ["à"],
+        "en": "She is getting used to living alone.",
+        "note": "S'habituer is followed by à before an infinitive."
+      },
+      {
+        "prompt": "Le médecin m'a conseillé ___ marcher tous les jours. (à or de)",
+        "answer": ["de"],
+        "en": "The doctor advised me to walk every day.",
+        "note": "Conseiller à quelqu'un takes de before the action: conseiller à quelqu'un de faire."
+      },
+      {
+        "prompt": "J'ai demandé à Paul ___ venir plus tôt. (à or de)",
+        "answer": ["de"],
+        "en": "I asked Paul to come earlier.",
+        "note": "Demander à quelqu'un takes de before the action: demander à quelqu'un de faire."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right construction: à, de or no preposition.",
+    "items": [
+      {
+        "prompt": "Je veux ___ ce soir.",
+        "options": ["à sortir", "de sortir", "sortir"],
+        "answer": ["sortir"],
+        "en": "I want to go out tonight.",
+        "note": "Vouloir is followed directly by the infinitive, with no preposition."
+      },
+      {
+        "prompt": "Nous espérons ___ l'année prochaine.",
+        "options": ["vous revoir", "à vous revoir", "de vous revoir"],
+        "answer": ["vous revoir"],
+        "en": "We hope to see you again next year.",
+        "note": "Espérer is followed directly by the infinitive, with no preposition."
+      },
+      {
+        "prompt": "Ta petite sœur sait ___ ?",
+        "options": ["à nager", "nager", "de nager"],
+        "answer": ["nager"],
+        "en": "Can your little sister swim?",
+        "note": "Savoir (to know how to) is followed directly by the infinitive."
+      },
+      {
+        "prompt": "Il a hésité ___ la vérité.",
+        "options": ["dire", "de dire", "à dire"],
+        "answer": ["à dire"],
+        "en": "He hesitated to tell the truth.",
+        "note": "Hésiter is followed by à before an infinitive."
+      },
+      {
+        "prompt": "Elle a oublié ___ son passeport.",
+        "options": ["de prendre", "à prendre", "prendre"],
+        "answer": ["de prendre"],
+        "en": "She forgot to take her passport.",
+        "note": "Oublier is followed by de before an infinitive."
+      },
+      {
+        "prompt": "On doit ___ avant midi.",
+        "options": ["à partir", "partir", "de partir"],
+        "answer": ["partir"],
+        "en": "We have to leave before midday.",
+        "note": "Devoir is followed directly by the infinitive, with no preposition."
+      },
+      {
+        "prompt": "Mon grand-père m'a appris ___ du vélo.",
+        "options": ["faire", "de faire", "à faire"],
+        "answer": ["à faire"],
+        "en": "My grandfather taught me to ride a bike.",
+        "note": "Apprendre à quelqu'un (to teach) keeps à before the infinitive."
+      },
+      {
+        "prompt": "Ils se dépêchent ___ leurs devoirs.",
+        "options": ["de finir", "finir", "à finir"],
+        "answer": ["de finir"],
+        "en": "They're hurrying to finish their homework.",
+        "note": "Se dépêcher is followed by de before an infinitive."
+      },
+      {
+        "prompt": "J'aime ___ le matin avant le travail.",
+        "options": ["de courir", "à courir", "courir"],
+        "answer": ["courir"],
+        "en": "I like running in the morning before work.",
+        "note": "Aimer is followed directly by the infinitive, with no preposition."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the verb in brackets (present tense) + the infinitive.",
+    "items": [
+      {
+        "prompt": "Il pleut. (commencer)",
+        "answer": ["Il commence à pleuvoir."],
+        "en": "It's starting to rain.",
+        "note": "Commencer takes à, and the second verb goes into the infinitive."
+      },
+      {
+        "prompt": "Je fume. (arrêter)",
+        "answer": ["J'arrête de fumer."],
+        "en": "I'm stopping smoking.",
+        "note": "Arrêter takes de, and the second verb goes into the infinitive."
+      },
+      {
+        "prompt": "Nous dormons. (essayer)",
+        "answer": ["Nous essayons de dormir."],
+        "en": "We're trying to sleep.",
+        "note": "Essayer takes de, and the second verb goes into the infinitive."
+      },
+      {
+        "prompt": "Tu conduis. (apprendre)",
+        "answer": ["Tu apprends à conduire."],
+        "en": "You're learning to drive.",
+        "note": "Apprendre takes à, and the second verb goes into the infinitive."
+      },
+      {
+        "prompt": "Elle chante. (aimer)",
+        "answer": ["Elle aime chanter."],
+        "en": "She likes singing.",
+        "note": "Aimer takes no preposition before the infinitive."
+      },
+      {
+        "prompt": "Ils viennent à la fête. (refuser)",
+        "answer": ["Ils refusent de venir à la fête."],
+        "en": "They refuse to come to the party.",
+        "note": "Refuser takes de, and the second verb goes into the infinitive."
+      },
+      {
+        "prompt": "Vous travaillez le dimanche. (continuer)",
+        "answer": ["Vous continuez à travailler le dimanche.", "Vous continuez de travailler le dimanche."],
+        "en": "You keep working on Sundays.",
+        "note": "Continuer takes à (or de) before the infinitive."
+      },
+      {
+        "prompt": "Je pars demain matin. (devoir)",
+        "answer": ["Je dois partir demain matin."],
+        "en": "I have to leave tomorrow morning.",
+        "note": "Devoir takes no preposition before the infinitive."
+      },
+      {
+        "prompt": "On se lève tôt. (s'habituer)",
+        "answer": ["On s'habitue à se lever tôt."],
+        "en": "We're getting used to getting up early.",
+        "note": "S'habituer takes à, and a reflexive infinitive keeps a pronoun that matches the subject."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "de / J'ai / Marc / m'aider / demandé / à",
+        "options": ["de", "J'ai", "Marc", "m'aider", "demandé", "à"],
+        "answer": ["J'ai demandé à Marc de m'aider."],
+        "en": "I asked Marc to help me.",
+        "note": "Demander takes à before the person and de before the action."
+      },
+      {
+        "prompt": "m'a / l'attendre / Elle / de / dit",
+        "options": ["m'a", "l'attendre", "Elle", "de", "dit"],
+        "answer": ["Elle m'a dit de l'attendre."],
+        "en": "She told me to wait for her.",
+        "note": "Dire à quelqu'un de faire: the pronoun of the infinitive goes just before it."
+      },
+      {
+        "prompt": "conseillé / lui / reposer / Le / de / a / médecin / se",
+        "options": ["conseillé", "lui", "reposer", "Le", "de", "a", "médecin", "se"],
+        "answer": ["Le médecin lui a conseillé de se reposer."],
+        "en": "The doctor advised him to rest.",
+        "note": "Conseiller à quelqu'un de faire: lui stands for à + the person."
+      },
+      {
+        "prompt": "sortir / me / Mes / de / permettent / parents",
+        "options": ["sortir", "me", "Mes", "de", "permettent", "parents"],
+        "answer": ["Mes parents me permettent de sortir."],
+        "en": "My parents let me go out.",
+        "note": "Permettre à quelqu'un de faire: the person is an indirect pronoun, the action takes de."
+      },
+      {
+        "prompt": "élèves / d'utiliser / Le / aux / téléphone / interdit / professeur / leur",
+        "options": ["élèves", "d'utiliser", "Le", "aux", "téléphone", "interdit", "professeur", "leur"],
+        "answer": ["Le professeur interdit aux élèves d'utiliser leur téléphone."],
+        "en": "The teacher forbids the pupils to use their phones.",
+        "note": "Interdire à quelqu'un de faire: à + les becomes aux, and de becomes d' before a vowel."
+      },
+      {
+        "prompt": "rester / avons / Nous / la / décidé / maison / de / à",
+        "options": ["rester", "avons", "Nous", "la", "décidé", "maison", "de", "à"],
+        "answer": ["Nous avons décidé de rester à la maison."],
+        "en": "We decided to stay at home.",
+        "note": "Décider is followed by de before the infinitive."
+      },
+      {
+        "prompt": "trouver / n'ont / Ils / la / réussi / gare / à / pas",
+        "options": ["trouver", "n'ont", "Ils", "la", "réussi", "gare", "à", "pas"],
+        "answer": ["Ils n'ont pas réussi à trouver la gare."],
+        "en": "They didn't manage to find the station.",
+        "note": "Réussir is followed by à before the infinitive."
+      },
+      {
+        "prompt": "venir / envie / Tu / nous / de / as / avec",
+        "options": ["venir", "envie", "Tu", "nous", "de", "as", "avec"],
+        "answer": ["Tu as envie de venir avec nous ?"],
+        "en": "Do you feel like coming with us?",
+        "note": "Avoir envie is followed by de before the infinitive."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'ai décidé à partir demain.",
+        "answer": ["J'ai décidé de partir demain."],
+        "en": "I decided to leave tomorrow.",
+        "note": "Décider is followed by de, not à."
+      },
+      {
+        "prompt": "Elle a réussi de passer son examen.",
+        "answer": ["Elle a réussi à passer son examen."],
+        "en": "She managed to pass her exam.",
+        "note": "Réussir is followed by à, not de."
+      },
+      {
+        "prompt": "Je veux de voyager en Italie.",
+        "answer": ["Je veux voyager en Italie."],
+        "en": "I want to travel to Italy.",
+        "note": "Vouloir takes the infinitive directly, with no preposition."
+      },
+      {
+        "prompt": "Nous apprenons de cuisiner.",
+        "answer": ["Nous apprenons à cuisiner."],
+        "en": "We're learning to cook.",
+        "note": "Apprendre is followed by à, not de."
+      },
+      {
+        "prompt": "J'ai demandé mon frère de m'aider.",
+        "answer": ["J'ai demandé à mon frère de m'aider."],
+        "en": "I asked my brother to help me.",
+        "note": "Demander needs à before the person you ask."
+      },
+      {
+        "prompt": "Le médecin m'a conseillé à faire du sport.",
+        "answer": ["Le médecin m'a conseillé de faire du sport."],
+        "en": "The doctor advised me to do some exercise.",
+        "note": "Conseiller à quelqu'un takes de before the action."
+      },
+      {
+        "prompt": "Ils ont arrêté à travailler à six heures.",
+        "answer": ["Ils ont arrêté de travailler à six heures."],
+        "en": "They stopped working at six o'clock.",
+        "note": "Arrêter is followed by de, not à."
+      },
+      {
+        "prompt": "Tu dois à rentrer avant minuit.",
+        "answer": ["Tu dois rentrer avant minuit."],
+        "en": "You have to be home before midnight.",
+        "note": "Devoir takes the infinitive directly, with no preposition."
+      },
+      {
+        "prompt": "Elle a oublié à appeler sa mère.",
+        "answer": ["Elle a oublié d'appeler sa mère."],
+        "en": "She forgot to call her mother.",
+        "note": "Oublier is followed by de, which becomes d' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I'm trying to understand.",
+        "answer": ["J'essaie de comprendre.", "J'essaye de comprendre."],
+        "note": "Essayer is followed by de before the infinitive."
+      },
+      {
+        "prompt": "She decided to sell her car.",
+        "answer": ["Elle a décidé de vendre sa voiture."],
+        "note": "Décider is followed by de before the infinitive."
+      },
+      {
+        "prompt": "We hope to come back next year.",
+        "answer": [
+          "Nous espérons revenir l'année prochaine.",
+          "On espère revenir l'année prochaine.",
+          "Nous espérons revenir l'an prochain.",
+          "On espère revenir l'an prochain."
+        ],
+        "note": "Espérer takes the infinitive directly, with no preposition."
+      },
+      {
+        "prompt": "He is learning to drive.",
+        "answer": ["Il apprend à conduire."],
+        "note": "Apprendre is followed by à before the infinitive."
+      },
+      {
+        "prompt": "I asked her to wait.",
+        "answer": ["Je lui ai demandé d'attendre."],
+        "note": "Demander à quelqu'un de faire: the person becomes lui, and de becomes d' before a vowel."
+      },
+      {
+        "prompt": "They refused to pay.",
+        "answer": ["Ils ont refusé de payer.", "Elles ont refusé de payer."],
+        "note": "Refuser is followed by de before the infinitive."
+      },
+      {
+        "prompt": "Don't forget to call me!",
+        "answer": [
+          "N'oublie pas de m'appeler !",
+          "N'oubliez pas de m'appeler !",
+          "N'oublie pas de me téléphoner !",
+          "N'oubliez pas de me téléphoner !"
+        ],
+        "note": "Oublier is followed by de, and the pronoun goes just before the infinitive."
+      },
+      {
+        "prompt": "Can you help me carry this bag?",
+        "answer": [
+          "Tu peux m'aider à porter ce sac ?",
+          "Est-ce que tu peux m'aider à porter ce sac ?",
+          "Peux-tu m'aider à porter ce sac ?",
+          "Vous pouvez m'aider à porter ce sac ?",
+          "Est-ce que vous pouvez m'aider à porter ce sac ?",
+          "Pouvez-vous m'aider à porter ce sac ?"
+        ],
+        "note": "Pouvoir takes the infinitive directly; aider quelqu'un is followed by à."
+      }
+    ]
+  }
+]

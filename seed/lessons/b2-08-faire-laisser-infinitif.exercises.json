@@ -1,0 +1,76 @@
+[
+{"type":"fill","level":1,"instruction":"Complete each sentence with faire, laisser or the missing pronoun, following the cue.","items":[
+{"prompt":"Je ___ réparer ma voiture au garage. (faire, présent)","answer":["fais"],"en":"I'm having my car repaired at the garage.","note":"Faire + infinitive means having something done by someone else."},
+{"prompt":"Ma voiture ? Je ___ fais réparer demain. (pronoun for « ma voiture »)","answer":["la"],"en":"My car? I'm having it repaired tomorrow.","note":"In the causative, object pronouns go before faire, not before the infinitive."},
+{"prompt":"Ce film nous ___ toujours rire. (faire, présent)","answer":["fait"],"en":"This film always makes us laugh.","note":"Faire + infinitive can also mean making someone do something."},
+{"prompt":"Les enfants ? Je ___ fais dormir à huit heures. (pronoun for « les enfants »)","answer":["les"],"en":"The children? I put them to bed at eight.","note":"When the infinitive has no object, the person doing it is a direct object pronoun placed before faire."},
+{"prompt":"Elle s'est ___ couper les cheveux. (faire, participe passé)","answer":["fait"],"en":"She had her hair cut.","note":"In se faire + infinitive, the participle fait never agrees."},
+{"prompt":"Mes parents ne me ___ pas sortir le soir. (laisser, présent)","answer":["laissent"],"en":"My parents don't let me go out in the evening.","note":"Laisser + infinitive means to let or allow someone do something."},
+{"prompt":"___-moi parler ! (laisser, impératif, tu)","answer":["Laisse"],"en":"Let me speak!","note":"The tu imperative of an -er verb has no final s, and moi follows it with a hyphen."},
+{"prompt":"Le gâteau, je l'ai ___ faire chez le pâtissier. (faire, participe passé)","answer":["fait"],"en":"The cake: I had it made at the pastry shop.","note":"Faire faire is normal French, and the causative participle never agrees."},
+{"prompt":"J'ai fait lire ce texte ___ mes élèves. (preposition)","answer":["à","par"],"en":"I had my pupils read this text.","note":"When the infinitive has its own object, the person doing the action is introduced by à (or par)."},
+{"prompt":"Ce texte, je ___ ai fait lire à mes élèves. (pronoun for « ce texte »)","answer":["l'"],"en":"This text: I had my pupils read it.","note":"The direct object of the infinitive becomes a pronoun before the auxiliary, elided before a vowel."},
+{"prompt":"Mes élèves ? Je ___ ai fait lire ce texte. (pronoun for « à mes élèves »)","answer":["leur"],"en":"My pupils? I had them read this text.","note":"The doer introduced by à becomes an indirect object pronoun."},
+{"prompt":"Il ___ construire une maison l'an dernier. (faire, passé composé)","answer":["a fait"],"en":"He had a house built last year.","note":"The causative faire takes avoir in the passé composé."},
+{"prompt":"Ne ___ fais pas attendre ! (pronoun for « moi »)","answer":["me"],"en":"Don't keep me waiting!","note":"In a negative imperative, the pronoun goes before faire in its normal form."},
+{"prompt":"Fais-___ entrer ! (pronoun for « le client »)","answer":["le"],"en":"Show him in!","note":"In an affirmative imperative, the pronoun follows faire with a hyphen."},
+{"prompt":"Elle ___ voler son portefeuille dans le métro. (se faire, passé composé)","answer":["s'est fait"],"en":"She had her wallet stolen on the metro.","note":"Se faire + infinitive takes être, and fait does not agree."},
+{"prompt":"Le professeur ___ travailler ses élèves en groupes. (faire, présent)","answer":["fait"],"en":"The teacher has his pupils work in groups.","note":"Faire and the infinitive stay together, with the noun after both."},
+{"prompt":"Elle ___ faire ses robes par une couturière. (faire, présent)","answer":["fait"],"en":"She has her dresses made by a dressmaker.","note":"Faire faire means having something made or done."},
+{"prompt":"Laisse-___ jouer dehors, il fait beau ! (pronoun for « les enfants »)","answer":["les"],"en":"Let them play outside, the weather is nice!","note":"With laisser in the affirmative imperative, the pronoun follows with a hyphen."}
+]},
+{"type":"choice","level":1,"instruction":"Choose the correct form.","items":[
+{"prompt":"Ta chemise ? Je ___ au pressing.","options":["la fais laver","fais la laver","fais laver la"],"answer":["la fais laver"],"en":"Your shirt? I'm having it cleaned at the dry cleaner's.","note":"The pronoun goes before faire, and faire stays next to the infinitive."},
+{"prompt":"Les photos, je les ai ___ développer.","options":["fait","faites","faits"],"answer":["fait"],"en":"The photos: I had them developed.","note":"The causative participle fait never agrees, even with a preceding object."},
+{"prompt":"Elle s'est ___ teindre les cheveux en rouge.","options":["fait","faite","faits"],"answer":["fait"],"en":"She had her hair dyed red.","note":"In se faire + infinitive, fait stays invariable."},
+{"prompt":"La lettre, je ___ ai fait signer au directeur.","options":["la lui","lui la","le lui"],"answer":["la lui"],"en":"The letter: I had the director sign it.","note":"Le / la / les come before lui / leur, and the pronoun matches the noun's gender."},
+{"prompt":"Tes amis sont à la porte ? ___ entrer !","options":["Fais-les","Les fais","Fais-leur"],"answer":["Fais-les"],"en":"Your friends are at the door? Let them in!","note":"In the affirmative imperative, the pronoun follows faire; the doer of an infinitive with no object is direct."},
+{"prompt":"Tes clients ? Ne ___ pas attendre !","options":["les fais","fais-les","leur fais"],"answer":["les fais"],"en":"Your clients? Don't keep them waiting!","note":"In a negative imperative, the pronoun goes before faire."},
+{"prompt":"Je me suis fait ___ par un chien.","options":["mordre","mordu","mordue"],"answer":["mordre"],"en":"I got bitten by a dog.","note":"Se faire is followed by an infinitive, not a participle."},
+{"prompt":"Laissez-___ tranquille, s'il vous plaît !","options":["moi","me","m'"],"answer":["moi"],"en":"Leave me alone, please!","note":"After an affirmative imperative, me becomes moi."},
+{"prompt":"Cette histoire nous a fait ___.","options":["pleurer","pleuré","pleurés"],"answer":["pleurer"],"en":"This story made us cry.","note":"Faire is followed by the infinitive."}
+]},
+{"type":"transform","level":2,"instruction":"Replace the words in brackets with pronouns.","items":[
+{"prompt":"Je fais réparer [mon vélo].","answer":["Je le fais réparer."],"en":"I'm having it repaired.","note":"The pronoun goes before faire."},
+{"prompt":"Elle a fait repeindre [la cuisine].","answer":["Elle l'a fait repeindre."],"en":"She had it repainted.","note":"In a compound tense the pronoun goes before the auxiliary, and fait does not agree."},
+{"prompt":"Nous faisons visiter la ville [à nos amis].","answer":["Nous leur faisons visiter la ville."],"en":"We show them around the town.","note":"The doer introduced by à becomes an indirect pronoun before faire."},
+{"prompt":"Le prof a fait lire [le poème] [à Julie].","answer":["Le prof le lui a fait lire."],"en":"The teacher had her read it.","note":"With two pronouns, le comes before lui, both before the auxiliary."},
+{"prompt":"Laisse [ta sœur] parler !","answer":["Laisse-la parler !"],"en":"Let her speak!","note":"In the affirmative imperative, the pronoun follows laisser with a hyphen."},
+{"prompt":"Je ne laisse pas sortir [mon chat].","answer":["Je ne le laisse pas sortir."],"en":"I don't let it go out.","note":"The pronoun goes before laisser, inside ne ... pas."},
+{"prompt":"Fais entrer [les invités] !","answer":["Fais-les entrer !"],"en":"Show them in!","note":"In the affirmative imperative, the pronoun follows faire with a hyphen."},
+{"prompt":"Il a fait goûter [la soupe] [à ses enfants].","answer":["Il la leur a fait goûter."],"en":"He had his children taste it.","note":"La comes before leur, and both go before the auxiliary."},
+{"prompt":"J'ai laissé [mes enfants] regarder la télé.","answer":["Je les ai laissé regarder la télé.","Je les ai laissés regarder la télé."],"en":"I let them watch TV.","note":"The pronoun goes before the auxiliary; laissé is usually left unchanged."}
+]},
+{"type":"order","level":2,"instruction":"Put the words in order.","items":[
+{"prompt":"cheveux / fait / me / les / Je / couper / suis","options":["cheveux","fait","me","les","Je","couper","suis"],"answer":["Je me suis fait couper les cheveux."],"en":"I had my hair cut.","note":"Se faire + infinitive takes être, with fait directly before the infinitive."},
+{"prompt":"sortir / a / Il / fait / les","options":["sortir","a","Il","fait","les"],"answer":["Il les a fait sortir."],"en":"He made them go out.","note":"The pronoun goes before the auxiliary, and fait stays next to the infinitive."},
+{"prompt":"attendre / pas / Ne / fais / me","options":["attendre","pas","Ne","fais","me"],"answer":["Ne me fais pas attendre."],"en":"Don't keep me waiting.","note":"In a negative imperative, the pronoun goes between ne and faire."},
+{"prompt":"phrase / Laisse-moi / ma / finir","options":["phrase","Laisse-moi","ma","finir"],"answer":["Laisse-moi finir ma phrase."],"en":"Let me finish my sentence.","note":"Laisser + infinitive means let; moi follows the imperative."},
+{"prompt":"construire / maison / avons / Nous / une / fait","options":["construire","maison","avons","Nous","une","fait"],"answer":["Nous avons fait construire une maison."],"en":"We had a house built.","note":"Faire and the infinitive stay together, with the noun after both."},
+{"prompt":"laissent / la / sortir / parents / pas / ne / Ses","options":["laissent","la","sortir","parents","pas","ne","Ses"],"answer":["Ses parents ne la laissent pas sortir."],"en":"Her parents don't let her go out.","note":"The pronoun goes before laisser, inside ne ... pas."},
+{"prompt":"téléphone / voler / s'est / son / Elle / fait","options":["téléphone","voler","s'est","son","Elle","fait"],"answer":["Elle s'est fait voler son téléphone."],"en":"She had her phone stolen.","note":"Se faire + infinitive describes something done to the subject."},
+{"prompt":"réparer / le / vais / Je / faire","options":["réparer","le","vais","Je","faire"],"answer":["Je vais le faire réparer."],"en":"I'm going to have it repaired.","note":"After aller, the pronoun goes before faire, not before the second infinitive."}
+]},
+{"type":"fix","level":3,"instruction":"Each sentence has one mistake. Write the corrected sentence.","items":[
+{"prompt":"La voiture, je l'ai faite réparer.","answer":["La voiture, je l'ai fait réparer.","La voiture je l'ai fait réparer."],"en":"The car: I had it repaired.","note":"The causative participle fait never agrees."},
+{"prompt":"Je fais la réparer.","answer":["Je la fais réparer."],"en":"I'm having it repaired.","note":"In the causative, the pronoun goes before faire."},
+{"prompt":"Elle s'est faite couper les cheveux.","answer":["Elle s'est fait couper les cheveux."],"en":"She had her hair cut.","note":"Fait stays invariable in se faire + infinitive."},
+{"prompt":"Je lui la fais signer.","answer":["Je la lui fais signer."],"en":"I have him sign it.","note":"Le / la / les always come before lui / leur."},
+{"prompt":"Les fais entrer !","answer":["Fais-les entrer !"],"en":"Show them in!","note":"In an affirmative imperative, the pronoun follows the verb with a hyphen."},
+{"prompt":"Laisse-me parler !","answer":["Laisse-moi parler !"],"en":"Let me speak!","note":"After an affirmative imperative, me becomes moi."},
+{"prompt":"Je vais faire le réparer.","answer":["Je vais le faire réparer."],"en":"I'm going to have it repaired.","note":"The pronoun goes before faire, never between faire and the infinitive."},
+{"prompt":"Ils se sont faits arrêter par la police.","answer":["Ils se sont fait arrêter par la police."],"en":"They got arrested by the police.","note":"Fait never agrees in se faire + infinitive, even in the plural."},
+{"prompt":"Mes parents ne me laissent pas de sortir.","answer":["Mes parents ne me laissent pas sortir."],"en":"My parents don't let me go out.","note":"Laisser is followed directly by the infinitive, with no preposition."}
+]},
+{"type":"translate","level":3,"instruction":"Translate into French, using faire or laisser + infinitive.","items":[
+{"prompt":"I'm having my car repaired.","answer":["Je fais réparer ma voiture.","Je suis en train de faire réparer ma voiture."],"note":"Having something done is faire + infinitive."},
+{"prompt":"She had her hair cut.","answer":["Elle s'est fait couper les cheveux."],"note":"Something done to yourself is se faire + infinitive, with an invariable fait."},
+{"prompt":"Let me speak!","answer":["Laisse-moi parler !","Laissez-moi parler !"],"note":"Let = laisser + infinitive; moi follows the imperative."},
+{"prompt":"That film made me cry.","answer":["Ce film m'a fait pleurer."],"note":"Making someone do something is faire + infinitive, with the pronoun before the auxiliary."},
+{"prompt":"We had a house built.","answer":["Nous avons fait construire une maison.","On a fait construire une maison."],"note":"Having something built is faire construire."},
+{"prompt":"He had his wallet stolen.","answer":["Il s'est fait voler son portefeuille."],"note":"Something that happens to you is se faire + infinitive."},
+{"prompt":"Don't keep them waiting!","answer":["Ne les fais pas attendre !","Ne les faites pas attendre !"],"note":"Keeping someone waiting is faire attendre; in the negative imperative, the pronoun goes before faire."},
+{"prompt":"My parents let me go out on Saturdays.","answer":["Mes parents me laissent sortir le samedi."],"note":"Let = laisser + infinitive, with the pronoun before laisser."},
+{"prompt":"I had the letter translated.","answer":["J'ai fait traduire la lettre."],"note":"Having something done is faire + infinitive, in the passé composé here."}
+]}
+]

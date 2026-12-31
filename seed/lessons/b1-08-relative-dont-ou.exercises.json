@@ -1,0 +1,649 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with qui, que, dont or où.",
+    "items": [
+      {
+        "prompt": "C'est le livre ___ je t'ai parlé.",
+        "answer": [
+          "dont"
+        ],
+        "en": "It's the book I told you about.",
+        "note": "Parler de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "Voici la ville ___ je suis né.",
+        "answer": [
+          "où"
+        ],
+        "en": "Here is the town where I was born.",
+        "note": "For a place, use où."
+      },
+      {
+        "prompt": "J'ai besoin du dictionnaire ___ est sur la table.",
+        "answer": [
+          "qui"
+        ],
+        "en": "I need the dictionary that is on the table.",
+        "note": "The pronoun is the subject of est, so use qui."
+      },
+      {
+        "prompt": "Le film ___ nous avons vu hier était génial.",
+        "answer": [
+          "que"
+        ],
+        "en": "The film we saw yesterday was great.",
+        "note": "Voir takes a direct object, so use que."
+      },
+      {
+        "prompt": "C'est exactement l'outil ___ j'ai besoin.",
+        "answer": [
+          "dont"
+        ],
+        "en": "It's exactly the tool I need.",
+        "note": "Avoir besoin de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "Je me souviens bien du jour ___ nous nous sommes rencontrés.",
+        "answer": [
+          "où"
+        ],
+        "en": "I remember the day we met well.",
+        "note": "After a time word like le jour, use où, not quand."
+      },
+      {
+        "prompt": "C'est un voyage ___ je me souviendrai toute ma vie.",
+        "answer": [
+          "dont"
+        ],
+        "en": "It's a trip I'll remember all my life.",
+        "note": "Se souvenir de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "Voilà le garçon ___ la mère est infirmière.",
+        "answer": [
+          "dont"
+        ],
+        "en": "There's the boy whose mother is a nurse.",
+        "note": "For possession (whose), use dont."
+      },
+      {
+        "prompt": "2020, c'est l'année ___ j'ai commencé à travailler.",
+        "answer": [
+          "où"
+        ],
+        "en": "2020 is the year I started working.",
+        "note": "After a time word like l'année, use où."
+      },
+      {
+        "prompt": "Le restaurant ___ nous dînons ce soir est italien.",
+        "answer": [
+          "où"
+        ],
+        "en": "The restaurant where we're having dinner tonight is Italian.",
+        "note": "For a place where something happens, use où."
+      },
+      {
+        "prompt": "Mon fils a eu une note ___ il est très fier.",
+        "answer": [
+          "dont"
+        ],
+        "en": "My son got a mark he is very proud of.",
+        "note": "Être fier de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "C'est une actrice ___ tout le monde connaît.",
+        "answer": [
+          "que"
+        ],
+        "en": "She's an actress everyone knows.",
+        "note": "Connaître takes a direct object, so use que."
+      },
+      {
+        "prompt": "La chanson ___ passe à la radio me plaît beaucoup.",
+        "answer": [
+          "qui"
+        ],
+        "en": "I really like the song that's on the radio.",
+        "note": "The pronoun is the subject of passe, so use qui."
+      },
+      {
+        "prompt": "C'est le quartier ___ j'ai grandi.",
+        "answer": [
+          "où"
+        ],
+        "en": "It's the neighbourhood where I grew up.",
+        "note": "For a place, use où."
+      },
+      {
+        "prompt": "C'est le chien ___ ma fille a peur.",
+        "answer": [
+          "dont"
+        ],
+        "en": "That's the dog my daughter is afraid of.",
+        "note": "Avoir peur de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "Il est parti au moment ___ je suis arrivé.",
+        "answer": [
+          "où"
+        ],
+        "en": "He left just when I arrived.",
+        "note": "After a time word like le moment, use où."
+      },
+      {
+        "prompt": "L'appartement ___ j'ai visité ce matin est trop petit.",
+        "answer": [
+          "que"
+        ],
+        "en": "The flat I visited this morning is too small.",
+        "note": "Visiter takes a direct object, so use que, even for a place."
+      },
+      {
+        "prompt": "J'ai un ami ___ le père est pilote.",
+        "answer": [
+          "dont"
+        ],
+        "en": "I have a friend whose father is a pilot.",
+        "note": "For possession (whose), use dont."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right relative pronoun.",
+    "items": [
+      {
+        "prompt": "La femme ___ je parle est ma voisine.",
+        "options": [
+          "dont",
+          "que",
+          "où"
+        ],
+        "answer": [
+          "dont"
+        ],
+        "en": "The woman I'm talking about is my neighbour.",
+        "note": "Parler de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "La femme ___ je vois tous les matins est ma voisine.",
+        "options": [
+          "que",
+          "dont",
+          "qui"
+        ],
+        "answer": [
+          "que"
+        ],
+        "en": "The woman I see every morning is my neighbour.",
+        "note": "Voir takes a direct object, so use que."
+      },
+      {
+        "prompt": "Le jour ___ il est né, il neigeait.",
+        "options": [
+          "où",
+          "quand",
+          "dont"
+        ],
+        "answer": [
+          "où"
+        ],
+        "en": "The day he was born, it was snowing.",
+        "note": "After a time word like le jour, French uses où, not quand."
+      },
+      {
+        "prompt": "La maison ___ ils habitent est ancienne.",
+        "options": [
+          "où",
+          "que",
+          "dont"
+        ],
+        "answer": [
+          "où"
+        ],
+        "en": "The house they live in is old.",
+        "note": "For the place where someone lives, use où."
+      },
+      {
+        "prompt": "La maison ___ ils ont achetée est ancienne.",
+        "options": [
+          "que",
+          "où",
+          "dont"
+        ],
+        "answer": [
+          "que"
+        ],
+        "en": "The house they bought is old.",
+        "note": "Acheter takes a direct object, so use que."
+      },
+      {
+        "prompt": "C'est l'écrivain ___ j'adore les romans.",
+        "options": [
+          "dont",
+          "que",
+          "qui"
+        ],
+        "answer": [
+          "dont"
+        ],
+        "en": "He's the writer whose novels I love.",
+        "note": "For possession (whose), use dont."
+      },
+      {
+        "prompt": "Les vacances ___ je rêve coûtent très cher.",
+        "options": [
+          "dont",
+          "que",
+          "où"
+        ],
+        "answer": [
+          "dont"
+        ],
+        "en": "The holiday I dream of is very expensive.",
+        "note": "Rêver de: the de + noun is replaced by dont."
+      },
+      {
+        "prompt": "C'est le professeur ___ m'a aidé à réussir.",
+        "options": [
+          "qui",
+          "que",
+          "dont"
+        ],
+        "answer": [
+          "qui"
+        ],
+        "en": "He's the teacher who helped me succeed.",
+        "note": "The pronoun is the subject of a aidé, so use qui."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two sentences with dont or où.",
+    "items": [
+      {
+        "prompt": "J'ai un ami. Je suis fier de cet ami.",
+        "answer": [
+          "J'ai un ami dont je suis fier."
+        ],
+        "en": "I have a friend I am proud of.",
+        "note": "Être fier de + noun: dont replaces de + noun."
+      },
+      {
+        "prompt": "Voici le village. Mes grands-parents habitent dans ce village.",
+        "answer": [
+          "Voici le village où habitent mes grands-parents.",
+          "Voici le village où mes grands-parents habitent."
+        ],
+        "en": "Here is the village where my grandparents live.",
+        "note": "Dans + a place is replaced by où."
+      },
+      {
+        "prompt": "C'est un livre. Tout le monde parle de ce livre.",
+        "answer": [
+          "C'est un livre dont tout le monde parle."
+        ],
+        "en": "It's a book everyone is talking about.",
+        "note": "Parler de + noun: dont replaces de + noun."
+      },
+      {
+        "prompt": "Je connais une fille. Le frère de cette fille est acteur.",
+        "answer": [
+          "Je connais une fille dont le frère est acteur."
+        ],
+        "en": "I know a girl whose brother is an actor.",
+        "note": "For possession, dont replaces de + owner."
+      },
+      {
+        "prompt": "Je n'oublierai jamais ce jour. Tu es né ce jour-là.",
+        "answer": [
+          "Je n'oublierai jamais le jour où tu es né.",
+          "Je n'oublierai jamais ce jour où tu es né."
+        ],
+        "en": "I'll never forget the day you were born.",
+        "note": "After a time word, où links the two sentences."
+      },
+      {
+        "prompt": "Voilà l'ordinateur. J'ai besoin de cet ordinateur.",
+        "answer": [
+          "Voilà l'ordinateur dont j'ai besoin."
+        ],
+        "en": "Here's the computer I need.",
+        "note": "Avoir besoin de + noun: dont replaces de + noun."
+      },
+      {
+        "prompt": "C'est le café. Nous nous retrouvons souvent dans ce café.",
+        "answer": [
+          "C'est le café où nous nous retrouvons souvent."
+        ],
+        "en": "It's the café where we often meet.",
+        "note": "Dans + a place is replaced by où."
+      },
+      {
+        "prompt": "C'est une période. Je ne me souviens pas bien de cette période.",
+        "answer": [
+          "C'est une période dont je ne me souviens pas bien."
+        ],
+        "en": "It's a period I don't remember well.",
+        "note": "Se souvenir de + noun: dont replaces de + noun."
+      },
+      {
+        "prompt": "J'ai un voisin. La voiture de ce voisin est toujours sale.",
+        "answer": [
+          "J'ai un voisin dont la voiture est toujours sale."
+        ],
+        "en": "I have a neighbour whose car is always dirty.",
+        "note": "For possession, dont replaces de + owner."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "dont / le / j'ai / livre / besoin / c'est",
+        "options": [
+          "dont",
+          "le",
+          "j'ai",
+          "livre",
+          "besoin",
+          "c'est"
+        ],
+        "answer": [
+          "C'est le livre dont j'ai besoin."
+        ],
+        "en": "It's the book I need.",
+        "note": "Dont replaces de + noun after avoir besoin de."
+      },
+      {
+        "prompt": "où / je / née / la / suis / c'est / ville",
+        "options": [
+          "où",
+          "je",
+          "née",
+          "la",
+          "suis",
+          "c'est",
+          "ville"
+        ],
+        "answer": [
+          "C'est la ville où je suis née."
+        ],
+        "en": "It's the town where I was born.",
+        "note": "For a place, use où."
+      },
+      {
+        "prompt": "connais / dont / je / la / l'homme / est / fille / médecin",
+        "options": [
+          "connais",
+          "dont",
+          "je",
+          "la",
+          "l'homme",
+          "est",
+          "fille",
+          "médecin"
+        ],
+        "answer": [
+          "Je connais l'homme dont la fille est médecin."
+        ],
+        "en": "I know the man whose daughter is a doctor.",
+        "note": "For possession, dont is followed by le, la or les + noun."
+      },
+      {
+        "prompt": "le / où / il / jour / pleuvait / partie / est / elle",
+        "options": [
+          "le",
+          "où",
+          "il",
+          "jour",
+          "pleuvait",
+          "partie",
+          "est",
+          "elle"
+        ],
+        "answer": [
+          "Il pleuvait le jour où elle est partie.",
+          "Le jour où elle est partie il pleuvait."
+        ],
+        "en": "It was raining the day she left.",
+        "note": "After a time word like le jour, use où."
+      },
+      {
+        "prompt": "parle / dont / tout / le / c'est / monde / un / film",
+        "options": [
+          "parle",
+          "dont",
+          "tout",
+          "le",
+          "c'est",
+          "monde",
+          "un",
+          "film"
+        ],
+        "answer": [
+          "C'est un film dont tout le monde parle."
+        ],
+        "en": "It's a film everyone is talking about.",
+        "note": "Dont replaces de + noun after parler de."
+      },
+      {
+        "prompt": "bien / un / dont / me / souviens / c'est / je / été",
+        "options": [
+          "bien",
+          "un",
+          "dont",
+          "me",
+          "souviens",
+          "c'est",
+          "je",
+          "été"
+        ],
+        "answer": [
+          "C'est un été dont je me souviens bien."
+        ],
+        "en": "It's a summer I remember well.",
+        "note": "Dont replaces de + noun after se souvenir de."
+      },
+      {
+        "prompt": "fier / il / est / dont / la / voilà / maison",
+        "options": [
+          "fier",
+          "il",
+          "est",
+          "dont",
+          "la",
+          "voilà",
+          "maison"
+        ],
+        "answer": [
+          "Voilà la maison dont il est fier."
+        ],
+        "en": "There's the house he's proud of.",
+        "note": "Dont replaces de + noun after être fier de."
+      },
+      {
+        "prompt": "l'année / où / nous / déménagé / avons / c'était",
+        "options": [
+          "l'année",
+          "où",
+          "nous",
+          "déménagé",
+          "avons",
+          "c'était"
+        ],
+        "answer": [
+          "C'était l'année où nous avons déménagé."
+        ],
+        "en": "It was the year we moved.",
+        "note": "After a time word like l'année, use où."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a relative pronoun. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "C'est le film que je t'ai parlé.",
+        "answer": [
+          "C'est le film dont je t'ai parlé."
+        ],
+        "en": "It's the film I told you about.",
+        "note": "Parler de takes dont, not que."
+      },
+      {
+        "prompt": "Le jour quand je suis arrivé, il pleuvait.",
+        "answer": [
+          "Le jour où je suis arrivé, il pleuvait."
+        ],
+        "en": "The day I arrived, it was raining.",
+        "note": "After a time word, French uses où, not quand."
+      },
+      {
+        "prompt": "C'est la ville dont je suis né.",
+        "answer": [
+          "C'est la ville où je suis né."
+        ],
+        "en": "It's the town where I was born.",
+        "note": "For a place, use où."
+      },
+      {
+        "prompt": "Voici le stylo dont tu as besoin de.",
+        "answer": [
+          "Voici le stylo dont tu as besoin."
+        ],
+        "en": "Here's the pen you need.",
+        "note": "Dont already contains de, so de is not repeated."
+      },
+      {
+        "prompt": "C'est un collègue dont je connais bien sa femme.",
+        "answer": [
+          "C'est un collègue dont je connais bien la femme."
+        ],
+        "en": "He's a colleague whose wife I know well.",
+        "note": "After dont, use le, la or les, not a possessive."
+      },
+      {
+        "prompt": "La maison où nous avons visitée était chère.",
+        "answer": [
+          "La maison que nous avons visitée était chère."
+        ],
+        "en": "The house we visited was expensive.",
+        "note": "Visiter takes a direct object, so use que, even for a place."
+      },
+      {
+        "prompt": "C'est un résultat que je suis fier.",
+        "answer": [
+          "C'est un résultat dont je suis fier."
+        ],
+        "en": "It's a result I'm proud of.",
+        "note": "Être fier de takes dont."
+      },
+      {
+        "prompt": "Je me souviens de l'année dont j'ai eu mon permis.",
+        "answer": [
+          "Je me souviens de l'année où j'ai eu mon permis."
+        ],
+        "en": "I remember the year I got my driving licence.",
+        "note": "After a time word like l'année, use où."
+      },
+      {
+        "prompt": "Les gens dont habitent ici sont sympas.",
+        "answer": [
+          "Les gens qui habitent ici sont sympas."
+        ],
+        "en": "The people who live here are nice.",
+        "note": "The pronoun is the subject of habitent, so use qui."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "This is the book I need.",
+        "answer": [
+          "C'est le livre dont j'ai besoin.",
+          "Voici le livre dont j'ai besoin.",
+          "Voilà le livre dont j'ai besoin."
+        ],
+        "note": "Avoir besoin de takes dont."
+      },
+      {
+        "prompt": "I remember the day we met.",
+        "answer": [
+          "Je me souviens du jour où nous nous sommes rencontrés.",
+          "Je me souviens du jour où nous nous sommes rencontrées.",
+          "Je me souviens du jour où on s'est rencontrés.",
+          "Je me souviens du jour où on s'est rencontrées.",
+          "Je me souviens du jour où on s'est rencontré.",
+          "Je me rappelle le jour où nous nous sommes rencontrés.",
+          "Je me rappelle le jour où nous nous sommes rencontrées.",
+          "Je me rappelle le jour où on s'est rencontrés.",
+          "Je me rappelle le jour où on s'est rencontrées.",
+          "Je me rappelle le jour où on s'est rencontré."
+        ],
+        "note": "After a time word like le jour, use où."
+      },
+      {
+        "prompt": "The town where I live is small.",
+        "answer": [
+          "La ville où j'habite est petite.",
+          "La ville où je vis est petite."
+        ],
+        "note": "For a place, use où."
+      },
+      {
+        "prompt": "I know a woman whose son is a pilot.",
+        "answer": [
+          "Je connais une femme dont le fils est pilote."
+        ],
+        "note": "For possession (whose), use dont + le, la or les."
+      },
+      {
+        "prompt": "It's a film everyone is talking about.",
+        "answer": [
+          "C'est un film dont tout le monde parle."
+        ],
+        "note": "Parler de takes dont."
+      },
+      {
+        "prompt": "It snowed a lot the year I was born.",
+        "answer": [
+          "Il a beaucoup neigé l'année où je suis né.",
+          "Il a beaucoup neigé l'année où je suis née."
+        ],
+        "note": "After a time word like l'année, use où, not quand."
+      },
+      {
+        "prompt": "These are the friends I'm proud of.",
+        "answer": [
+          "Ce sont les amis dont je suis fier.",
+          "Ce sont les amis dont je suis fière.",
+          "Ce sont les amies dont je suis fier.",
+          "Ce sont les amies dont je suis fière."
+        ],
+        "note": "Être fier de takes dont."
+      },
+      {
+        "prompt": "That's the dog my brother is afraid of.",
+        "answer": [
+          "C'est le chien dont mon frère a peur."
+        ],
+        "note": "Avoir peur de takes dont."
+      }
+    ]
+  }
+]

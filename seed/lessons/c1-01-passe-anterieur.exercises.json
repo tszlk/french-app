@@ -1,0 +1,103 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the passé antérieur.",
+    "items": [
+      { "prompt": "Quand il ___ son repas, il alluma une cigarette. (finir, passé antérieur)", "answer": ["eut fini"], "en": "When he had finished his meal, he lit a cigarette.", "note": "Passé antérieur = avoir or être in the passé simple + past participle; with il, avoir gives eut." },
+      { "prompt": "Dès qu'elle ___, elle téléphona à sa sœur. (arriver, passé antérieur)", "answer": ["fut arrivée"], "en": "As soon as she had arrived, she phoned her sister.", "note": "Arriver takes être, so the participle agrees with the subject: elle fut + participle in -ée." },
+      { "prompt": "Lorsque nous ___ la lettre, nous comprîmes tout. (lire, passé antérieur)", "answer": ["eûmes lu"], "en": "When we had read the letter, we understood everything.", "note": "The passé simple of avoir with nous is eûmes, with a circumflex." },
+      { "prompt": "Après qu'ils ___, la maison redevint silencieuse. (partir, passé antérieur)", "answer": ["furent partis"], "en": "After they had left, the house became quiet again.", "note": "Partir takes être; with ils the passé simple is furent and the participle takes -s." },
+      { "prompt": "Aussitôt que j'___ la porte, le chien se précipita dehors. (ouvrir, passé antérieur)", "answer": ["eus ouvert"], "en": "As soon as I had opened the door, the dog rushed outside.", "note": "With je, the passé simple of avoir is eus (with an s), and ouvrir has the participle ouvert." },
+      { "prompt": "Quand vous ___ vos bagages, vous descendîtes dans le hall. (faire, passé antérieur)", "answer": ["eûtes fait"], "en": "When you had packed your bags, you went down to the lobby.", "note": "The passé simple of avoir with vous is eûtes, with a circumflex." },
+      { "prompt": "Une fois que le roi ___, le silence se fit. (parler, passé antérieur)", "answer": ["eut parlé"], "en": "Once the king had spoken, silence fell.", "note": "A singular subject takes eut, the passé simple of avoir, without a circumflex." },
+      { "prompt": "Lorsqu'elles ___ de la forêt, elles virent le château. (sortir, passé antérieur)", "answer": ["furent sorties"], "en": "When they had come out of the forest, they saw the castle.", "note": "Sortir (without an object) takes être, so the participle agrees in gender and number with elles." },
+      { "prompt": "Dès que tu ___ la nouvelle, tu courus chez lui. (apprendre, passé antérieur)", "answer": ["eus appris"], "en": "As soon as you had heard the news, you ran to his place.", "note": "With tu, the passé simple of avoir is eus, the same form as with je." },
+      { "prompt": "Quand elle ___, elle s'habilla rapidement. (se lever, passé antérieur)", "answer": ["se fut levée"], "en": "When she had got up, she dressed quickly.", "note": "Reflexive verbs take être, and the participle agrees with the subject." },
+      { "prompt": "Après que le médecin ___ le malade, il rédigea une ordonnance. (examiner, passé antérieur)", "answer": ["eut examiné"], "en": "After the doctor had examined the patient, he wrote a prescription.", "note": "Après que takes the indicative, so with a passé simple main verb it takes the passé antérieur." },
+      { "prompt": "Lorsque nous ___ à Lyon, nous cherchâmes un hôtel. (arriver, passé antérieur)", "answer": ["fûmes arrivés", "fûmes arrivées"], "en": "When we had arrived in Lyon, we looked for a hotel.", "note": "The passé simple of être with nous is fûmes, and the participle takes a plural ending." },
+      { "prompt": "À peine ___ qu'on frappa à la porte. (il / s'asseoir, passé antérieur, inversion)", "answer": ["se fut-il assis"], "en": "Hardly had he sat down when someone knocked at the door.", "note": "After à peine at the start of a sentence, the subject pronoun is inverted and joined to the auxiliary with a hyphen." },
+      { "prompt": "Quand les invités ___, elle fit la vaisselle. (s'en aller, passé antérieur)", "answer": ["s'en furent allés"], "en": "When the guests had gone, she did the washing-up.", "note": "S'en aller is reflexive, so it takes être; both pronouns stay before the auxiliary." },
+      { "prompt": "Lorsque j'___ mon discours, la salle applaudit. (terminer, passé antérieur)", "answer": ["eus terminé"], "en": "When I had finished my speech, the audience applauded.", "note": "With je, avoir in the passé simple is eus, followed by the past participle." },
+      { "prompt": "Dès que les soldats ___ le pont, ils le détruisirent. (traverser, passé antérieur)", "answer": ["eurent traversé"], "en": "As soon as the soldiers had crossed the bridge, they destroyed it.", "note": "With a plural subject, the passé simple of avoir is eurent." }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the narrative tense that fits.",
+    "items": [
+      { "prompt": "Quand il ___ son travail, il rentra chez lui.", "options": ["eut terminé", "avait terminé", "terminait"], "answer": ["eut terminé"], "en": "When he had finished his work, he went home.", "note": "A completed action just before a passé simple, in a time clause, takes the passé antérieur." },
+      { "prompt": "Chaque soir, quand il ___ son travail, il rentrait chez lui à pied.", "options": ["eut terminé", "avait terminé"], "answer": ["avait terminé"], "en": "Every evening, when he had finished his work, he walked home.", "note": "With a main verb in the imparfait (a habit), the earlier action takes the plus-que-parfait." },
+      { "prompt": "Il ___ nuit quand nous arrivâmes au village.", "options": ["faisait", "fit", "eut fait"], "answer": ["faisait"], "en": "It was dark when we arrived in the village.", "note": "Background and description in a narrative take the imparfait." },
+      { "prompt": "Dès que le train ___, les voyageurs descendirent.", "options": ["se fut arrêté", "s'arrêtait", "s'est arrêté"], "answer": ["se fut arrêté"], "en": "As soon as the train had stopped, the passengers got off.", "note": "Dès que + passé antérieur when the main verb is in the passé simple; a passé composé would mix registers." },
+      { "prompt": "Elle relut la lettre qu'elle ___ la veille.", "options": ["avait reçue", "eut reçue", "reçut"], "answer": ["avait reçue"], "en": "She reread the letter she had received the day before.", "note": "An earlier event that is not immediately before, outside a time clause, takes the plus-que-parfait." },
+      { "prompt": "À peine ___ qu'elle éclata en sanglots.", "options": ["fut-il parti", "est-il parti", "partait-il"], "answer": ["fut-il parti"], "en": "Hardly had he left when she burst into tears.", "note": "À peine … que with a main verb in the passé simple takes the passé antérieur, with inversion." },
+      { "prompt": "À l'oral : Quand il ___ fini, il est sorti.", "options": ["a eu", "eut", "eût"], "answer": ["a eu"], "en": "In speech: When he had finished, he went out.", "note": "In conversation, the passé surcomposé replaces the passé antérieur when the main verb is in the passé composé." },
+      { "prompt": "Après que les enfants ___, la mère éteignit la lumière.", "options": ["se furent endormis", "se soient endormis", "s'endormaient"], "answer": ["se furent endormis"], "en": "After the children had fallen asleep, the mother turned off the light.", "note": "Après que takes the indicative in careful French, so the subjunctive is wrong here." },
+      { "prompt": "Le lendemain, il ___ très tôt et partit sans bruit.", "options": ["se leva", "se levait", "se fut levé"], "answer": ["se leva"], "en": "The next day, he got up very early and left without a sound.", "note": "Main events following one another in a narrative take the passé simple." }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the narrative tense given.",
+    "items": [
+      { "prompt": "Lorsqu'ils eurent dîné, ils (aller, passé simple) ___ se promener.", "answer": ["allèrent"], "en": "When they had had dinner, they went for a walk.", "note": "Verbs in -er take -èrent with ils in the passé simple." },
+      { "prompt": "Dès qu'elle (comprendre, passé antérieur) ___ son erreur, elle s'excusa.", "answer": ["eut compris"], "en": "As soon as she had understood her mistake, she apologised.", "note": "Passé antérieur: eut + past participle; comprendre has the participle compris." },
+      { "prompt": "Il (pleuvoir, imparfait) ___ depuis le matin quand le facteur passa.", "answer": ["pleuvait"], "en": "It had been raining since the morning when the postman came by.", "note": "An ongoing background situation takes the imparfait, even with depuis." },
+      { "prompt": "Elle retrouva enfin la bague qu'elle (perdre, plus-que-parfait) ___ l'année précédente.", "answer": ["avait perdue"], "en": "She finally found the ring she had lost the year before.", "note": "With avoir, the participle agrees with a direct object placed before it, here que standing for la bague." },
+      { "prompt": "Quand nous (descendre, passé antérieur) ___ de voiture, nous vîmes la mer.", "answer": ["fûmes descendus", "fûmes descendues"], "en": "When we had got out of the car, we saw the sea.", "note": "Descendre without an object takes être; nous fûmes + plural participle." },
+      { "prompt": "À peine (il / finir, passé antérieur) ___ de parler que la foule l'acclama.", "answer": ["eut-il fini"], "en": "Hardly had he finished speaking when the crowd cheered him.", "note": "After à peine, invert the pronoun and the auxiliary: auxiliary-hyphen-pronoun, then the participle." },
+      { "prompt": "Après que vous (partir, passé antérieur) ___, je fermai la boutique.", "answer": ["fûtes partis", "fûtes parties", "fûtes parti", "fûtes partie"], "en": "After you had left, I closed the shop.", "note": "With vous, être in the passé simple is fûtes; the participle agrees with the person or people meant." },
+      { "prompt": "Quand ils (se coucher, passé antérieur) ___, l'orage éclata.", "answer": ["se furent couchés"], "en": "When they had gone to bed, the storm broke.", "note": "Reflexive verbs take être: ils se furent + plural participle." },
+      { "prompt": "Le jeune homme (entrer, passé simple) ___ sans frapper.", "answer": ["entra"], "en": "The young man came in without knocking.", "note": "Verbs in -er take -a with il or a singular noun in the passé simple." }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each spoken sentence in literary style, using the passé simple and the passé antérieur.",
+    "items": [
+      { "prompt": "Quand il a eu fini, il est sorti.", "answer": ["Quand il eut fini, il sortit."], "en": "When he had finished, he went out.", "note": "The passé surcomposé becomes the passé antérieur and the passé composé becomes the passé simple." },
+      { "prompt": "Dès qu'elle est arrivée, elle a ouvert les fenêtres.", "answer": ["Dès qu'elle fut arrivée, elle ouvrit les fenêtres."], "en": "As soon as she had arrived, she opened the windows.", "note": "A verb with être keeps être, put into the passé simple: elle fut arrivée." },
+      { "prompt": "Lorsque nous avons eu mangé, nous avons fait la sieste.", "answer": ["Lorsque nous eûmes mangé, nous fîmes la sieste."], "en": "When we had eaten, we had a nap.", "note": "Nous eûmes + participle in the time clause; faire becomes nous fîmes in the passé simple." },
+      { "prompt": "Après qu'ils sont partis, j'ai rangé le salon.", "answer": ["Après qu'ils furent partis, je rangeai le salon."], "en": "After they had left, I tidied the living room.", "note": "Après que keeps the indicative: ils furent partis; ranger keeps its e before a: je rangeai." },
+      { "prompt": "Aussitôt qu'il a eu reçu la lettre, il a répondu.", "answer": ["Aussitôt qu'il eut reçu la lettre, il répondit."], "en": "As soon as he had received the letter, he replied.", "note": "Il eut + participle in the time clause; répondre becomes il répondit." },
+      { "prompt": "Quand elle s'est maquillée, elle est partie.", "answer": ["Quand elle se fut maquillée, elle partit."], "en": "When she had put on her make-up, she left.", "note": "A reflexive verb uses être in the passé antérieur: elle se fut maquillée." },
+      { "prompt": "Dès que vous avez eu payé, vous êtes partis.", "answer": ["Dès que vous eûtes payé, vous partîtes."], "en": "As soon as you had paid, you left.", "note": "Vous eûtes + participle; partir becomes vous partîtes, with a circumflex." },
+      { "prompt": "Il était à peine sorti qu'il s'est mis à neiger.", "answer": ["À peine fut-il sorti qu'il se mit à neiger.", "Il fut à peine sorti qu'il se mit à neiger."], "en": "Hardly had he gone out when it started to snow.", "note": "At the start of the sentence, à peine triggers inversion: à peine fut-il sorti que …" },
+      { "prompt": "Une fois qu'on a eu compris le problème, on l'a résolu.", "answer": ["Une fois qu'on eut compris le problème, on le résolut."], "en": "Once we had understood the problem, we solved it.", "note": "On takes the il forms: on eut compris; résoudre becomes on résolut, and l' becomes le before a consonant." }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in its narrative tenses. Write the corrected sentence.",
+    "items": [
+      { "prompt": "Quand il eût fini, il partit.", "answer": ["Quand il eut fini, il partit."], "en": "When he had finished, he left.", "note": "The passé simple of avoir is eut without a circumflex; eût is the imperfect subjunctive." },
+      { "prompt": "Dès qu'elle eut arrivé, elle se reposa.", "answer": ["Dès qu'elle fut arrivée, elle se reposa."], "en": "As soon as she had arrived, she rested.", "note": "Verbs that take être in the passé composé also take être in the passé antérieur, with agreement." },
+      { "prompt": "Après qu'ils soient partis, nous dînâmes.", "answer": ["Après qu'ils furent partis, nous dînâmes."], "en": "After they had left, we had dinner.", "note": "Après que takes the indicative, not the subjunctive." },
+      { "prompt": "Lorsque nous eûmes terminé, nous sommes rentrés.", "answer": ["Lorsque nous eûmes terminé, nous rentrâmes."], "en": "When we had finished, we went home.", "note": "The passé antérieur goes with a main verb in the passé simple, never with the passé composé." },
+      { "prompt": "Quand elle se fut levé, elle ouvrit les volets.", "answer": ["Quand elle se fut levée, elle ouvrit les volets."], "en": "When she had got up, she opened the shutters.", "note": "With a reflexive verb, the participle agrees with the subject when the pronoun is the direct object." },
+      { "prompt": "Dès que nous fûmes sorti, la porte se referma.", "answer": ["Dès que nous fûmes sortis, la porte se referma.", "Dès que nous fûmes sorties, la porte se referma."], "en": "As soon as we had gone out, the door closed again.", "note": "With être, the participle agrees with the subject, so nous needs a plural participle." },
+      { "prompt": "Quand ils eurent fini, ils sortaient.", "answer": ["Quand ils eurent fini, ils sortirent."], "en": "When they had finished, they went out.", "note": "A passé antérieur in the time clause calls for a main verb in the passé simple." },
+      { "prompt": "Lorsque vous eurent payé, vous partîtes.", "answer": ["Lorsque vous eûtes payé, vous partîtes."], "en": "When you had paid, you left.", "note": "With vous, the passé simple of avoir is eûtes." },
+      { "prompt": "À peine il fut entré qu'on lui apporta à boire.", "answer": ["À peine fut-il entré qu'on lui apporta à boire.", "Il fut à peine entré qu'on lui apporta à boire."], "en": "Hardly had he come in when they brought him a drink.", "note": "When à peine opens the sentence, the subject pronoun is inverted with the auxiliary." }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into literary French, using the passé simple and the passé antérieur.",
+    "items": [
+      { "prompt": "As soon as he had left, she began to cry.", "answer": ["Dès qu'il fut parti, elle se mit à pleurer.", "Aussitôt qu'il fut parti, elle se mit à pleurer.", "Dès qu'il fut parti, elle commença à pleurer.", "Aussitôt qu'il fut parti, elle commença à pleurer."], "note": "As soon as + pluperfect before a passé simple = dès que / aussitôt que + passé antérieur." },
+      { "prompt": "When they had eaten, they went to bed.", "answer": ["Quand ils eurent mangé, ils se couchèrent.", "Lorsqu'ils eurent mangé, ils se couchèrent.", "Quand ils eurent mangé, ils allèrent se coucher.", "Lorsqu'ils eurent mangé, ils allèrent se coucher.", "Quand elles eurent mangé, elles se couchèrent.", "Lorsqu'elles eurent mangé, elles se couchèrent.", "Quand elles eurent mangé, elles allèrent se coucher.", "Lorsqu'elles eurent mangé, elles allèrent se coucher."], "note": "Quand / lorsque + passé antérieur, then the main event in the passé simple." },
+      { "prompt": "Hardly had she sat down when the phone rang.", "answer": ["À peine se fut-elle assise que le téléphone sonna."], "note": "À peine + inverted passé antérieur + que + passé simple." },
+      { "prompt": "After the guests had left, we tidied the house.", "answer": ["Après que les invités furent partis, nous rangeâmes la maison.", "Après que les invités furent partis, on rangea la maison."], "note": "Après que + indicative: the passé antérieur before a passé simple." },
+      { "prompt": "Once he had read the letter, he burned it.", "answer": ["Une fois qu'il eut lu la lettre, il la brûla.", "Quand il eut lu la lettre, il la brûla.", "Lorsqu'il eut lu la lettre, il la brûla.", "Dès qu'il eut lu la lettre, il la brûla."], "note": "Une fois que + passé antérieur, then the passé simple with the object pronoun before the verb." },
+      { "prompt": "When I had finished my work, I went out.", "answer": ["Quand j'eus fini mon travail, je sortis.", "Lorsque j'eus fini mon travail, je sortis.", "Quand j'eus terminé mon travail, je sortis.", "Lorsque j'eus terminé mon travail, je sortis."], "note": "With je, the passé antérieur uses eus; sortir in the passé simple is je sortis." },
+      { "prompt": "As soon as we had arrived, we called our parents.", "answer": ["Dès que nous fûmes arrivés, nous appelâmes nos parents.", "Dès que nous fûmes arrivées, nous appelâmes nos parents.", "Aussitôt que nous fûmes arrivés, nous appelâmes nos parents.", "Aussitôt que nous fûmes arrivées, nous appelâmes nos parents.", "Dès que nous fûmes arrivés, nous téléphonâmes à nos parents.", "Dès que nous fûmes arrivées, nous téléphonâmes à nos parents.", "Aussitôt que nous fûmes arrivés, nous téléphonâmes à nos parents.", "Aussitôt que nous fûmes arrivées, nous téléphonâmes à nos parents."], "note": "Arriver takes être: nous fûmes arrivé(e)s; the main verb takes -âmes in the passé simple." }
+    ]
+  }
+]

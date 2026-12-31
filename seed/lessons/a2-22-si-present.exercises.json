@@ -1,0 +1,571 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the form given.",
+    "items": [
+      {
+        "prompt": "Si tu ___ faim, il y a du pain dans la cuisine. (avoir, présent)",
+        "answer": [
+          "as"
+        ],
+        "en": "If you're hungry, there's bread in the kitchen.",
+        "note": "After si, use the present tense."
+      },
+      {
+        "prompt": "S'il pleut demain, nous ___ au cinéma. (aller, futur simple)",
+        "answer": [
+          "irons"
+        ],
+        "en": "If it rains tomorrow, we'll go to the cinema.",
+        "note": "Si + présent can be followed by the futur simple; aller has the stem ir-."
+      },
+      {
+        "prompt": "Si vous ___ le temps, venez nous voir. (avoir, présent)",
+        "answer": [
+          "avez"
+        ],
+        "en": "If you have time, come and see us.",
+        "note": "The si clause stays in the present, even when the main verb is an imperative."
+      },
+      {
+        "prompt": "Si tu es fatigué, ___ te coucher ! (aller, impératif)",
+        "answer": [
+          "va"
+        ],
+        "en": "If you're tired, go to bed!",
+        "note": "Si + présent can be followed by an imperative; the tu imperative of aller is va."
+      },
+      {
+        "prompt": "Si je ___ mon train, je serai en retard. (rater, présent)",
+        "answer": [
+          "rate"
+        ],
+        "en": "If I miss my train, I'll be late.",
+        "note": "After si, use the present tense, even for a future event."
+      },
+      {
+        "prompt": "Si elle ___ assez d'argent, elle achètera une voiture. (gagner, présent)",
+        "answer": [
+          "gagne"
+        ],
+        "en": "If she earns enough money, she'll buy a car.",
+        "note": "After si, use the present tense, never the futur simple."
+      },
+      {
+        "prompt": "___ fait beau, on mange dehors. (si + il)",
+        "answer": [
+          "S'il"
+        ],
+        "en": "If the weather is nice, we eat outside.",
+        "note": "Si becomes s' before il and ils."
+      },
+      {
+        "prompt": "___ arrivent tôt, ils pourront nous aider. (si + ils)",
+        "answer": [
+          "S'ils"
+        ],
+        "en": "If they arrive early, they'll be able to help us.",
+        "note": "Si becomes s' before il and ils."
+      },
+      {
+        "prompt": "___ veut venir, elle peut. (si + elle)",
+        "answer": [
+          "Si elle"
+        ],
+        "en": "If she wants to come, she can.",
+        "note": "Si only becomes s' before il and ils, so it stays whole before elle."
+      },
+      {
+        "prompt": "Si nous ___ maintenant, nous arriverons à l'heure. (partir, présent)",
+        "answer": [
+          "partons"
+        ],
+        "en": "If we leave now, we'll arrive on time.",
+        "note": "After si, use the present tense: nous partons."
+      },
+      {
+        "prompt": "Si tu ne comprends pas, je t'___. (aider, futur simple)",
+        "answer": [
+          "aiderai"
+        ],
+        "en": "If you don't understand, I'll help you.",
+        "note": "The main clause can be in the futur simple: infinitive + -ai for je."
+      },
+      {
+        "prompt": "Si on mélange le bleu et le jaune, on ___ du vert. (obtenir, présent)",
+        "answer": [
+          "obtient"
+        ],
+        "en": "If you mix blue and yellow, you get green.",
+        "note": "For a general truth, si + présent is followed by another present."
+      },
+      {
+        "prompt": "Même s'il ___ froid, je vais courir. (faire, présent)",
+        "answer": [
+          "fait"
+        ],
+        "en": "Even if it's cold, I'm going running.",
+        "note": "Même si (even if) also takes the present tense."
+      },
+      {
+        "prompt": "Si vous ___ à Paris, vous visiterez le Louvre ? (aller, présent)",
+        "answer": [
+          "allez"
+        ],
+        "en": "If you go to Paris, will you visit the Louvre?",
+        "note": "After si, use the present tense, even when the main verb is in the future."
+      },
+      {
+        "prompt": "Si tu finis tes devoirs, tu ___ regarder la télé. (pouvoir, futur simple)",
+        "answer": [
+          "pourras"
+        ],
+        "en": "If you finish your homework, you'll be able to watch TV.",
+        "note": "The futur simple stem of pouvoir is pourr-."
+      },
+      {
+        "prompt": "Si les enfants ___ sages, ils auront un dessert. (être, présent)",
+        "answer": [
+          "sont"
+        ],
+        "en": "If the children are good, they'll have a dessert.",
+        "note": "After si, use the present tense: ils sont."
+      },
+      {
+        "prompt": "Si tu vois Paul, ___-lui bonjour. (dire, impératif)",
+        "answer": [
+          "dis"
+        ],
+        "en": "If you see Paul, say hello to him.",
+        "note": "Si + présent can be followed by an imperative; the tu imperative of dire is dis."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "___ neige demain, l'école sera fermée.",
+        "options": [
+          "Si il",
+          "S'il",
+          "Si elle"
+        ],
+        "answer": [
+          "S'il"
+        ],
+        "en": "If it snows tomorrow, school will be closed.",
+        "note": "Si becomes s' before il."
+      },
+      {
+        "prompt": "Si tu ___ demain, appelle-moi.",
+        "options": [
+          "viendras",
+          "viens",
+          "viendrais"
+        ],
+        "answer": [
+          "viens"
+        ],
+        "en": "If you come tomorrow, call me.",
+        "note": "After si, use the present even for the future, never the futur simple."
+      },
+      {
+        "prompt": "S'il fait beau samedi, nous ___ un pique-nique.",
+        "options": [
+          "ferions",
+          "avons fait",
+          "ferons"
+        ],
+        "answer": [
+          "ferons"
+        ],
+        "en": "If the weather is nice on Saturday, we'll have a picnic.",
+        "note": "Si + présent can be followed by the futur simple."
+      },
+      {
+        "prompt": "___ aime le chocolat, elle adorera ce gâteau.",
+        "options": [
+          "S'elle",
+          "Si elle"
+        ],
+        "answer": [
+          "Si elle"
+        ],
+        "en": "If she likes chocolate, she'll love this cake.",
+        "note": "Si does not elide before elle."
+      },
+      {
+        "prompt": "Je t'appellerai si j'___ un problème.",
+        "options": [
+          "aurai",
+          "aurais",
+          "ai"
+        ],
+        "answer": [
+          "ai"
+        ],
+        "en": "I'll call you if I have a problem.",
+        "note": "The si clause takes the present, even when it comes second."
+      },
+      {
+        "prompt": "Si vous avez des questions, ___-moi.",
+        "options": [
+          "demandez",
+          "demanderez",
+          "demandiez"
+        ],
+        "answer": [
+          "demandez"
+        ],
+        "en": "If you have any questions, ask me.",
+        "note": "Si + présent can be followed by an imperative."
+      },
+      {
+        "prompt": "Si on ___ maintenant, on arrivera avant la nuit.",
+        "options": [
+          "partira",
+          "part",
+          "partirait"
+        ],
+        "answer": [
+          "part"
+        ],
+        "en": "If we leave now, we'll arrive before dark.",
+        "note": "After si, use the present tense, never the futur simple."
+      },
+      {
+        "prompt": "___ s'il pleut, le match aura lieu.",
+        "options": [
+          "Comme",
+          "Quand",
+          "Même"
+        ],
+        "answer": [
+          "Même"
+        ],
+        "en": "Even if it rains, the match will take place.",
+        "note": "Même si means \"even if\" and takes the present."
+      },
+      {
+        "prompt": "___ sont malades, ils resteront à la maison.",
+        "options": [
+          "S'ils",
+          "Si ils",
+          "S'il"
+        ],
+        "answer": [
+          "S'ils"
+        ],
+        "en": "If they are ill, they'll stay at home.",
+        "note": "Si becomes s' before ils."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the right form.",
+    "items": [
+      {
+        "prompt": "Si tu (vouloir) ___, nous pouvons partir ensemble.",
+        "answer": [
+          "veux"
+        ],
+        "en": "If you want, we can leave together.",
+        "note": "After si, use the present: tu veux."
+      },
+      {
+        "prompt": "Si mes amis (venir) ___ ce soir, je ferai des crêpes.",
+        "answer": [
+          "viennent"
+        ],
+        "en": "If my friends come tonight, I'll make pancakes.",
+        "note": "After si, use the present: ils viennent."
+      },
+      {
+        "prompt": "S'il (pleuvoir) ___ demain, nous resterons à la maison.",
+        "answer": [
+          "pleut"
+        ],
+        "en": "If it rains tomorrow, we'll stay at home.",
+        "note": "After si, use the present, even with demain: il pleut."
+      },
+      {
+        "prompt": "Si nous (prendre) ___ le métro, ce sera plus rapide.",
+        "answer": [
+          "prenons"
+        ],
+        "en": "If we take the metro, it'll be quicker.",
+        "note": "After si, use the present: nous prenons."
+      },
+      {
+        "prompt": "Si vous (ne pas savoir) ___, demandez au professeur.",
+        "answer": [
+          "ne savez pas"
+        ],
+        "en": "If you don't know, ask the teacher.",
+        "note": "After si, use the present; ne ... pas goes around the verb."
+      },
+      {
+        "prompt": "Si tu as froid, (mettre, impératif) ___ un pull.",
+        "answer": [
+          "mets"
+        ],
+        "en": "If you're cold, put on a jumper.",
+        "note": "The main clause can be an imperative; the tu imperative of mettre is mets."
+      },
+      {
+        "prompt": "Si elle réussit son examen, elle (être, futur simple) ___ très contente.",
+        "answer": [
+          "sera"
+        ],
+        "en": "If she passes her exam, she'll be very happy.",
+        "note": "The futur simple stem of être is ser-."
+      },
+      {
+        "prompt": "S'ils arrivent en retard, ils (manquer, futur simple) ___ le début du film.",
+        "answer": [
+          "manqueront"
+        ],
+        "en": "If they arrive late, they'll miss the start of the film.",
+        "note": "Futur simple: infinitive + -ont for ils."
+      },
+      {
+        "prompt": "Si je (finir) ___ tôt, je passerai chez toi.",
+        "answer": [
+          "finis"
+        ],
+        "en": "If I finish early, I'll drop by your place.",
+        "note": "After si, use the present: je finis."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two sentences into one starting with Si. Keep the first verb in the present and put the second verb in the futur simple.",
+    "items": [
+      {
+        "prompt": "Il fait beau. Nous allons à la plage.",
+        "answer": [
+          "S'il fait beau, nous irons à la plage."
+        ],
+        "en": "If the weather is nice, we'll go to the beach.",
+        "note": "Si + présent, then futur simple; si becomes s' before il."
+      },
+      {
+        "prompt": "Tu travailles. Tu réussis ton examen.",
+        "answer": [
+          "Si tu travailles, tu réussiras ton examen."
+        ],
+        "en": "If you work, you'll pass your exam.",
+        "note": "The si clause stays in the present; the result goes into the futur simple."
+      },
+      {
+        "prompt": "Elle a le temps. Elle vient avec nous.",
+        "answer": [
+          "Si elle a le temps, elle viendra avec nous."
+        ],
+        "en": "If she has time, she'll come with us.",
+        "note": "Si stays whole before elle; venir has the futur stem viendr-."
+      },
+      {
+        "prompt": "Ils ratent le bus. Ils prennent un taxi.",
+        "answer": [
+          "S'ils ratent le bus, ils prendront un taxi."
+        ],
+        "en": "If they miss the bus, they'll take a taxi.",
+        "note": "Si becomes s' before ils; the result goes into the futur simple."
+      },
+      {
+        "prompt": "On part tôt. On évite les bouchons.",
+        "answer": [
+          "Si on part tôt, on évitera les bouchons."
+        ],
+        "en": "If we leave early, we'll avoid the traffic jams.",
+        "note": "Si stays whole before on; the result goes into the futur simple."
+      },
+      {
+        "prompt": "Vous êtes d'accord. Nous signons le contrat.",
+        "answer": [
+          "Si vous êtes d'accord, nous signerons le contrat."
+        ],
+        "en": "If you agree, we'll sign the contract.",
+        "note": "The si clause stays in the present; the result goes into the futur simple."
+      },
+      {
+        "prompt": "Il y a du soleil. Je fais une promenade.",
+        "answer": [
+          "S'il y a du soleil, je ferai une promenade."
+        ],
+        "en": "If it's sunny, I'll go for a walk.",
+        "note": "Si becomes s' before il; faire has the futur stem fer-."
+      },
+      {
+        "prompt": "Tu m'aides. Je finis plus vite.",
+        "answer": [
+          "Si tu m'aides, je finirai plus vite."
+        ],
+        "en": "If you help me, I'll finish faster.",
+        "note": "The si clause stays in the present; the result goes into the futur simple."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Si tu viendras demain, nous irons au parc.",
+        "answer": [
+          "Si tu viens demain, nous irons au parc."
+        ],
+        "en": "If you come tomorrow, we'll go to the park.",
+        "note": "Never use the futur simple after si: the si clause takes the present."
+      },
+      {
+        "prompt": "Si il pleut, je prends mon parapluie.",
+        "answer": [
+          "S'il pleut, je prends mon parapluie."
+        ],
+        "en": "If it rains, I take my umbrella.",
+        "note": "Si becomes s' before il."
+      },
+      {
+        "prompt": "S'elle est libre, elle viendra.",
+        "answer": [
+          "Si elle est libre, elle viendra."
+        ],
+        "en": "If she's free, she'll come.",
+        "note": "Si only elides before il and ils, never before elle."
+      },
+      {
+        "prompt": "Si nous aurons le temps, nous visiterons le musée.",
+        "answer": [
+          "Si nous avons le temps, nous visiterons le musée."
+        ],
+        "en": "If we have time, we'll visit the museum.",
+        "note": "Never use the futur simple after si: the si clause takes the present."
+      },
+      {
+        "prompt": "Si tu es malade, restes au lit.",
+        "answer": [
+          "Si tu es malade, reste au lit."
+        ],
+        "en": "If you're ill, stay in bed.",
+        "note": "The tu imperative of an -er verb has no final s."
+      },
+      {
+        "prompt": "Même si il fait froid, je sors.",
+        "answer": [
+          "Même s'il fait froid, je sors."
+        ],
+        "en": "Even if it's cold, I'm going out.",
+        "note": "After même too, si becomes s' before il."
+      },
+      {
+        "prompt": "S'ils seront fatigués, ils se coucheront tôt.",
+        "answer": [
+          "S'ils sont fatigués, ils se coucheront tôt."
+        ],
+        "en": "If they're tired, they'll go to bed early.",
+        "note": "Never use the futur simple after si: the si clause takes the present."
+      },
+      {
+        "prompt": "Si vous allez à Rome, vous verriez le Colisée.",
+        "answer": [
+          "Si vous allez à Rome, vous verrez le Colisée.",
+          "Si vous allez à Rome, vous allez voir le Colisée."
+        ],
+        "en": "If you go to Rome, you'll see the Colosseum.",
+        "note": "Si + présent goes with the present, the future or an imperative, not the conditional."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "If it rains, we will stay at home.",
+        "answer": [
+          "S'il pleut, nous resterons à la maison.",
+          "S'il pleut, on restera à la maison.",
+          "Nous resterons à la maison s'il pleut.",
+          "On restera à la maison s'il pleut.",
+          "S'il pleut, nous resterons chez nous.",
+          "S'il pleut, on restera chez nous."
+        ],
+        "note": "Si + présent, then futur simple; si becomes s' before il."
+      },
+      {
+        "prompt": "If you are hungry, eat an apple.",
+        "answer": [
+          "Si tu as faim, mange une pomme.",
+          "Si vous avez faim, mangez une pomme."
+        ],
+        "note": "Si + présent, then an imperative; to be hungry is avoir faim."
+      },
+      {
+        "prompt": "If she calls, I will answer.",
+        "answer": [
+          "Si elle appelle, je répondrai.",
+          "Si elle téléphone, je répondrai.",
+          "Je répondrai si elle appelle.",
+          "Je répondrai si elle téléphone."
+        ],
+        "note": "Si stays whole before elle, and the si clause takes the present."
+      },
+      {
+        "prompt": "I'll come if I have time.",
+        "answer": [
+          "Je viendrai si j'ai le temps.",
+          "Si j'ai le temps, je viendrai."
+        ],
+        "note": "The si clause takes the present, even when it comes second."
+      },
+      {
+        "prompt": "Even if it's difficult, I will continue.",
+        "answer": [
+          "Même si c'est difficile, je continuerai.",
+          "Je continuerai même si c'est difficile."
+        ],
+        "note": "Même si (even if) takes the present, like si."
+      },
+      {
+        "prompt": "If they arrive late, they will miss the train.",
+        "answer": [
+          "S'ils arrivent en retard, ils rateront le train.",
+          "S'ils arrivent en retard, ils manqueront le train.",
+          "Si elles arrivent en retard, elles rateront le train.",
+          "Si elles arrivent en retard, elles manqueront le train."
+        ],
+        "note": "Si becomes s' before ils, but not before elles."
+      },
+      {
+        "prompt": "If you want, we can go to the cinema.",
+        "answer": [
+          "Si tu veux, on peut aller au cinéma.",
+          "Si tu veux, nous pouvons aller au cinéma.",
+          "Si vous voulez, on peut aller au cinéma.",
+          "Si vous voulez, nous pouvons aller au cinéma."
+        ],
+        "note": "Si + présent can be followed by another present."
+      },
+      {
+        "prompt": "If he is ill, he won't come.",
+        "answer": [
+          "S'il est malade, il ne viendra pas.",
+          "Il ne viendra pas s'il est malade."
+        ],
+        "note": "Si + présent, then futur simple with ne ... pas around it."
+      }
+    ]
+  }
+]

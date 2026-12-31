@@ -1,0 +1,659 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the subjonctif présent.",
+    "items": [
+      {
+        "prompt": "Il faut que tu ___ tes devoirs ce soir. (finir, subjonctif)",
+        "answer": [
+          "finisses"
+        ],
+        "en": "You have to finish your homework tonight.",
+        "note": "Subjonctif: ils stem (ils finissent → finiss-) plus -es with tu."
+      },
+      {
+        "prompt": "Il faut que nous ___ à l'heure demain matin. (être, subjonctif)",
+        "answer": [
+          "soyons"
+        ],
+        "en": "We have to be on time tomorrow morning.",
+        "note": "Être is irregular in the subjonctif: que nous soyons, with no i after the y."
+      },
+      {
+        "prompt": "Il est important que vous ___ ce document. (lire, subjonctif)",
+        "answer": [
+          "lisiez"
+        ],
+        "en": "It's important that you read this document.",
+        "note": "Lire: ils lisent → lis-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Il faut que j'___ à la banque cet après-midi. (aller, subjonctif)",
+        "answer": [
+          "aille"
+        ],
+        "en": "I have to go to the bank this afternoon.",
+        "note": "Aller is irregular: que j'aille, but que nous allions."
+      },
+      {
+        "prompt": "Il est nécessaire qu'elle ___ un passeport valide. (avoir, subjonctif)",
+        "answer": [
+          "ait"
+        ],
+        "en": "She needs to have a valid passport.",
+        "note": "Avoir is irregular in the subjonctif; the il/elle form ends in -t."
+      },
+      {
+        "prompt": "Il faut qu'ils ___ attention en traversant. (faire, subjonctif)",
+        "answer": [
+          "fassent"
+        ],
+        "en": "They have to be careful when crossing.",
+        "note": "Faire has the irregular subjonctif stem fass-."
+      },
+      {
+        "prompt": "Il faut que tu ___ beaucoup d'eau quand il fait chaud. (boire, subjonctif)",
+        "answer": [
+          "boives"
+        ],
+        "en": "You have to drink lots of water when it's hot.",
+        "note": "Boire has two stems: boiv- (from ils boivent) for tu, buv- only for nous and vous."
+      },
+      {
+        "prompt": "Il est important que vous ___ à la réunion de lundi. (venir, subjonctif)",
+        "answer": [
+          "veniez"
+        ],
+        "en": "It's important that you come to Monday's meeting.",
+        "note": "Venir: nous and vous use the nous stem ven-; the others use vienn-."
+      },
+      {
+        "prompt": "Il faut que je ___ le bus de huit heures. (prendre, subjonctif)",
+        "answer": [
+          "prenne"
+        ],
+        "en": "I have to catch the eight o'clock bus.",
+        "note": "Prendre: ils prennent → prenn- with a double n for je."
+      },
+      {
+        "prompt": "Il est important que tout le monde ___ s'exprimer. (pouvoir, subjonctif)",
+        "answer": [
+          "puisse"
+        ],
+        "en": "It's important that everyone can speak up.",
+        "note": "Pouvoir has the irregular subjonctif stem puiss-."
+      },
+      {
+        "prompt": "Il faut que vous ___ toute la vérité. (savoir, subjonctif)",
+        "answer": [
+          "sachiez"
+        ],
+        "en": "You have to know the whole truth.",
+        "note": "Savoir has the irregular subjonctif stem sach-."
+      },
+      {
+        "prompt": "Il faut qu'il ___ son loyer avant le 5. (payer, subjonctif)",
+        "answer": [
+          "paie",
+          "paye"
+        ],
+        "en": "He has to pay his rent before the 5th.",
+        "note": "Payer: ils paient → pai- (or pay-); the il form ends in -e."
+      },
+      {
+        "prompt": "Il est nécessaire que les candidats ___ un dossier complet. (envoyer, subjonctif)",
+        "answer": [
+          "envoient"
+        ],
+        "en": "The candidates need to send a complete file.",
+        "note": "Envoyer: ils envoient → envoi-, plus -ent."
+      },
+      {
+        "prompt": "Il faut que nous ___ nos billets en ligne. (acheter, subjonctif)",
+        "answer": [
+          "achetions"
+        ],
+        "en": "We have to buy our tickets online.",
+        "note": "Acheter: nous and vous use the nous stem achet-, with no accent."
+      },
+      {
+        "prompt": "Il faut que tu ___ ta mère ce soir. (appeler, subjonctif)",
+        "answer": [
+          "appelles"
+        ],
+        "en": "You have to call your mother tonight.",
+        "note": "Appeler: ils appellent → appell-, with a double l for tu."
+      },
+      {
+        "prompt": "Il est important qu'elles ___ au moins huit heures. (dormir, subjonctif)",
+        "answer": [
+          "dorment"
+        ],
+        "en": "It's important that they sleep at least eight hours.",
+        "note": "Dormir: ils dorment → dorm-, plus -ent."
+      },
+      {
+        "prompt": "Il faut que je ___ un manteau, il fait froid. (mettre, subjonctif)",
+        "answer": [
+          "mette"
+        ],
+        "en": "I need to put a coat on, it's cold.",
+        "note": "Mettre: ils mettent → mett-, plus -e with je."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the subjonctif form.",
+    "items": [
+      {
+        "prompt": "Il faut que tu ___ patient avec ton petit frère.",
+        "options": [
+          "es",
+          "sois",
+          "soit"
+        ],
+        "answer": [
+          "sois"
+        ],
+        "en": "You have to be patient with your little brother.",
+        "note": "Il faut que takes the subjonctif; être gives que tu sois."
+      },
+      {
+        "prompt": "Il est important que nous ___ le temps de discuter.",
+        "options": [
+          "ayons",
+          "avons",
+          "aient"
+        ],
+        "answer": [
+          "ayons"
+        ],
+        "en": "It's important that we have time to talk.",
+        "note": "Avoir is irregular in the subjonctif: que nous ayons."
+      },
+      {
+        "prompt": "Il faut que j'___ au supermarché avant midi.",
+        "options": [
+          "vais",
+          "aille",
+          "ailles"
+        ],
+        "answer": [
+          "aille"
+        ],
+        "en": "I have to go to the supermarket before noon.",
+        "note": "Aller has the subjonctif stem aill- for je, tu, il and ils; je takes -e."
+      },
+      {
+        "prompt": "Il faut que vous ___ un effort.",
+        "options": [
+          "faites",
+          "fassiez",
+          "fassent"
+        ],
+        "answer": [
+          "fassiez"
+        ],
+        "en": "You have to make an effort.",
+        "note": "Faire has the subjonctif stem fass-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Il est nécessaire qu'ils ___ ce médicament trois fois par jour.",
+        "options": [
+          "prennent",
+          "prenent",
+          "prenions"
+        ],
+        "answer": [
+          "prennent"
+        ],
+        "en": "They need to take this medicine three times a day.",
+        "note": "Prendre: ils prennent → prenn-, with a double n."
+      },
+      {
+        "prompt": "Il faut que nous ___ moins de café.",
+        "options": [
+          "buvions",
+          "boivions",
+          "boivons"
+        ],
+        "answer": [
+          "buvions"
+        ],
+        "en": "We have to drink less coffee.",
+        "note": "Nous and vous use the nous stem: nous buvons → buv-."
+      },
+      {
+        "prompt": "Il faut qu'elle ___ son permis cette année.",
+        "options": [
+          "obtienne",
+          "obtient",
+          "obtiennes"
+        ],
+        "answer": [
+          "obtienne"
+        ],
+        "en": "She has to get her driving licence this year.",
+        "note": "Obtenir works like venir: ils obtiennent → obtienn-, plus -e."
+      },
+      {
+        "prompt": "Il est important que tu ___ ce que tu veux.",
+        "options": [
+          "saches",
+          "sais",
+          "sache"
+        ],
+        "answer": [
+          "saches"
+        ],
+        "en": "It's important that you know what you want.",
+        "note": "Savoir has the irregular stem sach-; tu takes -es."
+      },
+      {
+        "prompt": "Il faut que tu ___ ma lettre avant vendredi.",
+        "options": [
+          "reçoives",
+          "reçois",
+          "recevions"
+        ],
+        "answer": [
+          "reçoives"
+        ],
+        "en": "You must get my letter before Friday.",
+        "note": "Recevoir: ils reçoivent → reçoiv- for tu; nous and vous use recev-."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the subjonctif présent.",
+    "items": [
+      {
+        "prompt": "Il faut que vous (partir) ___ avant midi.",
+        "answer": [
+          "partiez"
+        ],
+        "en": "You have to leave before noon.",
+        "note": "Partir: ils partent → part-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Il est important qu'elle (dire) ___ la vérité à ses parents.",
+        "answer": [
+          "dise"
+        ],
+        "en": "It's important that she tells her parents the truth.",
+        "note": "Dire: ils disent → dis-, plus -e."
+      },
+      {
+        "prompt": "Il faut que tu (écrire) ___ à ton propriétaire.",
+        "answer": [
+          "écrives"
+        ],
+        "en": "You have to write to your landlord.",
+        "note": "Écrire: ils écrivent → écriv-, plus -es with tu."
+      },
+      {
+        "prompt": "Il est nécessaire que nous (voir) ___ un médecin.",
+        "answer": [
+          "voyions"
+        ],
+        "en": "We need to see a doctor.",
+        "note": "Voir: nous voyons → voy-, then -ions, so there is a y and an i."
+      },
+      {
+        "prompt": "Il faut que les enfants (se coucher) ___ tôt ce soir.",
+        "answer": [
+          "se couchent"
+        ],
+        "en": "The children have to go to bed early tonight.",
+        "note": "Reflexive verbs keep their pronoun; ils se couchent → couch- plus -ent."
+      },
+      {
+        "prompt": "Il faut que vous (avoir) ___ confiance en vous.",
+        "answer": [
+          "ayez"
+        ],
+        "en": "You have to have confidence in yourself.",
+        "note": "Avoir is irregular in the subjonctif: que vous ayez, with no i after the y."
+      },
+      {
+        "prompt": "Il est important que tu (connaître) ___ tes droits.",
+        "answer": [
+          "connaisses"
+        ],
+        "en": "It's important that you know your rights.",
+        "note": "Connaître: ils connaissent → connaiss-, plus -es."
+      },
+      {
+        "prompt": "Il faut que nous (aller) ___ à la mairie.",
+        "answer": [
+          "allions"
+        ],
+        "en": "We have to go to the town hall.",
+        "note": "Aller: nous and vous use all-; the other persons use aill-."
+      },
+      {
+        "prompt": "Il ne faut pas que tu (être) ___ en retard au rendez-vous.",
+        "answer": [
+          "sois"
+        ],
+        "en": "You mustn't be late for the appointment.",
+        "note": "Il ne faut pas que (must not) also takes the subjonctif."
+      },
+      {
+        "prompt": "Il est important qu'on (comprendre) ___ les règles du jeu.",
+        "answer": [
+          "comprenne"
+        ],
+        "en": "It's important that we understand the rules of the game.",
+        "note": "Comprendre works like prendre: ils comprennent → comprenn-."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with il faut que + subjonctif.",
+    "items": [
+      {
+        "prompt": "Tu dois prendre tes médicaments.",
+        "answer": [
+          "Il faut que tu prennes tes médicaments."
+        ],
+        "en": "You have to take your medicine.",
+        "note": "Devoir + infinitive becomes il faut que + subjonctif: prendre → prenn-."
+      },
+      {
+        "prompt": "Nous devons être prudents sur la route.",
+        "answer": [
+          "Il faut que nous soyons prudents sur la route."
+        ],
+        "en": "We have to be careful on the road.",
+        "note": "Être is irregular in the subjonctif: que nous soyons."
+      },
+      {
+        "prompt": "Vous devez remplir ce formulaire.",
+        "answer": [
+          "Il faut que vous remplissiez ce formulaire."
+        ],
+        "en": "You have to fill in this form.",
+        "note": "Remplir: ils remplissent → rempliss-, plus -iez."
+      },
+      {
+        "prompt": "Je dois faire la vaisselle ce soir.",
+        "answer": [
+          "Il faut que je fasse la vaisselle ce soir."
+        ],
+        "en": "I have to do the washing-up tonight.",
+        "note": "Faire has the irregular subjonctif stem fass-."
+      },
+      {
+        "prompt": "Elle doit aller chez le dentiste.",
+        "answer": [
+          "Il faut qu'elle aille chez le dentiste."
+        ],
+        "en": "She has to go to the dentist's.",
+        "note": "Que becomes qu' before elle; aller gives aille."
+      },
+      {
+        "prompt": "Ils doivent avoir leurs papiers sur eux.",
+        "answer": [
+          "Il faut qu'ils aient leurs papiers sur eux."
+        ],
+        "en": "They have to have their papers on them.",
+        "note": "Avoir is irregular: qu'ils aient."
+      },
+      {
+        "prompt": "Tu dois savoir nager avant les vacances.",
+        "answer": [
+          "Il faut que tu saches nager avant les vacances."
+        ],
+        "en": "You have to know how to swim before the holidays.",
+        "note": "Savoir has the irregular subjonctif stem sach-."
+      },
+      {
+        "prompt": "On doit boire beaucoup d'eau en été.",
+        "answer": [
+          "Il faut qu'on boive beaucoup d'eau en été."
+        ],
+        "en": "We have to drink lots of water in summer.",
+        "note": "Boire uses the ils stem boiv- for on."
+      },
+      {
+        "prompt": "Nous devons recevoir une réponse avant vendredi.",
+        "answer": [
+          "Il faut que nous recevions une réponse avant vendredi."
+        ],
+        "en": "We have to get an answer before Friday.",
+        "note": "Recevoir: nous and vous use the nous stem recev-."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il faut que tu fais attention.",
+        "answer": [
+          "Il faut que tu fasses attention."
+        ],
+        "en": "You have to be careful.",
+        "note": "Il faut que takes the subjonctif, not the présent; faire becomes fass-."
+      },
+      {
+        "prompt": "Il est important que vous êtes là à neuf heures.",
+        "answer": [
+          "Il est important que vous soyez là à neuf heures."
+        ],
+        "en": "It's important that you're there at nine.",
+        "note": "Il est important que takes the subjonctif: être becomes soyez."
+      },
+      {
+        "prompt": "Il faut que nous allons à la poste.",
+        "answer": [
+          "Il faut que nous allions à la poste."
+        ],
+        "en": "We have to go to the post office.",
+        "note": "The subjonctif ending for nous is -ions."
+      },
+      {
+        "prompt": "Il faut que je peux partir plus tôt.",
+        "answer": [
+          "Il faut que je puisse partir plus tôt."
+        ],
+        "en": "I need to be able to leave earlier.",
+        "note": "Pouvoir has the irregular subjonctif stem puiss-."
+      },
+      {
+        "prompt": "Il est nécessaire qu'il a un visa.",
+        "answer": [
+          "Il est nécessaire qu'il ait un visa."
+        ],
+        "en": "He needs to have a visa.",
+        "note": "Avoir in the subjonctif is ait for il and elle."
+      },
+      {
+        "prompt": "Il faut que vous prenniez le train de six heures.",
+        "answer": [
+          "Il faut que vous preniez le train de six heures."
+        ],
+        "en": "You have to take the six o'clock train.",
+        "note": "Nous and vous use the nous stem pren-, with one n."
+      },
+      {
+        "prompt": "Il faut que nous boivions plus d'eau.",
+        "answer": [
+          "Il faut que nous buvions plus d'eau."
+        ],
+        "en": "We have to drink more water.",
+        "note": "Boire: nous and vous use the nous stem buv-."
+      },
+      {
+        "prompt": "Il faut que tu viens me voir ce week-end.",
+        "answer": [
+          "Il faut que tu viennes me voir ce week-end."
+        ],
+        "en": "You have to come and see me this weekend.",
+        "note": "Venir in the subjonctif uses the ils stem vienn- for tu."
+      },
+      {
+        "prompt": "Il est important qu'elles savent la vérité.",
+        "answer": [
+          "Il est important qu'elles sachent la vérité."
+        ],
+        "en": "It's important that they know the truth.",
+        "note": "Savoir has the irregular subjonctif stem sach-."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 3,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "que / partes / il / tu / faut / suite / tout / de",
+        "options": [
+          "que",
+          "partes",
+          "il",
+          "tu",
+          "faut",
+          "suite",
+          "tout",
+          "de"
+        ],
+        "answer": [
+          "Il faut que tu partes tout de suite."
+        ],
+        "en": "You have to leave straight away.",
+        "note": "Il faut que is followed by a subject and a subjonctif verb."
+      },
+      {
+        "prompt": "soyez / est / à / il / que / l'heure / important / vous",
+        "options": [
+          "soyez",
+          "est",
+          "à",
+          "il",
+          "que",
+          "l'heure",
+          "important",
+          "vous"
+        ],
+        "answer": [
+          "Il est important que vous soyez à l'heure."
+        ],
+        "en": "It's important that you're on time.",
+        "note": "Il est important que + subject + subjonctif."
+      },
+      {
+        "prompt": "courses / il / fassions / les / que / faut / nous",
+        "options": [
+          "courses",
+          "il",
+          "fassions",
+          "les",
+          "que",
+          "faut",
+          "nous"
+        ],
+        "answer": [
+          "Il faut que nous fassions les courses."
+        ],
+        "en": "We have to do the shopping.",
+        "note": "The subjonctif verb comes after que and its subject."
+      },
+      {
+        "prompt": "qu'elle / visa / il / ait / nécessaire / un / est",
+        "options": [
+          "qu'elle",
+          "visa",
+          "il",
+          "ait",
+          "nécessaire",
+          "un",
+          "est"
+        ],
+        "answer": [
+          "Il est nécessaire qu'elle ait un visa."
+        ],
+        "en": "She needs to have a visa.",
+        "note": "Il est nécessaire que + subjonctif; que becomes qu' before elle."
+      },
+      {
+        "prompt": "vérité / je / faut / la / sache / que / il",
+        "options": [
+          "vérité",
+          "je",
+          "faut",
+          "la",
+          "sache",
+          "que",
+          "il"
+        ],
+        "answer": [
+          "Il faut que je sache la vérité."
+        ],
+        "en": "I have to know the truth.",
+        "note": "Savoir in the subjonctif is sache with je."
+      },
+      {
+        "prompt": "pas / tu / ne / sois / faut / il / que / triste",
+        "options": [
+          "pas",
+          "tu",
+          "ne",
+          "sois",
+          "faut",
+          "il",
+          "que",
+          "triste"
+        ],
+        "answer": [
+          "Il ne faut pas que tu sois triste."
+        ],
+        "en": "You mustn't be sad.",
+        "note": "Ne ... pas goes around faut; the subjonctif follows que."
+      },
+      {
+        "prompt": "demain / puissent / il / venir / qu'ils / faut",
+        "options": [
+          "demain",
+          "puissent",
+          "il",
+          "venir",
+          "qu'ils",
+          "faut"
+        ],
+        "answer": [
+          "Il faut qu'ils puissent venir demain."
+        ],
+        "en": "They need to be able to come tomorrow.",
+        "note": "Pouvoir in the subjonctif is puissent with ils."
+      },
+      {
+        "prompt": "aille / important / qu'on / est / voter / il",
+        "options": [
+          "aille",
+          "important",
+          "qu'on",
+          "est",
+          "voter",
+          "il"
+        ],
+        "answer": [
+          "Il est important qu'on aille voter."
+        ],
+        "en": "It's important that we go and vote.",
+        "note": "Aller in the subjonctif is aille with on."
+      }
+    ]
+  }
+]

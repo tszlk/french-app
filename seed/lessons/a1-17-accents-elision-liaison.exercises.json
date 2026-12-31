@@ -1,0 +1,577 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the word in brackets, elided or with its accent if needed.",
+    "items": [
+      {
+        "prompt": "___ ami de Paul est là. (le)",
+        "answer": [
+          "L'"
+        ],
+        "en": "Paul's friend is here.",
+        "note": "Le and la become l' before a vowel."
+      },
+      {
+        "prompt": "___ école est fermée aujourd'hui. (la)",
+        "answer": [
+          "L'"
+        ],
+        "en": "The school is closed today.",
+        "note": "Le and la become l' before a vowel."
+      },
+      {
+        "prompt": "___ hôtel est près de la gare. (le)",
+        "answer": [
+          "L'"
+        ],
+        "en": "The hotel is near the station.",
+        "note": "Le and la become l' before a silent h too."
+      },
+      {
+        "prompt": "___ hamburger est froid. (le)",
+        "answer": [
+          "Le"
+        ],
+        "en": "The hamburger is cold.",
+        "note": "A few words start with an h aspiré, which blocks elision."
+      },
+      {
+        "prompt": "Il ___ aime pas le lait. (ne)",
+        "answer": [
+          "n'"
+        ],
+        "en": "He doesn't like milk.",
+        "note": "Ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Je pense ___ il est malade. (que)",
+        "answer": [
+          "qu'"
+        ],
+        "en": "I think he is ill.",
+        "note": "Que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "Je ne sais pas ___ il vient. (si)",
+        "answer": [
+          "s'"
+        ],
+        "en": "I don't know if he's coming.",
+        "note": "Si becomes s' only before il and ils."
+      },
+      {
+        "prompt": "Je ne sais pas ___ elle vient. (si)",
+        "answer": [
+          "si"
+        ],
+        "en": "I don't know if she's coming.",
+        "note": "Si becomes s' only before il and ils, never before elle."
+      },
+      {
+        "prompt": "Un verre ___ eau, s'il vous plaît. (de)",
+        "answer": [
+          "d'"
+        ],
+        "en": "A glass of water, please.",
+        "note": "De becomes d' before a vowel."
+      },
+      {
+        "prompt": "Mon voisin ___ appelle Marc. (se)",
+        "answer": [
+          "s'"
+        ],
+        "en": "My neighbour is called Marc.",
+        "note": "Se becomes s' before a vowel."
+      },
+      {
+        "prompt": "Tu ___ aimes ? (me)",
+        "answer": [
+          "m'"
+        ],
+        "en": "Do you love me?",
+        "note": "Me becomes m' before a vowel."
+      },
+      {
+        "prompt": "C'est la sœur ___ Anne. (de)",
+        "answer": [
+          "d'"
+        ],
+        "en": "It's Anne's sister.",
+        "note": "De becomes d' before a vowel, names included."
+      },
+      {
+        "prompt": "Elle va ___ la plage. (to: a or à?)",
+        "answer": [
+          "à"
+        ],
+        "en": "She's going to the beach.",
+        "note": "The preposition à (to, at) has a grave accent; a without accent is the verb avoir."
+      },
+      {
+        "prompt": "Tu préfères le thé ___ le café ? (or: ou or où?)",
+        "answer": [
+          "ou"
+        ],
+        "en": "Do you prefer tea or coffee?",
+        "note": "Ou without an accent means or; où with an accent means where."
+      },
+      {
+        "prompt": "Tu habites ___ ? (where: ou or où?)",
+        "answer": [
+          "où"
+        ],
+        "en": "Where do you live?",
+        "note": "Où with a grave accent means where."
+      },
+      {
+        "prompt": "Ton père est ___ ? (there: la or là?)",
+        "answer": [
+          "là"
+        ],
+        "en": "Is your father there?",
+        "note": "Là with a grave accent means there; la is the article."
+      },
+      {
+        "prompt": "Le ___ joue dans le parc. (garcon, add the missing mark)",
+        "answer": [
+          "garçon"
+        ],
+        "en": "The boy is playing in the park.",
+        "note": "Before a, o and u, a c needs a cedilla to sound like s."
+      },
+      {
+        "prompt": "Mon ___ habite à Lyon. (frere, add the accent)",
+        "answer": [
+          "frère"
+        ],
+        "en": "My brother lives in Lyon.",
+        "note": "The open \"eh\" sound before a final consonant + e is written è."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Is there a liaison between the two words?",
+    "items": [
+      {
+        "prompt": "Liaison or no liaison? les amis",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "liaison"
+        ],
+        "en": "the friends",
+        "note": "Liaison is compulsory between a determiner and a noun starting with a vowel."
+      },
+      {
+        "prompt": "Liaison or no liaison? les héros",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "no liaison"
+        ],
+        "en": "the heroes",
+        "note": "There is no liaison before an h aspiré."
+      },
+      {
+        "prompt": "Liaison or no liaison? vous avez",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "liaison"
+        ],
+        "en": "you have",
+        "note": "Liaison is compulsory between a subject pronoun and its verb."
+      },
+      {
+        "prompt": "Liaison or no liaison? et un café",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "no liaison"
+        ],
+        "en": "and a coffee",
+        "note": "There is never a liaison after et."
+      },
+      {
+        "prompt": "Liaison or no liaison? ils ont",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "liaison"
+        ],
+        "en": "they have",
+        "note": "Liaison is compulsory between a subject pronoun and its verb, with a z sound."
+      },
+      {
+        "prompt": "Liaison or no liaison? les hamburgers",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "no liaison"
+        ],
+        "en": "the hamburgers",
+        "note": "There is no liaison before an h aspiré."
+      },
+      {
+        "prompt": "Liaison or no liaison? un enfant",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "liaison"
+        ],
+        "en": "a child",
+        "note": "Liaison is compulsory after un before a vowel, with an n sound."
+      },
+      {
+        "prompt": "Liaison or no liaison? les hôtels",
+        "options": [
+          "liaison",
+          "no liaison"
+        ],
+        "answer": [
+          "liaison"
+        ],
+        "en": "the hotels",
+        "note": "A silent h behaves like a vowel, so the liaison is made."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two words, eliding where needed.",
+    "items": [
+      {
+        "prompt": "le + avion",
+        "answer": [
+          "l'avion"
+        ],
+        "en": "the plane",
+        "note": "Le becomes l' before a vowel."
+      },
+      {
+        "prompt": "la + heure",
+        "answer": [
+          "l'heure"
+        ],
+        "en": "the time",
+        "note": "La becomes l' before a silent h."
+      },
+      {
+        "prompt": "le + héros",
+        "answer": [
+          "le héros"
+        ],
+        "en": "the hero",
+        "note": "An h aspiré blocks elision."
+      },
+      {
+        "prompt": "je + écoute",
+        "answer": [
+          "j'écoute"
+        ],
+        "en": "I'm listening",
+        "note": "Je becomes j' before a vowel."
+      },
+      {
+        "prompt": "de + eau",
+        "answer": [
+          "d'eau"
+        ],
+        "en": "of water",
+        "note": "De becomes d' before a vowel."
+      },
+      {
+        "prompt": "que + elle",
+        "answer": [
+          "qu'elle"
+        ],
+        "en": "that she",
+        "note": "Que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "si + il",
+        "answer": [
+          "s'il"
+        ],
+        "en": "if he",
+        "note": "Si becomes s' before il and ils."
+      },
+      {
+        "prompt": "si + elle",
+        "answer": [
+          "si elle"
+        ],
+        "en": "if she",
+        "note": "Si becomes s' only before il and ils."
+      },
+      {
+        "prompt": "la + histoire",
+        "answer": [
+          "l'histoire"
+        ],
+        "en": "the story",
+        "note": "La becomes l' before a silent h."
+      },
+      {
+        "prompt": "ce + est",
+        "answer": [
+          "c'est"
+        ],
+        "en": "it is",
+        "note": "Ce becomes c' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 2,
+    "instruction": "Each sentence has one elision mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le ami de Julie est sympa.",
+        "answer": [
+          "L'ami de Julie est sympa."
+        ],
+        "en": "Julie's friend is nice.",
+        "note": "Le and la become l' before a vowel."
+      },
+      {
+        "prompt": "Elle ne a pas de chat.",
+        "answer": [
+          "Elle n'a pas de chat."
+        ],
+        "en": "She doesn't have a cat.",
+        "note": "Ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Si il pleut, je reste à la maison.",
+        "answer": [
+          "S'il pleut, je reste à la maison."
+        ],
+        "en": "If it rains, I'm staying at home.",
+        "note": "Si becomes s' before il and ils."
+      },
+      {
+        "prompt": "S'elle vient, on mange ensemble.",
+        "answer": [
+          "Si elle vient, on mange ensemble."
+        ],
+        "en": "If she comes, we'll eat together.",
+        "note": "Si becomes s' only before il and ils."
+      },
+      {
+        "prompt": "L'hamburger est délicieux.",
+        "answer": [
+          "Le hamburger est délicieux."
+        ],
+        "en": "The hamburger is delicious.",
+        "note": "An h aspiré blocks elision."
+      },
+      {
+        "prompt": "Je pense que il est là.",
+        "answer": [
+          "Je pense qu'il est là."
+        ],
+        "en": "I think he's here.",
+        "note": "Que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "La hôtel est cher.",
+        "answer": [
+          "L'hôtel est cher."
+        ],
+        "en": "The hotel is expensive.",
+        "note": "Le and la become l' before a silent h."
+      },
+      {
+        "prompt": "Un kilo de oranges, s'il vous plaît.",
+        "answer": [
+          "Un kilo d'oranges, s'il vous plaît."
+        ],
+        "en": "A kilo of oranges, please.",
+        "note": "De becomes d' before a vowel."
+      },
+      {
+        "prompt": "Je me appelle Sophie.",
+        "answer": [
+          "Je m'appelle Sophie."
+        ],
+        "en": "My name is Sophie.",
+        "note": "Me becomes m' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one missing accent or cedilla. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Mon pere est médecin.",
+        "answer": [
+          "Mon père est médecin."
+        ],
+        "en": "My father is a doctor.",
+        "note": "The open \"eh\" sound before a final consonant + e is written è."
+      },
+      {
+        "prompt": "Il parle francais.",
+        "answer": [
+          "Il parle français."
+        ],
+        "en": "He speaks French.",
+        "note": "Before a, o and u, a c needs a cedilla to sound like s."
+      },
+      {
+        "prompt": "Ma mère est a la maison.",
+        "answer": [
+          "Ma mère est à la maison."
+        ],
+        "en": "My mother is at home.",
+        "note": "The preposition à has a grave accent; a without accent is the verb avoir."
+      },
+      {
+        "prompt": "Tu vas ou ce soir ?",
+        "answer": [
+          "Tu vas où ce soir ?"
+        ],
+        "en": "Where are you going tonight?",
+        "note": "Où meaning where has a grave accent."
+      },
+      {
+        "prompt": "Nous allons au cafe.",
+        "answer": [
+          "Nous allons au café."
+        ],
+        "en": "We're going to the café.",
+        "note": "A final \"ay\" sound is written é."
+      },
+      {
+        "prompt": "Ce garcon est mon cousin.",
+        "answer": [
+          "Ce garçon est mon cousin."
+        ],
+        "en": "This boy is my cousin.",
+        "note": "Before a, o and u, a c needs a cedilla to sound like s."
+      },
+      {
+        "prompt": "C'est une fete pour Noël.",
+        "answer": [
+          "C'est une fête pour Noël."
+        ],
+        "en": "It's a party for Christmas.",
+        "note": "Fête is written with a circumflex: ê."
+      },
+      {
+        "prompt": "Il est tres content.",
+        "answer": [
+          "Il est très content."
+        ],
+        "en": "He's very happy.",
+        "note": "Très is written with a grave accent."
+      },
+      {
+        "prompt": "La lecon commence à neuf heures.",
+        "answer": [
+          "La leçon commence à neuf heures."
+        ],
+        "en": "The lesson starts at nine o'clock.",
+        "note": "Before a, o and u, a c needs a cedilla to sound like s."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Watch the elisions and accents.",
+    "items": [
+      {
+        "prompt": "My name is Sophie.",
+        "answer": [
+          "Je m'appelle Sophie."
+        ],
+        "note": "Me becomes m' before a vowel."
+      },
+      {
+        "prompt": "The plane is late.",
+        "answer": [
+          "L'avion est en retard.",
+          "L'avion a du retard."
+        ],
+        "note": "Le becomes l' before a vowel."
+      },
+      {
+        "prompt": "If he's hungry, he eats.",
+        "answer": [
+          "S'il a faim, il mange."
+        ],
+        "note": "Si becomes s' before il and ils."
+      },
+      {
+        "prompt": "If she's hungry, she eats.",
+        "answer": [
+          "Si elle a faim, elle mange."
+        ],
+        "note": "Si becomes s' only before il and ils."
+      },
+      {
+        "prompt": "She isn't here.",
+        "answer": [
+          "Elle n'est pas là.",
+          "Elle n'est pas ici."
+        ],
+        "note": "Ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "A bottle of water, please.",
+        "answer": [
+          "Une bouteille d'eau, s'il vous plaît.",
+          "Une bouteille d'eau, s'il te plaît."
+        ],
+        "note": "De becomes d' before a vowel."
+      },
+      {
+        "prompt": "I think he's French.",
+        "answer": [
+          "Je pense qu'il est français.",
+          "Je crois qu'il est français."
+        ],
+        "note": "Que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "Where is the school?",
+        "answer": [
+          "Où est l'école ?",
+          "L'école est où ?",
+          "Où se trouve l'école ?"
+        ],
+        "note": "Où (where) has a grave accent, and la becomes l' before a vowel."
+      },
+      {
+        "prompt": "The hotel is near the station.",
+        "answer": [
+          "L'hôtel est près de la gare."
+        ],
+        "note": "Le becomes l' before a silent h."
+      }
+    ]
+  }
+]

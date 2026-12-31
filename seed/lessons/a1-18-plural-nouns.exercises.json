@@ -1,0 +1,605 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the plural of the word in brackets.",
+    "items": [
+      {
+        "prompt": "J'ai deux ___ et un chien. (chat)",
+        "answer": [
+          "chats"
+        ],
+        "en": "I have two cats and a dog.",
+        "note": "Most nouns add a silent -s in the plural."
+      },
+      {
+        "prompt": "Les ___ de ma grand-mère sont délicieux. (gâteau)",
+        "answer": [
+          "gâteaux"
+        ],
+        "en": "My grandmother's cakes are delicious.",
+        "note": "Nouns ending in -eau add -x in the plural."
+      },
+      {
+        "prompt": "Il y a trois ___ dans le champ. (cheval)",
+        "answer": [
+          "chevaux"
+        ],
+        "en": "There are three horses in the field.",
+        "note": "Most nouns ending in -al change to -aux in the plural."
+      },
+      {
+        "prompt": "Les ___ jouent dans la cour. (enfant)",
+        "answer": [
+          "enfants"
+        ],
+        "en": "The children are playing in the playground.",
+        "note": "Most nouns add a silent -s in the plural."
+      },
+      {
+        "prompt": "Mon père lit deux ___ par jour. (journal)",
+        "answer": [
+          "journaux"
+        ],
+        "en": "My father reads two newspapers a day.",
+        "note": "Most nouns ending in -al change to -aux in the plural."
+      },
+      {
+        "prompt": "J'ai les ___ bleus. (œil)",
+        "answer": [
+          "yeux"
+        ],
+        "en": "I have blue eyes.",
+        "note": "Œil has an irregular plural."
+      },
+      {
+        "prompt": "Bonjour ___ ! (monsieur)",
+        "answer": [
+          "messieurs"
+        ],
+        "en": "Hello, gentlemen!",
+        "note": "Monsieur has an irregular plural: both parts change."
+      },
+      {
+        "prompt": "Les ___ arrivent à l'heure. (bus)",
+        "answer": [
+          "bus"
+        ],
+        "en": "The buses arrive on time.",
+        "note": "Nouns ending in -s, -x or -z do not change in the plural."
+      },
+      {
+        "prompt": "Les ___ sont bas en janvier. (prix)",
+        "answer": [
+          "prix"
+        ],
+        "en": "Prices are low in January.",
+        "note": "Nouns ending in -s, -x or -z do not change in the plural."
+      },
+      {
+        "prompt": "Les enfants adorent les ___ vidéo. (jeu)",
+        "answer": [
+          "jeux"
+        ],
+        "en": "Children love video games.",
+        "note": "Nouns ending in -eu add -x in the plural."
+      },
+      {
+        "prompt": "Elle porte des ___ en or. (bijou)",
+        "answer": [
+          "bijoux"
+        ],
+        "en": "She's wearing gold jewellery.",
+        "note": "Most -ou nouns add -s, but a few, like bijou, chou and genou, add -x."
+      },
+      {
+        "prompt": "Je mange des ___ de Bruxelles. (chou)",
+        "answer": [
+          "choux"
+        ],
+        "en": "I'm eating Brussels sprouts.",
+        "note": "Most -ou nouns add -s, but a few, like bijou, chou and genou, add -x."
+      },
+      {
+        "prompt": "J'ai mal aux ___. (genou)",
+        "answer": [
+          "genoux"
+        ],
+        "en": "My knees hurt.",
+        "note": "Most -ou nouns add -s, but a few, like bijou, chou and genou, add -x."
+      },
+      {
+        "prompt": "Il y a deux ___ dans le tiroir. (couteau)",
+        "answer": [
+          "couteaux"
+        ],
+        "en": "There are two knives in the drawer.",
+        "note": "Nouns ending in -eau add -x in the plural."
+      },
+      {
+        "prompt": "Les ___ chantent dans le jardin. (oiseau)",
+        "answer": [
+          "oiseaux"
+        ],
+        "en": "The birds are singing in the garden.",
+        "note": "Nouns ending in -eau add -x in the plural."
+      },
+      {
+        "prompt": "Ma sœur a les ___ longs. (cheveu)",
+        "answer": [
+          "cheveux"
+        ],
+        "en": "My sister has long hair.",
+        "note": "Nouns ending in -eu add -x in the plural."
+      },
+      {
+        "prompt": "Les ___ sont fermés le dimanche. (magasin)",
+        "answer": [
+          "magasins"
+        ],
+        "en": "The shops are closed on Sundays.",
+        "note": "Most nouns add a silent -s in the plural."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct plural.",
+    "items": [
+      {
+        "prompt": "un animal → des ___",
+        "options": [
+          "animals",
+          "animaux",
+          "animales"
+        ],
+        "answer": [
+          "animaux"
+        ],
+        "en": "an animal → animals",
+        "note": "Most nouns ending in -al change to -aux in the plural."
+      },
+      {
+        "prompt": "un bisou → des ___",
+        "options": [
+          "bisous",
+          "bisoux"
+        ],
+        "answer": [
+          "bisous"
+        ],
+        "en": "a kiss → kisses",
+        "note": "Most -ou nouns add -s; only a few, like bijou, chou and genou, add -x."
+      },
+      {
+        "prompt": "un festival → des ___",
+        "options": [
+          "festivals",
+          "festivaux"
+        ],
+        "answer": [
+          "festivals"
+        ],
+        "en": "a festival → festivals",
+        "note": "A few -al nouns, like festival, just add -s."
+      },
+      {
+        "prompt": "un nez → des ___",
+        "options": [
+          "nez",
+          "nezs",
+          "nex"
+        ],
+        "answer": [
+          "nez"
+        ],
+        "en": "a nose → noses",
+        "note": "Nouns ending in -s, -x or -z do not change in the plural."
+      },
+      {
+        "prompt": "des yeux ___ (bleu)",
+        "options": [
+          "bleus",
+          "bleux"
+        ],
+        "answer": [
+          "bleus"
+        ],
+        "en": "blue eyes",
+        "note": "Bleu is an exception among -eu words and adds -s."
+      },
+      {
+        "prompt": "madame → ___",
+        "options": [
+          "madames",
+          "mesdames"
+        ],
+        "answer": [
+          "mesdames"
+        ],
+        "en": "madam → ladies",
+        "note": "Madame has an irregular plural: both parts change."
+      },
+      {
+        "prompt": "un bateau → des ___",
+        "options": [
+          "bateaus",
+          "bateaux"
+        ],
+        "answer": [
+          "bateaux"
+        ],
+        "en": "a boat → boats",
+        "note": "Nouns ending in -eau add -x in the plural."
+      },
+      {
+        "prompt": "un enfant → ___ enfants",
+        "options": [
+          "un",
+          "des",
+          "le"
+        ],
+        "answer": [
+          "des"
+        ],
+        "en": "a child → children",
+        "note": "In the plural, un and une become des."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each phrase into the plural.",
+    "items": [
+      {
+        "prompt": "un livre intéressant",
+        "answer": [
+          "des livres intéressants"
+        ],
+        "en": "interesting books",
+        "note": "Un becomes des, and the noun and adjective both add -s."
+      },
+      {
+        "prompt": "le journal local",
+        "answer": [
+          "les journaux locaux"
+        ],
+        "en": "the local newspapers",
+        "note": "Le becomes les, and -al changes to -aux for nouns and adjectives."
+      },
+      {
+        "prompt": "le beau château",
+        "answer": [
+          "les beaux châteaux"
+        ],
+        "en": "the beautiful castles",
+        "note": "Words ending in -eau add -x, adjectives included."
+      },
+      {
+        "prompt": "le gros chat gris",
+        "answer": [
+          "les gros chats gris"
+        ],
+        "en": "the big grey cats",
+        "note": "Words ending in -s do not change in the plural."
+      },
+      {
+        "prompt": "un cheval blanc",
+        "answer": [
+          "des chevaux blancs"
+        ],
+        "en": "white horses",
+        "note": "Most -al nouns change to -aux, and the adjective adds -s."
+      },
+      {
+        "prompt": "le nouveau jeu",
+        "answer": [
+          "les nouveaux jeux"
+        ],
+        "en": "the new games",
+        "note": "Words ending in -eau and -eu add -x in the plural."
+      },
+      {
+        "prompt": "un œil bleu",
+        "answer": [
+          "des yeux bleus"
+        ],
+        "en": "blue eyes",
+        "note": "Œil has an irregular plural, and bleu adds -s."
+      },
+      {
+        "prompt": "un animal heureux",
+        "answer": [
+          "des animaux heureux"
+        ],
+        "en": "happy animals",
+        "note": "Most -al nouns change to -aux; words ending in -x do not change."
+      },
+      {
+        "prompt": "mon bijou préféré",
+        "answer": [
+          "mes bijoux préférés"
+        ],
+        "en": "my favourite pieces of jewellery",
+        "note": "Mon becomes mes, and bijou is one of the few -ou nouns that add -x."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "sont / champ / les / dans / chevaux / le",
+        "options": [
+          "sont",
+          "champ",
+          "les",
+          "dans",
+          "chevaux",
+          "le"
+        ],
+        "answer": [
+          "Les chevaux sont dans le champ."
+        ],
+        "en": "The horses are in the field.",
+        "note": "Most -al nouns change to -aux in the plural."
+      },
+      {
+        "prompt": "yeux / a / verts / elle / les",
+        "options": [
+          "yeux",
+          "a",
+          "verts",
+          "elle",
+          "les"
+        ],
+        "answer": [
+          "Elle a les yeux verts."
+        ],
+        "en": "She has green eyes.",
+        "note": "Œil has an irregular plural, and the adjective comes after it."
+      },
+      {
+        "prompt": "des / mange / gâteaux / il",
+        "options": [
+          "des",
+          "mange",
+          "gâteaux",
+          "il"
+        ],
+        "answer": [
+          "Il mange des gâteaux."
+        ],
+        "en": "He's eating cakes.",
+        "note": "Des comes before a plural noun; -eau adds -x."
+      },
+      {
+        "prompt": "journaux / mon / lit / les / père",
+        "options": [
+          "journaux",
+          "mon",
+          "lit",
+          "les",
+          "père"
+        ],
+        "answer": [
+          "Mon père lit les journaux."
+        ],
+        "en": "My father reads the newspapers.",
+        "note": "Most -al nouns change to -aux in the plural."
+      },
+      {
+        "prompt": "vidéo / jouent / les / aux / enfants / jeux",
+        "options": [
+          "vidéo",
+          "jouent",
+          "les",
+          "aux",
+          "enfants",
+          "jeux"
+        ],
+        "answer": [
+          "Les enfants jouent aux jeux vidéo."
+        ],
+        "en": "The children are playing video games.",
+        "note": "Nouns ending in -eu add -x in the plural."
+      },
+      {
+        "prompt": "beaux / oiseaux / sont / les",
+        "options": [
+          "beaux",
+          "oiseaux",
+          "sont",
+          "les"
+        ],
+        "answer": [
+          "Les oiseaux sont beaux."
+        ],
+        "en": "The birds are beautiful.",
+        "note": "Words ending in -eau add -x, adjectives included."
+      },
+      {
+        "prompt": "messieurs / bonsoir / mesdames / et",
+        "options": [
+          "messieurs",
+          "bonsoir",
+          "mesdames",
+          "et"
+        ],
+        "answer": [
+          "Bonsoir mesdames et messieurs."
+        ],
+        "en": "Good evening, ladies and gentlemen.",
+        "note": "Madame and monsieur change both parts in the plural."
+      },
+      {
+        "prompt": "bijoux / vend / des / elle",
+        "options": [
+          "bijoux",
+          "vend",
+          "des",
+          "elle"
+        ],
+        "answer": [
+          "Elle vend des bijoux."
+        ],
+        "en": "She sells jewellery.",
+        "note": "Bijou is one of the few -ou nouns that add -x."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in a plural. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'ai deux chevals.",
+        "answer": [
+          "J'ai deux chevaux."
+        ],
+        "en": "I have two horses.",
+        "note": "Most nouns ending in -al change to -aux in the plural."
+      },
+      {
+        "prompt": "Les gâteaus sont bons.",
+        "answer": [
+          "Les gâteaux sont bons."
+        ],
+        "en": "The cakes are good.",
+        "note": "Nouns ending in -eau add -x in the plural."
+      },
+      {
+        "prompt": "Il a les yeux bleux.",
+        "answer": [
+          "Il a les yeux bleus."
+        ],
+        "en": "He has blue eyes.",
+        "note": "Bleu is an exception among -eu words and adds -s."
+      },
+      {
+        "prompt": "Elle a des bijous.",
+        "answer": [
+          "Elle a des bijoux."
+        ],
+        "en": "She has jewellery.",
+        "note": "A few -ou nouns, like bijou, chou and genou, add -x."
+      },
+      {
+        "prompt": "J'aime les jeus vidéo.",
+        "answer": [
+          "J'aime les jeux vidéo."
+        ],
+        "en": "I like video games.",
+        "note": "Nouns ending in -eu add -x in the plural."
+      },
+      {
+        "prompt": "Les journals sont sur la table.",
+        "answer": [
+          "Les journaux sont sur la table."
+        ],
+        "en": "The newspapers are on the table.",
+        "note": "Most nouns ending in -al change to -aux in the plural."
+      },
+      {
+        "prompt": "Le bébé ferme les œils.",
+        "answer": [
+          "Le bébé ferme les yeux."
+        ],
+        "en": "The baby is closing his eyes.",
+        "note": "Œil has an irregular plural."
+      },
+      {
+        "prompt": "Bonjour, monsieurs !",
+        "answer": [
+          "Bonjour, messieurs !"
+        ],
+        "en": "Hello, gentlemen!",
+        "note": "Monsieur has an irregular plural: both parts change."
+      },
+      {
+        "prompt": "Les enfant jouent dans le jardin.",
+        "answer": [
+          "Les enfants jouent dans le jardin."
+        ],
+        "en": "The children are playing in the garden.",
+        "note": "A plural noun needs its -s even though you can't hear it."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "The birds are beautiful.",
+        "answer": [
+          "Les oiseaux sont beaux."
+        ],
+        "note": "Words ending in -eau add -x, adjectives included."
+      },
+      {
+        "prompt": "She has green eyes.",
+        "answer": [
+          "Elle a les yeux verts."
+        ],
+        "note": "Œil has an irregular plural; French uses les with body parts here."
+      },
+      {
+        "prompt": "I eat apples.",
+        "answer": [
+          "Je mange des pommes."
+        ],
+        "note": "French needs des before a plural noun where English has no article."
+      },
+      {
+        "prompt": "The horses are white.",
+        "answer": [
+          "Les chevaux sont blancs."
+        ],
+        "note": "Most -al nouns change to -aux, and the adjective agrees."
+      },
+      {
+        "prompt": "Good evening, ladies and gentlemen.",
+        "answer": [
+          "Bonsoir, mesdames et messieurs.",
+          "Bonsoir mesdames et messieurs."
+        ],
+        "note": "Madame and monsieur change both parts in the plural."
+      },
+      {
+        "prompt": "The cakes are good.",
+        "answer": [
+          "Les gâteaux sont bons."
+        ],
+        "note": "Nouns ending in -eau add -x in the plural."
+      },
+      {
+        "prompt": "My knees hurt.",
+        "answer": [
+          "J'ai mal aux genoux."
+        ],
+        "note": "Genou is one of the few -ou nouns that add -x."
+      },
+      {
+        "prompt": "There are two buses.",
+        "answer": [
+          "Il y a deux bus."
+        ],
+        "note": "Nouns ending in -s do not change in the plural."
+      },
+      {
+        "prompt": "The animals are happy.",
+        "answer": [
+          "Les animaux sont heureux."
+        ],
+        "note": "Most -al nouns change to -aux; words ending in -x do not change."
+      }
+    ]
+  }
+]

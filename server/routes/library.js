@@ -2,6 +2,7 @@ import { randomUUID } from 'node:crypto';
 import { Router } from 'express';
 import { LlmOfflineError, MAX_TEXT } from '../chat.js';
 import { DEFAULTS } from '../config.js';
+import { singleWord, wordGender } from '../genders.js';
 import { segment, wordKey } from '../known-words.js';
 import { currentLevel, nextLevel } from '../levels.js';
 import {
@@ -82,10 +83,14 @@ async function courseMeanings(pool, text) {
   return item?.en?.length ? item.en : null;
 }
 
-function lookupDto(row, meanings) {
+// gender, genderPos: a single word's, from wordGender (the tutor's gender is only its last resort).
+async function lookupDto(pool, row, meanings) {
+  const word = singleWord(row.text);
+  const gender = word ? await wordGender(pool, word, { pos: row.pos, gender: row.gender }) : null;
   return {
     id: row.id, text: row.text, lemma: row.lemma, meaningEn: row.meaning_en, noteEn: row.note_en, pos: row.pos,
-    gender: row.gender, dictionary: row.dictionary_en, courseMeanings: meanings, offline: row.meaning_en === null,
+    gender: gender?.gender ?? null, genderPos: gender?.pos ?? null, dictionary: row.dictionary_en,
+    courseMeanings: meanings, offline: row.meaning_en === null,
   };
 }
 
@@ -519,14 +524,14 @@ export function libraryRoutes({ pool, llm, config }) {
       'select * from reading_lookups where reading_id = $1 and sentence_index = $2 and text = $3',
       [req.id, index, text],
     );
-    if (saved?.meaning_en) return res.json(lookupDto(saved, meanings));
+    if (saved?.meaning_en) return res.json(await lookupDto(pool, saved, meanings));
 
     const meaning = await unlessOffline(() => lookupMeaning(llm, { sentence: context, text }));
     const { rows: [row] } = await pool.query(`${LOOKUP_UPSERT}${meaning ? LOOKUP_MEANING : ''} returning *`, [
       req.id, index, sentenceFr, text, meaning?.lemma ?? null, meaning?.meaningEn ?? null,
       meaning?.noteEn ?? null, meaning?.pos ?? null, meaning?.gender ?? null, meaning?.dictionaryEn ?? [],
     ]);
-    res.json(lookupDto(row, meanings));
+    res.json(await lookupDto(pool, row, meanings));
   });
 
   router.post('/readings/:id/sentence-en', async (req, res) => {

@@ -1,13 +1,12 @@
 import { api } from '../api.js';
 import { speak } from '../audio.js';
 import { el, onKeys, setChildren } from '../lib/dom.js';
+import { genderLabel } from '../lib/gender.js';
 import { isSpace } from '../lib/keys.js';
-import { selectionIn } from '../lib/select-speak.js';
 
 export const MAX_SELECTION_WORDS = 25;
 export const TOO_LONG = 'Select a word, phrase or sentence';
-const SETTLE_MS = 250;
-// A selection's popup opens below the floating 🔊 Listen button.
+// A selection's popup opens below the floating 🔊 Listen | 🌐 Translate pill.
 const SELECTION_GAP = 48;
 
 const hasSelection = () => {
@@ -50,21 +49,6 @@ export function wordsText(words) {
   return copy.textContent.replace(/\s+/g, ' ').trim();
 }
 
-// Calls handle({ text, range }) once a selection inside scope() has settled (dragging, moving
-// handles on a phone). scope() may return null while there is nothing to select in.
-export function onSelection(scope, signal, handle) {
-  let timer = null;
-  document.addEventListener('selectionchange', () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      const host = scope();
-      const found = host && !signal.aborted ? selectionIn(host) : null;
-      if (found) handle(found);
-    }, SETTLE_MS);
-  }, { signal });
-  signal.addEventListener('abort', () => clearTimeout(timer), { once: true });
-}
-
 // The box a popup opens under: the selection's start and its last line.
 export function selectionBox(range) {
   const rects = range.getClientRects();
@@ -81,8 +65,10 @@ export function lookUpPopup({ reading, host, signal, voiceIndex }) {
   // Where and what was looked up → a look-up that has its meaning; others are asked again.
   const found = new Map();
 
+  // The selection pill opens this popup; a click on it is not a click elsewhere.
   document.addEventListener('click', (e) => {
-    if (popup && !popup.node.contains(e.target) && !popup.anchor?.contains(e.target)) close();
+    if (popup && !popup.node.contains(e.target) && !popup.anchor?.contains(e.target)
+      && !e.target.closest?.('.select-speak')) close();
   }, { signal });
   onKeys(signal, (e) => {
     if (e.key === 'Escape' && popup) {
@@ -161,13 +147,16 @@ export function lookUpPopup({ reading, host, signal, voiceIndex }) {
     if (popup === current) setChildren(current.body, meaningLines(result));
   }
 
-  function meaningLines({ meaningEn, noteEn, courseMeanings }) {
+  function meaningLines({ meaningEn, noteEn, courseMeanings, gender, genderPos }) {
     const course = courseMeanings?.length
       ? el('p', { class: 'small' }, el('span', { class: 'muted' }, 'Course: '), courseMeanings.join(' · '))
       : null;
-    if (!meaningEn) return [course ?? el('p', { class: 'muted small' }, 'Meaning needs the tutor')];
+    const label = genderLabel(gender, genderPos);
+    const genderLine = label ? el('p', { class: 'word-gender small' }, label) : null;
+    if (!meaningEn) return [course ?? el('p', { class: 'muted small' }, 'Meaning needs the tutor'), genderLine];
     return [
       el('p', { class: 'word-gloss' }, meaningEn),
+      genderLine,
       noteEn ? el('p', { class: 'muted small' }, noteEn) : null,
       course,
     ];

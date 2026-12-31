@@ -1,0 +1,647 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with ne (or n') and the verb in the right form.",
+    "items": [
+      {
+        "prompt": "Rentrons avant qu'il ___. (pleuvoir, ne explétif)",
+        "answer": [
+          "ne pleuve"
+        ],
+        "en": "Let's go home before it rains.",
+        "note": "Avant que takes the subjunctive, and formal French adds a ne explétif with no negative meaning."
+      },
+      {
+        "prompt": "Je viendrai à moins que tu ___ contre. (être, ne explétif)",
+        "answer": [
+          "ne sois"
+        ],
+        "en": "I'll come unless you're against it.",
+        "note": "À moins que takes the subjunctive, often with a ne explétif before the verb."
+      },
+      {
+        "prompt": "Il parle tout bas de peur qu'on ___. (l'entendre, ne explétif)",
+        "answer": [
+          "ne l'entende"
+        ],
+        "en": "He speaks very quietly for fear of being heard.",
+        "note": "De peur que takes the subjunctive; the ne explétif goes before the object pronoun."
+      },
+      {
+        "prompt": "Je crains qu'il ___ trop tard. (être, ne explétif)",
+        "answer": [
+          "ne soit"
+        ],
+        "en": "I'm afraid it's too late.",
+        "note": "An affirmative verb of fearing takes the subjunctive and, in formal style, a ne explétif."
+      },
+      {
+        "prompt": "Elle a peur que son fils ___ malade. (tomber, ne explétif)",
+        "answer": [
+          "ne tombe"
+        ],
+        "en": "She's afraid her son will fall ill.",
+        "note": "Avoir peur que behaves like craindre que: subjunctive, with an optional ne explétif."
+      },
+      {
+        "prompt": "Il faut éviter que la situation ___. (s'aggraver, ne explétif)",
+        "answer": [
+          "ne s'aggrave"
+        ],
+        "en": "We must prevent the situation from getting worse.",
+        "note": "Éviter que takes the subjunctive; the ne explétif comes before the reflexive pronoun."
+      },
+      {
+        "prompt": "Ce mur épais empêche que le bruit ___ jusqu'à nous. (arriver, ne explétif)",
+        "answer": [
+          "n'arrive"
+        ],
+        "en": "This thick wall stops the noise from reaching us.",
+        "note": "Empêcher que takes the subjunctive; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Ce tableau vaut plus cher qu'on ___. (le croire, ne explétif)",
+        "answer": [
+          "ne le croit"
+        ],
+        "en": "This painting is worth more than people think.",
+        "note": "A comparison of inequality takes the indicative, with ne and often le before the verb."
+      },
+      {
+        "prompt": "Le film était moins long que je ___. (le penser, ne explétif, imparfait)",
+        "answer": [
+          "ne le pensais"
+        ],
+        "en": "The film was shorter than I thought.",
+        "note": "After moins … que, formal French adds ne (and often le) before an indicative verb."
+      },
+      {
+        "prompt": "Ils travaillent tard de crainte que le patron ___ mécontent. (être, ne explétif)",
+        "answer": [
+          "ne soit"
+        ],
+        "en": "They work late for fear the boss will be unhappy.",
+        "note": "De crainte que means the same as de peur que and takes the subjunctive with a ne explétif."
+      },
+      {
+        "prompt": "Je ___ que vous dire. (savoir, ne without pas)",
+        "answer": [
+          "ne sais"
+        ],
+        "en": "I don't know what to tell you.",
+        "note": "Savoir + que + infinitive takes ne alone, and the meaning is negative."
+      },
+      {
+        "prompt": "Il ___ de pleuvoir depuis trois jours. (cesser, ne without pas)",
+        "answer": [
+          "ne cesse"
+        ],
+        "en": "It hasn't stopped raining for three days.",
+        "note": "Cesser de can drop pas in formal French; ne alone is still a negation."
+      },
+      {
+        "prompt": "Elle ___ lui avouer la vérité. (oser, ne without pas)",
+        "answer": [
+          "n'ose"
+        ],
+        "en": "She doesn't dare tell him the truth.",
+        "note": "Oser can be negated with ne alone; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Je ___ vous aider, j'en suis désolé. (pouvoir, ne without pas)",
+        "answer": [
+          "ne peux",
+          "ne puis"
+        ],
+        "en": "I can't help you, I'm sorry.",
+        "note": "Pouvoir + infinitive can be negated with ne alone in formal style."
+      },
+      {
+        "prompt": "Vous êtes le frère de Paul, si je ___ ? (s'abuser, fixed expression)",
+        "answer": [
+          "ne m'abuse"
+        ],
+        "en": "You're Paul's brother, if I'm not mistaken?",
+        "note": "Si je ne m'abuse is a fixed expression with ne alone, meaning 'if I'm not mistaken'."
+      },
+      {
+        "prompt": "La situation est plus grave que vous ___. (l'imaginer, ne explétif)",
+        "answer": [
+          "ne l'imaginez"
+        ],
+        "en": "The situation is more serious than you imagine.",
+        "note": "After plus … que, formal French adds ne before the pronoun and an indicative verb."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right meaning or form.",
+    "items": [
+      {
+        "prompt": "Je crains qu'il ne vienne.",
+        "options": [
+          "I'm afraid he'll come.",
+          "I'm afraid he won't come."
+        ],
+        "answer": [
+          "I'm afraid he'll come."
+        ],
+        "note": "The ne explétif is not a negation: without pas, the clause is affirmative."
+      },
+      {
+        "prompt": "Je crains qu'il ne vienne pas.",
+        "options": [
+          "I'm afraid he'll come.",
+          "I'm afraid he won't come."
+        ],
+        "answer": [
+          "I'm afraid he won't come."
+        ],
+        "note": "Only ne … pas makes the clause negative; ne alone after craindre que is explétif."
+      },
+      {
+        "prompt": "Partez avant qu'il ___ trop tard.",
+        "options": [
+          "ne soit",
+          "ne soit pas",
+          "n'est"
+        ],
+        "answer": [
+          "ne soit"
+        ],
+        "en": "Leave before it's too late.",
+        "note": "Avant que takes the subjunctive, with an optional ne explétif and no pas."
+      },
+      {
+        "prompt": "Il est aussi intelligent que tu ___ dis.",
+        "options": [
+          "le",
+          "ne le"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "He's as intelligent as you say.",
+        "note": "A comparison of equality (aussi … que) never takes a ne explétif."
+      },
+      {
+        "prompt": "Je ne crains pas qu'il ___ en retard.",
+        "options": [
+          "soit",
+          "ne soit"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "I'm not afraid he'll be late.",
+        "note": "When the verb of fearing is itself negative, there is no ne explétif."
+      },
+      {
+        "prompt": "Il ne cesse de parler.",
+        "options": [
+          "He never stops talking.",
+          "He has stopped talking."
+        ],
+        "answer": [
+          "He never stops talking."
+        ],
+        "note": "With cesser, ne alone is a real negation: ne cesse de = doesn't stop."
+      },
+      {
+        "prompt": "Je n'ose le lui dire.",
+        "options": [
+          "I don't dare tell him.",
+          "I dare to tell him."
+        ],
+        "answer": [
+          "I don't dare tell him."
+        ],
+        "note": "With oser, ne alone is a real negation, a literary form of ne … pas."
+      },
+      {
+        "prompt": "Il est plus tard que tu ___ crois.",
+        "options": [
+          "ne le",
+          "le ne",
+          "ne pas le"
+        ],
+        "answer": [
+          "ne le"
+        ],
+        "en": "It's later than you think.",
+        "note": "In a comparison of inequality, ne comes first, then the pronoun le, then the verb."
+      },
+      {
+        "prompt": "Sortez discrètement sans qu'on vous ___.",
+        "options": [
+          "voie",
+          "ne voie"
+        ],
+        "answer": [
+          "voie"
+        ],
+        "en": "Go out discreetly without anyone seeing you.",
+        "note": "Sans que is already negative in meaning, so careful French adds no ne."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in formal style by adding the ne explétif.",
+    "items": [
+      {
+        "prompt": "Finissons avant que le patron arrive.",
+        "answer": [
+          "Finissons avant que le patron n'arrive."
+        ],
+        "en": "Let's finish before the boss arrives.",
+        "note": "Add ne before the subjunctive after avant que; it elides to n' before a vowel."
+      },
+      {
+        "prompt": "J'ai peur qu'il se perde.",
+        "answer": [
+          "J'ai peur qu'il ne se perde."
+        ],
+        "en": "I'm afraid he'll get lost.",
+        "note": "After avoir peur que, ne goes before the reflexive pronoun."
+      },
+      {
+        "prompt": "C'est plus cher que je pensais.",
+        "answer": [
+          "C'est plus cher que je ne le pensais.",
+          "C'est plus cher que je ne pensais."
+        ],
+        "en": "It's more expensive than I thought.",
+        "note": "In a comparison of inequality, add ne (and usually le) before the indicative verb."
+      },
+      {
+        "prompt": "Elle viendra, à moins qu'elle soit malade.",
+        "answer": [
+          "Elle viendra, à moins qu'elle ne soit malade."
+        ],
+        "en": "She'll come, unless she's ill.",
+        "note": "À moins que is one of the conjunctions that take a ne explétif before the subjunctive."
+      },
+      {
+        "prompt": "Nous craignons que la grève dure.",
+        "answer": [
+          "Nous craignons que la grève ne dure."
+        ],
+        "en": "We fear the strike will last.",
+        "note": "An affirmative craindre que takes ne before the subjunctive in formal style."
+      },
+      {
+        "prompt": "Il a fermé la fenêtre de peur que le chat sorte.",
+        "answer": [
+          "Il a fermé la fenêtre de peur que le chat ne sorte."
+        ],
+        "en": "He closed the window for fear the cat would get out.",
+        "note": "De peur que + ne + subjunctive, with no pas."
+      },
+      {
+        "prompt": "Il faut éviter que les enfants se blessent.",
+        "answer": [
+          "Il faut éviter que les enfants ne se blessent."
+        ],
+        "en": "We must prevent the children from hurting themselves.",
+        "note": "After éviter que, ne goes before the reflexive pronoun."
+      },
+      {
+        "prompt": "Il est moins timide qu'il paraît.",
+        "answer": [
+          "Il est moins timide qu'il ne paraît.",
+          "Il est moins timide qu'il ne le paraît."
+        ],
+        "en": "He's less shy than he seems.",
+        "note": "After moins … que, formal French puts ne before the indicative verb."
+      },
+      {
+        "prompt": "Le voyage a été plus long que nous l'avions prévu.",
+        "answer": [
+          "Le voyage a été plus long que nous ne l'avions prévu."
+        ],
+        "en": "The journey was longer than we had planned.",
+        "note": "With a compound tense, ne goes before the pronoun and the auxiliary."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "que / je / faire / ne / sais",
+        "options": [
+          "que",
+          "je",
+          "faire",
+          "ne",
+          "sais"
+        ],
+        "answer": [
+          "Je ne sais que faire."
+        ],
+        "en": "I don't know what to do.",
+        "note": "Savoir + que + infinitive is negated with ne alone."
+      },
+      {
+        "prompt": "depuis / cesse / il / neiger / ne / de / hier",
+        "options": [
+          "depuis",
+          "cesse",
+          "il",
+          "neiger",
+          "ne",
+          "de",
+          "hier"
+        ],
+        "answer": [
+          "Il ne cesse de neiger depuis hier.",
+          "Depuis hier il ne cesse de neiger."
+        ],
+        "en": "It hasn't stopped snowing since yesterday.",
+        "note": "Ne cesse de + infinitive is a real negation without pas."
+      },
+      {
+        "prompt": "lui / n'ose / répondre / elle",
+        "options": [
+          "lui",
+          "n'ose",
+          "répondre",
+          "elle"
+        ],
+        "answer": [
+          "Elle n'ose lui répondre."
+        ],
+        "en": "She doesn't dare answer him.",
+        "note": "Ne alone with oser; the object pronoun goes before the infinitive."
+      },
+      {
+        "prompt": "nuit / qu'il / partons / ne / avant / fasse",
+        "options": [
+          "nuit",
+          "qu'il",
+          "partons",
+          "ne",
+          "avant",
+          "fasse"
+        ],
+        "answer": [
+          "Partons avant qu'il ne fasse nuit.",
+          "Avant qu'il ne fasse nuit partons."
+        ],
+        "en": "Let's leave before it gets dark.",
+        "note": "Avant que + ne explétif + subjunctive."
+      },
+      {
+        "prompt": "le / il / qu'il / est / paraît / âgé / ne / plus",
+        "options": [
+          "le",
+          "il",
+          "qu'il",
+          "est",
+          "paraît",
+          "âgé",
+          "ne",
+          "plus"
+        ],
+        "answer": [
+          "Il est plus âgé qu'il ne le paraît."
+        ],
+        "en": "He is older than he looks.",
+        "note": "In a comparison of inequality: que + subject + ne + le + indicative verb."
+      },
+      {
+        "prompt": "partie / crains / soit / je / déjà / ne / qu'elle",
+        "options": [
+          "partie",
+          "crains",
+          "soit",
+          "je",
+          "déjà",
+          "ne",
+          "qu'elle"
+        ],
+        "answer": [
+          "Je crains qu'elle ne soit déjà partie."
+        ],
+        "en": "I'm afraid she has already left.",
+        "note": "Craindre que + ne explétif + past subjunctive."
+      },
+      {
+        "prompt": "dire / saurais / je / vous / ne",
+        "options": [
+          "dire",
+          "saurais",
+          "je",
+          "vous",
+          "ne"
+        ],
+        "answer": [
+          "Je ne saurais vous dire."
+        ],
+        "en": "I couldn't tell you.",
+        "note": "Je ne saurais, with ne alone, means 'I couldn't' or 'I wouldn't know how to'."
+      },
+      {
+        "prompt": "pleuve / partirons / qu'il / nous / à / ne / moins",
+        "options": [
+          "pleuve",
+          "partirons",
+          "qu'il",
+          "nous",
+          "à",
+          "ne",
+          "moins"
+        ],
+        "answer": [
+          "Nous partirons à moins qu'il ne pleuve.",
+          "À moins qu'il ne pleuve nous partirons."
+        ],
+        "en": "We'll leave unless it rains.",
+        "note": "À moins que + ne explétif + subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Partez avant qu'il ne pleut.",
+        "answer": [
+          "Partez avant qu'il ne pleuve."
+        ],
+        "en": "Leave before it rains.",
+        "note": "The ne explétif doesn't change the mood: avant que always takes the subjunctive."
+      },
+      {
+        "prompt": "Il est plus riche qu'on ne le croie.",
+        "answer": [
+          "Il est plus riche qu'on ne le croit."
+        ],
+        "en": "He's richer than people think.",
+        "note": "A comparison with a ne explétif takes the indicative, not the subjunctive."
+      },
+      {
+        "prompt": "Il est aussi riche qu'on ne le croit.",
+        "answer": [
+          "Il est aussi riche qu'on le croit."
+        ],
+        "en": "He's as rich as people think.",
+        "note": "A comparison of equality takes no ne explétif."
+      },
+      {
+        "prompt": "Je ne sais pas que faire.",
+        "answer": [
+          "Je ne sais que faire.",
+          "Je ne sais pas quoi faire."
+        ],
+        "en": "I don't know what to do.",
+        "note": "With que + infinitive, savoir takes ne alone; with pas, use quoi."
+      },
+      {
+        "prompt": "Sortez sans qu'on ne vous voie.",
+        "answer": [
+          "Sortez sans qu'on vous voie."
+        ],
+        "en": "Go out without being seen.",
+        "note": "Careful French adds no ne after sans que, which is already negative in meaning."
+      },
+      {
+        "prompt": "À moins qu'il ne fait beau, nous resterons ici.",
+        "answer": [
+          "À moins qu'il ne fasse beau, nous resterons ici."
+        ],
+        "en": "Unless the weather is nice, we'll stay here.",
+        "note": "À moins que takes the subjunctive, with or without the ne explétif."
+      },
+      {
+        "prompt": "Vous êtes Madame Leroy, si je ne m'abuse pas ?",
+        "answer": [
+          "Vous êtes Madame Leroy, si je ne m'abuse ?"
+        ],
+        "en": "You're Mrs Leroy, if I'm not mistaken?",
+        "note": "The fixed expression si je ne m'abuse takes ne alone, never pas."
+      },
+      {
+        "prompt": "Il faut éviter qu'il ne prend froid.",
+        "answer": [
+          "Il faut éviter qu'il ne prenne froid."
+        ],
+        "en": "We must make sure he doesn't catch cold.",
+        "note": "Éviter que takes the subjunctive: prendre becomes qu'il prenne."
+      },
+      {
+        "prompt": "Nous redoutons que l'orage ne détruit la récolte.",
+        "answer": [
+          "Nous redoutons que l'orage ne détruise la récolte."
+        ],
+        "en": "We fear the storm will destroy the harvest.",
+        "note": "Verbs of fearing take the subjunctive: détruire becomes qu'il détruise."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into formal French.",
+    "items": [
+      {
+        "prompt": "Let's leave before it gets dark.",
+        "answer": [
+          "Partons avant qu'il ne fasse nuit.",
+          "Partons avant qu'il fasse nuit.",
+          "Partons avant qu'il ne fasse noir.",
+          "Partons avant qu'il fasse noir."
+        ],
+        "note": "Avant que + subjunctive, with an optional ne explétif."
+      },
+      {
+        "prompt": "I'm afraid it's too late.",
+        "answer": [
+          "Je crains qu'il ne soit trop tard.",
+          "J'ai peur qu'il ne soit trop tard.",
+          "Je crains qu'il soit trop tard.",
+          "J'ai peur qu'il soit trop tard."
+        ],
+        "note": "Craindre que / avoir peur que + subjunctive, often with a ne explétif in formal style."
+      },
+      {
+        "prompt": "He looks younger than he is.",
+        "answer": [
+          "Il paraît plus jeune qu'il ne l'est.",
+          "Il paraît plus jeune qu'il n'est.",
+          "Il a l'air plus jeune qu'il ne l'est.",
+          "Il a l'air plus jeune qu'il n'est.",
+          "Il fait plus jeune qu'il ne l'est.",
+          "Il fait plus jeune qu'il n'est."
+        ],
+        "note": "A comparison of inequality takes ne (often with le) before the indicative verb."
+      },
+      {
+        "prompt": "I don't know what to do.",
+        "answer": [
+          "Je ne sais que faire.",
+          "Je ne sais pas quoi faire."
+        ],
+        "note": "Ne alone with savoir + que + infinitive; with pas, use quoi."
+      },
+      {
+        "prompt": "It hasn't stopped raining since Monday.",
+        "answer": [
+          "Il ne cesse de pleuvoir depuis lundi.",
+          "Il n'a cessé de pleuvoir depuis lundi.",
+          "Il n'a pas cessé de pleuvoir depuis lundi.",
+          "Il n'arrête pas de pleuvoir depuis lundi.",
+          "Il n'a pas arrêté de pleuvoir depuis lundi."
+        ],
+        "note": "Cesser de can be negated with ne alone in formal style: il ne cesse de …"
+      },
+      {
+        "prompt": "If I'm not mistaken, you're Paul's sister.",
+        "answer": [
+          "Si je ne m'abuse, vous êtes la sœur de Paul.",
+          "Si je ne m'abuse, tu es la sœur de Paul.",
+          "Si je ne me trompe, vous êtes la sœur de Paul.",
+          "Si je ne me trompe, tu es la sœur de Paul.",
+          "Si je ne me trompe pas, vous êtes la sœur de Paul.",
+          "Si je ne me trompe pas, tu es la sœur de Paul."
+        ],
+        "note": "Si je ne m'abuse is the formal fixed expression for 'if I'm not mistaken', with ne alone."
+      },
+      {
+        "prompt": "She didn't dare speak to him.",
+        "answer": [
+          "Elle n'osait lui parler.",
+          "Elle n'osa lui parler.",
+          "Elle n'a osé lui parler.",
+          "Elle n'osait pas lui parler.",
+          "Elle n'osa pas lui parler.",
+          "Elle n'a pas osé lui parler."
+        ],
+        "note": "Oser can drop pas in formal style; the meaning stays negative."
+      },
+      {
+        "prompt": "We'll come unless it rains.",
+        "answer": [
+          "Nous viendrons à moins qu'il ne pleuve.",
+          "Nous viendrons à moins qu'il pleuve.",
+          "On viendra à moins qu'il ne pleuve.",
+          "On viendra à moins qu'il pleuve.",
+          "Nous viendrons, à moins qu'il ne pleuve.",
+          "Nous viendrons, à moins qu'il pleuve.",
+          "On viendra, à moins qu'il ne pleuve.",
+          "On viendra, à moins qu'il pleuve."
+        ],
+        "note": "À moins que + subjunctive, with an optional ne explétif."
+      }
+    ]
+  }
+]

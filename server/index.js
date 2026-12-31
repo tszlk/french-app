@@ -2,6 +2,7 @@ import 'dotenv/config';
 import { createApp } from './app.js';
 import { loadConfig } from './config.js';
 import { createPool, ensureDatabase, maskUrl, migrate } from './db.js';
+import { fillWordGenders } from './genders.js';
 import { createLlmClient } from './llm.js';
 import { applySeed, loadSeed, needsSeed, validateSeed } from './seed.js';
 
@@ -62,6 +63,14 @@ try {
   console.error(`  ${describe(err)}`);
   await pool?.end().catch(() => {});
   process.exit(1);
+}
+
+// Word genders for Translate; the app works without them.
+try {
+  const genders = await fillWordGenders(pool);
+  if (genders) console.log(`Word genders: ${genders} word forms from Lexique.`);
+} catch (err) {
+  console.error(`Word genders could not be loaded: ${describe(err)}`);
 }
 
 const llm = createLlmClient(config.llm);

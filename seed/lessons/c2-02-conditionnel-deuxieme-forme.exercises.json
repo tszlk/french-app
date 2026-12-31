@@ -1,0 +1,456 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the literary form.",
+    "items": [
+      {
+        "prompt": "J'___ aimé vous rencontrer plus tôt. (avoir, conditionnel passé 2e forme)",
+        "answer": ["eusse"],
+        "en": "I should have liked to meet you sooner.",
+        "note": "The second form of the past conditional uses the imperfect subjunctive of the auxiliary; with je it ends in -sse."
+      },
+      {
+        "prompt": "Il ___ été préférable de se taire. (avoir, conditionnel passé 2e forme)",
+        "answer": ["eût"],
+        "en": "It would have been better to keep quiet.",
+        "note": "Être takes avoir, so 'would have been' is the il form of avoir with a circumflex + été."
+      },
+      {
+        "prompt": "S'il l'___ su, il serait venu. (avoir, subjonctif plus-que-parfait)",
+        "answer": ["eût"],
+        "en": "If he had known, he would have come.",
+        "note": "After si, literary style may replace the plus-que-parfait with the pluperfect subjunctive, never with a conditional."
+      },
+      {
+        "prompt": "S'il l'avait su, il ___ venu. (être, conditionnel passé 2e forme)",
+        "answer": ["fût"],
+        "en": "If he had known, he would have come.",
+        "note": "Venir takes être, so its second-form past conditional uses the il form of être in the imperfect subjunctive."
+      },
+      {
+        "prompt": "___ son aide, j'aurais échoué. (had it not been for)",
+        "answer": ["N'eût été"],
+        "en": "Had it not been for her help, I would have failed.",
+        "note": "A past 'had it not been for' + noun uses the pluperfect subjunctive of être, inverted with ne."
+      },
+      {
+        "prompt": "___ la pluie, nous sortirions volontiers. (were it not for)",
+        "answer": ["N'était"],
+        "en": "Were it not for the rain, we would gladly go out.",
+        "note": "A present 'were it not for' + noun uses ne + the imparfait of être, with no pronoun."
+      },
+      {
+        "prompt": "___-il su la vérité, il n'aurait rien dit. (avoir, subjonctif plus-que-parfait, inversion)",
+        "answer": ["Eût"],
+        "en": "Even if he had known the truth, he wouldn't have said anything.",
+        "note": "An inverted hypothesis puts the subjunctive auxiliary first, hyphenated to the pronoun, with no si."
+      },
+      {
+        "prompt": "Je le ferai, ___-il m'en coûter. (devoir, subjonctif imparfait)",
+        "answer": ["dût"],
+        "en": "I'll do it, even if it costs me.",
+        "note": "'Even if it should' is the inverted imperfect subjunctive of devoir + infinitive."
+      },
+      {
+        "prompt": "Restez, ne ___ que pour une heure. (if only)",
+        "answer": ["fût-ce"],
+        "en": "Stay, if only for an hour.",
+        "note": "'If only, even just' is the frozen formula ne + inverted imperfect subjunctive of être with ce + que."
+      },
+      {
+        "prompt": "Je ne céderai pas, ___ un instant. (even for)",
+        "answer": ["fût-ce"],
+        "en": "I won't give in, not even for a moment.",
+        "note": "'Even (if it were)' is the frozen inverted subjunctive of être + ce, which never changes."
+      },
+      {
+        "prompt": "Qui l'___ cru ? (avoir, conditionnel passé 2e forme)",
+        "answer": ["eût"],
+        "en": "Who would have thought it?",
+        "note": "Qui is third person singular, so the auxiliary takes the il form, with a circumflex."
+      },
+      {
+        "prompt": "On ___ dit un enfant perdu. (avoir, conditionnel passé 2e forme)",
+        "answer": ["eût"],
+        "en": "You would have thought he was a lost child.",
+        "note": "'You would have said' is the stock phrase on + the il form of avoir in the subjunctive + dit."
+      },
+      {
+        "prompt": "Nous ___ préféré rester à la maison. (avoir, conditionnel passé 2e forme)",
+        "answer": ["eussions"],
+        "en": "We would have preferred to stay at home.",
+        "note": "With nous, the imperfect subjunctive of avoir ends in -ssions."
+      },
+      {
+        "prompt": "Si vous m'aviez écouté, vous ___ réussi. (avoir, conditionnel passé 2e forme)",
+        "answer": ["eussiez"],
+        "en": "If you had listened to me, you would have succeeded.",
+        "note": "With vous, the imperfect subjunctive of avoir ends in -ssiez."
+      },
+      {
+        "prompt": "Sans ce retard, ils ___ arrivés à temps. (être, conditionnel passé 2e forme)",
+        "answer": ["fussent"],
+        "en": "Without that delay, they would have arrived on time.",
+        "note": "Arriver takes être; with ils, its imperfect subjunctive ends in -ssent."
+      },
+      {
+        "prompt": "___-je y passer la nuit, je finirai ce travail. (devoir, subjonctif imparfait, inversion)",
+        "answer": ["Dussé"],
+        "en": "Even if I have to spend the night on it, I'll finish this work.",
+        "note": "In first-person inversion, the final e of the imperfect subjunctive of devoir takes an acute accent."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct literary form.",
+    "items": [
+      {
+        "prompt": "S'il ___ su, il fût venu.",
+        "options": ["l'eût", "l'aurait"],
+        "answer": ["l'eût"],
+        "en": "If he had known, he would have come.",
+        "note": "Si can take the pluperfect subjunctive but never the conditional."
+      },
+      {
+        "prompt": "___ son courage, nous aurions tous péri.",
+        "options": ["N'eût été", "N'aurait été", "Ne fût été"],
+        "answer": ["N'eût été"],
+        "en": "Had it not been for his courage, we would all have perished.",
+        "note": "'Had it not been for' is ne + the pluperfect subjunctive of être, whose auxiliary is avoir."
+      },
+      {
+        "prompt": "Je dirai la vérité, ___-elle déplaire.",
+        "options": ["dût", "dut", "doive"],
+        "answer": ["dût"],
+        "en": "I'll tell the truth, even if it displeases.",
+        "note": "'Even if it should' uses the inverted imperfect subjunctive of devoir, with its circumflex."
+      },
+      {
+        "prompt": "Accordez-moi ___ cinq minutes.",
+        "options": ["ne fût-ce que", "fût-ce que", "ne fût que"],
+        "answer": ["ne fût-ce que"],
+        "en": "Give me just five minutes.",
+        "note": "'If only, even just' is a frozen formula of four parts: ne, the subjunctive of être, ce and que."
+      },
+      {
+        "prompt": "J'___ préféré le savoir.",
+        "options": ["eusse", "eus", "eût"],
+        "answer": ["eusse"],
+        "en": "I would have preferred to know.",
+        "note": "The second-form conditional with je uses the imperfect subjunctive ending -sse, not the passé simple."
+      },
+      {
+        "prompt": "Il ___ été plus sage d'attendre.",
+        "options": ["eût", "eut", "eusse"],
+        "answer": ["eût"],
+        "en": "It would have been wiser to wait.",
+        "note": "'It would have been' in literary style needs the subjunctive il form with a circumflex, not the passé simple."
+      },
+      {
+        "prompt": "___ le roi lui-même, je ne lui obéirais pas.",
+        "options": ["Fût-il", "Fut-il", "Était-il"],
+        "answer": ["Fût-il"],
+        "en": "Even if he were the king himself, I wouldn't obey him.",
+        "note": "A concessive 'even if he were' inverts the imperfect subjunctive of être, with its circumflex."
+      },
+      {
+        "prompt": "Si elle était venue, nous ___ heureux.",
+        "options": ["eussions été", "eussions étés", "fussions été"],
+        "answer": ["eussions été"],
+        "en": "If she had come, we would have been happy.",
+        "note": "Être takes avoir as its auxiliary, and été never agrees."
+      },
+      {
+        "prompt": "Ils ___ partis si la tempête ne les avait pas retenus.",
+        "options": ["fussent", "eussent", "fussions"],
+        "answer": ["fussent"],
+        "en": "They would have left if the storm hadn't held them back.",
+        "note": "Partir takes être, and the ils form of its imperfect subjunctive ends in -ssent."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite in literary style: replace every conditionnel passé, and every plus-que-parfait after si, with the plus-que-parfait du subjonctif.",
+    "items": [
+      {
+        "prompt": "J'aurais aimé le connaître.",
+        "answer": ["J'eusse aimé le connaître."],
+        "en": "I should have liked to know him.",
+        "note": "Only the auxiliary changes: the conditional of avoir becomes its imperfect subjunctive."
+      },
+      {
+        "prompt": "Il aurait été plus simple de demander.",
+        "answer": ["Il eût été plus simple de demander."],
+        "en": "It would have been simpler to ask.",
+        "note": "The il form of avoir in the imperfect subjunctive has a circumflex; été stays as it is."
+      },
+      {
+        "prompt": "S'il avait plu, nous serions restés.",
+        "answer": ["S'il eût plu, nous fussions restés."],
+        "en": "If it had rained, we would have stayed.",
+        "note": "Both clauses may take the pluperfect subjunctive: keep each verb's own auxiliary."
+      },
+      {
+        "prompt": "Si tu l'avais voulu, tu aurais gagné.",
+        "answer": ["Si tu l'eusses voulu, tu eusses gagné."],
+        "en": "If you had wanted it, you would have won.",
+        "note": "With tu, the imperfect subjunctive of avoir ends in -sses, in both clauses."
+      },
+      {
+        "prompt": "On aurait dit une ville morte.",
+        "answer": ["On eût dit une ville morte."],
+        "en": "It looked like a dead town.",
+        "note": "On takes the il form of the auxiliary, with a circumflex."
+      },
+      {
+        "prompt": "Elle serait partie si elle avait pu.",
+        "answer": ["Elle fût partie si elle eût pu."],
+        "en": "She would have left if she had been able to.",
+        "note": "Partir keeps être and pouvoir keeps avoir; only the auxiliaries change mood."
+      },
+      {
+        "prompt": "Sans vous, ils seraient tombés.",
+        "answer": ["Sans vous, ils fussent tombés."],
+        "en": "Without you, they would have fallen.",
+        "note": "Tomber takes être; with ils, the imperfect subjunctive of être ends in -ssent."
+      },
+      {
+        "prompt": "Tu aurais dû me le dire.",
+        "answer": ["Tu eusses dû me le dire."],
+        "en": "You should have told me.",
+        "note": "'Should have' is the past conditional of devoir, so its auxiliary becomes the subjunctive form for tu."
+      },
+      {
+        "prompt": "Si nous l'avions appris, nous serions intervenus.",
+        "answer": ["Si nous l'eussions appris, nous fussions intervenus."],
+        "en": "If we had found out, we would have stepped in.",
+        "note": "With nous, the imperfect subjunctive auxiliaries end in -ssions."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a literary sentence.",
+    "items": [
+      {
+        "prompt": "vous / J'eusse / accompagner / aimé",
+        "options": ["vous", "J'eusse", "accompagner", "aimé"],
+        "answer": ["J'eusse aimé vous accompagner."],
+        "en": "I should have liked to go with you.",
+        "note": "The second-form conditional is auxiliary + participle, followed by the infinitive and its pronoun."
+      },
+      {
+        "prompt": "ne / mieux / Il / dire / eût / rien / valu",
+        "options": ["ne", "mieux", "Il", "dire", "eût", "rien", "valu"],
+        "answer": ["Il eût mieux valu ne rien dire."],
+        "en": "It would have been better to say nothing.",
+        "note": "Mieux sits between the auxiliary and valu, and ne rien goes together before an infinitive."
+      },
+      {
+        "prompt": "prévoir / eût / une / Qui / catastrophe / pu / telle",
+        "options": ["prévoir", "eût", "une", "Qui", "catastrophe", "pu", "telle"],
+        "answer": ["Qui eût pu prévoir une telle catastrophe ?"],
+        "en": "Who could have foreseen such a disaster?",
+        "note": "'Could have' is the second-form past conditional of pouvoir followed by an infinitive."
+      },
+      {
+        "prompt": "que / dit / était / On / maison / eût / vide / la",
+        "options": ["que", "dit", "était", "On", "maison", "eût", "vide", "la"],
+        "answer": ["On eût dit que la maison était vide."],
+        "en": "You would have thought the house was empty.",
+        "note": "The stock phrase 'you would have thought' is on + subjunctive auxiliary + dit, then que + clause."
+      },
+      {
+        "prompt": "rester / préféré / eux / Ils / chez / eussent",
+        "options": ["rester", "préféré", "eux", "Ils", "chez", "eussent"],
+        "answer": ["Ils eussent préféré rester chez eux."],
+        "en": "They would have preferred to stay at home.",
+        "note": "With ils, the subjunctive auxiliary ends in -ssent and the participle follows it."
+      },
+      {
+        "prompt": "agir / vite / eût / Il / plus / fallu",
+        "options": ["agir", "vite", "eût", "Il", "plus", "fallu"],
+        "answer": ["Il eût fallu agir plus vite."],
+        "en": "We should have acted faster.",
+        "note": "'Should have' in literary style is the impersonal il + subjunctive auxiliary + fallu + infinitive."
+      },
+      {
+        "prompt": "me / Vous / prévenir / dû / eussiez",
+        "options": ["me", "Vous", "prévenir", "dû", "eussiez"],
+        "answer": ["Vous eussiez dû me prévenir."],
+        "en": "You should have warned me.",
+        "note": "With vous, the subjunctive auxiliary ends in -ssiez; the object pronoun goes before the infinitive."
+      },
+      {
+        "prompt": "capable / l'eusse / jamais / Je / cru / ne / cela / de",
+        "options": ["capable", "l'eusse", "jamais", "Je", "cru", "ne", "cela", "de"],
+        "answer": ["Je ne l'eusse jamais cru capable de cela."],
+        "en": "I would never have thought him capable of that.",
+        "note": "Ne and the object pronoun go before the auxiliary, and jamais goes between auxiliary and participle."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "S'il l'aurait su, il fût venu.",
+        "answer": [
+          "S'il l'eût su, il fût venu.",
+          "S'il l'avait su, il fût venu."
+        ],
+        "en": "If he had known, he would have come.",
+        "note": "After si, use the plus-que-parfait or the pluperfect subjunctive, never the conditional."
+      },
+      {
+        "prompt": "N'eut été votre patience, il aurait abandonné.",
+        "answer": ["N'eût été votre patience, il aurait abandonné."],
+        "en": "Had it not been for your patience, he would have given up.",
+        "note": "'Had it not been for' uses the subjunctive auxiliary, which carries a circumflex."
+      },
+      {
+        "prompt": "Il eut été préférable de partir.",
+        "answer": ["Il eût été préférable de partir."],
+        "en": "It would have been better to leave.",
+        "note": "'Would have been' in literary style needs the subjunctive auxiliary with a circumflex, not the passé simple."
+      },
+      {
+        "prompt": "Dusse-je tout perdre, je ne céderai pas.",
+        "answer": [
+          "Dussé-je tout perdre, je ne céderai pas.",
+          "Dussè-je tout perdre, je ne céderai pas."
+        ],
+        "en": "Even if I have to lose everything, I won't give in.",
+        "note": "When je is inverted, the final e of the verb takes an accent."
+      },
+      {
+        "prompt": "Venez, ne fut-ce que cinq minutes.",
+        "answer": ["Venez, ne fût-ce que cinq minutes."],
+        "en": "Come, if only for five minutes.",
+        "note": "The formula 'if only' is built on the imperfect subjunctive of être, which has a circumflex."
+      },
+      {
+        "prompt": "Eut-elle crié, personne ne l'aurait entendue.",
+        "answer": ["Eût-elle crié, personne ne l'aurait entendue."],
+        "en": "Even if she had screamed, nobody would have heard her.",
+        "note": "An inverted hypothesis uses the subjunctive auxiliary, which has a circumflex in the il/elle form."
+      },
+      {
+        "prompt": "Nous eussions été heureux s'il serait venu.",
+        "answer": [
+          "Nous eussions été heureux s'il était venu.",
+          "Nous eussions été heureux s'il fût venu."
+        ],
+        "en": "We would have been happy if he had come.",
+        "note": "The si clause takes the plus-que-parfait or the pluperfect subjunctive, never the conditional."
+      },
+      {
+        "prompt": "J'eus aimé vous revoir.",
+        "answer": [
+          "J'eusse aimé vous revoir.",
+          "J'aurais aimé vous revoir."
+        ],
+        "en": "I should have liked to see you again.",
+        "note": "'Would have' needs a conditional or its second form, not the passé antérieur."
+      },
+      {
+        "prompt": "Ils eussent partis sans attendre.",
+        "answer": [
+          "Ils fussent partis sans attendre.",
+          "Ils seraient partis sans attendre."
+        ],
+        "en": "They would have left without waiting.",
+        "note": "Partir takes être as its auxiliary, in the second-form conditional too."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French in literary style, using the forms from this lesson.",
+    "items": [
+      {
+        "prompt": "Who would have thought it?",
+        "answer": [
+          "Qui l'eût cru ?",
+          "Qui l'eût pensé ?",
+          "Qui l'eût dit ?"
+        ],
+        "note": "The second-form past conditional uses the subjunctive il form of the auxiliary."
+      },
+      {
+        "prompt": "I should have liked to see her again.",
+        "answer": [
+          "J'eusse aimé la revoir.",
+          "J'eusse voulu la revoir."
+        ],
+        "note": "With je, the second-form conditional auxiliary ends in -sse."
+      },
+      {
+        "prompt": "Had it not been for the rain, we would have gone out.",
+        "answer": [
+          "N'eût été la pluie, nous serions sortis.",
+          "N'eût été la pluie, nous fussions sortis."
+        ],
+        "note": "'Had it not been for' + noun is ne + the pluperfect subjunctive of être, inverted."
+      },
+      {
+        "prompt": "Come, if only for a minute.",
+        "answer": [
+          "Venez, ne fût-ce qu'une minute.",
+          "Viens, ne fût-ce qu'une minute.",
+          "Venez, ne fût-ce que pour une minute.",
+          "Viens, ne fût-ce que pour une minute."
+        ],
+        "note": "'If only, even just' is the frozen formula built on the subjunctive of être with ce."
+      },
+      {
+        "prompt": "It would have been better to wait.",
+        "answer": [
+          "Il eût été préférable d'attendre.",
+          "Il eût mieux valu attendre.",
+          "Il eût été mieux d'attendre."
+        ],
+        "note": "'Would have been' in literary style is the subjunctive auxiliary of avoir + été."
+      },
+      {
+        "prompt": "Even if it costs me my life, I will speak.",
+        "answer": [
+          "Dût-il m'en coûter la vie, je parlerai.",
+          "Je parlerai, dût-il m'en coûter la vie."
+        ],
+        "note": "'Even if it should' is the inverted imperfect subjunctive of devoir + infinitive."
+      },
+      {
+        "prompt": "Even if he were king, I would not obey him.",
+        "answer": [
+          "Fût-il roi, je ne lui obéirais pas.",
+          "Fût-il le roi, je ne lui obéirais pas.",
+          "Je ne lui obéirais pas, fût-il roi.",
+          "Je ne lui obéirais pas, fût-il le roi."
+        ],
+        "note": "A concessive 'even if he were' inverts the imperfect subjunctive of être, with no si."
+      },
+      {
+        "prompt": "If she had known, she would have come.",
+        "answer": [
+          "Si elle l'eût su, elle fût venue.",
+          "Si elle l'avait su, elle fût venue.",
+          "Si elle l'eût su, elle serait venue.",
+          "Si elle eût su, elle fût venue.",
+          "Si elle avait su, elle fût venue.",
+          "Si elle eût su, elle serait venue."
+        ],
+        "note": "Either clause, or both, can take the pluperfect subjunctive; the participle of venir agrees with elle."
+      }
+    ]
+  }
+]

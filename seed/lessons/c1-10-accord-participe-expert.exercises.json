@@ -1,0 +1,648 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the past participle in brackets with the correct agreement, or unchanged if it does not agree.",
+    "items": [
+      {
+        "prompt": "Les musiciens que j'ai ___ jouer étaient excellents. (entendu)",
+        "answer": [
+          "entendus"
+        ],
+        "en": "The musicians I heard playing were excellent.",
+        "note": "Before an infinitive, the participle agrees when the object placed before it does the infinitive's action."
+      },
+      {
+        "prompt": "La chanson que j'ai ___ chanter hier soir me trotte dans la tête. (entendu)",
+        "answer": [
+          "entendu"
+        ],
+        "en": "The song I heard sung last night is going round in my head.",
+        "note": "Before an infinitive, there is no agreement when the object placed before it undergoes the action."
+      },
+      {
+        "prompt": "La danseuse que nous avons ___ répéter sera la vedette du spectacle. (vu)",
+        "answer": [
+          "vue"
+        ],
+        "en": "The dancer we saw rehearsing will be the star of the show.",
+        "note": "Ask who does the infinitive's action: if it is the object placed before, the participle agrees."
+      },
+      {
+        "prompt": "Les maisons que j'ai ___ construire appartiennent à mon oncle. (vu)",
+        "answer": [
+          "vu"
+        ],
+        "en": "The houses I saw being built belong to my uncle.",
+        "note": "Things that undergo the infinitive's action do not make the participle agree."
+      },
+      {
+        "prompt": "Les robes qu'elle a ___ faire sont magnifiques. (fait)",
+        "answer": [
+          "fait"
+        ],
+        "en": "The dresses she had made are magnificent.",
+        "note": "Fait followed by an infinitive never agrees."
+      },
+      {
+        "prompt": "Elle s'est ___ couper les cheveux très court. (fait)",
+        "answer": [
+          "fait"
+        ],
+        "en": "She had her hair cut very short.",
+        "note": "Se faire + infinitive keeps the participle invariable."
+      },
+      {
+        "prompt": "Les fortes chaleurs qu'il a ___ ont abîmé les récoltes. (fait)",
+        "answer": [
+          "fait"
+        ],
+        "en": "The intense heat we had damaged the crops.",
+        "note": "The participle of an impersonal verb never agrees."
+      },
+      {
+        "prompt": "Les orages qu'il y a ___ cet été ont causé des dégâts. (eu)",
+        "answer": [
+          "eu"
+        ],
+        "en": "The storms we had this summer caused damage.",
+        "note": "Il y a is impersonal, so its participle never agrees."
+      },
+      {
+        "prompt": "Les trois heures que j'ai ___ ne m'ont pas suffi. (dormi)",
+        "answer": [
+          "dormi"
+        ],
+        "en": "The three hours I slept weren't enough for me.",
+        "note": "A length of time after a verb like dormir is not a direct object."
+      },
+      {
+        "prompt": "Les efforts que ce travail m'a ___ ont été récompensés. (coûté)",
+        "answer": [
+          "coûtés"
+        ],
+        "en": "The effort this work cost me has been rewarded.",
+        "note": "Coûter used figuratively has a real direct object, which can make it agree."
+      },
+      {
+        "prompt": "Les cinquante euros que ce livre m'a ___ étaient bien dépensés. (coûté)",
+        "answer": [
+          "coûté"
+        ],
+        "en": "The fifty euros this book cost me were well spent.",
+        "note": "A price after coûter is not a direct object."
+      },
+      {
+        "prompt": "Les dangers qu'ils ont ___ pendant l'expédition étaient réels. (couru)",
+        "answer": [
+          "courus"
+        ],
+        "en": "The dangers they faced during the expedition were real.",
+        "note": "Courir un danger is transitive, so the preceding object makes it agree."
+      },
+      {
+        "prompt": "L'exercice était plus facile que je ne l'avais ___ . (cru)",
+        "answer": [
+          "cru"
+        ],
+        "en": "The exercise was easier than I had thought.",
+        "note": "When l' stands for a whole idea, the participle stays masculine singular."
+      },
+      {
+        "prompt": "La plupart des invités sont ___ avant minuit. (parti)",
+        "answer": [
+          "partis"
+        ],
+        "en": "Most of the guests left before midnight.",
+        "note": "La plupart des + plural noun takes plural agreement."
+      },
+      {
+        "prompt": "Elle s'est ___ en apprenant la nouvelle. (évanoui)",
+        "answer": [
+          "évanouie"
+        ],
+        "en": "She fainted when she heard the news.",
+        "note": "Verbs that exist only in the pronominal form agree with their subject."
+      },
+      {
+        "prompt": "Ils se sont ___ de leur premier voyage. (souvenu)",
+        "answer": [
+          "souvenus"
+        ],
+        "en": "They remembered their first trip.",
+        "note": "Se souvenir only exists as a pronominal verb, so it agrees with the subject."
+      },
+      {
+        "prompt": "Elle s'est ___ compte de son erreur trop tard. (rendu)",
+        "answer": [
+          "rendu"
+        ],
+        "en": "She realised her mistake too late.",
+        "note": "In se rendre compte, compte is the direct object after the verb, so nothing agrees."
+      },
+      {
+        "prompt": "Les moments difficiles qu'elle a ___ l'ont rendue plus forte. (vécu)",
+        "answer": [
+          "vécus"
+        ],
+        "en": "The hard times she went through made her stronger.",
+        "note": "Vivre meaning to go through has a real direct object."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form.",
+    "items": [
+      {
+        "prompt": "La pianiste que j'ai ___ jouer était japonaise.",
+        "options": [
+          "entendue",
+          "entendu"
+        ],
+        "answer": [
+          "entendue"
+        ],
+        "en": "The pianist I heard playing was Japanese.",
+        "note": "The object placed before does the infinitive's action, so the participle agrees."
+      },
+      {
+        "prompt": "Les tableaux qu'il a ___ restaurer valent une fortune.",
+        "options": [
+          "fait",
+          "faits"
+        ],
+        "answer": [
+          "fait"
+        ],
+        "en": "The paintings he had restored are worth a fortune.",
+        "note": "Fait + infinitive is always invariable."
+      },
+      {
+        "prompt": "Les sommes qu'il a ___ pour réparer le toit étaient énormes.",
+        "options": [
+          "fallu",
+          "fallues"
+        ],
+        "answer": [
+          "fallu"
+        ],
+        "en": "The sums needed to repair the roof were huge.",
+        "note": "Falloir is impersonal, so its participle never agrees."
+      },
+      {
+        "prompt": "Les vingt minutes que j'ai ___ m'ont épuisé.",
+        "options": [
+          "couru",
+          "courues"
+        ],
+        "answer": [
+          "couru"
+        ],
+        "en": "The twenty minutes I ran wore me out.",
+        "note": "A length of time is not a direct object."
+      },
+      {
+        "prompt": "Les colis que le facteur a ___ étaient lourds.",
+        "options": [
+          "pesés",
+          "pesé"
+        ],
+        "answer": [
+          "pesés"
+        ],
+        "en": "The parcels the postman weighed were heavy.",
+        "note": "Peser meaning to weigh something has a real direct object."
+      },
+      {
+        "prompt": "Il ne pèse plus les quatre-vingts kilos qu'il a ___ autrefois.",
+        "options": [
+          "pesé",
+          "pesés"
+        ],
+        "answer": [
+          "pesé"
+        ],
+        "en": "He no longer weighs the eighty kilos he once weighed.",
+        "note": "A weight after peser is a measure, not a direct object."
+      },
+      {
+        "prompt": "La plupart des spectateurs ___ applaudi.",
+        "options": [
+          "ont",
+          "a"
+        ],
+        "answer": [
+          "ont"
+        ],
+        "en": "Most of the audience applauded.",
+        "note": "La plupart takes a plural verb."
+      },
+      {
+        "prompt": "Elles se sont ___ de nous.",
+        "options": [
+          "moquées",
+          "moqué"
+        ],
+        "answer": [
+          "moquées"
+        ],
+        "en": "They made fun of us.",
+        "note": "Se moquer only exists as a pronominal verb, so it agrees with the subject."
+      },
+      {
+        "prompt": "Ils se sont ___ le droit de décider seuls.",
+        "options": [
+          "arrogé",
+          "arrogés"
+        ],
+        "answer": [
+          "arrogé"
+        ],
+        "en": "They claimed the right to decide alone.",
+        "note": "S'arroger is the exception: it agrees only with a direct object placed before it."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence starting with the words given, making the participle agree if needed.",
+    "items": [
+      {
+        "prompt": "J'ai entendu les oiseaux chanter. (Start: Ces oiseaux, je les …)",
+        "answer": [
+          "Ces oiseaux, je les ai entendus chanter."
+        ],
+        "en": "Those birds, I heard them singing.",
+        "note": "The birds do the singing, so the participle agrees with les."
+      },
+      {
+        "prompt": "J'ai entendu chanter cette chanson à la radio. (Start: Cette chanson, je l'…)",
+        "answer": [
+          "Cette chanson, je l'ai entendu chanter à la radio."
+        ],
+        "en": "That song, I heard it sung on the radio.",
+        "note": "The song does not sing, so the participle does not agree."
+      },
+      {
+        "prompt": "Elle a fait réparer sa voiture. (Start: Sa voiture, elle l'…)",
+        "answer": [
+          "Sa voiture, elle l'a fait réparer."
+        ],
+        "en": "Her car, she had it repaired.",
+        "note": "Fait + infinitive never agrees."
+      },
+      {
+        "prompt": "J'ai vu les enfants traverser la rue. (Start: Les enfants, je les …)",
+        "answer": [
+          "Les enfants, je les ai vus traverser la rue."
+        ],
+        "en": "The children, I saw them cross the street.",
+        "note": "The children do the crossing, so the participle agrees."
+      },
+      {
+        "prompt": "J'ai vu abattre les vieux arbres du parc. (Start: Les vieux arbres du parc, je les …)",
+        "answer": [
+          "Les vieux arbres du parc, je les ai vu abattre."
+        ],
+        "en": "The old trees in the park, I saw them being cut down.",
+        "note": "The trees undergo the action, so the participle does not agree."
+      },
+      {
+        "prompt": "Ce voyage nous a coûté deux mille euros. (Start: Je regrette les deux mille euros que …)",
+        "answer": [
+          "Je regrette les deux mille euros que ce voyage nous a coûté."
+        ],
+        "en": "I regret the two thousand euros this trip cost us.",
+        "note": "A price after coûter is not a direct object."
+      },
+      {
+        "prompt": "Ce projet lui a coûté beaucoup d'efforts. (Start: Personne ne voit les efforts que …)",
+        "answer": [
+          "Personne ne voit les efforts que ce projet lui a coûtés."
+        ],
+        "en": "Nobody sees the effort this project cost him.",
+        "note": "Used figuratively, coûter has a real direct object."
+      },
+      {
+        "prompt": "Il y a eu deux tempêtes cet hiver. (Start: On se souvient des deux tempêtes qu'…)",
+        "answer": [
+          "On se souvient des deux tempêtes qu'il y a eu cet hiver."
+        ],
+        "en": "We remember the two storms we had this winter.",
+        "note": "Il y a is impersonal, so its participle never agrees."
+      },
+      {
+        "prompt": "Elle a laissé tomber ses clés. (Start: Ses clés, elle les …)",
+        "answer": [
+          "Ses clés, elle les a laissé tomber.",
+          "Ses clés, elle les a laissées tomber."
+        ],
+        "en": "Her keys, she dropped them.",
+        "note": "Since 1990, laissé + infinitive may stay invariable like fait."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "jouer / que / musiciens / entendus / les / j'ai",
+        "options": [
+          "jouer",
+          "que",
+          "musiciens",
+          "entendus",
+          "les",
+          "j'ai"
+        ],
+        "answer": [
+          "les musiciens que j'ai entendus jouer"
+        ],
+        "en": "the musicians I heard playing",
+        "note": "The participle goes straight before the infinitive and agrees with the musicians who play."
+      },
+      {
+        "prompt": "construire / s'est / une / elle / maison / fait",
+        "options": [
+          "construire",
+          "s'est",
+          "une",
+          "elle",
+          "maison",
+          "fait"
+        ],
+        "answer": [
+          "Elle s'est fait construire une maison"
+        ],
+        "en": "She had a house built.",
+        "note": "Se faire + infinitive: fait never agrees."
+      },
+      {
+        "prompt": "tout / se / ils / de / souvenus / sont",
+        "options": [
+          "tout",
+          "se",
+          "ils",
+          "de",
+          "souvenus",
+          "sont"
+        ],
+        "answer": [
+          "Ils se sont souvenus de tout"
+        ],
+        "en": "They remembered everything.",
+        "note": "Se souvenir agrees with its subject."
+      },
+      {
+        "prompt": "venus / des / la / élèves / sont / plupart",
+        "options": [
+          "venus",
+          "des",
+          "la",
+          "élèves",
+          "sont",
+          "plupart"
+        ],
+        "answer": [
+          "La plupart des élèves sont venus"
+        ],
+        "en": "Most of the pupils came.",
+        "note": "La plupart des + plural noun takes a plural verb and agreement."
+      },
+      {
+        "prompt": "que / simple / l'avais / c'était / je / pensé / ne / plus",
+        "options": [
+          "que",
+          "simple",
+          "l'avais",
+          "c'était",
+          "je",
+          "pensé",
+          "ne",
+          "plus"
+        ],
+        "answer": [
+          "C'était plus simple que je ne l'avais pensé"
+        ],
+        "en": "It was simpler than I had thought.",
+        "note": "Neuter l' stands for an idea, so the participle stays masculine singular."
+      },
+      {
+        "prompt": "était / chaleur / a / qu'il / incroyable / la / fait",
+        "options": [
+          "était",
+          "chaleur",
+          "a",
+          "qu'il",
+          "incroyable",
+          "la",
+          "fait"
+        ],
+        "answer": [
+          "La chaleur qu'il a fait était incroyable"
+        ],
+        "en": "The heat we had was incredible.",
+        "note": "Impersonal il fait keeps its participle invariable."
+      },
+      {
+        "prompt": "métro / elle / évanouie / le / s'est / dans",
+        "options": [
+          "métro",
+          "elle",
+          "évanouie",
+          "le",
+          "s'est",
+          "dans"
+        ],
+        "answer": [
+          "Elle s'est évanouie dans le métro"
+        ],
+        "en": "She fainted on the underground.",
+        "note": "S'évanouir agrees with its subject."
+      },
+      {
+        "prompt": "dormi / bien / heures / m'ont / dix / les / du / que / fait / j'ai",
+        "options": [
+          "dormi",
+          "bien",
+          "heures",
+          "m'ont",
+          "dix",
+          "les",
+          "du",
+          "que",
+          "fait",
+          "j'ai"
+        ],
+        "answer": [
+          "Les dix heures que j'ai dormi m'ont fait du bien"
+        ],
+        "en": "The ten hours I slept did me good.",
+        "note": "A length of time after dormir is not a direct object."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one agreement mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "La chanson que j'ai entendue chanter était triste.",
+        "answer": [
+          "La chanson que j'ai entendu chanter était triste."
+        ],
+        "en": "The song I heard sung was sad.",
+        "note": "The song does not do the singing, so the participle does not agree."
+      },
+      {
+        "prompt": "Les violonistes que nous avons entendu jouer étaient très jeunes.",
+        "answer": [
+          "Les violonistes que nous avons entendus jouer étaient très jeunes."
+        ],
+        "en": "The violinists we heard playing were very young.",
+        "note": "The violinists do the playing, so the participle agrees."
+      },
+      {
+        "prompt": "Elle s'est faite opérer du genou.",
+        "answer": [
+          "Elle s'est fait opérer du genou."
+        ],
+        "en": "She had a knee operation.",
+        "note": "Fait + infinitive never agrees, even with être."
+      },
+      {
+        "prompt": "Les inondations qu'il y a eues ont tout détruit.",
+        "answer": [
+          "Les inondations qu'il y a eu ont tout détruit."
+        ],
+        "en": "The floods we had destroyed everything.",
+        "note": "Il y a is impersonal, so its participle never agrees."
+      },
+      {
+        "prompt": "Les heures que j'ai dormies n'ont pas suffi.",
+        "answer": [
+          "Les heures que j'ai dormi n'ont pas suffi."
+        ],
+        "en": "The hours I slept weren't enough.",
+        "note": "A length of time after dormir is not a direct object."
+      },
+      {
+        "prompt": "Je pense aux ennuis que cette affaire lui a valu.",
+        "answer": [
+          "Je pense aux ennuis que cette affaire lui a valus."
+        ],
+        "en": "I'm thinking of the trouble this business brought him.",
+        "note": "Valoir meaning to bring someone something has a real direct object."
+      },
+      {
+        "prompt": "La réunion a été plus longue que je ne l'avais prévue.",
+        "answer": [
+          "La réunion a été plus longue que je ne l'avais prévu."
+        ],
+        "en": "The meeting was longer than I had expected.",
+        "note": "When l' stands for a whole idea, the participle stays masculine singular."
+      },
+      {
+        "prompt": "Elles se sont souvenu de notre adresse.",
+        "answer": [
+          "Elles se sont souvenues de notre adresse."
+        ],
+        "en": "They remembered our address.",
+        "note": "Se souvenir only exists as a pronominal verb, so it agrees with the subject."
+      },
+      {
+        "prompt": "La plupart des invités a quitté la salle avant la fin.",
+        "answer": [
+          "La plupart des invités ont quitté la salle avant la fin."
+        ],
+        "en": "Most of the guests left the room before the end.",
+        "note": "La plupart takes a plural verb."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "The pianists I heard playing were excellent.",
+        "answer": [
+          "Les pianistes que j'ai entendus jouer étaient excellents.",
+          "Les pianistes que j'ai entendues jouer étaient excellentes."
+        ],
+        "note": "The pianists do the playing, so the participle agrees with que."
+      },
+      {
+        "prompt": "She had her hair cut.",
+        "answer": [
+          "Elle s'est fait couper les cheveux."
+        ],
+        "note": "Se faire + infinitive keeps fait invariable."
+      },
+      {
+        "prompt": "The houses we had built are by the sea.",
+        "answer": [
+          "Les maisons que nous avons fait construire sont au bord de la mer.",
+          "Les maisons qu'on a fait construire sont au bord de la mer."
+        ],
+        "note": "Fait + infinitive never agrees."
+      },
+      {
+        "prompt": "The heat we had last summer was terrible.",
+        "answer": [
+          "La chaleur qu'il a fait l'été dernier était terrible.",
+          "La chaleur qu'il a fait l'été dernier a été terrible.",
+          "La chaleur qu'il a fait l'été passé était terrible."
+        ],
+        "note": "Impersonal il fait keeps its participle invariable."
+      },
+      {
+        "prompt": "Most of the students passed.",
+        "answer": [
+          "La plupart des étudiants ont réussi.",
+          "La plupart des élèves ont réussi."
+        ],
+        "note": "La plupart des + plural noun takes a plural verb."
+      },
+      {
+        "prompt": "They (f.) remembered everything.",
+        "answer": [
+          "Elles se sont souvenues de tout."
+        ],
+        "note": "Se souvenir agrees with its subject."
+      },
+      {
+        "prompt": "She realised her mistake.",
+        "answer": [
+          "Elle s'est rendu compte de son erreur.",
+          "Elle s'est rendu compte de sa faute."
+        ],
+        "note": "In se rendre compte, compte is the direct object, so nothing agrees."
+      },
+      {
+        "prompt": "It was easier than I had thought.",
+        "answer": [
+          "C'était plus facile que je ne l'avais pensé.",
+          "C'était plus facile que je l'avais pensé.",
+          "C'était plus facile que je ne l'avais cru.",
+          "C'était plus facile que je l'avais cru."
+        ],
+        "note": "Neuter l' stands for an idea, so the participle stays masculine singular."
+      },
+      {
+        "prompt": "I regret the thousand euros this car cost me.",
+        "answer": [
+          "Je regrette les mille euros que cette voiture m'a coûté."
+        ],
+        "note": "A price after coûter is not a direct object."
+      }
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the subjunctive (or the form in brackets).",
+    "items": [
+      { "prompt": "À supposer que ce ___ vrai, que ferais-tu ? (être, subjonctif)", "answer": ["soit"], "en": "Supposing it's true, what would you do?", "note": "À supposer que (supposing) takes the subjunctive, unlike si." },
+      { "prompt": "Je te prête ma voiture à condition que tu ___ prudent. (être, subjonctif)", "answer": ["sois"], "en": "I'll lend you my car on condition that you're careful.", "note": "À condition que takes the subjunctive." },
+      { "prompt": "Pourvu qu'il ___ beau demain ! (faire, subjonctif)", "answer": ["fasse"], "en": "Let's hope it's nice tomorrow!", "note": "Pourvu que at the start of an exclamation expresses a wish and takes the subjunctive." },
+      { "prompt": "En attendant que le médecin ___, asseyez-vous. (venir, subjonctif)", "answer": ["vienne"], "en": "Sit down until the doctor comes.", "note": "En attendant que (until, while waiting for) takes the subjunctive." },
+      { "prompt": "En admettant que vous ___ raison, il faut encore le prouver. (avoir, subjonctif)", "answer": ["ayez"], "en": "Even granting you're right, it still has to be proved.", "note": "En admettant que (assuming, granting) takes the subjunctive." },
+      { "prompt": "Pour peu qu'il ___, la route devient dangereuse. (pleuvoir, subjonctif)", "answer": ["pleuve"], "en": "The slightest rain and the road becomes dangerous.", "note": "Pour peu que (if only a little) takes the subjunctive." },
+      { "prompt": "Il réussira, si tant est qu'il ___ travailler. (vouloir, subjonctif)", "answer": ["veuille"], "en": "He'll succeed, if indeed he's willing to work.", "note": "Si tant est que (if indeed) expresses doubt and takes the subjunctive." },
+      { "prompt": "Nous partirons demain, sous réserve que la météo le ___. (permettre, subjonctif)", "answer": ["permette"], "en": "We'll leave tomorrow, weather permitting.", "note": "Sous réserve que (subject to) takes the subjunctive." },
+      { "prompt": "En supposant que nous ___ à l'heure, nous verrons le début du film. (partir, subjonctif)", "answer": ["partions"], "en": "Supposing we leave on time, we'll see the start of the film.", "note": "En supposant que works like à supposer que and takes the subjunctive." },
+      { "prompt": "Tu peux sortir à condition de ___ avant minuit. (rentrer, infinitif)", "answer": ["rentrer"], "en": "You can go out on condition that you're back before midnight.", "note": "With the same subject in both parts, à condition de is followed by an infinitive." },
+      { "prompt": "Le contrat sera signé sous réserve ___ l'accord du directeur. (preposition)", "answer": ["de"], "en": "The contract will be signed subject to the director's approval.", "note": "Before a noun, sous réserve takes de, not que." },
+      { "prompt": "Pourvu que vous ___ le temps, passez nous voir. (avoir, subjonctif)", "answer": ["ayez"], "en": "Provided you have the time, come and see us.", "note": "Pourvu que (provided that) takes the subjunctive." },
+      { "prompt": "À supposer qu'elle ___ déjà partie, nous la rattraperons. (être, subjonctif)", "answer": ["soit"], "en": "Supposing she has already left, we'll catch up with her.", "note": "An earlier event takes the past subjunctive: the auxiliary in the subjunctive + participle." },
+      { "prompt": "J'accepte, à condition que vous me ___ la vérité. (dire, subjonctif)", "answer": ["disiez"], "en": "I accept, on condition that you tell me the truth.", "note": "À condition que + subjunctive; dire with vous is que vous disiez." },
+      { "prompt": "En attendant qu'il ___ sa décision, nous ne pouvons rien faire. (prendre, subjonctif)", "answer": ["prenne"], "en": "Until he makes his decision, we can't do anything.", "note": "En attendant que + subjunctive; prendre with il is qu'il prenne." },
+      { "prompt": "Il viendra, pourvu qu'on le ___. (prévenir, subjonctif)", "answer": ["prévienne"], "en": "He'll come, provided he's told.", "note": "Pourvu que in mid-sentence means 'provided that' and takes the subjunctive." },
+      { "prompt": "Il nous aidera, si tant est qu'on ___ lui faire confiance. (pouvoir, subjonctif)", "answer": ["puisse"], "en": "He'll help us, if indeed we can trust him.", "note": "Si tant est que casts doubt on the condition and takes the subjunctive." }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right meaning or form.",
+    "items": [
+      { "prompt": "Pourvu qu'il fasse beau demain !", "options": ["Let's hope it's nice tomorrow!", "Provided it's nice tomorrow."], "answer": ["Let's hope it's nice tomorrow!"], "note": "At the start of an exclamation, pourvu que expresses a wish." },
+      { "prompt": "Nous irons à la plage, pourvu qu'il fasse beau.", "options": ["We'll go to the beach, provided it's nice.", "We'll go to the beach; let's hope it's nice."], "answer": ["We'll go to the beach, provided it's nice."], "note": "In the middle of a sentence, pourvu que sets a condition: provided that." },
+      { "prompt": "Je te prête mon vélo à condition ___ me le rendes demain.", "options": ["que tu", "de"], "answer": ["que tu"], "en": "I'll lend you my bike on condition that you give it back tomorrow.", "note": "With a different subject, à condition que + subjunctive is needed." },
+      { "prompt": "Tu peux sortir à condition ___ rentrer avant minuit.", "options": ["de", "que"], "answer": ["de"], "en": "You can go out on condition that you're back before midnight.", "note": "An infinitive after à condition needs de." },
+      { "prompt": "À supposer qu'il ___ en retard, nous l'attendrons.", "options": ["est", "soit", "sera"], "answer": ["soit"], "en": "Supposing he's late, we'll wait for him.", "note": "À supposer que takes the subjunctive." },
+      { "prompt": "Si tu ___ en retard, nous t'attendrons.", "options": ["es", "sois"], "answer": ["es"], "en": "If you're late, we'll wait for you.", "note": "Si takes the indicative, unlike à supposer que." },
+      { "prompt": "Le vol partira à l'heure, sous réserve ___ conditions météo favorables.", "options": ["de", "que"], "answer": ["de"], "en": "The flight will leave on time, subject to favourable weather.", "note": "Before a noun, use sous réserve de; que needs a clause with a verb." },
+      { "prompt": "Restons à l'abri en attendant ___ la pluie cesse.", "options": ["que", "de"], "answer": ["que"], "en": "Let's stay under cover until the rain stops.", "note": "Before a clause with its own subject, en attendant takes que + subjunctive." },
+      { "prompt": "Pour peu qu'on ___ gentil avec lui, il vous rend service.", "options": ["soit", "est", "serait"], "answer": ["soit"], "en": "If you're even a little kind to him, he'll do you a favour.", "note": "Pour peu que takes the subjunctive." }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the subjunctive (present unless the cue says otherwise).",
+    "items": [
+      { "prompt": "En admettant qu'il (dire, subjonctif passé) ___ la vérité, pourquoi s'est-il enfui ?", "answer": ["ait dit"], "en": "Assuming he told the truth, why did he run away?", "note": "Past subjunctive = avoir or être in the subjunctive + past participle." },
+      { "prompt": "À supposer que vous (savoir) ___ la réponse, me la diriez-vous ?", "answer": ["sachiez"], "en": "Supposing you knew the answer, would you tell me?", "note": "Savoir has the subjunctive stem sach-: que vous sachiez." },
+      { "prompt": "Je signerai sous réserve que mon avocat (lire) ___ le contrat.", "answer": ["lise"], "en": "I'll sign provided my lawyer reads the contract.", "note": "Sous réserve que + subjunctive; lire with il is qu'il lise." },
+      { "prompt": "Pourvu que nous (ne pas / rater) ___ le dernier métro !", "answer": ["ne rations pas"], "en": "Let's hope we don't miss the last metro!", "note": "Ne … pas goes around the subjunctive verb: que nous ne rations pas." },
+      { "prompt": "Nous resterons ici en attendant que la tempête (se calmer) ___.", "answer": ["se calme"], "en": "We'll stay here until the storm dies down.", "note": "En attendant que + subjunctive; the reflexive pronoun stays before the verb." },
+      { "prompt": "Pour peu qu'elle (boire) ___ un café le soir, elle ne dort plus.", "answer": ["boive"], "en": "If she has so much as one coffee in the evening, she can't sleep.", "note": "Pour peu que + subjunctive; boire with elle is qu'elle boive." },
+      { "prompt": "Je veux bien t'aider, à condition que tu (faire) ___ un effort.", "answer": ["fasses"], "en": "I'm happy to help you, on condition that you make an effort.", "note": "À condition que + subjunctive; faire with tu is que tu fasses." },
+      { "prompt": "Il a dû se perdre, si tant est qu'il (partir, subjonctif passé) ___ à l'heure.", "answer": ["soit parti"], "en": "He must have got lost, if indeed he left on time.", "note": "Partir takes être, so the past subjunctive is qu'il soit parti." },
+      { "prompt": "En supposant que les prix (baisser, subjonctif passé) ___ d'ici là, nous achèterons.", "answer": ["aient baissé"], "en": "Supposing prices have fallen by then, we'll buy.", "note": "With a plural subject, the past subjunctive of avoir is aient + participle." }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the conjunction in brackets.",
+    "items": [
+      { "prompt": "Si c'est vrai, c'est grave. (à supposer que)", "answer": ["À supposer que ce soit vrai, c'est grave."], "en": "Supposing it's true, it's serious.", "note": "Replace si + indicative with à supposer que + subjunctive." },
+      { "prompt": "Tu peux venir si tu ne fais pas de bruit. (à condition de)", "answer": ["Tu peux venir à condition de ne pas faire de bruit."], "en": "You can come on condition that you don't make any noise.", "note": "Same subject: à condition de + infinitive, with ne pas together before the infinitive." },
+      { "prompt": "Je te prête ce livre si tu me le rends. (à condition que)", "answer": ["Je te prête ce livre à condition que tu me le rendes."], "en": "I'll lend you this book on condition that you give it back.", "note": "Different subjects: à condition que + subjunctive." },
+      { "prompt": "Asseyez-vous ; le directeur va arriver. (en attendant que)", "answer": ["Asseyez-vous en attendant que le directeur arrive."], "en": "Sit down until the director arrives.", "note": "En attendant que + subjunctive links the waiting to the expected event." },
+      { "prompt": "J'espère qu'il ne pleuvra pas ! (pourvu que)", "answer": ["Pourvu qu'il ne pleuve pas !"], "en": "Let's hope it doesn't rain!", "note": "A wish with pourvu que opens the exclamation and takes the subjunctive." },
+      { "prompt": "Il viendra, s'il a vraiment envie de venir. (si tant est que)", "answer": ["Il viendra, si tant est qu'il ait envie de venir.", "Il viendra, si tant est qu'il ait vraiment envie de venir."], "en": "He'll come, if indeed he wants to come.", "note": "Si tant est que already expresses doubt and takes the subjunctive." },
+      { "prompt": "Imaginons qu'il ait menti : que fait-on ? (en admettant que)", "answer": ["En admettant qu'il ait menti, que fait-on ?"], "en": "Assuming he lied, what do we do?", "note": "En admettant que + past subjunctive for an earlier event." },
+      { "prompt": "L'offre est valable si les stocks sont disponibles. (sous réserve que)", "answer": ["L'offre est valable sous réserve que les stocks soient disponibles."], "en": "The offer is valid while stocks last.", "note": "Sous réserve que + subjunctive replaces si + indicative." },
+      { "prompt": "Il suffit qu'il fasse un peu froid et elle tombe malade. (pour peu que)", "answer": ["Pour peu qu'il fasse froid, elle tombe malade.", "Pour peu qu'il fasse un peu froid, elle tombe malade."], "en": "The slightest cold and she falls ill.", "note": "Pour peu que + subjunctive means 'if only a little'." }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      { "prompt": "À supposer qu'il viendra, où dormira-t-il ?", "answer": ["À supposer qu'il vienne, où dormira-t-il ?"], "en": "Supposing he comes, where will he sleep?", "note": "À supposer que takes the subjunctive, not the future." },
+      { "prompt": "Tu peux sortir à condition que rentrer tôt.", "answer": ["Tu peux sortir à condition de rentrer tôt.", "Tu peux sortir à condition que tu rentres tôt."], "en": "You can go out on condition that you come back early.", "note": "Before an infinitive use à condition de; que needs a subject and a subjunctive verb." },
+      { "prompt": "Pourvu qu'il fait beau ce week-end !", "answer": ["Pourvu qu'il fasse beau ce week-end !"], "en": "Let's hope it's nice this weekend!", "note": "Pourvu que takes the subjunctive, whether it's a wish or a condition." },
+      { "prompt": "En attendant que tu reviens, je garde ton chat.", "answer": ["En attendant que tu reviennes, je garde ton chat."], "en": "Until you come back, I'm looking after your cat.", "note": "En attendant que takes the subjunctive." },
+      { "prompt": "Sous réserve d'il accepte, le projet commencera lundi.", "answer": ["Sous réserve qu'il accepte, le projet commencera lundi."], "en": "Provided he accepts, the project will start on Monday.", "note": "Before a clause with a subject and verb, use sous réserve que, not de." },
+      { "prompt": "Si tant est qu'il a compris, il fera l'exercice seul.", "answer": ["Si tant est qu'il ait compris, il fera l'exercice seul."], "en": "Assuming he has understood, he'll do the exercise on his own.", "note": "Si tant est que takes the subjunctive, here the past subjunctive." },
+      { "prompt": "Pour peu qu'on le contredit, il se met en colère.", "answer": ["Pour peu qu'on le contredise, il se met en colère."], "en": "Contradict him even slightly and he gets angry.", "note": "Pour peu que takes the subjunctive." },
+      { "prompt": "Si vous soyez d'accord, nous commencerons.", "answer": ["Si vous êtes d'accord, nous commencerons."], "en": "If you agree, we'll begin.", "note": "Si is followed by the indicative, never the subjunctive." },
+      { "prompt": "En admettant que vous avez raison, que proposez-vous ?", "answer": ["En admettant que vous ayez raison, que proposez-vous ?"], "en": "Assuming you're right, what do you suggest?", "note": "En admettant que takes the subjunctive." }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using a conjunction from the lesson.",
+    "items": [
+      { "prompt": "Supposing he's right, what do we do?", "answer": ["À supposer qu'il ait raison, que fait-on ?", "À supposer qu'il ait raison, qu'est-ce qu'on fait ?", "À supposer qu'il ait raison, que faisons-nous ?", "En supposant qu'il ait raison, que fait-on ?", "En supposant qu'il ait raison, qu'est-ce qu'on fait ?", "En supposant qu'il ait raison, que faisons-nous ?", "En admettant qu'il ait raison, que fait-on ?", "En admettant qu'il ait raison, qu'est-ce qu'on fait ?", "En admettant qu'il ait raison, que faisons-nous ?"], "note": "Supposing = à supposer que / en supposant que + subjunctive." },
+      { "prompt": "Let's hope she passes her exam!", "answer": ["Pourvu qu'elle réussisse son examen !", "Pourvu qu'elle ait son examen !", "Pourvu qu'elle réussisse à son examen !"], "note": "A hopeful exclamation = pourvu que + subjunctive." },
+      { "prompt": "You can go out on condition that you come home early.", "answer": ["Tu peux sortir à condition de rentrer tôt.", "Vous pouvez sortir à condition de rentrer tôt.", "Tu peux sortir à condition que tu rentres tôt.", "Vous pouvez sortir à condition que vous rentriez tôt."], "note": "Same subject: à condition de + infinitive is the natural choice." },
+      { "prompt": "Let's have a coffee while we wait for the rain to stop.", "answer": ["Prenons un café en attendant que la pluie cesse.", "Prenons un café en attendant que la pluie s'arrête.", "Buvons un café en attendant que la pluie cesse.", "Buvons un café en attendant que la pluie s'arrête."], "note": "While waiting for something to happen = en attendant que + subjunctive." },
+      { "prompt": "He'll help you, provided you ask him politely.", "answer": ["Il t'aidera, pourvu que tu le lui demandes poliment.", "Il t'aidera, pourvu que tu lui demandes poliment.", "Il vous aidera, pourvu que vous le lui demandiez poliment.", "Il vous aidera, pourvu que vous lui demandiez poliment.", "Il t'aidera, à condition que tu le lui demandes poliment.", "Il t'aidera, à condition que tu lui demandes poliment.", "Il vous aidera, à condition que vous le lui demandiez poliment.", "Il vous aidera, à condition que vous lui demandiez poliment."], "note": "Provided that = pourvu que or à condition que + subjunctive." },
+      { "prompt": "The meeting will take place, subject to the director's approval.", "answer": ["La réunion aura lieu, sous réserve de l'accord du directeur.", "La réunion aura lieu sous réserve de l'accord du directeur.", "La réunion aura lieu, sous réserve de l'approbation du directeur.", "La réunion aura lieu sous réserve de l'approbation du directeur."], "note": "Subject to + noun = sous réserve de + noun." },
+      { "prompt": "If you're even slightly late, the doors are closed.", "answer": ["Pour peu que vous soyez en retard, les portes sont fermées.", "Pour peu que tu sois en retard, les portes sont fermées.", "Pour peu qu'on soit en retard, les portes sont fermées.", "Pour peu que vous ayez du retard, les portes sont fermées.", "Pour peu que tu aies du retard, les portes sont fermées."], "note": "If … even slightly = pour peu que + subjunctive." },
+      { "prompt": "He'll win, if indeed he takes part.", "answer": ["Il gagnera, si tant est qu'il participe.", "Il gagnera, si tant est qu'il y participe.", "Il va gagner, si tant est qu'il participe.", "Il va gagner, si tant est qu'il y participe."], "note": "If indeed (with doubt) = si tant est que + subjunctive." }
+    ]
+  }
+]

@@ -1,0 +1,644 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with ce, cet, cette, ces, -ci or -là.",
+    "items": [
+      {
+        "prompt": "___ garçon s'appelle Hugo. (this)",
+        "answer": [
+          "ce"
+        ],
+        "en": "This boy is called Hugo.",
+        "note": "Ce goes before a masculine singular noun starting with a consonant."
+      },
+      {
+        "prompt": "___ ordinateur est neuf. (this)",
+        "answer": [
+          "cet"
+        ],
+        "en": "This computer is new.",
+        "note": "Before a masculine singular noun starting with a vowel, ce becomes cet."
+      },
+      {
+        "prompt": "___ fille est ma cousine. (this)",
+        "answer": [
+          "cette"
+        ],
+        "en": "This girl is my cousin.",
+        "note": "Every feminine singular noun takes cette."
+      },
+      {
+        "prompt": "___ enfants jouent dans le jardin. (these)",
+        "answer": [
+          "ces"
+        ],
+        "en": "These children are playing in the garden.",
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "Tu aimes ___ chanson ? (this)",
+        "answer": [
+          "cette"
+        ],
+        "en": "Do you like this song?",
+        "note": "Every feminine singular noun takes cette."
+      },
+      {
+        "prompt": "___ hôtel est trop cher. (this)",
+        "answer": [
+          "cet"
+        ],
+        "en": "This hotel is too expensive.",
+        "note": "A mute h counts as a vowel, so a masculine noun starting with h takes the vowel form."
+      },
+      {
+        "prompt": "Je n'aime pas ___ émission. (this)",
+        "answer": [
+          "cette"
+        ],
+        "en": "I don't like this programme.",
+        "note": "Feminine nouns take cette even when they start with a vowel."
+      },
+      {
+        "prompt": "___ matin, je travaille à la maison. (this)",
+        "answer": [
+          "ce"
+        ],
+        "en": "This morning I'm working at home.",
+        "note": "With time words the demonstrative means the current one; matin is masculine and starts with a consonant."
+      },
+      {
+        "prompt": "Nous allons en Italie ___ été. (this)",
+        "answer": [
+          "cet"
+        ],
+        "en": "We're going to Italy this summer.",
+        "note": "Été is masculine and starts with a vowel, so it takes the vowel form of ce."
+      },
+      {
+        "prompt": "___ année, j'apprends le français. (this)",
+        "answer": [
+          "cette"
+        ],
+        "en": "This year I'm learning French.",
+        "note": "Année is feminine, and feminine nouns take cette even before a vowel."
+      },
+      {
+        "prompt": "Je prends ___ pommes, s'il vous plaît. (these)",
+        "answer": [
+          "ces"
+        ],
+        "en": "I'll take these apples, please.",
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "Ce livre-___ est à moi, ce livre-là est à toi. (this one, here)",
+        "answer": [
+          "ci"
+        ],
+        "en": "This book is mine, that book is yours.",
+        "note": "Add -ci to the noun for this one here and -là for that one there."
+      },
+      {
+        "prompt": "Je préfère cette robe-ci, pas cette robe-___. (that one, there)",
+        "answer": [
+          "là"
+        ],
+        "en": "I prefer this dress, not that one.",
+        "note": "Add -ci to the noun for this one here and -là, with an accent, for that one there."
+      },
+      {
+        "prompt": "___ arbre est très vieux. (this)",
+        "answer": [
+          "cet"
+        ],
+        "en": "This tree is very old.",
+        "note": "Before a masculine singular noun starting with a vowel, ce becomes cet."
+      },
+      {
+        "prompt": "___ amies sont françaises. (these)",
+        "answer": [
+          "ces"
+        ],
+        "en": "These friends are French.",
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "Regarde ___ voiture rouge ! (that)",
+        "answer": [
+          "cette"
+        ],
+        "en": "Look at that red car!",
+        "note": "Every feminine singular noun takes cette."
+      },
+      {
+        "prompt": "___ homme est le père de Julie. (that)",
+        "answer": [
+          "cet"
+        ],
+        "en": "That man is Julie's father.",
+        "note": "A mute h counts as a vowel, so a masculine noun starting with h takes the vowel form."
+      },
+      {
+        "prompt": "Combien coûte ___ pull ? (this)",
+        "answer": [
+          "ce"
+        ],
+        "en": "How much is this jumper?",
+        "note": "Ce goes before a masculine singular noun starting with a consonant."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right demonstrative.",
+    "items": [
+      {
+        "prompt": "___ animal est dangereux.",
+        "options": [
+          "ce",
+          "cet",
+          "cette"
+        ],
+        "answer": [
+          "cet"
+        ],
+        "en": "This animal is dangerous.",
+        "note": "Before a masculine singular noun starting with a vowel, ce becomes cet."
+      },
+      {
+        "prompt": "___ université est grande.",
+        "options": [
+          "ce",
+          "cet",
+          "cette"
+        ],
+        "answer": [
+          "cette"
+        ],
+        "en": "This university is big.",
+        "note": "Feminine nouns take cette even when they start with a vowel."
+      },
+      {
+        "prompt": "___ stylos ne marchent pas.",
+        "options": [
+          "ce",
+          "cette",
+          "ces"
+        ],
+        "answer": [
+          "ces"
+        ],
+        "en": "These pens don't work.",
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "Tu connais ___ restaurant ?",
+        "options": [
+          "ce",
+          "cet",
+          "cette"
+        ],
+        "answer": [
+          "ce"
+        ],
+        "en": "Do you know this restaurant?",
+        "note": "Ce goes before a masculine singular noun starting with a consonant."
+      },
+      {
+        "prompt": "___ histoire est vraie.",
+        "options": [
+          "cet",
+          "cette",
+          "ces"
+        ],
+        "answer": [
+          "cette"
+        ],
+        "en": "This story is true.",
+        "note": "Histoire is feminine with a mute h, and feminine nouns always take cette."
+      },
+      {
+        "prompt": "Je voudrais ___ gâteau-là.",
+        "options": [
+          "ce",
+          "cet",
+          "cette"
+        ],
+        "answer": [
+          "ce"
+        ],
+        "en": "I'd like that cake.",
+        "note": "Adding -là doesn't change the demonstrative: a masculine noun starting with a consonant takes ce."
+      },
+      {
+        "prompt": "___ petit hôtel est calme.",
+        "options": [
+          "ce",
+          "cet"
+        ],
+        "answer": [
+          "ce"
+        ],
+        "en": "This little hotel is quiet.",
+        "note": "Look at the word right after the demonstrative: an adjective starting with a consonant keeps ce."
+      },
+      {
+        "prompt": "___ autre exemple est plus facile.",
+        "options": [
+          "ce",
+          "cet"
+        ],
+        "answer": [
+          "cet"
+        ],
+        "en": "This other example is easier.",
+        "note": "Look at the word right after the demonstrative: before a vowel, masculine ce becomes cet."
+      },
+      {
+        "prompt": "Il fait froid ___ semaine.",
+        "options": [
+          "ce",
+          "cette",
+          "ces"
+        ],
+        "answer": [
+          "cette"
+        ],
+        "en": "It's cold this week.",
+        "note": "With time words the demonstrative means the current one; semaine is feminine."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the article with the right demonstrative: ce, cet, cette or ces.",
+    "items": [
+      {
+        "prompt": "Le chien est gentil.",
+        "answer": [
+          "Ce chien est gentil."
+        ],
+        "en": "This dog is nice.",
+        "note": "Le before a consonant becomes ce."
+      },
+      {
+        "prompt": "L'acteur est célèbre.",
+        "answer": [
+          "Cet acteur est célèbre."
+        ],
+        "en": "This actor is famous.",
+        "note": "L' before a masculine noun becomes cet."
+      },
+      {
+        "prompt": "L'actrice est célèbre.",
+        "answer": [
+          "Cette actrice est célèbre."
+        ],
+        "en": "This actress is famous.",
+        "note": "L' before a feminine noun becomes cette."
+      },
+      {
+        "prompt": "Les fleurs sont belles.",
+        "answer": [
+          "Ces fleurs sont belles."
+        ],
+        "en": "These flowers are beautiful.",
+        "note": "Les always becomes ces, for masculine and feminine nouns."
+      },
+      {
+        "prompt": "J'achète la lampe.",
+        "answer": [
+          "J'achète cette lampe."
+        ],
+        "en": "I'm buying this lamp.",
+        "note": "La always becomes cette."
+      },
+      {
+        "prompt": "L'hôpital est moderne.",
+        "answer": [
+          "Cet hôpital est moderne."
+        ],
+        "en": "This hospital is modern.",
+        "note": "L' before a masculine noun with a mute h becomes cet."
+      },
+      {
+        "prompt": "Les oiseaux chantent.",
+        "answer": [
+          "Ces oiseaux chantent."
+        ],
+        "en": "These birds are singing.",
+        "note": "Les always becomes ces, for masculine and feminine nouns."
+      },
+      {
+        "prompt": "Le vélo est à Marc.",
+        "answer": [
+          "Ce vélo est à Marc."
+        ],
+        "en": "This bike is Marc's.",
+        "note": "Le before a consonant becomes ce."
+      },
+      {
+        "prompt": "L'eau est froide.",
+        "answer": [
+          "Cette eau est froide."
+        ],
+        "en": "This water is cold.",
+        "note": "L' before a feminine noun becomes cette."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "livre-là / ce / préfère / je",
+        "options": [
+          "livre-là",
+          "ce",
+          "préfère",
+          "je"
+        ],
+        "answer": [
+          "Je préfère ce livre-là."
+        ],
+        "en": "I prefer that book.",
+        "note": "The demonstrative goes before the noun, and -là is joined to the noun with a hyphen."
+      },
+      {
+        "prompt": "mon / homme / est / cet / ami",
+        "options": [
+          "mon",
+          "homme",
+          "est",
+          "cet",
+          "ami"
+        ],
+        "answer": [
+          "Cet homme est mon ami."
+        ],
+        "en": "That man is my friend.",
+        "note": "Cet is the masculine form before a vowel or mute h."
+      },
+      {
+        "prompt": "chères / ces / trop / sont / chaussures",
+        "options": [
+          "chères",
+          "ces",
+          "trop",
+          "sont",
+          "chaussures"
+        ],
+        "answer": [
+          "Ces chaussures sont trop chères."
+        ],
+        "en": "These shoes are too expensive.",
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "soir / tu / quoi / ce / fais",
+        "options": [
+          "soir",
+          "tu",
+          "quoi",
+          "ce",
+          "fais"
+        ],
+        "answer": [
+          "Tu fais quoi ce soir ?",
+          "Ce soir tu fais quoi ?"
+        ],
+        "en": "What are you doing tonight?",
+        "note": "With time words the demonstrative means the current one: ce soir is tonight."
+      },
+      {
+        "prompt": "chemise-ci / moi / est / cette / à",
+        "options": [
+          "chemise-ci",
+          "moi",
+          "est",
+          "cette",
+          "à"
+        ],
+        "answer": [
+          "Cette chemise-ci est à moi."
+        ],
+        "en": "This shirt is mine.",
+        "note": "The demonstrative goes before the noun, and -ci is joined to the noun with a hyphen."
+      },
+      {
+        "prompt": "Espagne / été / nous / cet / en / allons",
+        "options": [
+          "Espagne",
+          "été",
+          "nous",
+          "cet",
+          "en",
+          "allons"
+        ],
+        "answer": [
+          "Nous allons en Espagne cet été.",
+          "Cet été nous allons en Espagne."
+        ],
+        "en": "We're going to Spain this summer.",
+        "note": "Été is masculine and starts with a vowel, so it takes cet."
+      },
+      {
+        "prompt": "grande / école / très / cette / est",
+        "options": [
+          "grande",
+          "école",
+          "très",
+          "cette",
+          "est"
+        ],
+        "answer": [
+          "Cette école est très grande."
+        ],
+        "en": "This school is very big.",
+        "note": "Feminine nouns take cette even when they start with a vowel."
+      },
+      {
+        "prompt": "le / enfants / chocolat / ces / aiment",
+        "options": [
+          "le",
+          "enfants",
+          "chocolat",
+          "ces",
+          "aiment"
+        ],
+        "answer": [
+          "Ces enfants aiment le chocolat."
+        ],
+        "en": "These children like chocolate.",
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ce école est grande.",
+        "answer": [
+          "Cette école est grande."
+        ],
+        "en": "This school is big.",
+        "note": "Feminine singular nouns take cette, even when they start with a vowel."
+      },
+      {
+        "prompt": "Cet garçon est sympa.",
+        "answer": [
+          "Ce garçon est sympa."
+        ],
+        "en": "This boy is nice.",
+        "note": "Cet is only used before a vowel or mute h."
+      },
+      {
+        "prompt": "Ce arbre est vieux.",
+        "answer": [
+          "Cet arbre est vieux."
+        ],
+        "en": "This tree is old.",
+        "note": "Before a masculine singular noun starting with a vowel, ce becomes cet."
+      },
+      {
+        "prompt": "Cette livre est intéressant.",
+        "answer": [
+          "Ce livre est intéressant."
+        ],
+        "en": "This book is interesting.",
+        "note": "Livre is masculine, so it can't take the feminine demonstrative."
+      },
+      {
+        "prompt": "Cettes fleurs sont belles.",
+        "answer": [
+          "Ces fleurs sont belles."
+        ],
+        "en": "These flowers are beautiful.",
+        "note": "There is only one plural demonstrative, for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "Ce hôtel est confortable.",
+        "answer": [
+          "Cet hôtel est confortable."
+        ],
+        "en": "This hotel is comfortable.",
+        "note": "A mute h counts as a vowel, so a masculine noun starting with h takes the vowel form."
+      },
+      {
+        "prompt": "Cet femme est ma voisine.",
+        "answer": [
+          "Cette femme est ma voisine."
+        ],
+        "en": "That woman is my neighbour.",
+        "note": "Cet is only for masculine nouns; every feminine singular noun takes cette."
+      },
+      {
+        "prompt": "Ce enfant est malade.",
+        "answer": [
+          "Cet enfant est malade."
+        ],
+        "en": "This child is ill.",
+        "note": "Before a masculine singular noun starting with a vowel, ce becomes cet."
+      },
+      {
+        "prompt": "Je vais en France ce année.",
+        "answer": [
+          "Je vais en France cette année."
+        ],
+        "en": "I'm going to France this year.",
+        "note": "Année is feminine, and feminine nouns take cette even before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "This book is interesting.",
+        "answer": [
+          "Ce livre est intéressant."
+        ],
+        "note": "Ce goes before a masculine singular noun starting with a consonant."
+      },
+      {
+        "prompt": "That man is my father.",
+        "answer": [
+          "Cet homme est mon père."
+        ],
+        "note": "A mute h counts as a vowel, so homme takes cet."
+      },
+      {
+        "prompt": "These girls are my sisters.",
+        "answer": [
+          "Ces filles sont mes sœurs."
+        ],
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "I want this cake, not that cake.",
+        "answer": [
+          "Je veux ce gâteau-ci, pas ce gâteau-là.",
+          "Je veux ce gâteau-ci et pas ce gâteau-là.",
+          "Je veux ce gâteau, pas ce gâteau-là."
+        ],
+        "note": "To contrast two things, add -ci (this) and -là (that) to the nouns."
+      },
+      {
+        "prompt": "This hotel is too expensive.",
+        "answer": [
+          "Cet hôtel est trop cher."
+        ],
+        "note": "A mute h counts as a vowel, so hôtel takes cet."
+      },
+      {
+        "prompt": "What are you doing this evening?",
+        "answer": [
+          "Qu'est-ce que tu fais ce soir ?",
+          "Tu fais quoi ce soir ?",
+          "Que fais-tu ce soir ?",
+          "Qu'est-ce que vous faites ce soir ?",
+          "Vous faites quoi ce soir ?",
+          "Que faites-vous ce soir ?"
+        ],
+        "note": "With time words the demonstrative means the current one: soir is masculine."
+      },
+      {
+        "prompt": "This school is very big.",
+        "answer": [
+          "Cette école est très grande."
+        ],
+        "note": "Feminine nouns take cette even when they start with a vowel."
+      },
+      {
+        "prompt": "These shoes are too small.",
+        "answer": [
+          "Ces chaussures sont trop petites."
+        ],
+        "note": "Ces is the plural for masculine and feminine nouns alike."
+      },
+      {
+        "prompt": "We're going to Italy this summer.",
+        "answer": [
+          "Nous allons en Italie cet été.",
+          "On va en Italie cet été.",
+          "Cet été, nous allons en Italie.",
+          "Cet été, on va en Italie.",
+          "Cet été nous allons en Italie.",
+          "Cet été on va en Italie."
+        ],
+        "note": "Été is masculine and starts with a vowel, so it takes cet."
+      }
+    ]
+  }
+]

@@ -1,0 +1,628 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right subject pronoun.",
+    "items": [
+      {
+        "prompt": "___ suis étudiante à Lyon. (I)",
+        "answer": [
+          "Je"
+        ],
+        "en": "I'm a student in Lyon.",
+        "note": "Je means I; it stays je before a consonant."
+      },
+      {
+        "prompt": "___ habite à Paris avec ma sœur. (I)",
+        "answer": [
+          "J'"
+        ],
+        "en": "I live in Paris with my sister.",
+        "note": "Je becomes j' before a vowel or a silent h."
+      },
+      {
+        "prompt": "Marie ? ___ est très sympa. (she)",
+        "answer": [
+          "Elle"
+        ],
+        "en": "Marie? She's very nice.",
+        "note": "Elle means she and takes the same verb form as il."
+      },
+      {
+        "prompt": "Paul et Marc ? ___ jouent au foot. (they)",
+        "answer": [
+          "Ils"
+        ],
+        "en": "Paul and Marc? They're playing football.",
+        "note": "Ils is they for a group of men or boys."
+      },
+      {
+        "prompt": "Léa et Sophie ? ___ sont sœurs. (they)",
+        "answer": [
+          "Elles"
+        ],
+        "en": "Léa and Sophie? They are sisters.",
+        "note": "Elles is they when everyone in the group is female."
+      },
+      {
+        "prompt": "Paul et Léa ? ___ habitent à Lyon. (they)",
+        "answer": [
+          "Ils"
+        ],
+        "en": "Paul and Léa? They live in Lyon.",
+        "note": "A mixed group of men and women takes ils."
+      },
+      {
+        "prompt": "Madame, ___ êtes française ? (you)",
+        "answer": [
+          "vous"
+        ],
+        "en": "Madam, are you French?",
+        "note": "Use vous to speak politely to one adult you don't know well."
+      },
+      {
+        "prompt": "Salut Tom, ___ vas bien ? (you)",
+        "answer": [
+          "tu"
+        ],
+        "en": "Hi Tom, are you well?",
+        "note": "Use tu with one friend, a child or a member of your family."
+      },
+      {
+        "prompt": "Les enfants, ___ avez faim ? (you)",
+        "answer": [
+          "vous"
+        ],
+        "en": "Children, are you hungry?",
+        "note": "Vous is also you for two or more people, friends included."
+      },
+      {
+        "prompt": "Le livre ? ___ est sur la table. (it)",
+        "answer": [
+          "Il"
+        ],
+        "en": "The book? It's on the table.",
+        "note": "French has no \"it\": a masculine noun becomes il."
+      },
+      {
+        "prompt": "La voiture ? ___ est dans le garage. (it)",
+        "answer": [
+          "Elle"
+        ],
+        "en": "The car? It's in the garage.",
+        "note": "French has no \"it\": a feminine noun becomes elle."
+      },
+      {
+        "prompt": "Ce soir, ___ mange au restaurant ? (we, spoken)",
+        "answer": [
+          "on"
+        ],
+        "en": "Shall we eat at the restaurant tonight?",
+        "note": "In everyday French on means we and takes the il/elle verb form."
+      },
+      {
+        "prompt": "Ma sœur et moi, ___ parlons anglais. (we)",
+        "answer": [
+          "nous"
+        ],
+        "en": "My sister and I speak English.",
+        "note": "Nous means we and takes the -ons verb form."
+      },
+      {
+        "prompt": "En France, ___ dîne tard. (people)",
+        "answer": [
+          "on"
+        ],
+        "en": "In France, people have dinner late.",
+        "note": "On can mean people in general, with the il/elle verb form."
+      },
+      {
+        "prompt": "___ aime beaucoup le chocolat. (I)",
+        "answer": [
+          "J'"
+        ],
+        "en": "I really like chocolate.",
+        "note": "Je becomes j' before a vowel or a silent h."
+      },
+      {
+        "prompt": "Toi et ton frère, ___ êtes grands ! (you)",
+        "answer": [
+          "vous"
+        ],
+        "en": "You and your brother are tall!",
+        "note": "Tu plus another person makes two people, so use vous."
+      },
+      {
+        "prompt": "Le soir, ___ écoute de la musique. (I)",
+        "answer": [
+          "j'"
+        ],
+        "en": "In the evening, I listen to music.",
+        "note": "Je becomes j' before a vowel or a silent h."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun.",
+    "items": [
+      {
+        "prompt": "Bonjour monsieur, ___ allez bien ?",
+        "options": [
+          "tu",
+          "vous"
+        ],
+        "answer": [
+          "vous"
+        ],
+        "en": "Good morning sir, are you well?",
+        "note": "Use vous with an adult you don't know or want to be polite to."
+      },
+      {
+        "prompt": "Maman, ___ es où ?",
+        "options": [
+          "tu",
+          "vous"
+        ],
+        "answer": [
+          "tu"
+        ],
+        "en": "Mum, where are you?",
+        "note": "Use tu with family, friends and children."
+      },
+      {
+        "prompt": "___ arrive à huit heures.",
+        "options": [
+          "Je",
+          "J'"
+        ],
+        "answer": [
+          "J'"
+        ],
+        "en": "I'm arriving at eight o'clock.",
+        "note": "Je becomes j' before a vowel or a silent h."
+      },
+      {
+        "prompt": "___ parle un peu français.",
+        "options": [
+          "Je",
+          "J'"
+        ],
+        "answer": [
+          "Je"
+        ],
+        "en": "I speak a little French.",
+        "note": "Je only becomes j' before a vowel or a silent h."
+      },
+      {
+        "prompt": "Les filles ? ___ dansent bien.",
+        "options": [
+          "Ils",
+          "Elles"
+        ],
+        "answer": [
+          "Elles"
+        ],
+        "en": "The girls? They dance well.",
+        "note": "Elles is they when everyone in the group is female."
+      },
+      {
+        "prompt": "Mon père et ma mère ? ___ travaillent beaucoup.",
+        "options": [
+          "Ils",
+          "Elles"
+        ],
+        "answer": [
+          "Ils"
+        ],
+        "en": "My father and my mother? They work a lot.",
+        "note": "One masculine person or thing in the group is enough for ils."
+      },
+      {
+        "prompt": "La maison ? ___ est grande.",
+        "options": [
+          "Il",
+          "Elle",
+          "On"
+        ],
+        "answer": [
+          "Elle"
+        ],
+        "en": "The house? It's big.",
+        "note": "A feminine noun becomes elle, even for a thing."
+      },
+      {
+        "prompt": "Mes amis et moi, ___ aimons le cinéma.",
+        "options": [
+          "nous",
+          "on",
+          "vous"
+        ],
+        "answer": [
+          "nous"
+        ],
+        "en": "My friends and I love the cinema.",
+        "note": "Nous takes the -ons form; on takes the il/elle form."
+      },
+      {
+        "prompt": "Le samedi, ___ va au marché.",
+        "options": [
+          "nous",
+          "on"
+        ],
+        "answer": [
+          "on"
+        ],
+        "en": "On Saturdays we go to the market.",
+        "note": "On takes the same verb form as il and elle."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence, replacing the subject with a pronoun.",
+    "items": [
+      {
+        "prompt": "Pierre mange une pomme.",
+        "answer": [
+          "Il mange une pomme."
+        ],
+        "en": "He is eating an apple.",
+        "note": "One man or boy becomes il."
+      },
+      {
+        "prompt": "Claire et Julie regardent la télé.",
+        "answer": [
+          "Elles regardent la télé."
+        ],
+        "en": "They're watching TV.",
+        "note": "A group of women or girls becomes elles."
+      },
+      {
+        "prompt": "Mon frère et ma sœur habitent à Nice.",
+        "answer": [
+          "Ils habitent à Nice."
+        ],
+        "en": "They live in Nice.",
+        "note": "A mixed group becomes ils."
+      },
+      {
+        "prompt": "La table est petite.",
+        "answer": [
+          "Elle est petite."
+        ],
+        "en": "It's small.",
+        "note": "A feminine noun becomes elle, even for a thing."
+      },
+      {
+        "prompt": "Le train arrive à midi.",
+        "answer": [
+          "Il arrive à midi."
+        ],
+        "en": "It arrives at noon.",
+        "note": "A masculine noun becomes il, even for a thing."
+      },
+      {
+        "prompt": "Ton amie et toi parlez espagnol.",
+        "answer": [
+          "Vous parlez espagnol."
+        ],
+        "en": "You speak Spanish.",
+        "note": "A group that includes \"you\" becomes vous."
+      },
+      {
+        "prompt": "Mon ami et moi jouons au tennis.",
+        "answer": [
+          "Nous jouons au tennis.",
+          "On joue au tennis."
+        ],
+        "en": "We play tennis.",
+        "note": "A group that includes \"me\" becomes nous, or on with the il/elle form."
+      },
+      {
+        "prompt": "Les chats dorment sur le lit.",
+        "answer": [
+          "Ils dorment sur le lit."
+        ],
+        "en": "They're sleeping on the bed.",
+        "note": "A plural masculine noun becomes ils."
+      },
+      {
+        "prompt": "Ma mère et mes tantes préparent le dîner.",
+        "answer": [
+          "Elles préparent le dîner."
+        ],
+        "en": "They're making dinner.",
+        "note": "A group with only feminine nouns becomes elles."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "anglais / parle / je",
+        "options": [
+          "anglais",
+          "parle",
+          "je"
+        ],
+        "answer": [
+          "Je parle anglais."
+        ],
+        "en": "I speak English.",
+        "note": "The subject pronoun comes first, then the verb."
+      },
+      {
+        "prompt": "frère / j'ai / petit / un",
+        "options": [
+          "frère",
+          "j'ai",
+          "petit",
+          "un"
+        ],
+        "answer": [
+          "J'ai un petit frère."
+        ],
+        "en": "I have a little brother.",
+        "note": "Je becomes j' before a vowel: j'ai."
+      },
+      {
+        "prompt": "cinéma / on / soir / va / au / ce",
+        "options": [
+          "cinéma",
+          "on",
+          "soir",
+          "va",
+          "au",
+          "ce"
+        ],
+        "answer": [
+          "On va au cinéma ce soir.",
+          "Ce soir on va au cinéma."
+        ],
+        "en": "We're going to the cinema tonight.",
+        "note": "On means we in everyday French and takes the il/elle form."
+      },
+      {
+        "prompt": "Rome / habitent / à / elles",
+        "options": [
+          "Rome",
+          "habitent",
+          "à",
+          "elles"
+        ],
+        "answer": [
+          "Elles habitent à Rome."
+        ],
+        "en": "They live in Rome.",
+        "note": "Elles is they for an all-female group."
+      },
+      {
+        "prompt": "fatigué / êtes / vous",
+        "options": [
+          "fatigué",
+          "êtes",
+          "vous"
+        ],
+        "answer": [
+          "Vous êtes fatigué ?"
+        ],
+        "en": "Are you tired?",
+        "note": "Vous is the polite you for one adult, with the vous verb form."
+      },
+      {
+        "prompt": "jouent / parc / ils / au",
+        "options": [
+          "jouent",
+          "parc",
+          "ils",
+          "au"
+        ],
+        "answer": [
+          "Ils jouent au parc."
+        ],
+        "en": "They're playing in the park.",
+        "note": "Ils is they for men, boys or a mixed group."
+      },
+      {
+        "prompt": "musique / écoutons / la / nous / de",
+        "options": [
+          "musique",
+          "écoutons",
+          "la",
+          "nous",
+          "de"
+        ],
+        "answer": [
+          "Nous écoutons de la musique."
+        ],
+        "en": "We're listening to music.",
+        "note": "Nous takes the -ons verb form."
+      },
+      {
+        "prompt": "Lyon / j'habite / à",
+        "options": [
+          "Lyon",
+          "j'habite",
+          "à"
+        ],
+        "answer": [
+          "J'habite à Lyon."
+        ],
+        "en": "I live in Lyon.",
+        "note": "Je becomes j' before a silent h."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je arrive à neuf heures.",
+        "answer": [
+          "J'arrive à neuf heures."
+        ],
+        "en": "I'm arriving at nine o'clock.",
+        "note": "Je becomes j' before a vowel or a silent h."
+      },
+      {
+        "prompt": "Léa et Paul ? Elles sont en retard.",
+        "answer": [
+          "Léa et Paul ? Ils sont en retard."
+        ],
+        "en": "Léa and Paul? They're late.",
+        "note": "A mixed group takes ils, never elles."
+      },
+      {
+        "prompt": "On mangeons à midi.",
+        "answer": [
+          "On mange à midi.",
+          "Nous mangeons à midi."
+        ],
+        "en": "We eat at noon.",
+        "note": "On takes the il/elle verb form, not the nous form."
+      },
+      {
+        "prompt": "Ma voiture ? Il est bleue.",
+        "answer": [
+          "Ma voiture ? Elle est bleue."
+        ],
+        "en": "My car? It's blue.",
+        "note": "A feminine noun is replaced by elle."
+      },
+      {
+        "prompt": "Le gâteau ? Elle est bon.",
+        "answer": [
+          "Le gâteau ? Il est bon."
+        ],
+        "en": "The cake? It's good.",
+        "note": "A masculine noun is replaced by il."
+      },
+      {
+        "prompt": "Les enfants, tu êtes prêts ?",
+        "answer": [
+          "Les enfants, vous êtes prêts ?"
+        ],
+        "en": "Children, are you ready?",
+        "note": "Speaking to two or more people, always use vous."
+      },
+      {
+        "prompt": "Mes sœurs ? Ils sont à l'école.",
+        "answer": [
+          "Mes sœurs ? Elles sont à l'école."
+        ],
+        "en": "My sisters? They're at school.",
+        "note": "A group of women or girls takes elles."
+      },
+      {
+        "prompt": "Toi et Marie, tu venez ce soir ?",
+        "answer": [
+          "Toi et Marie, vous venez ce soir ?"
+        ],
+        "en": "Are you and Marie coming tonight?",
+        "note": "You plus another person is plural, so use vous."
+      },
+      {
+        "prompt": "Je aime les chats.",
+        "answer": [
+          "J'aime les chats."
+        ],
+        "en": "I like cats.",
+        "note": "Je becomes j' before a vowel or a silent h."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I live in Bordeaux.",
+        "answer": [
+          "J'habite à Bordeaux.",
+          "J'habite Bordeaux.",
+          "Je vis à Bordeaux."
+        ],
+        "note": "Je becomes j' before a vowel or a silent h."
+      },
+      {
+        "prompt": "They (two girls) are tired.",
+        "answer": [
+          "Elles sont fatiguées."
+        ],
+        "note": "Elles is they for an all-female group, and the adjective agrees."
+      },
+      {
+        "prompt": "They (Paul and Anne) are at home.",
+        "answer": [
+          "Ils sont à la maison.",
+          "Ils sont chez eux."
+        ],
+        "note": "A mixed group takes ils."
+      },
+      {
+        "prompt": "Are you hungry, sir?",
+        "answer": [
+          "Vous avez faim, monsieur ?",
+          "Avez-vous faim, monsieur ?",
+          "Est-ce que vous avez faim, monsieur ?",
+          "Monsieur, vous avez faim ?",
+          "Monsieur, avez-vous faim ?",
+          "Monsieur, est-ce que vous avez faim ?"
+        ],
+        "note": "Use the polite vous with an adult you address as sir or madam."
+      },
+      {
+        "prompt": "Where are you, Mum?",
+        "answer": [
+          "Tu es où, maman ?",
+          "Où es-tu, maman ?",
+          "Où est-ce que tu es, maman ?",
+          "Maman, tu es où ?",
+          "Maman, où es-tu ?",
+          "Maman, où est-ce que tu es ?"
+        ],
+        "note": "Use tu with members of your family."
+      },
+      {
+        "prompt": "We're going to the cinema tonight. (use on)",
+        "answer": [
+          "On va au cinéma ce soir.",
+          "Ce soir, on va au cinéma."
+        ],
+        "note": "On means we and takes the il/elle verb form."
+      },
+      {
+        "prompt": "In France, people eat a lot of bread.",
+        "answer": [
+          "En France, on mange beaucoup de pain.",
+          "On mange beaucoup de pain en France."
+        ],
+        "note": "On can mean people in general."
+      },
+      {
+        "prompt": "The house? It's big.",
+        "answer": [
+          "La maison ? Elle est grande."
+        ],
+        "note": "A feminine noun becomes elle, even for a thing."
+      },
+      {
+        "prompt": "We speak French. (use nous)",
+        "answer": [
+          "Nous parlons français.",
+          "Nous parlons le français."
+        ],
+        "note": "Nous takes the -ons verb form."
+      }
+    ]
+  }
+]

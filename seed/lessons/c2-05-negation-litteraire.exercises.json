@@ -1,0 +1,445 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the literary negative or form asked for.",
+    "items": [
+      {
+        "prompt": "Depuis son opération, il ne sort ___ de chez lui. (hardly)",
+        "answer": ["guère"],
+        "en": "Since his operation, he hardly leaves his home.",
+        "note": "Ne … guère means hardly or scarcely and replaces pas."
+      },
+      {
+        "prompt": "Je ne suis ___ surpris par sa décision. (not in the least, -ment)",
+        "answer": ["nullement", "aucunement"],
+        "en": "I'm not in the least surprised by his decision.",
+        "note": "Ne … nullement and ne … aucunement both mean not in the least and replace pas."
+      },
+      {
+        "prompt": "___ n'est censé ignorer la loi. (no one, literary pronoun)",
+        "answer": ["Nul"],
+        "en": "Ignorance of the law is no excuse.",
+        "note": "The pronoun nul means no one; it takes ne and a singular verb, without pas."
+      },
+      {
+        "prompt": "Je ne le connais ___, ce monsieur. (not, literary)",
+        "answer": ["point"],
+        "en": "I do not know that gentleman.",
+        "note": "Ne … point is a literary or regional equivalent of ne … pas."
+      },
+      {
+        "prompt": "Il n'y a ___ de raison de s'inquiéter. (hardly any)",
+        "answer": ["guère"],
+        "en": "There's hardly any reason to worry.",
+        "note": "Like pas, guère is followed by de before a noun: il n'y a guère de."
+      },
+      {
+        "prompt": "___ élève n'a osé répondre au professeur. (not a single)",
+        "answer": ["Pas un", "Pas un seul"],
+        "en": "Not a single pupil dared to answer the teacher.",
+        "note": "Pas un (seul) as subject takes ne and a singular verb, never pas."
+      },
+      {
+        "prompt": "Je n'aime ni le thé ___ le café le matin. (nor)",
+        "answer": ["ni"],
+        "en": "I like neither tea nor coffee in the morning.",
+        "note": "Neither … nor is ne … ni … ni, with ni before each item."
+      },
+      {
+        "prompt": "Il prend toujours son café sans sucre ___ lait. (nor)",
+        "answer": ["ni"],
+        "en": "He always takes his coffee with neither sugar nor milk.",
+        "note": "After sans, the second item is introduced by ni, not et."
+      },
+      {
+        "prompt": "Ni lui ni moi ne ___ la réponse. (savoir, présent)",
+        "answer": ["savons"],
+        "en": "Neither he nor I know the answer.",
+        "note": "With ni … ni subjects, the verb agrees as if they were joined by et: lui + moi = nous."
+      },
+      {
+        "prompt": "Le malade ne mange ___ ne boit depuis deux jours. (neither)",
+        "answer": ["ni"],
+        "en": "The patient has neither eaten nor drunk for two days.",
+        "note": "Two negated verbs are linked by ne … ni ne: il ne mange ni ne boit."
+      },
+      {
+        "prompt": "Il est sorti sans que nous l'___ entendu. (avoir, subjonctif)",
+        "answer": ["ayons"],
+        "en": "He went out without our hearing him.",
+        "note": "Sans que is always followed by the subjunctive."
+      },
+      {
+        "prompt": "Il n'est pas ___ savoir que la réunion est annulée. (litotes: he is well aware)",
+        "answer": ["sans"],
+        "en": "He is well aware that the meeting is cancelled.",
+        "note": "Ne pas être sans savoir is a double negative meaning to know perfectly well."
+      },
+      {
+        "prompt": "Je ne peux pas ___ pas y aller : c'est mon meilleur ami. (second negative)",
+        "answer": ["ne"],
+        "en": "I can't not go: he's my best friend.",
+        "note": "Ne pas before an infinitive can follow a negated verb: two negatives make a positive."
+      },
+      {
+        "prompt": "Il ne se passe pas un jour qu'il ___ pleuve en novembre. (expletive particle)",
+        "answer": ["ne"],
+        "en": "Not a day goes by in November without rain.",
+        "note": "After a negative main clause, que … ne + subjunctive means without."
+      },
+      {
+        "prompt": "Je ne ___ si je dois accepter son offre. (savoir, présent, ne alone)",
+        "answer": ["sais"],
+        "en": "I don't know whether I should accept his offer.",
+        "note": "With savoir, oser, pouvoir and cesser, literary French can use ne without pas."
+      },
+      {
+        "prompt": "___ part ailleurs on ne mange aussi bien. (nowhere, literary)",
+        "answer": ["Nulle"],
+        "en": "Nowhere else does one eat so well.",
+        "note": "Part is feminine, so the adjective nul agrees: nulle part."
+      },
+      {
+        "prompt": "Je n'ai ___ intention de démissionner. (nul, agreed)",
+        "answer": ["nulle"],
+        "en": "I have no intention whatsoever of resigning.",
+        "note": "As an adjective, nul agrees with its noun and takes ne without pas."
+      },
+      {
+        "prompt": "Sans ___ doute, c'est son meilleur roman. (nul, agreed)",
+        "answer": ["nul"],
+        "en": "Without any doubt, it's his best novel.",
+        "note": "Doute is masculine, so the adjective stays nul: sans nul doute."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form.",
+    "items": [
+      {
+        "prompt": "Ni ma sœur ni moi ne ___ invitées au mariage.",
+        "options": ["sommes", "sont", "est"],
+        "answer": ["sommes"],
+        "en": "Neither my sister nor I were invited to the wedding.",
+        "note": "Ni … ni subjects that include moi take the nous form of the verb."
+      },
+      {
+        "prompt": "Pas un seul client ne ___ plaint du service.",
+        "options": ["s'est", "se sont", "s'est pas"],
+        "answer": ["s'est"],
+        "en": "Not a single customer complained about the service.",
+        "note": "Pas un seul takes a singular verb and ne alone, without pas."
+      },
+      {
+        "prompt": "Nul ne ___ de quoi demain sera fait.",
+        "options": ["sait", "savent", "sait pas"],
+        "answer": ["sait"],
+        "en": "No one knows what tomorrow will bring.",
+        "note": "The pronoun nul takes ne and a singular verb, never pas."
+      },
+      {
+        "prompt": "Il est parti sans dire au revoir ___ merci.",
+        "options": ["ni", "et", "ou"],
+        "answer": ["ni"],
+        "en": "He left without saying goodbye or thank you.",
+        "note": "After sans, a second negated item is introduced by ni."
+      },
+      {
+        "prompt": "Elle n'a ___ d'amis dans cette nouvelle ville.",
+        "options": ["guère", "nulle", "nul"],
+        "answer": ["guère"],
+        "en": "She has hardly any friends in this new town.",
+        "note": "Ne … guère de + noun means hardly any; nul must agree with a noun directly."
+      },
+      {
+        "prompt": "Il a fini par convaincre le jury, non sans ___.",
+        "options": ["peine", "de peine", "la peine"],
+        "answer": ["peine"],
+        "en": "He ended up convincing the jury, not without difficulty.",
+        "note": "Non sans + bare noun is a litotes meaning with some (difficulty, effort, etc.)."
+      },
+      {
+        "prompt": "Vous n'êtes pas sans ___ que le délai est dépassé.",
+        "options": ["savoir", "ignorer"],
+        "answer": ["savoir"],
+        "en": "You are well aware that the deadline has passed.",
+        "note": "Ne pas être sans savoir means to know well; pas sans ignorer would mean the opposite."
+      },
+      {
+        "prompt": "Ce n'est ___ une critique, juste une remarque.",
+        "options": ["nullement", "nulle", "guère de"],
+        "answer": ["nullement"],
+        "en": "It's in no way a criticism, just a remark.",
+        "note": "The adverb nullement modifies the whole verb; the adjective nul needs a noun with no article."
+      },
+      {
+        "prompt": "« Je ne dis pas que ce n'est pas vrai. » The speaker means:",
+        "options": ["It may well be true.", "It is definitely false."],
+        "answer": ["It may well be true."],
+        "note": "Two negatives cancel each other out and give a cautious positive."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in a more literary register, using the word or structure in brackets.",
+    "items": [
+      {
+        "prompt": "Il ne mange presque pas. (guère)",
+        "answer": ["Il ne mange guère."],
+        "en": "He hardly eats.",
+        "note": "Guère replaces pas and already means almost not."
+      },
+      {
+        "prompt": "Personne n'est parfait. (nul)",
+        "answer": ["Nul n'est parfait."],
+        "en": "No one is perfect.",
+        "note": "The pronoun nul replaces personne as subject, with ne and a singular verb."
+      },
+      {
+        "prompt": "Je ne suis pas du tout d'accord avec vous. (nullement)",
+        "answer": ["Je ne suis nullement d'accord avec vous."],
+        "en": "I don't agree with you in the least.",
+        "note": "Nullement takes the place of pas du tout after the verb."
+      },
+      {
+        "prompt": "Il ne boit pas de thé et il ne boit pas de café. (ni … ni)",
+        "answer": ["Il ne boit ni thé ni café."],
+        "en": "He drinks neither tea nor coffee.",
+        "note": "After ni … ni, the partitive article de disappears."
+      },
+      {
+        "prompt": "Il ne parle pas et il ne bouge pas. (ni … ne)",
+        "answer": ["Il ne parle ni ne bouge."],
+        "en": "He neither speaks nor moves.",
+        "note": "Two negated verbs with the same subject are linked by ne … ni ne."
+      },
+      {
+        "prompt": "Elle ne sait pas nager et je ne sais pas nager non plus. (ni … ni)",
+        "answer": ["Ni elle ni moi ne savons nager.", "Ni moi ni elle ne savons nager."],
+        "en": "Neither she nor I can swim.",
+        "note": "Ni … ni subjects take ne, and elle + moi gives the nous form."
+      },
+      {
+        "prompt": "Aucun étudiant n'a protesté contre la réforme. (pas un seul)",
+        "answer": ["Pas un seul étudiant n'a protesté contre la réforme."],
+        "en": "Not a single student protested against the reform.",
+        "note": "Pas un seul replaces aucun, keeping ne and a singular verb."
+      },
+      {
+        "prompt": "Il est sorti, mais nous ne l'avons pas entendu. (sans que)",
+        "answer": [
+          "Il est sorti sans que nous l'entendions.",
+          "Il est sorti sans que nous l'ayons entendu.",
+          "Il est sorti sans que nous ne l'entendions.",
+          "Il est sorti sans que nous ne l'ayons entendu."
+        ],
+        "en": "He went out without our hearing him.",
+        "note": "Sans que takes the subjunctive; an expletive ne is optional, pas is impossible."
+      },
+      {
+        "prompt": "Je ne sais pas si je dois rester ici. (ne alone)",
+        "answer": ["Je ne sais si je dois rester ici."],
+        "en": "I don't know whether I should stay here.",
+        "note": "After savoir, literary French may drop pas and keep ne alone."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "censé / Nul / la / n'est / loi / ignorer",
+        "options": ["censé", "Nul", "la", "n'est", "loi", "ignorer"],
+        "answer": ["Nul n'est censé ignorer la loi."],
+        "en": "Ignorance of the law is no excuse.",
+        "note": "Nul is the subject; it takes ne and a singular verb without pas."
+      },
+      {
+        "prompt": "savons / ni / moi / ne / Ni / lui / nager",
+        "options": ["savons", "ni", "moi", "ne", "Ni", "lui", "nager"],
+        "answer": ["Ni lui ni moi ne savons nager.", "Ni moi ni lui ne savons nager."],
+        "en": "Neither he nor I can swim.",
+        "note": "Each subject is preceded by ni, and ne comes just before the verb."
+      },
+      {
+        "prompt": "qu'il / pas / ne / jour / se / pleuve / un / Il / ne / passe",
+        "options": ["qu'il", "pas", "ne", "jour", "se", "pleuve", "un", "Il", "ne", "passe"],
+        "answer": ["Il ne se passe pas un jour qu'il ne pleuve."],
+        "en": "Not a day goes by without rain.",
+        "note": "After a negative main clause, que … ne + subjunctive means without."
+      },
+      {
+        "prompt": "pas / y / Je / ne / aller / peux / ne / pas",
+        "options": ["pas", "y", "Je", "ne", "aller", "peux", "ne", "pas"],
+        "answer": ["Je ne peux pas ne pas y aller."],
+        "en": "I can't not go (I have to go).",
+        "note": "Ne pas goes together before an infinitive and its pronoun y."
+      },
+      {
+        "prompt": "sucre / boit / ni / café / Il / sans / lait / son",
+        "options": ["sucre", "boit", "ni", "café", "Il", "sans", "lait", "son"],
+        "answer": ["Il boit son café sans sucre ni lait.", "Il boit son café sans lait ni sucre."],
+        "en": "He drinks his coffee with neither sugar nor milk.",
+        "note": "Sans introduces the first item and ni the second."
+      },
+      {
+        "prompt": "guère / nuit / Elle / cette / dormi / n'a",
+        "options": ["guère", "nuit", "Elle", "cette", "dormi", "n'a"],
+        "answer": ["Elle n'a guère dormi cette nuit.", "Cette nuit elle n'a guère dormi."],
+        "en": "She hardly slept last night.",
+        "note": "In compound tenses, guère goes between the auxiliary and the past participle, like pas."
+      },
+      {
+        "prompt": "resté / seul / Pas / n'est / invité / un",
+        "options": ["resté", "seul", "Pas", "n'est", "invité", "un"],
+        "answer": ["Pas un seul invité n'est resté."],
+        "en": "Not a single guest stayed.",
+        "note": "Pas un seul + noun is the subject, followed by ne and no pas."
+      },
+      {
+        "prompt": "nullement / toi / suis / Je / contre / ne / fâché",
+        "options": ["nullement", "toi", "suis", "Je", "contre", "ne", "fâché"],
+        "answer": ["Je ne suis nullement fâché contre toi."],
+        "en": "I'm not in the least angry with you.",
+        "note": "Nullement takes the place of pas, right after the conjugated verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in its negation. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nul ne sait pas ce qui va se passer.",
+        "answer": ["Nul ne sait ce qui va se passer."],
+        "en": "No one knows what is going to happen.",
+        "note": "Nul already carries the negation, so it is never combined with pas."
+      },
+      {
+        "prompt": "Pas un seul élève n'a pas compris l'exercice.",
+        "answer": ["Pas un seul élève n'a compris l'exercice."],
+        "en": "Not a single pupil understood the exercise.",
+        "note": "Pas un seul already carries the negation, so the verb takes ne alone."
+      },
+      {
+        "prompt": "Ni Paul ni moi ne sont venus à la réunion.",
+        "answer": ["Ni Paul ni moi ne sommes venus à la réunion."],
+        "en": "Neither Paul nor I came to the meeting.",
+        "note": "Ni … ni subjects that include moi take the nous form."
+      },
+      {
+        "prompt": "Il ne boit ni du vin ni de la bière.",
+        "answer": ["Il ne boit ni vin ni bière."],
+        "en": "He drinks neither wine nor beer.",
+        "note": "After ni … ni, partitive articles disappear."
+      },
+      {
+        "prompt": "Vous n'êtes pas sans ignorer que c'est interdit.",
+        "answer": ["Vous n'êtes pas sans savoir que c'est interdit."],
+        "en": "You are well aware that it is forbidden.",
+        "note": "The litotes for to know well is ne pas être sans savoir, never sans ignorer."
+      },
+      {
+        "prompt": "Il est parti sans que nous le savons.",
+        "answer": ["Il est parti sans que nous le sachions.", "Il est parti sans que nous ne le sachions."],
+        "en": "He left without our knowing.",
+        "note": "Sans que is always followed by the subjunctive."
+      },
+      {
+        "prompt": "Je bois mon thé sans sucre et lait.",
+        "answer": ["Je bois mon thé sans sucre ni lait.", "Je bois mon thé sans sucre et sans lait."],
+        "en": "I drink my tea with neither sugar nor milk.",
+        "note": "After a single sans, the second item is linked by ni, or sans is repeated."
+      },
+      {
+        "prompt": "Il ne mange guère pas le soir.",
+        "answer": ["Il ne mange guère le soir."],
+        "en": "He hardly eats in the evening.",
+        "note": "Guère replaces pas; the two are never used together."
+      },
+      {
+        "prompt": "Il ne parle ni ne bouge pas.",
+        "answer": ["Il ne parle ni ne bouge."],
+        "en": "He neither speaks nor moves.",
+        "note": "In ne … ni ne, the negation is complete without pas."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the negative structure in brackets.",
+    "items": [
+      {
+        "prompt": "She hardly sleeps. (guère)",
+        "answer": ["Elle ne dort guère."],
+        "note": "Ne … guère means hardly and replaces pas."
+      },
+      {
+        "prompt": "No one is a prophet in his own country. (nul)",
+        "answer": ["Nul n'est prophète en son pays.", "Nul n'est prophète dans son pays."],
+        "note": "The pronoun nul means no one and takes ne without pas."
+      },
+      {
+        "prompt": "Neither my brother nor I speak German. (ni … ni)",
+        "answer": [
+          "Ni mon frère ni moi ne parlons allemand.",
+          "Ni mon frère ni moi ne parlons l'allemand."
+        ],
+        "note": "Ni … ni subjects including moi take ne and the nous form."
+      },
+      {
+        "prompt": "I am not in the least tired. (nullement)",
+        "answer": ["Je ne suis nullement fatigué.", "Je ne suis nullement fatiguée."],
+        "note": "Nullement means not in the least and takes the place of pas."
+      },
+      {
+        "prompt": "He left without anyone noticing. (sans que)",
+        "answer": [
+          "Il est parti sans que personne le remarque.",
+          "Il est parti sans que personne ne le remarque.",
+          "Il est parti sans que personne s'en aperçoive.",
+          "Il est parti sans que personne ne s'en aperçoive.",
+          "Il est parti sans que personne s'en rende compte.",
+          "Il est parti sans que personne ne s'en rende compte."
+        ],
+        "note": "Sans que takes the subjunctive, and personne after it needs no pas."
+      },
+      {
+        "prompt": "Not a single shop was open. (pas un seul)",
+        "answer": [
+          "Pas un seul magasin n'était ouvert.",
+          "Pas un seul commerce n'était ouvert.",
+          "Pas une seule boutique n'était ouverte."
+        ],
+        "note": "Pas un seul as subject takes ne and a singular verb, without pas."
+      },
+      {
+        "prompt": "You are well aware that it is too late. (ne pas être sans savoir)",
+        "answer": [
+          "Vous n'êtes pas sans savoir qu'il est trop tard.",
+          "Tu n'es pas sans savoir qu'il est trop tard.",
+          "Vous n'êtes pas sans savoir que c'est trop tard.",
+          "Tu n'es pas sans savoir que c'est trop tard."
+        ],
+        "note": "Ne pas être sans savoir is a litotes meaning to know perfectly well."
+      },
+      {
+        "prompt": "Not a day goes by without him calling me. (que … ne)",
+        "answer": [
+          "Il ne se passe pas un jour qu'il ne m'appelle.",
+          "Il ne se passe pas un seul jour qu'il ne m'appelle."
+        ],
+        "note": "After a negative main clause, que … ne + subjunctive means without."
+      }
+    ]
+  }
+]

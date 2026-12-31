@@ -1,0 +1,553 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with a connector that matches the English cue.",
+    "items": [
+      {
+        "prompt": "Ce logement est trop cher. ___, il est loin du centre. (moreover)",
+        "answer": [
+          "De plus",
+          "En outre",
+          "Par ailleurs",
+          "En plus"
+        ],
+        "en": "This flat is too expensive. Moreover, it's far from the centre.",
+        "note": "To add a further argument, use de plus, or en outre in formal writing."
+      },
+      {
+        "prompt": "Le film est long ; ___, il ne m'a pas ennuyé. (however)",
+        "answer": [
+          "toutefois",
+          "néanmoins",
+          "cependant",
+          "pourtant"
+        ],
+        "en": "The film is long; however, it didn't bore me.",
+        "note": "Toutefois and néanmoins bring in a restriction, like a formal 'however'."
+      },
+      {
+        "prompt": "Il ne viendra pas à la réunion ; ___, il est malade. (the reason is that)",
+        "answer": [
+          "en effet"
+        ],
+        "en": "He won't come to the meeting: he's ill, you see.",
+        "note": "En effet introduces the justification of what was just said; it does not mean 'in fact'."
+      },
+      {
+        "prompt": "Tous les hommes sont mortels ; ___ Socrate est un homme. (now — the next step of the argument)",
+        "answer": [
+          "or"
+        ],
+        "en": "All men are mortal; now Socrates is a man.",
+        "note": "Or brings in a new fact that moves the argument on; it means 'now' or 'yet', never 'or'."
+      },
+      {
+        "prompt": "Il a perdu son emploi, sa maison, ses amis : ___, tout. (in short)",
+        "answer": [
+          "bref",
+          "en somme",
+          "en un mot",
+          "en résumé",
+          "en bref"
+        ],
+        "en": "He lost his job, his house, his friends: in short, everything.",
+        "note": "Bref sums up what came before in a word, mostly in speech."
+      },
+      {
+        "prompt": "___ mon frère, il préfère rester à la maison. (as for)",
+        "answer": [
+          "Quant à"
+        ],
+        "en": "As for my brother, he prefers to stay at home.",
+        "note": "The connector for 'as for' is spelled with a t, unlike quand ('when')."
+      },
+      {
+        "prompt": "___ votre demande, nous vous répondrons sous huit jours. (as regards — four words)",
+        "answer": [
+          "En ce qui concerne"
+        ],
+        "en": "As regards your request, we will reply within a week.",
+        "note": "En ce qui concerne introduces the topic of a sentence and takes no de, since concerner is transitive."
+      },
+      {
+        "prompt": "Il habite à Lyon, ___ à deux heures de Paris en train. (that is to say)",
+        "answer": [
+          "c'est-à-dire",
+          "autrement dit"
+        ],
+        "en": "He lives in Lyon, that is to say two hours from Paris by train.",
+        "note": "C'est-à-dire reformulates or explains what was just said, and is written with two hyphens."
+      },
+      {
+        "prompt": "Deux pays ont refusé l'accord, ___ la Suède et la Norvège. (namely)",
+        "answer": [
+          "à savoir",
+          "c'est-à-dire"
+        ],
+        "en": "Two countries refused the agreement, namely Sweden and Norway.",
+        "note": "À savoir introduces a list or detail that spells out what was just mentioned."
+      },
+      {
+        "prompt": "___, la réforme est utile, mais elle arrive trop tard. (admittedly)",
+        "answer": [
+          "Certes"
+        ],
+        "en": "Admittedly, the reform is useful, but it comes too late.",
+        "note": "Certes grants a point before the real argument, which follows with mais."
+      },
+      {
+        "prompt": "Paul adore la montagne ; sa femme, ___, préfère la mer. (on the other hand — formal)",
+        "answer": [
+          "en revanche"
+        ],
+        "en": "Paul loves the mountains; his wife, on the other hand, prefers the sea.",
+        "note": "En revanche sets two facts side by side; par contre means the same but is informal."
+      },
+      {
+        "prompt": "Le résultat n'est pas parfait ; ___, c'est un progrès. (all in all)",
+        "answer": [
+          "somme toute",
+          "tout compte fait",
+          "en somme",
+          "tout bien considéré",
+          "en définitive"
+        ],
+        "en": "The result isn't perfect; all in all, it's progress.",
+        "note": "Somme toute weighs everything up before a final judgement."
+      },
+      {
+        "prompt": "Je n'ai pas le temps de sortir ce soir ; ___, je n'en ai pas envie. (besides)",
+        "answer": [
+          "d'ailleurs",
+          "du reste",
+          "de toute façon",
+          "en plus",
+          "de plus",
+          "en outre",
+          "par ailleurs"
+        ],
+        "en": "I don't have time to go out tonight; besides, I don't feel like it.",
+        "note": "D'ailleurs adds an extra argument that backs up the first one."
+      },
+      {
+        "prompt": "Il a travaillé jour et nuit ; ___, il a réussi son concours. (thus)",
+        "answer": [
+          "ainsi",
+          "donc",
+          "par conséquent"
+        ],
+        "en": "He worked day and night; thus he passed his competitive exam.",
+        "note": "Ainsi presents a consequence or conclusion of what came before."
+      },
+      {
+        "prompt": "Les tests sont bons. Il n'en reste pas ___ que le produit est cher. (the fact remains)",
+        "answer": [
+          "moins"
+        ],
+        "en": "The tests are good. The fact remains that the product is expensive.",
+        "note": "Il n'en reste pas moins que accepts the previous point, then insists on a fact that still holds."
+      },
+      {
+        "prompt": "Le projet a été retardé, puis réduit, puis abandonné. ___, c'est un échec. (ultimately)",
+        "answer": [
+          "En définitive",
+          "Somme toute",
+          "En somme",
+          "Bref",
+          "Finalement",
+          "Au final"
+        ],
+        "en": "The project was delayed, then cut back, then dropped. Ultimately, it's a failure.",
+        "note": "En définitive draws the final conclusion once everything has been considered."
+      },
+      {
+        "prompt": "___ des transports, la ville a fait de gros efforts. (regarding — formal, starts with s')",
+        "answer": [
+          "S'agissant"
+        ],
+        "en": "Regarding transport, the city has made great efforts.",
+        "note": "S'agissant de is a formal way to introduce a topic and contracts with le and les: s'agissant des."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the connector that fits the meaning.",
+    "items": [
+      {
+        "prompt": "Il devait arriver à midi ; ___, il n'est toujours pas là.",
+        "options": [
+          "or",
+          "ou",
+          "en effet"
+        ],
+        "answer": [
+          "or"
+        ],
+        "en": "He was due at noon, yet he still isn't here.",
+        "note": "Or introduces a fact that runs against what precedes; it is not the word for 'or'."
+      },
+      {
+        "prompt": "Elle parle très bien chinois ; ___, elle a vécu dix ans à Pékin.",
+        "options": [
+          "en effet",
+          "en revanche",
+          "toutefois"
+        ],
+        "answer": [
+          "en effet"
+        ],
+        "en": "She speaks Chinese very well: she lived in Beijing for ten years.",
+        "note": "En effet introduces the explanation of the previous statement."
+      },
+      {
+        "prompt": "Les ventes ont baissé cette année. ___, les bénéfices ont augmenté.",
+        "options": [
+          "En revanche",
+          "En effet",
+          "Ainsi"
+        ],
+        "answer": [
+          "En revanche"
+        ],
+        "en": "Sales fell this year. On the other hand, profits rose.",
+        "note": "En revanche contrasts two facts placed side by side."
+      },
+      {
+        "prompt": "___ frais de déplacement, ils vous seront remboursés.",
+        "options": [
+          "Quant aux",
+          "Quant à",
+          "Quand aux"
+        ],
+        "answer": [
+          "Quant aux"
+        ],
+        "en": "As for travel expenses, they will be refunded to you.",
+        "note": "Quant à contracts with les like any à, and is spelled with a t."
+      },
+      {
+        "prompt": "Je n'ai pas aimé ce roman ; ___, je ne l'ai pas fini.",
+        "options": [
+          "d'ailleurs",
+          "néanmoins",
+          "en revanche"
+        ],
+        "answer": [
+          "d'ailleurs"
+        ],
+        "en": "I didn't like this novel; in fact, I didn't finish it.",
+        "note": "D'ailleurs adds a point that reinforces the first one."
+      },
+      {
+        "prompt": "Il est très riche ; ___, il n'est pas heureux.",
+        "options": [
+          "néanmoins",
+          "ainsi",
+          "en effet"
+        ],
+        "answer": [
+          "néanmoins"
+        ],
+        "en": "He is very rich; nevertheless, he isn't happy.",
+        "note": "Néanmoins introduces something that goes against what you would expect."
+      },
+      {
+        "prompt": "Le premier candidat est trop jeune, le second trop cher : ___, aucun ne convient.",
+        "options": [
+          "bref",
+          "or",
+          "certes"
+        ],
+        "answer": [
+          "bref"
+        ],
+        "en": "The first candidate is too young, the second too expensive: in short, neither is suitable.",
+        "note": "Bref closes a list by summing it up."
+      },
+      {
+        "prompt": "___ il est intelligent, mais il manque de rigueur.",
+        "options": [
+          "Certes",
+          "Bref",
+          "Or"
+        ],
+        "answer": [
+          "Certes"
+        ],
+        "en": "Admittedly he is intelligent, but he lacks rigour.",
+        "note": "Certes concedes a point that mais then qualifies."
+      },
+      {
+        "prompt": "Dans une lettre officielle : « ___, nous ne pouvons pas accepter votre offre. »",
+        "options": [
+          "Toutefois",
+          "Mais bon",
+          "Du coup"
+        ],
+        "answer": [
+          "Toutefois"
+        ],
+        "en": "In an official letter: 'However, we cannot accept your offer.'",
+        "note": "Formal writing prefers toutefois; mais bon and du coup belong to speech."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in a formal register, or with the connector given in brackets.",
+    "items": [
+      {
+        "prompt": "En plus, le loyer a augmenté. (formal)",
+        "answer": [
+          "En outre, le loyer a augmenté.",
+          "De plus, le loyer a augmenté.",
+          "Par ailleurs, le loyer a augmenté."
+        ],
+        "en": "Moreover, the rent has gone up.",
+        "note": "En plus is spoken; formal writing uses en outre or de plus."
+      },
+      {
+        "prompt": "Par contre, les résultats sont décevants. (formal)",
+        "answer": [
+          "En revanche, les résultats sont décevants."
+        ],
+        "en": "On the other hand, the results are disappointing.",
+        "note": "Par contre is informal; formal writing uses en revanche."
+      },
+      {
+        "prompt": "Mais bon, il faut rester prudent. (formal)",
+        "answer": [
+          "Toutefois, il faut rester prudent.",
+          "Néanmoins, il faut rester prudent.",
+          "Cependant, il faut rester prudent.",
+          "Pourtant, il faut rester prudent."
+        ],
+        "en": "However, we need to remain cautious.",
+        "note": "Mais bon is spoken; formal writing uses toutefois, néanmoins or cependant."
+      },
+      {
+        "prompt": "Pour ce qui est du budget, rien n'est décidé. (s'agissant de)",
+        "answer": [
+          "S'agissant du budget, rien n'est décidé."
+        ],
+        "en": "Regarding the budget, nothing has been decided.",
+        "note": "S'agissant de contracts with le: s'agissant du."
+      },
+      {
+        "prompt": "En ce qui concerne les horaires, ils changent en mai. (quant à)",
+        "answer": [
+          "Quant aux horaires, ils changent en mai."
+        ],
+        "en": "As for the timetable, it changes in May.",
+        "note": "Quant à contracts with les to quant aux."
+      },
+      {
+        "prompt": "Bref, c'était une belle soirée. (formal)",
+        "answer": [
+          "En somme, c'était une belle soirée.",
+          "Somme toute, c'était une belle soirée.",
+          "En définitive, c'était une belle soirée.",
+          "En résumé, c'était une belle soirée."
+        ],
+        "en": "All in all, it was a lovely evening.",
+        "note": "Bref is spoken; in writing, conclude with en somme, somme toute or en définitive."
+      },
+      {
+        "prompt": "C'est vrai que le prix est élevé, mais la qualité est là. (certes)",
+        "answer": [
+          "Certes, le prix est élevé, mais la qualité est là.",
+          "Le prix est certes élevé, mais la qualité est là."
+        ],
+        "en": "Admittedly, the price is high, but the quality is there.",
+        "note": "Certes replaces c'est vrai que to concede a point before mais."
+      },
+      {
+        "prompt": "Il a raison, mais le problème demeure. (il n'en reste pas moins que)",
+        "answer": [
+          "Il a raison ; il n'en reste pas moins que le problème demeure.",
+          "Il a raison. Il n'en reste pas moins que le problème demeure.",
+          "Il a raison, il n'en reste pas moins que le problème demeure.",
+          "Il a raison, mais il n'en reste pas moins que le problème demeure."
+        ],
+        "en": "He is right; the fact remains that the problem persists.",
+        "note": "Il n'en reste pas moins que accepts a point, then insists on a fact that still holds."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a connector. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Quand à ses résultats, ils sont excellents.",
+        "answer": [
+          "Quant à ses résultats, ils sont excellents."
+        ],
+        "en": "As for his results, they are excellent.",
+        "note": "'As for' is quant à with a t; quand means 'when'."
+      },
+      {
+        "prompt": "Il avait promis de venir ; en effet, il n'est pas venu.",
+        "answer": [
+          "Il avait promis de venir ; or, il n'est pas venu.",
+          "Il avait promis de venir ; or il n'est pas venu.",
+          "Il avait promis de venir ; pourtant, il n'est pas venu.",
+          "Il avait promis de venir ; cependant, il n'est pas venu.",
+          "Il avait promis de venir ; toutefois, il n'est pas venu.",
+          "Il avait promis de venir ; néanmoins, il n'est pas venu.",
+          "Il avait promis de venir ; mais il n'est pas venu."
+        ],
+        "en": "He had promised to come, yet he didn't come.",
+        "note": "En effet confirms or explains; to bring in a contradiction, use or, pourtant or toutefois."
+      },
+      {
+        "prompt": "Certes il est compétent, donc il manque d'expérience.",
+        "answer": [
+          "Certes il est compétent, mais il manque d'expérience.",
+          "Certes, il est compétent, mais il manque d'expérience."
+        ],
+        "en": "Admittedly he is competent, but he lacks experience.",
+        "note": "Certes is answered by mais, which brings in the stronger point."
+      },
+      {
+        "prompt": "Quant aux directeur, il est absent aujourd'hui.",
+        "answer": [
+          "Quant au directeur, il est absent aujourd'hui."
+        ],
+        "en": "As for the director, he is absent today.",
+        "note": "Before a masculine singular noun, quant à contracts to quant au."
+      },
+      {
+        "prompt": "En ce qui concerne de la sécurité, rien n'a changé.",
+        "answer": [
+          "En ce qui concerne la sécurité, rien n'a changé."
+        ],
+        "en": "As regards security, nothing has changed.",
+        "note": "Concerner takes a direct object, so en ce qui concerne is never followed by de."
+      },
+      {
+        "prompt": "Il refuse, c'est à dire qu'il ne viendra pas.",
+        "answer": [
+          "Il refuse, c'est-à-dire qu'il ne viendra pas."
+        ],
+        "en": "He refuses, which means he won't come.",
+        "note": "C'est-à-dire is written with two hyphens."
+      },
+      {
+        "prompt": "Les chiffres sont bons. Il n'en reste pas que le projet est risqué.",
+        "answer": [
+          "Les chiffres sont bons. Il n'en reste pas moins que le projet est risqué."
+        ],
+        "en": "The figures are good. The fact remains that the project is risky.",
+        "note": "The fixed expression is il n'en reste pas moins que."
+      },
+      {
+        "prompt": "Somme tout, la soirée s'est bien passée.",
+        "answer": [
+          "Somme toute, la soirée s'est bien passée."
+        ],
+        "en": "All in all, the evening went well.",
+        "note": "In somme toute, toute agrees with the feminine noun somme."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the connectors from the lesson.",
+    "items": [
+      {
+        "prompt": "Moreover, the price has gone up.",
+        "answer": [
+          "De plus, le prix a augmenté.",
+          "En outre, le prix a augmenté.",
+          "Par ailleurs, le prix a augmenté.",
+          "En plus, le prix a augmenté."
+        ],
+        "note": "To add an argument, start with de plus or, more formally, en outre."
+      },
+      {
+        "prompt": "As for me, I'm staying here.",
+        "answer": [
+          "Quant à moi, je reste ici.",
+          "Quant à moi, je reste là."
+        ],
+        "note": "Quant à + stressed pronoun introduces a contrasting topic: quant à moi."
+      },
+      {
+        "prompt": "On the other hand, the hotel was excellent.",
+        "answer": [
+          "En revanche, l'hôtel était excellent.",
+          "Par contre, l'hôtel était excellent."
+        ],
+        "note": "En revanche sets a contrasting fact beside the previous one."
+      },
+      {
+        "prompt": "In short, it was a failure.",
+        "answer": [
+          "Bref, c'était un échec.",
+          "En somme, c'était un échec.",
+          "En bref, c'était un échec.",
+          "En résumé, c'était un échec.",
+          "En un mot, c'était un échec.",
+          "Bref, ça a été un échec.",
+          "En somme, ça a été un échec."
+        ],
+        "note": "Bref or en somme sums up what came before."
+      },
+      {
+        "prompt": "Admittedly, it's expensive, but it's worth it.",
+        "answer": [
+          "Certes, c'est cher, mais ça vaut le coup.",
+          "Certes, c'est cher, mais ça en vaut la peine.",
+          "Certes, c'est cher, mais cela en vaut la peine.",
+          "Certes, c'est cher, mais cela vaut le coup.",
+          "C'est cher, certes, mais ça vaut le coup.",
+          "C'est cher, certes, mais ça en vaut la peine.",
+          "C'est certes cher, mais ça vaut le coup.",
+          "C'est certes cher, mais ça en vaut la peine."
+        ],
+        "note": "Certes concedes a point, and mais brings in the stronger one."
+      },
+      {
+        "prompt": "In other words, we have to start again.",
+        "answer": [
+          "Autrement dit, nous devons recommencer.",
+          "Autrement dit, il faut recommencer.",
+          "Autrement dit, on doit recommencer.",
+          "En d'autres termes, nous devons recommencer.",
+          "En d'autres termes, il faut recommencer.",
+          "En d'autres termes, on doit recommencer.",
+          "Autrement dit, il faut tout recommencer.",
+          "Autrement dit, nous devons tout recommencer."
+        ],
+        "note": "Autrement dit reformulates what was just said."
+      },
+      {
+        "prompt": "As regards the contract, nothing has been signed.",
+        "answer": [
+          "En ce qui concerne le contrat, rien n'a été signé.",
+          "Concernant le contrat, rien n'a été signé.",
+          "S'agissant du contrat, rien n'a été signé.",
+          "Quant au contrat, rien n'a été signé.",
+          "Pour ce qui est du contrat, rien n'a été signé."
+        ],
+        "note": "En ce qui concerne takes a direct object; s'agissant de and quant à contract with le."
+      },
+      {
+        "prompt": "The fact remains that he lied.",
+        "answer": [
+          "Il n'en reste pas moins qu'il a menti.",
+          "Il n'en demeure pas moins qu'il a menti.",
+          "Toujours est-il qu'il a menti."
+        ],
+        "note": "Il n'en reste pas moins que insists on a fact that still holds whatever was said before."
+      }
+    ]
+  }
+]

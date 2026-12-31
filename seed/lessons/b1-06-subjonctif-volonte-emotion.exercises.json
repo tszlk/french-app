@@ -1,0 +1,620 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right form of the verb: subjunctive after a wish, feeling or doubt, otherwise indicative or infinitive.",
+    "items": [
+      {
+        "prompt": "Je veux que tu ___ avec nous. (venir)",
+        "answer": [
+          "viennes"
+        ],
+        "en": "I want you to come with us.",
+        "note": "Vouloir que + a different subject takes the subjunctive; venir has the stem vienn- with tu."
+      },
+      {
+        "prompt": "Ma mère souhaite que nous lui ___ plus souvent. (téléphoner)",
+        "answer": [
+          "téléphonions"
+        ],
+        "en": "My mother wishes we would phone her more often.",
+        "note": "Souhaiter que takes the subjunctive; with nous the ending is -ions."
+      },
+      {
+        "prompt": "Je préfère que vous ___ demain. (revenir)",
+        "answer": [
+          "reveniez"
+        ],
+        "en": "I'd rather you came back tomorrow.",
+        "note": "Préférer que takes the subjunctive; revenir keeps the stem reven- with nous and vous."
+      },
+      {
+        "prompt": "Nous sommes contents que tu ___ là. (être)",
+        "answer": [
+          "sois"
+        ],
+        "en": "We're glad you're here.",
+        "note": "A feeling + que takes the subjunctive; être is irregular: que tu sois."
+      },
+      {
+        "prompt": "Elle est triste que son frère ___ si loin. (habiter)",
+        "answer": [
+          "habite"
+        ],
+        "en": "She's sad that her brother lives so far away.",
+        "note": "Être triste que takes the subjunctive; for -er verbs the il form ends in -e."
+      },
+      {
+        "prompt": "J'ai peur qu'il ___ trop tard. (être)",
+        "answer": [
+          "soit"
+        ],
+        "en": "I'm afraid it's too late.",
+        "note": "Avoir peur que takes the subjunctive; être is irregular: qu'il soit."
+      },
+      {
+        "prompt": "Je regrette que vous ne ___ pas venir. (pouvoir)",
+        "answer": [
+          "puissiez"
+        ],
+        "en": "I'm sorry you can't come.",
+        "note": "Regretter que takes the subjunctive; pouvoir has the irregular stem puiss-."
+      },
+      {
+        "prompt": "Ils sont surpris que nous ___ la réponse. (savoir)",
+        "answer": [
+          "sachions"
+        ],
+        "en": "They're surprised that we know the answer.",
+        "note": "Être surpris que takes the subjunctive; savoir has the irregular stem sach-."
+      },
+      {
+        "prompt": "Je doute qu'elle ___ raison. (avoir)",
+        "answer": [
+          "ait"
+        ],
+        "en": "I doubt she is right.",
+        "note": "Douter que takes the subjunctive; avoir is irregular: qu'elle ait."
+      },
+      {
+        "prompt": "Il est possible qu'il ___ ce soir. (pleuvoir)",
+        "answer": [
+          "pleuve"
+        ],
+        "en": "It's possible it will rain tonight.",
+        "note": "Il est possible que expresses possibility, so it takes the subjunctive."
+      },
+      {
+        "prompt": "Il se peut que nous ___ en retard. (arriver)",
+        "answer": [
+          "arrivions"
+        ],
+        "en": "We may arrive late.",
+        "note": "Il se peut que takes the subjunctive; with nous the ending is -ions."
+      },
+      {
+        "prompt": "J'aimerais que tu ___ attention. (faire)",
+        "answer": [
+          "fasses"
+        ],
+        "en": "I'd like you to pay attention.",
+        "note": "Aimer que takes the subjunctive; faire has the irregular stem fass-."
+      },
+      {
+        "prompt": "Mon père veut que j'___ chez le médecin. (aller)",
+        "answer": [
+          "aille"
+        ],
+        "en": "My father wants me to go to the doctor.",
+        "note": "Vouloir que takes the subjunctive; aller has the irregular stem aill- (but nous allions)."
+      },
+      {
+        "prompt": "Le professeur veut que les élèves ___ leurs devoirs. (finir)",
+        "answer": [
+          "finissent"
+        ],
+        "en": "The teacher wants the pupils to finish their homework.",
+        "note": "The subjunctive stem comes from the ils present: ils finissent → que je finisse."
+      },
+      {
+        "prompt": "Nous souhaitons que vous ___ un bon séjour. (passer)",
+        "answer": [
+          "passiez"
+        ],
+        "en": "We hope you have a good stay.",
+        "note": "Souhaiter que takes the subjunctive; with vous the ending is -iez."
+      },
+      {
+        "prompt": "J'espère que tu ___ mieux. (aller)",
+        "answer": [
+          "vas",
+          "iras"
+        ],
+        "en": "I hope you feel better.",
+        "note": "Espérer que is the exception: it takes the indicative, not the subjunctive."
+      },
+      {
+        "prompt": "Je veux ___ ce film ce soir. (voir)",
+        "answer": [
+          "voir"
+        ],
+        "en": "I want to see this film tonight.",
+        "note": "When the subject of both verbs is the same, use an infinitive, not que."
+      },
+      {
+        "prompt": "Elle est contente de ___ ses amis. (retrouver)",
+        "answer": [
+          "retrouver"
+        ],
+        "en": "She's happy to see her friends again.",
+        "note": "Same subject after a feeling: de + infinitive instead of que + subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form: subjunctive, indicative or infinitive.",
+    "items": [
+      {
+        "prompt": "Je suis sûr qu'il ___ la vérité.",
+        "options": [
+          "dit",
+          "dise"
+        ],
+        "answer": [
+          "dit"
+        ],
+        "en": "I'm sure he's telling the truth.",
+        "note": "Certainty (être sûr que) takes the indicative."
+      },
+      {
+        "prompt": "Je doute qu'il ___ la vérité.",
+        "options": [
+          "dit",
+          "dise"
+        ],
+        "answer": [
+          "dise"
+        ],
+        "en": "I doubt he's telling the truth.",
+        "note": "Doubt (douter que) takes the subjunctive."
+      },
+      {
+        "prompt": "J'espère qu'elle ___ à ma fête.",
+        "options": [
+          "viendra",
+          "vienne"
+        ],
+        "answer": [
+          "viendra"
+        ],
+        "en": "I hope she will come to my party.",
+        "note": "Espérer que takes the indicative, often the future."
+      },
+      {
+        "prompt": "Mes parents veulent que je ___ prudent.",
+        "options": [
+          "suis",
+          "sois",
+          "être"
+        ],
+        "answer": [
+          "sois"
+        ],
+        "en": "My parents want me to be careful.",
+        "note": "Vouloir que + a different subject takes the subjunctive."
+      },
+      {
+        "prompt": "Plus tard, je veux ___ médecin.",
+        "options": [
+          "être",
+          "que je sois",
+          "sois"
+        ],
+        "answer": [
+          "être"
+        ],
+        "en": "Later on, I want to be a doctor.",
+        "note": "Same subject: vouloir + infinitive, never vouloir que + the same person."
+      },
+      {
+        "prompt": "Il est possible que nous ___ en juin.",
+        "options": [
+          "déménageons",
+          "déménagions"
+        ],
+        "answer": [
+          "déménagions"
+        ],
+        "en": "It's possible that we'll move in June.",
+        "note": "Il est possible que takes the subjunctive: -ions with nous."
+      },
+      {
+        "prompt": "Je pense que Julien ___ à la maison.",
+        "options": [
+          "est",
+          "soit"
+        ],
+        "answer": [
+          "est"
+        ],
+        "en": "I think Julien is at home.",
+        "note": "Penser que in the affirmative expresses belief, so it takes the indicative."
+      },
+      {
+        "prompt": "Je ne pense pas que Julien ___ à la maison.",
+        "options": [
+          "est",
+          "soit"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "I don't think Julien is at home.",
+        "note": "A negative penser que expresses doubt, so it takes the subjunctive."
+      },
+      {
+        "prompt": "Nous sommes heureux ___ votre invitation.",
+        "options": [
+          "d'accepter",
+          "que nous acceptions",
+          "accepter"
+        ],
+        "answer": [
+          "d'accepter"
+        ],
+        "en": "We're happy to accept your invitation.",
+        "note": "Same subject after a feeling: de + infinitive."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the subjunctive.",
+    "items": [
+      {
+        "prompt": "Mes parents veulent que je (faire) ___ des études de droit.",
+        "answer": [
+          "fasse"
+        ],
+        "en": "My parents want me to study law.",
+        "note": "Faire has the irregular subjunctive stem fass-."
+      },
+      {
+        "prompt": "Je suis désolé que tu (être) ___ malade.",
+        "answer": [
+          "sois"
+        ],
+        "en": "I'm sorry you're ill.",
+        "note": "Être is irregular in the subjunctive: que je sois, que tu sois."
+      },
+      {
+        "prompt": "Elle préfère que nous (prendre) ___ le train.",
+        "answer": [
+          "prenions"
+        ],
+        "en": "She prefers us to take the train.",
+        "note": "Prendre uses the nous stem pren- for nous and vous: que nous prenions."
+      },
+      {
+        "prompt": "Il se peut que le magasin (fermer) ___ plus tôt aujourd'hui.",
+        "answer": [
+          "ferme"
+        ],
+        "en": "The shop may close earlier today.",
+        "note": "For -er verbs the il subjunctive ends in -e, like the present."
+      },
+      {
+        "prompt": "Je doute que vous (pouvoir) ___ finir à temps.",
+        "answer": [
+          "puissiez"
+        ],
+        "en": "I doubt you can finish in time.",
+        "note": "Pouvoir has the irregular subjunctive stem puiss-."
+      },
+      {
+        "prompt": "Nous regrettons que vous (partir) ___ si tôt.",
+        "answer": [
+          "partiez"
+        ],
+        "en": "We're sorry you're leaving so early.",
+        "note": "Partir: with vous the subjunctive ending is -iez."
+      },
+      {
+        "prompt": "Tu es surpris qu'ils (avoir) ___ un chien ?",
+        "answer": [
+          "aient"
+        ],
+        "en": "Are you surprised they have a dog?",
+        "note": "Avoir is irregular in the subjunctive: qu'ils aient."
+      },
+      {
+        "prompt": "J'aimerais que vous (attendre) ___ ici.",
+        "answer": [
+          "attendiez"
+        ],
+        "en": "I'd like you to wait here.",
+        "note": "Attendre: ils attendent → attend-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Le directeur souhaite que tout le monde (savoir) ___ la nouvelle.",
+        "answer": [
+          "sache"
+        ],
+        "en": "The director wants everyone to know the news.",
+        "note": "Savoir has the irregular subjunctive stem sach-; tout le monde is singular."
+      },
+      {
+        "prompt": "J'ai peur que nous (ne pas / avoir) ___ assez de temps.",
+        "answer": [
+          "n'ayons pas"
+        ],
+        "en": "I'm afraid we won't have enough time.",
+        "note": "Ne ... pas goes around the subjunctive verb; avoir with nous is ayons."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence starting with the words in brackets. Use the subjunctive, the indicative or an infinitive as needed.",
+    "items": [
+      {
+        "prompt": "Tu viens à ma fête. (Je suis content que…)",
+        "answer": [
+          "Je suis content que tu viennes à ma fête."
+        ],
+        "en": "I'm glad you're coming to my party.",
+        "note": "A feeling + que takes the subjunctive."
+      },
+      {
+        "prompt": "Il fait beau demain. (J'espère qu'…)",
+        "answer": [
+          "J'espère qu'il fera beau demain.",
+          "J'espère qu'il fait beau demain."
+        ],
+        "en": "I hope the weather is nice tomorrow.",
+        "note": "Espérer que takes the indicative, usually the future."
+      },
+      {
+        "prompt": "Nous sommes en retard. (Il est possible que…)",
+        "answer": [
+          "Il est possible que nous soyons en retard."
+        ],
+        "en": "It's possible that we're late.",
+        "note": "Possibility takes the subjunctive; être with nous is soyons."
+      },
+      {
+        "prompt": "Vous comprenez la situation. (Je doute que…)",
+        "answer": [
+          "Je doute que vous compreniez la situation."
+        ],
+        "en": "I doubt you understand the situation.",
+        "note": "Douter que takes the subjunctive; comprendre with vous is compreniez."
+      },
+      {
+        "prompt": "Elle part à l'étranger. (Ses parents ont peur qu'…)",
+        "answer": [
+          "Ses parents ont peur qu'elle parte à l'étranger."
+        ],
+        "en": "Her parents are afraid she'll go abroad.",
+        "note": "Avoir peur que takes the subjunctive."
+      },
+      {
+        "prompt": "Tu fais la vaisselle. (Je voudrais que…)",
+        "answer": [
+          "Je voudrais que tu fasses la vaisselle."
+        ],
+        "en": "I'd like you to do the washing-up.",
+        "note": "A wish + que takes the subjunctive; faire is irregular: que tu fasses."
+      },
+      {
+        "prompt": "Il ne peut pas venir. (Nous regrettons qu'…)",
+        "answer": [
+          "Nous regrettons qu'il ne puisse pas venir."
+        ],
+        "en": "We're sorry he can't come.",
+        "note": "Regretter que takes the subjunctive; ne ... pas stays around the verb."
+      },
+      {
+        "prompt": "Les enfants vont au lit à neuf heures. (Je préfère que…)",
+        "answer": [
+          "Je préfère que les enfants aillent au lit à neuf heures."
+        ],
+        "en": "I prefer the children to go to bed at nine o'clock.",
+        "note": "Préférer que takes the subjunctive; aller is irregular: qu'ils aillent."
+      },
+      {
+        "prompt": "Je pars demain matin. (Je veux…)",
+        "answer": [
+          "Je veux partir demain matin."
+        ],
+        "en": "I want to leave tomorrow morning.",
+        "note": "With the same subject, vouloir takes an infinitive, not que."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je veux que tu viens avec moi.",
+        "answer": [
+          "Je veux que tu viennes avec moi."
+        ],
+        "en": "I want you to come with me.",
+        "note": "Vouloir que takes the subjunctive, not the indicative."
+      },
+      {
+        "prompt": "J'espère que tu sois content.",
+        "answer": [
+          "J'espère que tu es content.",
+          "J'espère que tu seras content."
+        ],
+        "en": "I hope you are happy.",
+        "note": "Espérer que takes the indicative, not the subjunctive."
+      },
+      {
+        "prompt": "Je veux que je parte tôt.",
+        "answer": [
+          "Je veux partir tôt."
+        ],
+        "en": "I want to leave early.",
+        "note": "With the same subject, use an infinitive instead of que."
+      },
+      {
+        "prompt": "Elle est contente qu'il fait beau.",
+        "answer": [
+          "Elle est contente qu'il fasse beau."
+        ],
+        "en": "She's happy the weather is nice.",
+        "note": "A feeling + que takes the subjunctive."
+      },
+      {
+        "prompt": "Je doute qu'il peut venir.",
+        "answer": [
+          "Je doute qu'il puisse venir."
+        ],
+        "en": "I doubt he can come.",
+        "note": "Douter que takes the subjunctive; pouvoir has the stem puiss-."
+      },
+      {
+        "prompt": "Il est possible que nous allons en Italie cet été.",
+        "answer": [
+          "Il est possible que nous allions en Italie cet été."
+        ],
+        "en": "It's possible we'll go to Italy this summer.",
+        "note": "Possibility takes the subjunctive: with nous, aller becomes allions."
+      },
+      {
+        "prompt": "Nous avons peur qu'elle est malade.",
+        "answer": [
+          "Nous avons peur qu'elle soit malade.",
+          "Nous avons peur qu'elle ne soit malade."
+        ],
+        "en": "We're afraid she's ill.",
+        "note": "Avoir peur que takes the subjunctive."
+      },
+      {
+        "prompt": "Mes parents préfèrent que je prends le bus.",
+        "answer": [
+          "Mes parents préfèrent que je prenne le bus."
+        ],
+        "en": "My parents prefer me to take the bus.",
+        "note": "Préférer que takes the subjunctive; prendre: ils prennent → que je prenne."
+      },
+      {
+        "prompt": "Je regrette que tu ne veux pas rester.",
+        "answer": [
+          "Je regrette que tu ne veuilles pas rester."
+        ],
+        "en": "I'm sorry you don't want to stay.",
+        "note": "Regretter que takes the subjunctive; vouloir has the irregular stem veuill-."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I want you to come with me.",
+        "answer": [
+          "Je veux que tu viennes avec moi.",
+          "Je veux que vous veniez avec moi.",
+          "Je voudrais que tu viennes avec moi.",
+          "Je voudrais que vous veniez avec moi."
+        ],
+        "note": "Vouloir que + a different subject takes the subjunctive."
+      },
+      {
+        "prompt": "I'm glad you're here.",
+        "answer": [
+          "Je suis content que tu sois là.",
+          "Je suis contente que tu sois là.",
+          "Je suis content que vous soyez là.",
+          "Je suis contente que vous soyez là.",
+          "Je suis heureux que tu sois là.",
+          "Je suis heureuse que tu sois là.",
+          "Je suis heureux que vous soyez là.",
+          "Je suis heureuse que vous soyez là.",
+          "Je suis content que tu sois ici.",
+          "Je suis contente que tu sois ici.",
+          "Je suis content que vous soyez ici.",
+          "Je suis contente que vous soyez ici.",
+          "Je suis heureux que tu sois ici.",
+          "Je suis heureuse que tu sois ici.",
+          "Je suis heureux que vous soyez ici.",
+          "Je suis heureuse que vous soyez ici."
+        ],
+        "note": "A feeling + que takes the subjunctive; être is irregular."
+      },
+      {
+        "prompt": "It's possible that it will rain tomorrow.",
+        "answer": [
+          "Il est possible qu'il pleuve demain.",
+          "Il se peut qu'il pleuve demain."
+        ],
+        "note": "Possibility takes the subjunctive, even for a future event."
+      },
+      {
+        "prompt": "I hope you're well.",
+        "answer": [
+          "J'espère que tu vas bien.",
+          "J'espère que vous allez bien."
+        ],
+        "note": "Espérer que takes the indicative."
+      },
+      {
+        "prompt": "She wants to leave.",
+        "answer": [
+          "Elle veut partir."
+        ],
+        "note": "With the same subject, vouloir takes an infinitive."
+      },
+      {
+        "prompt": "I doubt she knows the answer.",
+        "answer": [
+          "Je doute qu'elle sache la réponse.",
+          "Je doute qu'elle connaisse la réponse."
+        ],
+        "note": "Douter que takes the subjunctive; savoir is irregular."
+      },
+      {
+        "prompt": "My parents would like me to do my homework.",
+        "answer": [
+          "Mes parents aimeraient que je fasse mes devoirs.",
+          "Mes parents voudraient que je fasse mes devoirs."
+        ],
+        "note": "A wish + que takes the subjunctive; faire is irregular."
+      },
+      {
+        "prompt": "I'm sorry you can't come.",
+        "answer": [
+          "Je regrette que tu ne puisses pas venir.",
+          "Je regrette que vous ne puissiez pas venir.",
+          "Je suis désolé que tu ne puisses pas venir.",
+          "Je suis désolée que tu ne puisses pas venir.",
+          "Je suis désolé que vous ne puissiez pas venir.",
+          "Je suis désolée que vous ne puissiez pas venir."
+        ],
+        "note": "Regret + que takes the subjunctive; pouvoir has the stem puiss-."
+      },
+      {
+        "prompt": "We're afraid he's ill.",
+        "answer": [
+          "Nous avons peur qu'il soit malade.",
+          "On a peur qu'il soit malade.",
+          "Nous avons peur qu'il ne soit malade.",
+          "On a peur qu'il ne soit malade."
+        ],
+        "note": "Avoir peur que takes the subjunctive."
+      }
+    ]
+  }
+]

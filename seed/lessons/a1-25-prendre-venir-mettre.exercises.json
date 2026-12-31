@@ -1,0 +1,591 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the present tense.",
+    "items": [
+      {
+        "prompt": "Je ___ le bus pour aller au travail. (prendre)",
+        "answer": [
+          "prends"
+        ],
+        "en": "I take the bus to go to work.",
+        "note": "Prendre with je and tu keeps the d and ends in -s."
+      },
+      {
+        "prompt": "Nous ___ un café ? (prendre)",
+        "answer": [
+          "prenons"
+        ],
+        "en": "Shall we have a coffee?",
+        "note": "Prendre loses its d with nous and vous."
+      },
+      {
+        "prompt": "Ils ___ le train à huit heures. (prendre)",
+        "answer": [
+          "prennent"
+        ],
+        "en": "They take the train at eight o'clock.",
+        "note": "Prendre loses its d in the plural, and the ils form has two n's."
+      },
+      {
+        "prompt": "Tu ___ d'où ? (venir)",
+        "answer": [
+          "viens"
+        ],
+        "en": "Where are you from?",
+        "note": "Venir has ie with je, tu and il, and ends in -s with je and tu."
+      },
+      {
+        "prompt": "Elle ___ de Marseille. (venir)",
+        "answer": [
+          "vient"
+        ],
+        "en": "She's from Marseille.",
+        "note": "Venir has ie with il and elle, and ends in -t."
+      },
+      {
+        "prompt": "Vous ___ avec nous ? (venir)",
+        "answer": [
+          "venez"
+        ],
+        "en": "Are you coming with us?",
+        "note": "Venir has a plain e, not ie, with nous and vous."
+      },
+      {
+        "prompt": "Mes parents ___ ce week-end. (venir)",
+        "answer": [
+          "viennent"
+        ],
+        "en": "My parents are coming this weekend.",
+        "note": "Venir has ie with ils, and the ils form has two n's."
+      },
+      {
+        "prompt": "Je ___ un pull, il fait froid. (mettre)",
+        "answer": [
+          "mets"
+        ],
+        "en": "I'm putting on a jumper, it's cold.",
+        "note": "Mettre has one t in the singular, and ends in -s with je and tu."
+      },
+      {
+        "prompt": "Il ___ du sucre dans son café. (mettre)",
+        "answer": [
+          "met"
+        ],
+        "en": "He puts sugar in his coffee.",
+        "note": "Mettre has one t and no ending with il and elle."
+      },
+      {
+        "prompt": "Nous ___ la table. (mettre)",
+        "answer": [
+          "mettons"
+        ],
+        "en": "We set the table.",
+        "note": "Mettre keeps both t's in the plural."
+      },
+      {
+        "prompt": "Vous ___ le français depuis longtemps ? (apprendre)",
+        "answer": [
+          "apprenez"
+        ],
+        "en": "Have you been learning French for long?",
+        "note": "Apprendre follows prendre: no d with nous and vous."
+      },
+      {
+        "prompt": "Je ne ___ pas la question. (comprendre)",
+        "answer": [
+          "comprends"
+        ],
+        "en": "I don't understand the question.",
+        "note": "Comprendre follows prendre: with je it keeps the d and ends in -s."
+      },
+      {
+        "prompt": "Ils ___ à la maison à six heures. (revenir)",
+        "answer": [
+          "reviennent"
+        ],
+        "en": "They come back home at six o'clock.",
+        "note": "Revenir follows venir: ie and two n's with ils."
+      },
+      {
+        "prompt": "Elle ___ médecin. (devenir)",
+        "answer": [
+          "devient"
+        ],
+        "en": "She's becoming a doctor.",
+        "note": "Devenir follows venir: ie and -t with il and elle."
+      },
+      {
+        "prompt": "Les enfants ___ leurs chaussures. (mettre)",
+        "answer": [
+          "mettent"
+        ],
+        "en": "The children are putting on their shoes.",
+        "note": "Mettre keeps both t's in the plural."
+      },
+      {
+        "prompt": "Tu ___ l'anglais ? (comprendre)",
+        "answer": [
+          "comprends"
+        ],
+        "en": "Do you understand English?",
+        "note": "Comprendre follows prendre: with tu it keeps the d and ends in -s."
+      },
+      {
+        "prompt": "On ___ le métro ? (prendre)",
+        "answer": [
+          "prend"
+        ],
+        "en": "Shall we take the metro?",
+        "note": "Prendre with il, elle and on ends in d, with no -s."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Ils ___ le bus.",
+        "options": [
+          "prenent",
+          "prennent",
+          "prendent"
+        ],
+        "answer": [
+          "prennent"
+        ],
+        "en": "They take the bus.",
+        "note": "Prendre loses its d in the plural, and the ils form has two n's."
+      },
+      {
+        "prompt": "Je ___ de Lyon.",
+        "options": [
+          "viens",
+          "vient",
+          "venis"
+        ],
+        "answer": [
+          "viens"
+        ],
+        "en": "I'm from Lyon.",
+        "note": "Venir has ie with je and ends in -s."
+      },
+      {
+        "prompt": "Nous ___ nos manteaux.",
+        "options": [
+          "metons",
+          "mettons",
+          "mettez"
+        ],
+        "answer": [
+          "mettons"
+        ],
+        "en": "We're putting on our coats.",
+        "note": "Mettre keeps both t's in the plural, and nous takes -ons."
+      },
+      {
+        "prompt": "Elle ___ un thé.",
+        "options": [
+          "prend",
+          "prends",
+          "prent"
+        ],
+        "answer": [
+          "prend"
+        ],
+        "en": "She's having a tea.",
+        "note": "Prendre with il and elle ends in d, with no -s."
+      },
+      {
+        "prompt": "Vous ___ demain ?",
+        "options": [
+          "venez",
+          "venir",
+          "viennez"
+        ],
+        "answer": [
+          "venez"
+        ],
+        "en": "Are you coming tomorrow?",
+        "note": "Venir has a plain e, not ie, with vous."
+      },
+      {
+        "prompt": "Je viens ___ Bruxelles.",
+        "options": [
+          "de",
+          "du",
+          "de la"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "I'm from Brussels.",
+        "note": "To say where you are from, venir takes de before a city, with no article."
+      },
+      {
+        "prompt": "Il ___ la table pour le dîner.",
+        "options": [
+          "met",
+          "mets",
+          "mette"
+        ],
+        "answer": [
+          "met"
+        ],
+        "en": "He's setting the table for dinner.",
+        "note": "Mettre has one t and no ending with il and elle."
+      },
+      {
+        "prompt": "Mes amis ___ de Rome.",
+        "options": [
+          "vienent",
+          "viennent",
+          "venent"
+        ],
+        "answer": [
+          "viennent"
+        ],
+        "en": "My friends are from Rome.",
+        "note": "Venir has ie with ils, and the ils form has two n's."
+      },
+      {
+        "prompt": "Tu ___ une photo ?",
+        "options": [
+          "prend",
+          "prends"
+        ],
+        "answer": [
+          "prends"
+        ],
+        "en": "Are you taking a photo?",
+        "note": "Prendre with tu ends in -s."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the present tense.",
+    "items": [
+      {
+        "prompt": "Nous ___ l'italien. (apprendre)",
+        "answer": [
+          "apprenons"
+        ],
+        "en": "We're learning Italian.",
+        "note": "Apprendre follows prendre: no d with nous and vous."
+      },
+      {
+        "prompt": "Elles ___ tout. (comprendre)",
+        "answer": [
+          "comprennent"
+        ],
+        "en": "They understand everything.",
+        "note": "Comprendre follows prendre: no d in the plural and two n's with ils and elles."
+      },
+      {
+        "prompt": "Tu ___ quand ? (revenir)",
+        "answer": [
+          "reviens"
+        ],
+        "en": "When are you coming back?",
+        "note": "Revenir follows venir: ie and -s with je and tu."
+      },
+      {
+        "prompt": "Ils ___ grands. (devenir)",
+        "answer": [
+          "deviennent"
+        ],
+        "en": "They're getting big.",
+        "note": "Devenir follows venir: ie and two n's with ils."
+      },
+      {
+        "prompt": "Je ___ ma veste. (mettre)",
+        "answer": [
+          "mets"
+        ],
+        "en": "I'm putting on my jacket.",
+        "note": "Mettre has one t in the singular, and ends in -s with je and tu."
+      },
+      {
+        "prompt": "Vous ___ le petit déjeuner à quelle heure ? (prendre)",
+        "answer": [
+          "prenez"
+        ],
+        "en": "What time do you have breakfast?",
+        "note": "Prendre loses its d with nous and vous."
+      },
+      {
+        "prompt": "Il ___ à nager. (apprendre)",
+        "answer": [
+          "apprend"
+        ],
+        "en": "He's learning to swim.",
+        "note": "Apprendre follows prendre: with il it ends in d, with no -s."
+      },
+      {
+        "prompt": "Nous ___ de Toulouse. (venir)",
+        "answer": [
+          "venons"
+        ],
+        "en": "We're from Toulouse.",
+        "note": "Venir has a plain e, not ie, with nous and vous."
+      },
+      {
+        "prompt": "Vous ___ vos lunettes pour lire ? (mettre)",
+        "answer": [
+          "mettez"
+        ],
+        "en": "Do you put on your glasses to read?",
+        "note": "Mettre keeps both t's in the plural."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make the subject plural: je → nous, tu → vous, il → ils, elle → elles.",
+    "items": [
+      {
+        "prompt": "Je prends le train.",
+        "answer": [
+          "Nous prenons le train."
+        ],
+        "en": "We take the train.",
+        "note": "Prendre loses its d with nous."
+      },
+      {
+        "prompt": "Tu viens ce soir ?",
+        "answer": [
+          "Vous venez ce soir ?"
+        ],
+        "en": "Are you coming tonight?",
+        "note": "Venir has a plain e, not ie, with vous."
+      },
+      {
+        "prompt": "Il met un chapeau.",
+        "answer": [
+          "Ils mettent un chapeau."
+        ],
+        "en": "They're putting on a hat.",
+        "note": "Mettre has two t's in the plural."
+      },
+      {
+        "prompt": "Elle apprend l'espagnol.",
+        "answer": [
+          "Elles apprennent l'espagnol."
+        ],
+        "en": "They're learning Spanish.",
+        "note": "Apprendre loses its d in the plural, and the elles form has two n's."
+      },
+      {
+        "prompt": "Je comprends le professeur.",
+        "answer": [
+          "Nous comprenons le professeur."
+        ],
+        "en": "We understand the teacher.",
+        "note": "Comprendre loses its d with nous."
+      },
+      {
+        "prompt": "Il revient de Paris.",
+        "answer": [
+          "Ils reviennent de Paris."
+        ],
+        "en": "They're coming back from Paris.",
+        "note": "Revenir keeps ie with ils and doubles the n."
+      },
+      {
+        "prompt": "Tu mets la table ?",
+        "answer": [
+          "Vous mettez la table ?"
+        ],
+        "en": "Are you setting the table?",
+        "note": "Mettre has two t's in the plural."
+      },
+      {
+        "prompt": "Elle devient actrice.",
+        "answer": [
+          "Elles deviennent actrices."
+        ],
+        "en": "They're becoming actresses.",
+        "note": "Devenir keeps ie with elles and doubles the n; the job noun becomes plural too."
+      },
+      {
+        "prompt": "Je viens de Nantes.",
+        "answer": [
+          "Nous venons de Nantes."
+        ],
+        "en": "We're from Nantes.",
+        "note": "Venir has a plain e, not ie, with nous."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous prendons le bus.",
+        "answer": [
+          "Nous prenons le bus."
+        ],
+        "en": "We take the bus.",
+        "note": "Prendre loses its d with nous and vous."
+      },
+      {
+        "prompt": "Ils prenent un café.",
+        "answer": [
+          "Ils prennent un café."
+        ],
+        "en": "They're having a coffee.",
+        "note": "The ils form of prendre has two n's."
+      },
+      {
+        "prompt": "Je vient de Nice.",
+        "answer": [
+          "Je viens de Nice."
+        ],
+        "en": "I'm from Nice.",
+        "note": "Venir ends in -s with je and tu, and in -t with il."
+      },
+      {
+        "prompt": "Elles venent avec nous.",
+        "answer": [
+          "Elles viennent avec nous."
+        ],
+        "en": "They're coming with us.",
+        "note": "Venir has ie with ils and elles, and two n's."
+      },
+      {
+        "prompt": "Il mett un pull.",
+        "answer": [
+          "Il met un pull."
+        ],
+        "en": "He's putting on a jumper.",
+        "note": "Mettre has only one t in the singular."
+      },
+      {
+        "prompt": "Vous metez la table ?",
+        "answer": [
+          "Vous mettez la table ?"
+        ],
+        "en": "Are you setting the table?",
+        "note": "Mettre keeps both t's in the plural."
+      },
+      {
+        "prompt": "Tu comprend la leçon ?",
+        "answer": [
+          "Tu comprends la leçon ?"
+        ],
+        "en": "Do you understand the lesson?",
+        "note": "Comprendre ends in -s with je and tu."
+      },
+      {
+        "prompt": "Il devient un médecin.",
+        "answer": [
+          "Il devient médecin."
+        ],
+        "en": "He's becoming a doctor.",
+        "note": "After devenir, as after être, a job takes no article."
+      },
+      {
+        "prompt": "Ils apprendent le français.",
+        "answer": [
+          "Ils apprennent le français."
+        ],
+        "en": "They're learning French.",
+        "note": "Apprendre loses its d in the plural, and the ils form has two n's."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I take the bus every day.",
+        "answer": [
+          "Je prends le bus tous les jours.",
+          "Je prends le bus chaque jour."
+        ],
+        "note": "Prendre is used for transport; with je it ends in -s."
+      },
+      {
+        "prompt": "Where are you from?",
+        "answer": [
+          "Tu viens d'où ?",
+          "D'où viens-tu ?",
+          "Vous venez d'où ?",
+          "D'où venez-vous ?",
+          "D'où est-ce que tu viens ?",
+          "D'où est-ce que vous venez ?"
+        ],
+        "note": "To ask where someone is from, use venir de, which becomes d'où."
+      },
+      {
+        "prompt": "We're from Lyon.",
+        "answer": [
+          "Nous venons de Lyon.",
+          "On vient de Lyon.",
+          "Nous sommes de Lyon.",
+          "On est de Lyon."
+        ],
+        "note": "Venir de + city says where you are from; venir has a plain e with nous."
+      },
+      {
+        "prompt": "She's putting on a jumper.",
+        "answer": [
+          "Elle met un pull."
+        ],
+        "note": "To put on clothes is mettre, with one t in the singular."
+      },
+      {
+        "prompt": "They're learning French.",
+        "answer": [
+          "Ils apprennent le français.",
+          "Elles apprennent le français."
+        ],
+        "note": "Apprendre loses its d in the plural, and the ils form has two n's."
+      },
+      {
+        "prompt": "I don't understand the question.",
+        "answer": [
+          "Je ne comprends pas la question."
+        ],
+        "note": "Comprendre follows prendre: with je it ends in -s."
+      },
+      {
+        "prompt": "Are you having a coffee?",
+        "answer": [
+          "Tu prends un café ?",
+          "Vous prenez un café ?",
+          "Est-ce que tu prends un café ?",
+          "Est-ce que vous prenez un café ?",
+          "Prends-tu un café ?",
+          "Prenez-vous un café ?"
+        ],
+        "note": "To have food or drink is often prendre."
+      },
+      {
+        "prompt": "We set the table.",
+        "answer": [
+          "Nous mettons la table.",
+          "On met la table."
+        ],
+        "note": "To set the table is mettre la table."
+      },
+      {
+        "prompt": "He's coming back tomorrow.",
+        "answer": [
+          "Il revient demain."
+        ],
+        "note": "Revenir follows venir: ie and -t with il."
+      }
+    ]
+  }
+]

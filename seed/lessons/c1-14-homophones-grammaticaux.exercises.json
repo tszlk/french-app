@@ -1,0 +1,623 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the right spelling, chosen from the words in brackets.",
+    "items": [
+      {
+        "prompt": "Mon frère ___ plus grand que moi. (et / est)",
+        "answer": [
+          "est"
+        ],
+        "en": "My brother is taller than me.",
+        "note": "If you can replace the word with était, it is the verb être."
+      },
+      {
+        "prompt": "J'ai acheté du pain ___ du fromage. (et / est)",
+        "answer": [
+          "et"
+        ],
+        "en": "I bought bread and cheese.",
+        "note": "The word for 'and' cannot be replaced by était."
+      },
+      {
+        "prompt": "Ils ___ beaucoup de travail cette semaine. (on / ont)",
+        "answer": [
+          "ont"
+        ],
+        "en": "They have a lot of work this week.",
+        "note": "If you can replace the word with avaient, it is the verb avoir."
+      },
+      {
+        "prompt": "___ ne sait jamais ce qui peut arriver. (on / ont)",
+        "answer": [
+          "On"
+        ],
+        "en": "You never know what might happen.",
+        "note": "The subject pronoun can be replaced by il; the verb avoir can be replaced by avaient."
+      },
+      {
+        "prompt": "Le soir, on ___ jamais le temps de lire. (avoir, présent, with the ne of the negation)",
+        "answer": [
+          "n'a"
+        ],
+        "en": "In the evening, we never have time to read.",
+        "note": "On n'a sounds like on a, so check for a negative word such as jamais or pas."
+      },
+      {
+        "prompt": "Mes cousins ___ arrivés hier soir. (son / sont)",
+        "answer": [
+          "sont"
+        ],
+        "en": "My cousins arrived last night.",
+        "note": "If you can replace the word with étaient, it is the verb être."
+      },
+      {
+        "prompt": "Elle a perdu ___ portefeuille dans le métro. (son / sont)",
+        "answer": [
+          "son"
+        ],
+        "en": "She lost her wallet in the metro.",
+        "note": "Before a noun, the possessive can be replaced by mon."
+      },
+      {
+        "prompt": "Il ___ lave les mains avant de manger. (ce / se)",
+        "answer": [
+          "se"
+        ],
+        "en": "He washes his hands before eating.",
+        "note": "A reflexive pronoun can be replaced by me: je me lave."
+      },
+      {
+        "prompt": "___ qui compte, c'est la santé. (ce / se)",
+        "answer": [
+          "Ce"
+        ],
+        "en": "What matters is health.",
+        "note": "Before qui, que or a form of être, the demonstrative ce is used."
+      },
+      {
+        "prompt": "Elle ___ trompée de route. (c'est / s'est / sait)",
+        "answer": [
+          "s'est"
+        ],
+        "en": "She took the wrong road.",
+        "note": "A reflexive verb in the passé composé uses se + être: je me suis, elle s'est."
+      },
+      {
+        "prompt": "Il ___ nager depuis l'âge de quatre ans. (c'est / s'est / sait)",
+        "answer": [
+          "sait"
+        ],
+        "en": "He has been able to swim since the age of four.",
+        "note": "If you can replace the word with savait, it is the verb savoir."
+      },
+      {
+        "prompt": "Ma sœur adore ___ chats ; elle en a trois. (ces / ses)",
+        "answer": [
+          "ses"
+        ],
+        "en": "My sister adores her cats; she has three.",
+        "note": "The possessive can be replaced by mes; the demonstrative by ce…-là."
+      },
+      {
+        "prompt": "Tu vois ___ montagnes, là-bas ? (ces / ses)",
+        "answer": [
+          "ces"
+        ],
+        "en": "Can you see those mountains over there?",
+        "note": "Pointing at something uses the demonstrative, which means 'these' or 'those'."
+      },
+      {
+        "prompt": "Je ne sais pas ___ elle reviendra. (quand / quant / qu'en)",
+        "answer": [
+          "quand"
+        ],
+        "en": "I don't know when she'll come back.",
+        "note": "The word for 'when' can be replaced by lorsque or à quel moment."
+      },
+      {
+        "prompt": "___ à moi, je préfère rester ici. (quand / quant / qu'en)",
+        "answer": [
+          "Quant"
+        ],
+        "en": "As for me, I prefer to stay here.",
+        "note": "'As for' is always followed by à, au or aux, and ends in t."
+      },
+      {
+        "prompt": "Les voisins ? Je ___ ai prêté ma tondeuse. (leur / leurs)",
+        "answer": [
+          "leur"
+        ],
+        "en": "The neighbours? I lent them my lawnmower.",
+        "note": "Before a verb, the pronoun leur never takes an s."
+      },
+      {
+        "prompt": "Les enfants ont rangé ___ jouets. (leur / leurs)",
+        "answer": [
+          "leurs"
+        ],
+        "en": "The children tidied away their toys.",
+        "note": "Before a plural noun, the possessive agrees and takes an s."
+      },
+      {
+        "prompt": "Tu ___ venir avec nous si tu veux. (peu / peut / peux)",
+        "answer": [
+          "peux"
+        ],
+        "en": "You can come with us if you want.",
+        "note": "Pouvoir ends in -x with je and tu, and in -t with il, elle and on."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right spelling.",
+    "items": [
+      {
+        "prompt": "Elle ___ trois enfants et deux chiens.",
+        "options": [
+          "a",
+          "à"
+        ],
+        "answer": [
+          "a"
+        ],
+        "en": "She has three children and two dogs.",
+        "note": "If you can replace the word with avait, it is the verb avoir, without an accent."
+      },
+      {
+        "prompt": "Nous allons ___ Marseille demain matin.",
+        "options": [
+          "à",
+          "a"
+        ],
+        "answer": [
+          "à"
+        ],
+        "en": "We're going to Marseille tomorrow morning.",
+        "note": "The preposition cannot be replaced by avait and takes a grave accent."
+      },
+      {
+        "prompt": "Tu préfères le thé ___ le café ?",
+        "options": [
+          "ou",
+          "où"
+        ],
+        "answer": [
+          "ou"
+        ],
+        "en": "Do you prefer tea or coffee?",
+        "note": "If you can replace the word with ou bien, it has no accent."
+      },
+      {
+        "prompt": "La ville ___ je suis né est très petite.",
+        "options": [
+          "où",
+          "ou"
+        ],
+        "answer": [
+          "où"
+        ],
+        "en": "The town where I was born is very small.",
+        "note": "The relative pronoun for place or time takes an accent."
+      },
+      {
+        "prompt": "Pose ton sac ___, près de la porte.",
+        "options": [
+          "là",
+          "la",
+          "l'a"
+        ],
+        "answer": [
+          "là"
+        ],
+        "en": "Put your bag there, by the door.",
+        "note": "If you can replace the word with ici, it is the adverb of place, with an accent."
+      },
+      {
+        "prompt": "Le gâteau ? Il ___ mangé en entier.",
+        "options": [
+          "l'a",
+          "la",
+          "là"
+        ],
+        "answer": [
+          "l'a"
+        ],
+        "en": "The cake? He ate it all.",
+        "note": "If you can replace the word with l'avait, it is a pronoun + avoir."
+      },
+      {
+        "prompt": "Il ne boit ___ café ni thé.",
+        "options": [
+          "ni",
+          "n'y"
+        ],
+        "answer": [
+          "ni"
+        ],
+        "en": "He drinks neither coffee nor tea.",
+        "note": "In ne … ni … ni, the word means 'nor' and contains no pronoun."
+      },
+      {
+        "prompt": "La piscine ? Je ___ vais jamais en hiver.",
+        "options": [
+          "n'y",
+          "ni"
+        ],
+        "answer": [
+          "n'y"
+        ],
+        "en": "The pool? I never go there in winter.",
+        "note": "Ne + y stands for a place in a negative sentence."
+      },
+      {
+        "prompt": "___ tu viens ce soir, préviens-moi.",
+        "options": [
+          "Si",
+          "S'y"
+        ],
+        "answer": [
+          "Si"
+        ],
+        "en": "If you're coming tonight, let me know.",
+        "note": "The conjunction 'if' has no pronoun; s'y can be replaced by m'y."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 2,
+    "instruction": "Choose the right spelling.",
+    "items": [
+      {
+        "prompt": "___ belle maison !",
+        "options": [
+          "Quelle",
+          "Qu'elle",
+          "Quel"
+        ],
+        "answer": [
+          "Quelle"
+        ],
+        "en": "What a beautiful house!",
+        "note": "The exclamative quel agrees with its noun; maison is feminine singular."
+      },
+      {
+        "prompt": "Je pense ___ a raison.",
+        "options": [
+          "qu'elle",
+          "quelle",
+          "quel"
+        ],
+        "answer": [
+          "qu'elle"
+        ],
+        "en": "I think she's right.",
+        "note": "If you can replace the word with qu'il, it is que + elle."
+      },
+      {
+        "prompt": "Il est parti ___ rien dire.",
+        "options": [
+          "sans",
+          "s'en",
+          "sang"
+        ],
+        "answer": [
+          "sans"
+        ],
+        "en": "He left without saying anything.",
+        "note": "The preposition 'without' contains no pronoun."
+      },
+      {
+        "prompt": "Chaque soir, il ___ va avant tout le monde.",
+        "options": [
+          "s'en",
+          "sans",
+          "sang"
+        ],
+        "answer": [
+          "s'en"
+        ],
+        "en": "Every evening, he leaves before everyone else.",
+        "note": "S'en aller contains se + en; test it with je m'en vais."
+      },
+      {
+        "prompt": "Elle a ___ d'amis dans cette ville.",
+        "options": [
+          "peu",
+          "peut",
+          "peux"
+        ],
+        "answer": [
+          "peu"
+        ],
+        "en": "She has few friends in this town.",
+        "note": "The adverb meaning 'little' or 'few' is not a form of pouvoir."
+      },
+      {
+        "prompt": "Il ___ toujours ses lunettes pour lire.",
+        "options": [
+          "met",
+          "mais",
+          "mes"
+        ],
+        "answer": [
+          "met"
+        ],
+        "en": "He always puts his glasses on to read.",
+        "note": "If you can replace the word with mettait, it is the verb mettre."
+      },
+      {
+        "prompt": "Il faut ___ la porte en partant.",
+        "options": [
+          "fermer",
+          "fermé",
+          "fermez"
+        ],
+        "answer": [
+          "fermer"
+        ],
+        "en": "You must close the door when you leave.",
+        "note": "After il faut, use the infinitive: test with vendre."
+      },
+      {
+        "prompt": "Vous avez ___ la fenêtre de la cuisine ?",
+        "options": [
+          "fermé",
+          "fermer",
+          "fermez"
+        ],
+        "answer": [
+          "fermé"
+        ],
+        "en": "Did you close the kitchen window?",
+        "note": "After avoir, use the past participle: test with vendu."
+      },
+      {
+        "prompt": "À cette époque, il ___ souvent tard du bureau.",
+        "options": [
+          "rentrait",
+          "rentré",
+          "rentrer"
+        ],
+        "answer": [
+          "rentrait"
+        ],
+        "en": "At that time, he often came home late from the office.",
+        "note": "A conjugated verb after il takes the imparfait ending: test with vendait."
+      }
+    ]
+  },
+  {
+    "type": "fill",
+    "level": 2,
+    "instruction": "Write the verb ending in -é(e)(s), -er, -ez or -ait. Test with vendre, vendu, vendez or vendait.",
+    "items": [
+      {
+        "prompt": "Il a ___ toute la journée sous la pluie. (marcher)",
+        "answer": [
+          "marché"
+        ],
+        "en": "He walked all day in the rain.",
+        "note": "After avoir, write the past participle: you could say il a vendu."
+      },
+      {
+        "prompt": "Je vais ___ mes parents ce week-end. (appeler)",
+        "answer": [
+          "appeler"
+        ],
+        "en": "I'm going to call my parents this weekend.",
+        "note": "After aller, write the infinitive: you could say je vais vendre."
+      },
+      {
+        "prompt": "Elles sont ___ à minuit. (rentrer)",
+        "answer": [
+          "rentrées"
+        ],
+        "en": "They got home at midnight.",
+        "note": "With être, the participle agrees with the subject: feminine plural."
+      },
+      {
+        "prompt": "Ce matin, j'ai ___ à ma grand-mère. (téléphoner)",
+        "answer": [
+          "téléphoné"
+        ],
+        "en": "This morning, I phoned my grandmother.",
+        "note": "After avoir, write the past participle: you could say j'ai vendu."
+      },
+      {
+        "prompt": "Il faut ___ avant midi. (réserver)",
+        "answer": [
+          "réserver"
+        ],
+        "en": "You have to book before noon.",
+        "note": "After il faut, write the infinitive: you could say il faut vendre."
+      },
+      {
+        "prompt": "Quand nous sommes arrivés, il ___ déjà. (dîner)",
+        "answer": [
+          "dînait"
+        ],
+        "en": "When we arrived, he was already having dinner.",
+        "note": "A conjugated verb describing an ongoing past action takes -ait: you could say il vendait."
+      },
+      {
+        "prompt": "La lettre que j'ai ___ hier est enfin arrivée. (envoyer)",
+        "answer": [
+          "envoyée"
+        ],
+        "en": "The letter I sent yesterday has finally arrived.",
+        "note": "With avoir, the participle agrees with a direct object placed before it, here que = la lettre."
+      },
+      {
+        "prompt": "Merci de ne pas ___ sur la pelouse. (marcher)",
+        "answer": [
+          "marcher"
+        ],
+        "en": "Please keep off the grass.",
+        "note": "After merci de, write the infinitive: you could say merci de ne pas vendre."
+      },
+      {
+        "prompt": "Vous ___ beaucoup trop vite pour moi. (parler, présent)",
+        "answer": [
+          "parlez"
+        ],
+        "en": "You speak far too fast for me.",
+        "note": "With vous in the present, the ending is -ez: you could say vous vendez."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 3,
+    "instruction": "Rewrite each sentence as asked in brackets. Watch the spelling of the homophones.",
+    "items": [
+      {
+        "prompt": "Son chien est malade. (make chien plural)",
+        "answer": [
+          "Ses chiens sont malades."
+        ],
+        "en": "His dogs are ill.",
+        "note": "Son becomes ses and est becomes sont: two pairs of homophones change together."
+      },
+      {
+        "prompt": "On a compris la question. (negative with pas)",
+        "answer": [
+          "On n'a pas compris la question."
+        ],
+        "en": "We didn't understand the question.",
+        "note": "The negation needs n' after on, even though you can't hear it."
+      },
+      {
+        "prompt": "Elle va au marché. (negative, replace au marché with y)",
+        "answer": [
+          "Elle n'y va pas."
+        ],
+        "en": "She doesn't go there.",
+        "note": "Ne + y becomes n'y, which sounds like ni."
+      },
+      {
+        "prompt": "Il se rend souvent à Lyon. (replace à Lyon with y)",
+        "answer": [
+          "Il s'y rend souvent."
+        ],
+        "en": "He often goes there.",
+        "note": "Se + y becomes s'y, which sounds like si."
+      },
+      {
+        "prompt": "Il refuse de parler de ce problème. (replace de ce problème with en)",
+        "answer": [
+          "Il refuse d'en parler."
+        ],
+        "en": "He refuses to talk about it.",
+        "note": "De + en becomes d'en, which sounds like dans."
+      },
+      {
+        "prompt": "Elle se trompe souvent. (passé composé)",
+        "answer": [
+          "Elle s'est souvent trompée."
+        ],
+        "en": "She has often been wrong.",
+        "note": "A reflexive verb in the passé composé uses s'est, and the participle agrees with elle."
+      },
+      {
+        "prompt": "Je peux le faire seul. (replace je with on)",
+        "answer": [
+          "On peut le faire seul."
+        ],
+        "en": "One can do it alone.",
+        "note": "Pouvoir ends in -x with je and tu, but in -t with on."
+      },
+      {
+        "prompt": "Il répare la voiture. (passé composé)",
+        "answer": [
+          "Il a réparé la voiture."
+        ],
+        "en": "He repaired the car.",
+        "note": "After avoir, the verb is a past participle in -é: test with il a vendu."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one spelling mistake with a homophone. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ils on fini leurs devoirs.",
+        "answer": [
+          "Ils ont fini leurs devoirs."
+        ],
+        "en": "They have finished their homework.",
+        "note": "The verb avoir with ils can be replaced by avaient."
+      },
+      {
+        "prompt": "Elle c'est levée très tôt ce matin.",
+        "answer": [
+          "Elle s'est levée très tôt ce matin."
+        ],
+        "en": "She got up very early this morning.",
+        "note": "A reflexive passé composé uses se + être, as in je me suis levée."
+      },
+      {
+        "prompt": "Je leurs ai donné mon adresse.",
+        "answer": [
+          "Je leur ai donné mon adresse."
+        ],
+        "en": "I gave them my address.",
+        "note": "The pronoun before a verb never takes an s."
+      },
+      {
+        "prompt": "Quel est la bonne réponse ?",
+        "answer": [
+          "Quelle est la bonne réponse ?"
+        ],
+        "en": "What is the right answer?",
+        "note": "Quel agrees with the noun it refers to, here the feminine réponse."
+      },
+      {
+        "prompt": "Vous devez remplir ce formulaire et le signé.",
+        "answer": [
+          "Vous devez remplir ce formulaire et le signer."
+        ],
+        "en": "You must fill in this form and sign it.",
+        "note": "After devoir, the verb is an infinitive: test with vendre."
+      },
+      {
+        "prompt": "Je ne sais pas quant il arrive.",
+        "answer": [
+          "Je ne sais pas quand il arrive."
+        ],
+        "en": "I don't know when he's arriving.",
+        "note": "The word for 'when' ends in d; the one ending in t means 'as for'."
+      },
+      {
+        "prompt": "Il ne peu pas venir ce soir.",
+        "answer": [
+          "Il ne peut pas venir ce soir."
+        ],
+        "en": "He can't come tonight.",
+        "note": "Pouvoir with il ends in -t; the adverb meaning 'little' has no t."
+      },
+      {
+        "prompt": "Mon frère et ses amis son partis en Grèce.",
+        "answer": [
+          "Mon frère et ses amis sont partis en Grèce."
+        ],
+        "en": "My brother and his friends have gone to Greece.",
+        "note": "The verb être with a plural subject can be replaced by étaient."
+      },
+      {
+        "prompt": "Il est parti s'en dire au revoir.",
+        "answer": [
+          "Il est parti sans dire au revoir."
+        ],
+        "en": "He left without saying goodbye.",
+        "note": "'Without' is a preposition that contains no pronoun."
+      }
+    ]
+  }
+]

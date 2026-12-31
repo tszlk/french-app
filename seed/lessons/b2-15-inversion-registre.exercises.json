@@ -1,0 +1,437 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb and subject in inverted order, as cued.",
+    "items": [
+      {
+        "prompt": "___ fini tes devoirs ? (avoir, tu)",
+        "answer": ["As-tu"],
+        "en": "Have you finished your homework?",
+        "note": "In a compound tense, only the auxiliary is inverted, joined to the pronoun by a hyphen."
+      },
+      {
+        "prompt": "Où ___ en vacances cet été ? (aller, vous)",
+        "answer": ["allez-vous"],
+        "en": "Where are you going on holiday this summer?",
+        "note": "After a question word, the verb comes before the subject pronoun, with a hyphen."
+      },
+      {
+        "prompt": "___ raison, à ton avis ? (avoir, il)",
+        "answer": ["A-t-il"],
+        "en": "Is he right, in your opinion?",
+        "note": "When the verb ends in a vowel and the pronoun is il, elle or on, add -t- between them."
+      },
+      {
+        "prompt": "Que ___ ce soir ? (faire, on)",
+        "answer": ["fait-on"],
+        "en": "What are we doing tonight?",
+        "note": "A verb ending in -t needs no extra -t- before il, elle or on."
+      },
+      {
+        "prompt": "Votre mère ___ avec nous ? (venir)",
+        "answer": ["vient-elle"],
+        "en": "Is your mother coming with us?",
+        "note": "A noun subject stays in front, and a pronoun of the same gender is added after the verb."
+      },
+      {
+        "prompt": "Comment ___ votre père depuis l'opération ? (aller)",
+        "answer": ["va"],
+        "en": "How has your father been since the operation?",
+        "note": "After comment, où, quand or que with a short verb, the noun can simply follow the verb, with no added pronoun."
+      },
+      {
+        "prompt": "« Je suis fatiguée », ___. (dire, elle)",
+        "answer": ["dit-elle"],
+        "en": "\"I'm tired,\" she said.",
+        "note": "After a quotation, the reporting verb comes before its subject."
+      },
+      {
+        "prompt": "Peut-être ___ demain. (venir, il, futur)",
+        "answer": ["viendra-t-il"],
+        "en": "Perhaps he'll come tomorrow.",
+        "note": "In written French, peut-être at the start of a sentence triggers inversion."
+      },
+      {
+        "prompt": "Sans doute ___ raison, mais je ne suis pas convaincu. (avoir, elle)",
+        "answer": ["a-t-elle"],
+        "en": "She's probably right, but I'm not convinced.",
+        "note": "Sans doute at the start of a sentence triggers inversion, with -t- between two vowels."
+      },
+      {
+        "prompt": "À peine ___ arrivé que le téléphone a sonné. (être, il, imparfait)",
+        "answer": ["était-il"],
+        "en": "He had hardly arrived when the phone rang.",
+        "note": "À peine at the start of a sentence triggers inversion of the auxiliary."
+      },
+      {
+        "prompt": "Y ___ un problème avec la réservation ? (avoir, il)",
+        "answer": ["a-t-il"],
+        "en": "Is there a problem with the booking?",
+        "note": "Il y a becomes y a-t-il in an inverted question."
+      },
+      {
+        "prompt": "Paul ___ son train ce matin ? (rater, passé composé)",
+        "answer": ["a-t-il raté"],
+        "en": "Did Paul miss his train this morning?",
+        "note": "With a noun subject, the auxiliary takes an added pronoun, and the participle follows."
+      },
+      {
+        "prompt": "Pourquoi tes parents ___ partis si tôt ? (être)",
+        "answer": ["sont-ils"],
+        "en": "Why did your parents leave so early?",
+        "note": "After pourquoi, a noun subject always needs an added pronoun after the verb."
+      },
+      {
+        "prompt": "« Entrez ! » ___ le professeur. (dire)",
+        "answer": ["dit"],
+        "en": "\"Come in!\" said the teacher.",
+        "note": "After a quotation with a noun subject, verb and noun simply swap, with no added pronoun."
+      },
+      {
+        "prompt": "Il pleuvait ; aussi ___ à la maison. (rester, nous, passé composé)",
+        "answer": ["sommes-nous restés", "sommes-nous restées"],
+        "en": "It was raining, so we stayed at home.",
+        "note": "Aussi meaning therefore, at the start of a clause, triggers inversion of the auxiliary."
+      },
+      {
+        "prompt": "___ français à la maison ? (parler, elle)",
+        "answer": ["Parle-t-elle"],
+        "en": "Does she speak French at home?",
+        "note": "A verb ending in -e needs -t- before elle."
+      },
+      {
+        "prompt": "___ vous aider, madame ? (pouvoir, je)",
+        "answer": ["Puis-je"],
+        "en": "May I help you, madam?",
+        "note": "Pouvoir has a special form with je in inversion."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form.",
+    "items": [
+      {
+        "prompt": "___ compris la question ?",
+        "options": ["A-t-il", "A-il", "At-il"],
+        "answer": ["A-t-il"],
+        "en": "Did he understand the question?",
+        "note": "Between a verb ending in a vowel and il, -t- is added with a hyphen on each side."
+      },
+      {
+        "prompt": "Votre fille ___ du piano ?",
+        "options": ["joue-t-elle", "joue-elle", "joue-t-il"],
+        "answer": ["joue-t-elle"],
+        "en": "Does your daughter play the piano?",
+        "note": "The added pronoun matches the noun subject, with -t- after a vowel."
+      },
+      {
+        "prompt": "« Je ne sais pas », ___.",
+        "options": ["répondit-il", "il répondit", "répondit-t-il"],
+        "answer": ["répondit-il"],
+        "en": "\"I don't know,\" he replied.",
+        "note": "After a quotation, the verb comes first, and a verb ending in -t needs no extra -t-."
+      },
+      {
+        "prompt": "Peut-être ___ en retard.",
+        "options": ["est-il", "il est", "est-t-il"],
+        "answer": ["est-il"],
+        "en": "Perhaps he's late.",
+        "note": "Peut-être at the start of a sentence without que triggers inversion."
+      },
+      {
+        "prompt": "Peut-être qu'___ en retard.",
+        "options": ["il est", "est-il", "est-t-il"],
+        "answer": ["il est"],
+        "en": "Perhaps he's late.",
+        "note": "Peut-être que is followed by normal word order, without inversion."
+      },
+      {
+        "prompt": "___ déjà partie ?",
+        "options": ["Est-elle", "Est-t-elle", "Elle est-elle"],
+        "answer": ["Est-elle"],
+        "en": "Has she already left?",
+        "note": "Est already ends in -t, so no extra -t- is added."
+      },
+      {
+        "prompt": "Que ___ ton frère pour son anniversaire ?",
+        "options": ["veut", "veut-il", "veut-t-il"],
+        "answer": ["veut"],
+        "en": "What does your brother want for his birthday?",
+        "note": "After que, a noun subject simply follows the verb, with no added pronoun."
+      },
+      {
+        "prompt": "Il avait trop travaillé ; aussi ___ malade.",
+        "options": ["est-il tombé", "il est tombé", "est-tombé-il"],
+        "answer": ["est-il tombé"],
+        "en": "He had worked too hard, so he fell ill.",
+        "note": "Aussi meaning therefore triggers inversion of the auxiliary only."
+      },
+      {
+        "prompt": "___ sortir ce soir, maman ?",
+        "options": ["Peut-on", "Peut-t-on", "Peux-on"],
+        "answer": ["Peut-on"],
+        "en": "Can we go out tonight, Mum?",
+        "note": "On takes the il form of the verb, and peut already ends in -t."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in formal style, using inversion.",
+    "items": [
+      {
+        "prompt": "Tu viens avec nous au cinéma ?",
+        "answer": ["Viens-tu avec nous au cinéma ?"],
+        "en": "Are you coming to the cinema with us?",
+        "note": "Formal questions invert the verb and the subject pronoun, joined by a hyphen."
+      },
+      {
+        "prompt": "Est-ce que vous avez vu ce film ?",
+        "answer": ["Avez-vous vu ce film ?"],
+        "en": "Have you seen this film?",
+        "note": "Est-ce que disappears, and only the auxiliary is inverted."
+      },
+      {
+        "prompt": "Il parle espagnol couramment ?",
+        "answer": ["Parle-t-il espagnol couramment ?"],
+        "en": "Does he speak Spanish fluently?",
+        "note": "A verb ending in -e needs -t- before il."
+      },
+      {
+        "prompt": "Où est-ce qu'on va dîner ?",
+        "answer": ["Où va-t-on dîner ?"],
+        "en": "Where are we going for dinner?",
+        "note": "After the question word, the conjugated verb is inverted with on, adding -t- after a vowel."
+      },
+      {
+        "prompt": "Ta sœur a fini ses études ?",
+        "answer": ["Ta sœur a-t-elle fini ses études ?"],
+        "en": "Has your sister finished her studies?",
+        "note": "A noun subject stays in front, and a matching pronoun is added after the auxiliary."
+      },
+      {
+        "prompt": "Pourquoi est-ce que les enfants pleurent ?",
+        "answer": ["Pourquoi les enfants pleurent-ils ?"],
+        "en": "Why are the children crying?",
+        "note": "After pourquoi, a noun subject needs an added pronoun after the verb."
+      },
+      {
+        "prompt": "Peut-être qu'il viendra ce week-end.",
+        "answer": ["Peut-être viendra-t-il ce week-end."],
+        "en": "Perhaps he'll come this weekend.",
+        "note": "Without que, peut-être at the start of the sentence triggers inversion."
+      },
+      {
+        "prompt": "Sans doute qu'elle a oublié notre rendez-vous.",
+        "answer": ["Sans doute a-t-elle oublié notre rendez-vous."],
+        "en": "She's probably forgotten our appointment.",
+        "note": "Without que, sans doute at the start triggers inversion of the auxiliary."
+      },
+      {
+        "prompt": "Est-ce qu'il y a du pain pour ce soir ?",
+        "answer": ["Y a-t-il du pain pour ce soir ?"],
+        "en": "Is there any bread for tonight?",
+        "note": "Il y a becomes y a-t-il in an inverted question."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "avec / Votre / nous / vient-elle / mère",
+        "options": ["avec", "Votre", "nous", "vient-elle", "mère"],
+        "answer": ["Votre mère vient-elle avec nous ?"],
+        "en": "Is your mother coming with us?",
+        "note": "The noun subject comes first, then the verb with its added pronoun."
+      },
+      {
+        "prompt": "habitent-ils / amis / Où / vos",
+        "options": ["habitent-ils", "amis", "Où", "vos"],
+        "answer": ["Où vos amis habitent-ils ?"],
+        "en": "Where do your friends live?",
+        "note": "The question word comes first, then the noun subject, then the verb with its pronoun."
+      },
+      {
+        "prompt": "sa / viendra-t-il / Peut-être / femme / avec",
+        "options": ["sa", "viendra-t-il", "Peut-être", "femme", "avec"],
+        "answer": ["Peut-être viendra-t-il avec sa femme."],
+        "en": "Perhaps he'll come with his wife.",
+        "note": "Peut-être opens the sentence and is followed directly by the inverted verb."
+      },
+      {
+        "prompt": "qu'il / sorti / À / était-il / à / peine / a / commencé / pleuvoir",
+        "options": ["qu'il", "sorti", "À", "était-il", "à", "peine", "a", "commencé", "pleuvoir"],
+        "answer": ["À peine était-il sorti qu'il a commencé à pleuvoir."],
+        "en": "He had hardly gone out when it started to rain.",
+        "note": "À peine + inversion is followed by a second clause introduced by que."
+      },
+      {
+        "prompt": "refusé / Paul / a-t-il / Pourquoi",
+        "options": ["refusé", "Paul", "a-t-il", "Pourquoi"],
+        "answer": ["Pourquoi Paul a-t-il refusé ?"],
+        "en": "Why did Paul refuse?",
+        "note": "After pourquoi, the noun comes before the inverted auxiliary."
+      },
+      {
+        "prompt": "projet / pensez-vous / de / Que / ce",
+        "options": ["projet", "pensez-vous", "de", "Que", "ce"],
+        "answer": ["Que pensez-vous de ce projet ?"],
+        "en": "What do you think of this project?",
+        "note": "Que comes first, followed by the inverted verb and pronoun."
+      },
+      {
+        "prompt": "partir / a-t-elle / de / Aussi / décidé",
+        "options": ["partir", "a-t-elle", "de", "Aussi", "décidé"],
+        "answer": ["Aussi a-t-elle décidé de partir."],
+        "en": "So she decided to leave.",
+        "note": "Aussi meaning therefore opens the clause and is followed by the inverted auxiliary."
+      },
+      {
+        "prompt": "près / une / a-t-il / Y / pharmacie / d'ici",
+        "options": ["près", "une", "a-t-il", "Y", "pharmacie", "d'ici"],
+        "answer": ["Y a-t-il une pharmacie près d'ici ?"],
+        "en": "Is there a chemist's near here?",
+        "note": "Y stays before the inverted verb in y a-t-il."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "A-il compris l'exercice ?",
+        "answer": ["A-t-il compris l'exercice ?"],
+        "en": "Did he understand the exercise?",
+        "note": "Between a verb ending in a vowel and il, elle or on, -t- must be added."
+      },
+      {
+        "prompt": "Vient-t-elle ce soir ?",
+        "answer": ["Vient-elle ce soir ?"],
+        "en": "Is she coming tonight?",
+        "note": "A verb already ending in -t needs no extra -t-."
+      },
+      {
+        "prompt": "Ta mère va-elle mieux ?",
+        "answer": ["Ta mère va-t-elle mieux ?"],
+        "en": "Is your mother feeling better?",
+        "note": "Va ends in a vowel, so -t- is needed before the added pronoun."
+      },
+      {
+        "prompt": "« Bonjour », il dit.",
+        "answer": ["« Bonjour », dit-il."],
+        "en": "\"Hello,\" he said.",
+        "note": "After a quotation, the reporting verb comes before its subject."
+      },
+      {
+        "prompt": "Peut-être il viendra demain.",
+        "answer": ["Peut-être viendra-t-il demain.", "Peut-être qu'il viendra demain.", "Il viendra peut-être demain."],
+        "en": "Perhaps he'll come tomorrow.",
+        "note": "At the start of a sentence, peut-être needs either inversion or que."
+      },
+      {
+        "prompt": "Parle-tu anglais au travail ?",
+        "answer": ["Parles-tu anglais au travail ?"],
+        "en": "Do you speak English at work?",
+        "note": "The verb keeps its normal ending for tu when it is inverted."
+      },
+      {
+        "prompt": "Où va-on ce soir ?",
+        "answer": ["Où va-t-on ce soir ?"],
+        "en": "Where are we going tonight?",
+        "note": "Between a verb ending in a vowel and on, -t- must be added."
+      },
+      {
+        "prompt": "Sans doute a-il oublié la date.",
+        "answer": ["Sans doute a-t-il oublié la date.", "Sans doute qu'il a oublié la date.", "Il a sans doute oublié la date."],
+        "en": "He's probably forgotten the date.",
+        "note": "After a verb ending in a vowel, inversion with il needs -t-."
+      },
+      {
+        "prompt": "« Entrez », dit-il le directeur.",
+        "answer": ["« Entrez », dit le directeur."],
+        "en": "\"Come in,\" said the headteacher.",
+        "note": "After a quotation, a noun subject simply follows the verb, with no added pronoun."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using inversion.",
+    "items": [
+      {
+        "prompt": "Do you speak German, sir?",
+        "answer": [
+          "Parlez-vous allemand, monsieur ?",
+          "Parlez-vous l'allemand, monsieur ?"
+        ],
+        "note": "Formal questions invert the verb and the pronoun, joined by a hyphen."
+      },
+      {
+        "prompt": "Has he finished?",
+        "answer": [
+          "A-t-il fini ?",
+          "A-t-il terminé ?"
+        ],
+        "note": "Only the auxiliary is inverted, with -t- between a vowel and il."
+      },
+      {
+        "prompt": "Where are we going?",
+        "answer": [
+          "Où allons-nous ?",
+          "Où va-t-on ?"
+        ],
+        "note": "After où, invert the verb and the pronoun, adding -t- between a vowel and on."
+      },
+      {
+        "prompt": "Is your mother coming?",
+        "answer": [
+          "Votre mère vient-elle ?",
+          "Ta mère vient-elle ?"
+        ],
+        "note": "A noun subject stays in front, and a matching pronoun follows the verb."
+      },
+      {
+        "prompt": "\"Yes,\" she said.",
+        "answer": [
+          "« Oui », dit-elle.",
+          "« Oui », a-t-elle dit.",
+          "\"Oui\", dit-elle.",
+          "\"Oui\", a-t-elle dit."
+        ],
+        "note": "After a quotation, the reporting verb comes before its subject."
+      },
+      {
+        "prompt": "Perhaps he will come.",
+        "answer": [
+          "Peut-être viendra-t-il."
+        ],
+        "note": "Peut-être at the start of a sentence, without que, triggers inversion."
+      },
+      {
+        "prompt": "Is there a problem?",
+        "answer": [
+          "Y a-t-il un problème ?"
+        ],
+        "note": "Il y a becomes y a-t-il in an inverted question."
+      },
+      {
+        "prompt": "Why did your parents leave?",
+        "answer": [
+          "Pourquoi tes parents sont-ils partis ?",
+          "Pourquoi vos parents sont-ils partis ?"
+        ],
+        "note": "After pourquoi, a noun subject needs a matching pronoun after the auxiliary."
+      }
+    ]
+  }
+]

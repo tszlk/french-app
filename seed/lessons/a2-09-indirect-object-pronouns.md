@@ -1,7 +1,7 @@
 ---
 level: A2
 unit: 27
-order: 9
+order: 11
 title: Indirect object pronouns (lui, leur …)
 ---
 # Indirect object pronouns

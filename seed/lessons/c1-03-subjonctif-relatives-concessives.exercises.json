@@ -1,0 +1,105 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the subjunctive, or with the right form of quel.",
+    "items": [
+      { "prompt": "Je cherche quelqu'un qui ___ parler japonais. (savoir, subjonctif)", "answer": ["sache"], "en": "I'm looking for someone who can speak Japanese.", "note": "Searching for someone who may not exist puts the relative clause in the subjunctive." },
+      { "prompt": "Il n'y a personne qui ___ m'aider. (pouvoir, subjonctif)", "answer": ["puisse"], "en": "There's nobody who can help me.", "note": "A negative antecedent such as personne puts the relative clause in the subjunctive." },
+      { "prompt": "C'est le meilleur roman que j'___ jamais lu. (avoir, subjonctif)", "answer": ["aie"], "en": "It's the best novel I've ever read.", "note": "After a superlative, a relative clause expressing a judgement takes the subjunctive." },
+      { "prompt": "Qui que vous ___, vous devez attendre votre tour. (être, subjonctif)", "answer": ["soyez"], "en": "Whoever you are, you must wait your turn.", "note": "Qui que (whoever) is followed by the subjunctive." },
+      { "prompt": "Quoi qu'il ___, ne le crois pas. (dire, subjonctif)", "answer": ["dise"], "en": "Whatever he says, don't believe him.", "note": "Quoi que in two words means 'whatever' and takes the subjunctive." },
+      { "prompt": "Où que tu ___, je te suivrai. (aller, subjonctif)", "answer": ["ailles"], "en": "Wherever you go, I'll follow you.", "note": "Où que (wherever) is followed by the subjunctive." },
+      { "prompt": "___ que soit le prix, je l'achèterai. (quel, agreed)", "answer": ["Quel"], "en": "Whatever the price, I'll buy it.", "note": "Quel que agrees with the subject of être that follows it." },
+      { "prompt": "___ que soient vos raisons, c'est non. (quel, agreed)", "answer": ["Quelles"], "en": "Whatever your reasons, the answer is no.", "note": "Quel que takes the gender and number of the noun after soit or soient." },
+      { "prompt": "___ que soient les risques, il partira. (quel, agreed)", "answer": ["Quels"], "en": "Whatever the risks, he will go.", "note": "Quel que agrees with the subject of être, which comes after the verb." },
+      { "prompt": "___ que soit sa décision, je la respecterai. (quel, agreed)", "answer": ["Quelle"], "en": "Whatever his decision, I'll respect it.", "note": "Quel que agrees in gender and number with the noun that follows soit." },
+      { "prompt": "Si intelligent qu'il ___, il ne peut pas tout savoir. (être, subjonctif)", "answer": ["soit"], "en": "However intelligent he is, he can't know everything.", "note": "Si + adjective + que (however …) is followed by the subjunctive." },
+      { "prompt": "Je voudrais un hôtel qui ___ près de la gare. (être, subjonctif)", "answer": ["soit"], "en": "I'd like a hotel that is near the station.", "note": "Something wanted but not yet found puts the relative clause in the subjunctive." },
+      { "prompt": "C'est le seul ami qui me ___ vraiment. (comprendre, subjonctif)", "answer": ["comprenne"], "en": "He's the only friend who really understands me.", "note": "After le seul, a relative clause usually takes the subjunctive." },
+      { "prompt": "Quoiqu'elle ___ fatiguée, elle continue. (être, subjonctif)", "answer": ["soit"], "en": "Although she is tired, she carries on.", "note": "Quoique in one word means 'although' and takes the subjunctive, like bien que." },
+      { "prompt": "Connaissez-vous un médecin qui ___ le dimanche ? (recevoir, subjonctif)", "answer": ["reçoive"], "en": "Do you know a doctor who sees patients on Sundays?", "note": "Asking whether such a person exists puts the relative clause in the subjunctive." },
+      { "prompt": "Pour riches qu'ils ___, ils ne sont pas heureux. (être, subjonctif)", "answer": ["soient"], "en": "However rich they are, they aren't happy.", "note": "Pour + adjective + que is a formal concessive followed by the subjunctive." },
+      { "prompt": "Nous cherchons une solution qui ___ à tout le monde. (convenir, subjonctif)", "answer": ["convienne"], "en": "We're looking for a solution that suits everyone.", "note": "A solution sought but not yet found puts the relative clause in the subjunctive." }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word or form.",
+    "items": [
+      { "prompt": "___ tu fasses, fais-le bien.", "options": ["Quoi que", "Quoique"], "answer": ["Quoi que"], "en": "Whatever you do, do it well.", "note": "Quoi que in two words means 'whatever'; quoique in one word means 'although'." },
+      { "prompt": "___ le temps soit mauvais, nous sortirons.", "options": ["Quoi que", "Quoique"], "answer": ["Quoique"], "en": "Although the weather is bad, we'll go out.", "note": "If you could replace it with bien que, write quoique in one word." },
+      { "prompt": "J'ai une voisine qui ___ réparer les ordinateurs.", "options": ["sait", "sache"], "answer": ["sait"], "en": "I have a neighbour who can repair computers.", "note": "A real, existing person in the relative clause takes the indicative." },
+      { "prompt": "Il n'y a aucun hôtel qui ___ libre ce soir.", "options": ["est", "soit"], "answer": ["soit"], "en": "There's no hotel that's free tonight.", "note": "A negative antecedent (aucun, personne, rien) calls for the subjunctive." },
+      { "prompt": "___ que soient tes projets, je t'aiderai.", "options": ["Quel", "Quels", "Quelles"], "answer": ["Quels"], "en": "Whatever your plans, I'll help you.", "note": "Quel que agrees with the noun after être; projets is masculine plural." },
+      { "prompt": "Où qu'il ___, il se fait des amis.", "options": ["va", "aille"], "answer": ["aille"], "en": "Wherever he goes, he makes friends.", "note": "Où que always takes the subjunctive." },
+      { "prompt": "___ vous soyez, monsieur, vous n'entrerez pas.", "options": ["Qui que", "Quoi que"], "answer": ["Qui que"], "en": "Whoever you are, sir, you won't get in.", "note": "Qui que refers to a person (whoever); quoi que refers to a thing (whatever)." },
+      { "prompt": "Si fort qu'il ___, il a perdu le match.", "options": ["est", "soit"], "answer": ["soit"], "en": "However strong he is, he lost the match.", "note": "Si + adjective + que takes the subjunctive." },
+      { "prompt": "Aussi étrange que cela ___, c'est vrai.", "options": ["paraît", "paraisse"], "answer": ["paraisse"], "en": "However strange it may seem, it's true.", "note": "Aussi + adjective + que takes the subjunctive." }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the subjunctive (present unless the cue says otherwise).",
+    "items": [
+      { "prompt": "Y a-t-il quelqu'un ici qui (connaître) ___ le chemin ?", "answer": ["connaisse"], "en": "Is there anyone here who knows the way?", "note": "A question about whether someone exists puts the relative clause in the subjunctive." },
+      { "prompt": "C'est la plus belle ville que nous (visiter, subjonctif passé) ___.", "answer": ["ayons visitée"], "en": "It's the most beautiful city we've visited.", "note": "Past subjunctive = avoir in the subjunctive + participle, which agrees with que (la ville) placed before it." },
+      { "prompt": "Quoi que vous (faire) ___, faites-le avec soin.", "answer": ["fassiez"], "en": "Whatever you do, do it carefully.", "note": "Quoi que takes the subjunctive; faire becomes que vous fassiez." },
+      { "prompt": "Qui que ce (être) ___, dis-lui que je suis absent.", "answer": ["soit"], "en": "Whoever it is, tell them I'm out.", "note": "Qui que ce soit is the fixed form of qui que + être with ce." },
+      { "prompt": "Où que nous (aller) ___, il pleut.", "answer": ["allions"], "en": "Wherever we go, it rains.", "note": "Où que takes the subjunctive; aller with nous is que nous allions." },
+      { "prompt": "Je ne connais personne qui (vouloir) ___ travailler le dimanche.", "answer": ["veuille"], "en": "I don't know anyone who wants to work on Sundays.", "note": "After ne … personne, the relative clause takes the subjunctive." },
+      { "prompt": "Quoiqu'il (avoir) ___ raison, personne ne l'écoute.", "answer": ["ait"], "en": "Although he's right, nobody listens to him.", "note": "Quoique (although) takes the subjunctive; avoir with il is qu'il ait." },
+      { "prompt": "Si gentils qu'ils (être) ___, je ne leur fais pas confiance.", "answer": ["soient"], "en": "However kind they are, I don't trust them.", "note": "Si + adjective + que takes the subjunctive; the adjective agrees with the subject." },
+      { "prompt": "C'est le seul film qui me (faire) ___ pleurer.", "answer": ["fasse"], "en": "It's the only film that makes me cry.", "note": "After le seul, the relative clause usually takes the subjunctive." }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the structure in brackets.",
+    "items": [
+      { "prompt": "Le prix n'a pas d'importance : je l'achète. (Quel que …)", "answer": ["Quel que soit le prix, je l'achète."], "en": "Whatever the price, I'm buying it.", "note": "Quel que + soit + noun, with quel agreeing with the noun." },
+      { "prompt": "Elle est très riche, mais elle n'est pas heureuse. (Si … que)", "answer": ["Si riche qu'elle soit, elle n'est pas heureuse."], "en": "However rich she is, she isn't happy.", "note": "Si + adjective + que + subjunctive expresses 'however …'." },
+      { "prompt": "Tu peux dire n'importe quoi, je ne changerai pas d'avis. (Quoi que …)", "answer": ["Quoi que tu dises, je ne changerai pas d'avis."], "en": "Whatever you say, I won't change my mind.", "note": "Quoi que (whatever) + subjunctive replaces n'importe quoi." },
+      { "prompt": "Il est fatigué, mais il continue. (Quoique …)", "answer": ["Quoiqu'il soit fatigué, il continue."], "en": "Although he's tired, he carries on.", "note": "Quoique (although) + subjunctive; it elides to quoiqu' before il." },
+      { "prompt": "Tu peux aller n'importe où, je te retrouverai. (Où que …)", "answer": ["Où que tu ailles, je te retrouverai."], "en": "Wherever you go, I'll find you.", "note": "Où que (wherever) + subjunctive replaces n'importe où." },
+      { "prompt": "Tes raisons n'ont pas d'importance : la réponse est non. (Quelles que …)", "answer": ["Quelles que soient tes raisons, la réponse est non."], "en": "Whatever your reasons, the answer is no.", "note": "With a plural noun, use soient, and quel agrees with the noun." },
+      { "prompt": "Le problème est difficile, mais nous le résoudrons. (Aussi … que)", "answer": ["Aussi difficile que soit le problème, nous le résoudrons.", "Aussi difficile que le problème soit, nous le résoudrons."], "en": "However difficult the problem is, we'll solve it.", "note": "Aussi + adjective + que + subjunctive; a noun subject is often placed after soit." },
+      { "prompt": "Je cherche un guide. Il doit connaître la région. (qui + subjonctif)", "answer": ["Je cherche un guide qui connaisse la région."], "en": "I'm looking for a guide who knows the region.", "note": "A person searched for, not yet found, takes the subjunctive in the relative clause." },
+      { "prompt": "Personne ne peut résoudre ce problème. (Il n'y a personne qui …)", "answer": ["Il n'y a personne qui puisse résoudre ce problème."], "en": "There's nobody who can solve this problem.", "note": "Il n'y a personne qui is followed by the subjunctive." }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      { "prompt": "Quoique tu dises, je ne te crois pas.", "answer": ["Quoi que tu dises, je ne te crois pas."], "en": "Whatever you say, I don't believe you.", "note": "'Whatever' is quoi que in two words; quoique means 'although'." },
+      { "prompt": "Quoi qu'il fasse froid, nous sortons.", "answer": ["Quoiqu'il fasse froid, nous sortons."], "en": "Although it's cold, we're going out.", "note": "'Although' is quoique in one word, the same as bien que." },
+      { "prompt": "Quelque soit le résultat, nous serons fiers de toi.", "answer": ["Quel que soit le résultat, nous serons fiers de toi."], "en": "Whatever the result, we'll be proud of you.", "note": "Before être, write quel que in two words, agreeing with the noun." },
+      { "prompt": "Quelles que soient tes efforts, tu n'y arriveras pas seul.", "answer": ["Quels que soient tes efforts, tu n'y arriveras pas seul."], "en": "Whatever your efforts, you won't manage on your own.", "note": "Quel que agrees with the noun after être; effort is masculine." },
+      { "prompt": "Où que tu vas, je t'accompagnerai.", "answer": ["Où que tu ailles, je t'accompagnerai."], "en": "Wherever you go, I'll go with you.", "note": "Où que takes the subjunctive, not the indicative." },
+      { "prompt": "Si intelligent qu'il est, il s'est trompé.", "answer": ["Si intelligent qu'il soit, il s'est trompé."], "en": "However intelligent he is, he made a mistake.", "note": "Si + adjective + que takes the subjunctive." },
+      { "prompt": "C'est le meilleur gâteau que j'aie jamais mangée.", "answer": ["C'est le meilleur gâteau que j'aie jamais mangé."], "en": "It's the best cake I've ever eaten.", "note": "The participle agrees with que, which stands for a masculine noun here." },
+      { "prompt": "Qui que vous êtes, sortez d'ici.", "answer": ["Qui que vous soyez, sortez d'ici."], "en": "Whoever you are, get out of here.", "note": "Qui que takes the subjunctive: être becomes vous soyez." },
+      { "prompt": "Pour difficile qu'il est, ce travail me plaît.", "answer": ["Pour difficile qu'il soit, ce travail me plaît."], "en": "However difficult it is, I like this job.", "note": "Pour + adjective + que takes the subjunctive." }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the subjunctive.",
+    "items": [
+      { "prompt": "Whatever you do, don't tell her.", "answer": ["Quoi que tu fasses, ne lui dis pas.", "Quoi que tu fasses, ne le lui dis pas.", "Quoi que vous fassiez, ne lui dites pas.", "Quoi que vous fassiez, ne le lui dites pas."], "note": "Whatever + verb = quoi que (two words) + subjunctive." },
+      { "prompt": "Wherever she goes, she makes friends.", "answer": ["Où qu'elle aille, elle se fait des amis.", "Où qu'elle aille, elle se fait des amies."], "note": "Wherever = où que + subjunctive." },
+      { "prompt": "Whatever the weather, we'll go out.", "answer": ["Quel que soit le temps, nous sortirons.", "Quel que soit le temps, on sortira.", "Quel que soit le temps, nous allons sortir.", "Quel que soit le temps, on va sortir."], "note": "Whatever + noun = quel que soit + noun, with quel agreeing." },
+      { "prompt": "There is nobody who can help us.", "answer": ["Il n'y a personne qui puisse nous aider."], "note": "A negative antecedent puts the relative clause in the subjunctive." },
+      { "prompt": "It's the best book I've ever read.", "answer": ["C'est le meilleur livre que j'aie jamais lu.", "C'est le meilleur livre que j'ai jamais lu."], "note": "After a superlative, careful French puts the relative clause in the subjunctive." },
+      { "prompt": "However rich he may be, he isn't happy.", "answer": ["Si riche qu'il soit, il n'est pas heureux.", "Aussi riche qu'il soit, il n'est pas heureux.", "Aussi riche soit-il, il n'est pas heureux.", "Pour riche qu'il soit, il n'est pas heureux.", "Quelque riche qu'il soit, il n'est pas heureux."], "note": "However + adjective = si / aussi / pour + adjective + que + subjunctive." },
+      { "prompt": "Although it's late, I'm not tired.", "answer": ["Quoiqu'il soit tard, je ne suis pas fatigué.", "Quoiqu'il soit tard, je ne suis pas fatiguée.", "Bien qu'il soit tard, je ne suis pas fatigué.", "Bien qu'il soit tard, je ne suis pas fatiguée."], "note": "Although = quoique (one word) or bien que, both + subjunctive." },
+      { "prompt": "Whoever you are, you must wait.", "answer": ["Qui que vous soyez, vous devez attendre.", "Qui que tu sois, tu dois attendre.", "Qui que vous soyez, il faut attendre.", "Qui que tu sois, il faut attendre."], "note": "Whoever = qui que + subjunctive." }
+    ]
+  }
+]

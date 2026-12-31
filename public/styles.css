@@ -823,18 +823,41 @@ input:focus, textarea:focus { border-color: var(--pen); outline: 2px solid var(-
 .select-speak {
   position: absolute;
   z-index: 50;
-  font: inherit;
-  font-size: 0.9rem;
-  padding: 0.3rem 0.65rem;
+  display: flex;
   border: 1px solid var(--rule-strong);
   border-radius: 999px;
   background: var(--sheet);
-  color: var(--pen);
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.select-speak[hidden] { display: none; }
+.select-speak-btn {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.3rem 0.65rem;
+  border: 0;
+  background: none;
+  color: var(--pen);
   cursor: pointer;
 }
-.select-speak:hover { border-color: var(--pen); }
-.select-speak[hidden] { display: none; }
+.select-speak-btn + .select-speak-btn { border-left: 1px solid var(--rule-strong); }
+.select-speak-btn:hover, .select-speak-btn[aria-expanded="true"] { background: var(--pen-soft); }
+.select-speak-btn:focus-visible { outline: 2px solid var(--pen); outline-offset: -2px; }
+.select-translate {
+  position: absolute;
+  z-index: 50;
+  width: max-content;
+  max-width: min(20rem, calc(100vw - 16px));
+  background: var(--sheet);
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 0.5rem 0.8rem;
+}
+.select-translate p { margin: 0; }
+.select-translate .word-gender { margin-top: 0.2rem; }
+.word-gender { color: var(--pen); font-style: italic; }
 .prose strong { font-weight: 650; }
 .prose ul, .prose ol { padding-left: 1.25rem; }
 .prose li { margin: 0.25rem 0; }
@@ -846,11 +869,40 @@ input:focus, textarea:focus { border-color: var(--pen); outline: 2px solid var(-
 .prose th, .prose td { text-align: left; padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--rule-strong); vertical-align: top; }
 .prose th { font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
 
-.lesson-group { margin-bottom: 1.5rem; }
+.lesson-group { margin-bottom: 1.5rem; scroll-margin-top: 1rem; }
+.level-jump { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.25rem; }
+.level-jump a {
+  font: 0.85rem/1 var(--font-mono);
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule-strong);
+  background: var(--sheet);
+  color: var(--ink);
+  text-decoration: none;
+}
+.level-jump a:hover { border-color: var(--pen); color: var(--pen); }
+
+.to-top {
+  position: fixed;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 1px solid var(--rule-strong);
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  font-size: 1.3rem;
+  cursor: pointer;
+  z-index: 20;
+}
+.to-top:hover, .to-top:focus-visible { border-color: var(--pen); color: var(--pen); }
+.to-top[hidden] { display: none; }
 .lesson-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
 .lesson-list a {
   display: grid;
-  grid-template-columns: 4.5rem 1fr auto;
+  grid-template-columns: 7.5rem 1fr auto;
   align-items: center;
   gap: 0.75rem;
   padding: 0.75rem 1rem;
@@ -861,7 +913,7 @@ input:focus, textarea:focus { border-color: var(--pen); outline: 2px solid var(-
   text-decoration: none;
 }
 .lesson-list a:hover { outline: 1px solid var(--pen); }
-.lesson-unit { font: 0.8rem/1 var(--font-mono); color: var(--ink-soft); }
+.lesson-unit { font: 0.8rem/1 var(--font-mono); color: var(--ink-soft); white-space: nowrap; }
 .lesson-title { font: 1.1rem/1.3 var(--font-fr); }
 
 .lesson-badges { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.35rem; }

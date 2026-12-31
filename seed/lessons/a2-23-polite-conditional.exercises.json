@@ -1,0 +1,652 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each request or piece of advice with the verb in the conditional.",
+    "items": [
+      {
+        "prompt": "Je ___ un café, s'il vous plaît. (vouloir, conditionnel)",
+        "answer": [
+          "voudrais"
+        ],
+        "en": "I'd like a coffee, please.",
+        "note": "Je voudrais is the polite way to say \"I would like\"."
+      },
+      {
+        "prompt": "___-vous fermer la porte, s'il vous plaît ? (pouvoir, conditionnel)",
+        "answer": [
+          "Pourriez"
+        ],
+        "en": "Could you close the door, please?",
+        "note": "Pouvoir in the conditional with vous is pourriez: \"could you\"."
+      },
+      {
+        "prompt": "Tu ___ me passer le sel ? (pouvoir, conditionnel)",
+        "answer": [
+          "pourrais"
+        ],
+        "en": "Could you pass me the salt?",
+        "note": "Pouvoir in the conditional with tu is pourrais: \"could you\"."
+      },
+      {
+        "prompt": "Nous ___ réserver une table pour quatre. (vouloir, conditionnel)",
+        "answer": [
+          "voudrions"
+        ],
+        "en": "We'd like to book a table for four.",
+        "note": "Vouloir in the conditional with nous: voudr- + -ions."
+      },
+      {
+        "prompt": "J'___ visiter le château demain. (aimer, conditionnel)",
+        "answer": [
+          "aimerais"
+        ],
+        "en": "I'd like to visit the castle tomorrow.",
+        "note": "Aimer in the conditional: aimer- + -ais, \"I would like\"."
+      },
+      {
+        "prompt": "Tu ___ te reposer un peu. (devoir, conditionnel)",
+        "answer": [
+          "devrais"
+        ],
+        "en": "You should rest a little.",
+        "note": "Devoir in the conditional (devr- + -ais) gives advice: \"you should\"."
+      },
+      {
+        "prompt": "Vous ___ prendre un parapluie, il va pleuvoir. (devoir, conditionnel)",
+        "answer": [
+          "devriez"
+        ],
+        "en": "You should take an umbrella, it's going to rain.",
+        "note": "Devoir in the conditional with vous: devr- + -iez, \"you should\"."
+      },
+      {
+        "prompt": "Est-ce que je ___ parler à Madame Dubois ? (pouvoir, conditionnel)",
+        "answer": [
+          "pourrais"
+        ],
+        "en": "Could I speak to Mrs Dubois?",
+        "note": "Est-ce que je + pouvoir in the conditional asks politely: \"could I\"."
+      },
+      {
+        "prompt": "Mes parents ___ venir avec nous. (vouloir, conditionnel)",
+        "answer": [
+          "voudraient"
+        ],
+        "en": "My parents would like to come with us.",
+        "note": "Vouloir in the conditional with a plural subject: voudr- + -aient."
+      },
+      {
+        "prompt": "Elle ___ essayer cette robe. (vouloir, conditionnel)",
+        "answer": [
+          "voudrait"
+        ],
+        "en": "She'd like to try on this dress.",
+        "note": "Vouloir in the conditional with elle: voudr- + -ait."
+      },
+      {
+        "prompt": "Vous ___ quelque chose à boire ? (vouloir, conditionnel)",
+        "answer": [
+          "voudriez"
+        ],
+        "en": "Would you like something to drink?",
+        "note": "Vouloir in the conditional with vous: voudr- + -iez."
+      },
+      {
+        "prompt": "On ___ avoir l'addition, s'il vous plaît ? (pouvoir, conditionnel)",
+        "answer": [
+          "pourrait"
+        ],
+        "en": "Could we have the bill, please?",
+        "note": "On takes the il form: pourr- + -ait."
+      },
+      {
+        "prompt": "Nous ___ partir plus tôt. (devoir, conditionnel)",
+        "answer": [
+          "devrions"
+        ],
+        "en": "We should leave earlier.",
+        "note": "Devoir in the conditional with nous: devr- + -ions, \"we should\"."
+      },
+      {
+        "prompt": "___-tu m'aider à porter ce sac ? (pouvoir, conditionnel)",
+        "answer": [
+          "Pourrais"
+        ],
+        "en": "Could you help me carry this bag?",
+        "note": "In an inverted question with tu, pouvoir in the conditional is pourrais-tu."
+      },
+      {
+        "prompt": "Ils ___ se coucher plus tôt. (devoir, conditionnel)",
+        "answer": [
+          "devraient"
+        ],
+        "en": "They should go to bed earlier.",
+        "note": "Devoir in the conditional with ils: devr- + -aient."
+      },
+      {
+        "prompt": "Nous ___ beaucoup aller au Canada. (aimer, conditionnel)",
+        "answer": [
+          "aimerions"
+        ],
+        "en": "We would really like to go to Canada.",
+        "note": "Aimer in the conditional with nous: aimer- + -ions."
+      },
+      {
+        "prompt": "Vous ___ me dire où est la gare ? (pouvoir, conditionnel)",
+        "answer": [
+          "pourriez"
+        ],
+        "en": "Could you tell me where the station is?",
+        "note": "Vous pourriez + infinitive is a polite request to a stranger."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the most suitable form.",
+    "items": [
+      {
+        "prompt": "(au serveur) ___ un thé, s'il vous plaît.",
+        "options": [
+          "Je veux",
+          "Je voudrais",
+          "Je voudrai"
+        ],
+        "answer": [
+          "Je voudrais"
+        ],
+        "en": "I'd like a tea, please.",
+        "note": "Ordering politely uses the conditional je voudrais, not je veux."
+      },
+      {
+        "prompt": "(à un inconnu) ___ m'indiquer la poste ?",
+        "options": [
+          "Pourrais-tu",
+          "Peux-tu",
+          "Pourriez-vous"
+        ],
+        "answer": [
+          "Pourriez-vous"
+        ],
+        "en": "Could you show me the way to the post office?",
+        "note": "With a stranger, use vous: pourriez-vous."
+      },
+      {
+        "prompt": "(à ton frère) ___ baisser la musique ?",
+        "options": [
+          "Tu pourrais",
+          "Vous pourriez"
+        ],
+        "answer": [
+          "Tu pourrais"
+        ],
+        "en": "Could you turn the music down?",
+        "note": "With family and friends, use tu: tu pourrais."
+      },
+      {
+        "prompt": "Tu as l'air fatigué. Tu ___ dormir un peu.",
+        "options": [
+          "devriez",
+          "devrais",
+          "devrait"
+        ],
+        "answer": [
+          "devrais"
+        ],
+        "en": "You look tired. You should sleep a bit.",
+        "note": "Advice to tu: tu devrais, \"you should\"."
+      },
+      {
+        "prompt": "Madame, vous ___ voir un médecin.",
+        "options": [
+          "devrais",
+          "devrions",
+          "devriez"
+        ],
+        "answer": [
+          "devriez"
+        ],
+        "en": "Madam, you should see a doctor.",
+        "note": "Advice to vous: vous devriez, \"you should\"."
+      },
+      {
+        "prompt": "Nous ___ une chambre pour deux nuits.",
+        "options": [
+          "voudrons",
+          "voudrions",
+          "voulions"
+        ],
+        "answer": [
+          "voudrions"
+        ],
+        "en": "We'd like a room for two nights.",
+        "note": "Vouloir in the conditional with nous is voudrions."
+      },
+      {
+        "prompt": "J'___ bien aller au concert ce soir.",
+        "options": [
+          "aimerais",
+          "aimerai",
+          "aime"
+        ],
+        "answer": [
+          "aimerais"
+        ],
+        "en": "I'd really like to go to the concert tonight.",
+        "note": "J'aimerais (with an s) is the conditional: \"I would like\"."
+      },
+      {
+        "prompt": "Est-ce que je ___ ouvrir la fenêtre ?",
+        "options": [
+          "pourriez",
+          "pourrait",
+          "pourrais"
+        ],
+        "answer": [
+          "pourrais"
+        ],
+        "en": "Could I open the window?",
+        "note": "Pouvoir in the conditional with je is pourrais."
+      },
+      {
+        "prompt": "Mes amis ___ visiter Paris en mai.",
+        "options": [
+          "voudraient",
+          "voudrait",
+          "voudriez"
+        ],
+        "answer": [
+          "voudraient"
+        ],
+        "en": "My friends would like to visit Paris in May.",
+        "note": "Vouloir in the conditional with a plural subject is voudraient."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make each request or piece of advice more polite with the conditional.",
+    "items": [
+      {
+        "prompt": "Je veux un croissant.",
+        "answer": [
+          "Je voudrais un croissant.",
+          "J'aimerais un croissant."
+        ],
+        "en": "I'd like a croissant.",
+        "note": "Je veux sounds blunt; the conditional je voudrais is polite."
+      },
+      {
+        "prompt": "Vous pouvez m'aider ?",
+        "answer": [
+          "Vous pourriez m'aider ?",
+          "Pourriez-vous m'aider ?",
+          "Est-ce que vous pourriez m'aider ?"
+        ],
+        "en": "Could you help me?",
+        "note": "Pouvoir in the conditional with vous is pourriez."
+      },
+      {
+        "prompt": "Tu peux fermer la fenêtre ?",
+        "answer": [
+          "Tu pourrais fermer la fenêtre ?",
+          "Pourrais-tu fermer la fenêtre ?",
+          "Est-ce que tu pourrais fermer la fenêtre ?"
+        ],
+        "en": "Could you close the window?",
+        "note": "Pouvoir in the conditional with tu is pourrais."
+      },
+      {
+        "prompt": "Nous voulons l'addition.",
+        "answer": [
+          "Nous voudrions l'addition."
+        ],
+        "en": "We'd like the bill.",
+        "note": "Vouloir in the conditional with nous is voudrions."
+      },
+      {
+        "prompt": "Tu dois manger plus de légumes.",
+        "answer": [
+          "Tu devrais manger plus de légumes."
+        ],
+        "en": "You should eat more vegetables.",
+        "note": "Devoir in the conditional turns an order into advice: tu devrais."
+      },
+      {
+        "prompt": "Je peux essayer ce pantalon ?",
+        "answer": [
+          "Je pourrais essayer ce pantalon ?",
+          "Est-ce que je pourrais essayer ce pantalon ?",
+          "Pourrais-je essayer ce pantalon ?"
+        ],
+        "en": "Could I try on these trousers?",
+        "note": "Pouvoir in the conditional with je is pourrais."
+      },
+      {
+        "prompt": "Vous devez parler à votre médecin.",
+        "answer": [
+          "Vous devriez parler à votre médecin."
+        ],
+        "en": "You should talk to your doctor.",
+        "note": "Devoir in the conditional with vous gives advice: vous devriez."
+      },
+      {
+        "prompt": "Elle veut un verre d'eau.",
+        "answer": [
+          "Elle voudrait un verre d'eau.",
+          "Elle aimerait un verre d'eau."
+        ],
+        "en": "She'd like a glass of water.",
+        "note": "Vouloir in the conditional with elle is voudrait."
+      },
+      {
+        "prompt": "Vous voulez du café ?",
+        "answer": [
+          "Vous voudriez du café ?",
+          "Voudriez-vous du café ?",
+          "Est-ce que vous voudriez du café ?"
+        ],
+        "en": "Would you like some coffee?",
+        "note": "Vouloir in the conditional with vous is voudriez."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a polite sentence.",
+    "items": [
+      {
+        "prompt": "réserver / je / une / voudrais / table",
+        "options": [
+          "réserver",
+          "je",
+          "une",
+          "voudrais",
+          "table"
+        ],
+        "answer": [
+          "Je voudrais réserver une table."
+        ],
+        "en": "I'd like to book a table.",
+        "note": "Je voudrais is followed directly by the infinitive."
+      },
+      {
+        "prompt": "porte / pourriez-vous / la / fermer",
+        "options": [
+          "porte",
+          "pourriez-vous",
+          "la",
+          "fermer"
+        ],
+        "answer": [
+          "Pourriez-vous fermer la porte ?"
+        ],
+        "en": "Could you close the door?",
+        "note": "In an inverted question, pourriez-vous comes first, then the infinitive."
+      },
+      {
+        "prompt": "voir / tu / médecin / un / devrais",
+        "options": [
+          "voir",
+          "tu",
+          "médecin",
+          "un",
+          "devrais"
+        ],
+        "answer": [
+          "Tu devrais voir un médecin."
+        ],
+        "en": "You should see a doctor.",
+        "note": "Tu devrais + infinitive gives advice."
+      },
+      {
+        "prompt": "l'addition / nous / avoir / aimerions",
+        "options": [
+          "l'addition",
+          "nous",
+          "avoir",
+          "aimerions"
+        ],
+        "answer": [
+          "Nous aimerions avoir l'addition."
+        ],
+        "en": "We'd like to have the bill.",
+        "note": "Aimer in the conditional is followed directly by the infinitive."
+      },
+      {
+        "prompt": "payer / est-ce que / je / carte / pourrais / par",
+        "options": [
+          "payer",
+          "est-ce que",
+          "je",
+          "carte",
+          "pourrais",
+          "par"
+        ],
+        "answer": [
+          "Est-ce que je pourrais payer par carte ?"
+        ],
+        "en": "Could I pay by card?",
+        "note": "Est-ce que + subject + conditional asks politely."
+      },
+      {
+        "prompt": "ton / me / pourrais / prêter / tu / vélo",
+        "options": [
+          "ton",
+          "me",
+          "pourrais",
+          "prêter",
+          "tu",
+          "vélo"
+        ],
+        "answer": [
+          "Tu pourrais me prêter ton vélo ?"
+        ],
+        "en": "Could you lend me your bike?",
+        "note": "The object pronoun me goes before the infinitive, after pourrais."
+      },
+      {
+        "prompt": "tôt / partir / devriez / vous / plus",
+        "options": [
+          "tôt",
+          "partir",
+          "devriez",
+          "vous",
+          "plus"
+        ],
+        "answer": [
+          "Vous devriez partir plus tôt."
+        ],
+        "en": "You should leave earlier.",
+        "note": "Vous devriez + infinitive gives advice."
+      },
+      {
+        "prompt": "ces / essayer / voudrait / elle / chaussures",
+        "options": [
+          "ces",
+          "essayer",
+          "voudrait",
+          "elle",
+          "chaussures"
+        ],
+        "answer": [
+          "Elle voudrait essayer ces chaussures."
+        ],
+        "en": "She'd like to try on these shoes.",
+        "note": "Voudrait is followed directly by the infinitive."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je voudrai un kilo de tomates, s'il vous plaît.",
+        "answer": [
+          "Je voudrais un kilo de tomates, s'il vous plaît."
+        ],
+        "en": "I'd like a kilo of tomatoes, please.",
+        "note": "The polite conditional ends in -ais with je; -ai is the futur simple."
+      },
+      {
+        "prompt": "Pourriez-tu m'expliquer cet exercice ?",
+        "answer": [
+          "Pourrais-tu m'expliquer cet exercice ?",
+          "Pourriez-vous m'expliquer cet exercice ?"
+        ],
+        "en": "Could you explain this exercise to me?",
+        "note": "The verb must match the pronoun: pourrais-tu, pourriez-vous."
+      },
+      {
+        "prompt": "Tu devriez te coucher plus tôt.",
+        "answer": [
+          "Tu devrais te coucher plus tôt."
+        ],
+        "en": "You should go to bed earlier.",
+        "note": "Devoir in the conditional with tu is devrais."
+      },
+      {
+        "prompt": "Nous voudrions de réserver une chambre.",
+        "answer": [
+          "Nous voudrions réserver une chambre."
+        ],
+        "en": "We'd like to book a room.",
+        "note": "Vouloir is followed directly by the infinitive, with no de."
+      },
+      {
+        "prompt": "Est-ce que vous pourrais m'aider ?",
+        "answer": [
+          "Est-ce que vous pourriez m'aider ?"
+        ],
+        "en": "Could you help me?",
+        "note": "Pouvoir in the conditional with vous is pourriez."
+      },
+      {
+        "prompt": "Je aimerais visiter Rome un jour.",
+        "answer": [
+          "J'aimerais visiter Rome un jour."
+        ],
+        "en": "I'd like to visit Rome one day.",
+        "note": "Je becomes j' before a vowel."
+      },
+      {
+        "prompt": "Ils voudrait un plan de la ville.",
+        "answer": [
+          "Ils voudraient un plan de la ville."
+        ],
+        "en": "They'd like a map of the town.",
+        "note": "Vouloir in the conditional with ils is voudraient."
+      },
+      {
+        "prompt": "Pourrait-vous répéter, s'il vous plaît ?",
+        "answer": [
+          "Pourriez-vous répéter, s'il vous plaît ?"
+        ],
+        "en": "Could you repeat that, please?",
+        "note": "Pouvoir in the conditional with vous is pourriez."
+      },
+      {
+        "prompt": "Vous devriez pas conduire si vite.",
+        "answer": [
+          "Vous ne devriez pas conduire si vite."
+        ],
+        "en": "You shouldn't drive so fast.",
+        "note": "In written French, the negative needs both ne and pas around the verb."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the conditional.",
+    "items": [
+      {
+        "prompt": "I would like a coffee, please.",
+        "answer": [
+          "Je voudrais un café, s'il vous plaît.",
+          "J'aimerais un café, s'il vous plaît.",
+          "Je voudrais un café, s'il te plaît.",
+          "J'aimerais un café, s'il te plaît."
+        ],
+        "note": "\"I would like\" is je voudrais or j'aimerais."
+      },
+      {
+        "prompt": "Could you help me?",
+        "answer": [
+          "Pourriez-vous m'aider ?",
+          "Vous pourriez m'aider ?",
+          "Est-ce que vous pourriez m'aider ?",
+          "Pourrais-tu m'aider ?",
+          "Tu pourrais m'aider ?",
+          "Est-ce que tu pourrais m'aider ?"
+        ],
+        "note": "\"Could you\" is pourriez-vous (formal) or tu pourrais (informal)."
+      },
+      {
+        "prompt": "You should rest.",
+        "answer": [
+          "Tu devrais te reposer.",
+          "Vous devriez vous reposer."
+        ],
+        "note": "\"You should\" is tu devrais or vous devriez + infinitive."
+      },
+      {
+        "prompt": "We would like to book a table for two.",
+        "answer": [
+          "Nous voudrions réserver une table pour deux.",
+          "On voudrait réserver une table pour deux.",
+          "Nous aimerions réserver une table pour deux.",
+          "On aimerait réserver une table pour deux.",
+          "Nous voudrions réserver une table pour deux personnes.",
+          "On voudrait réserver une table pour deux personnes.",
+          "Nous aimerions réserver une table pour deux personnes.",
+          "On aimerait réserver une table pour deux personnes."
+        ],
+        "note": "\"We would like\" is nous voudrions or nous aimerions + infinitive."
+      },
+      {
+        "prompt": "Could I try on this jacket?",
+        "answer": [
+          "Est-ce que je pourrais essayer cette veste ?",
+          "Je pourrais essayer cette veste ?",
+          "Pourrais-je essayer cette veste ?"
+        ],
+        "note": "\"Could I\" is est-ce que je pourrais + infinitive."
+      },
+      {
+        "prompt": "She would like to travel.",
+        "answer": [
+          "Elle voudrait voyager.",
+          "Elle aimerait voyager."
+        ],
+        "note": "\"She would like\" is elle voudrait or elle aimerait + infinitive."
+      },
+      {
+        "prompt": "Could you speak more slowly, please?",
+        "answer": [
+          "Pourriez-vous parler plus lentement, s'il vous plaît ?",
+          "Vous pourriez parler plus lentement, s'il vous plaît ?",
+          "Est-ce que vous pourriez parler plus lentement, s'il vous plaît ?",
+          "Pourrais-tu parler plus lentement, s'il te plaît ?",
+          "Tu pourrais parler plus lentement, s'il te plaît ?",
+          "Est-ce que tu pourrais parler plus lentement, s'il te plaît ?"
+        ],
+        "note": "\"Could you\" is pourriez-vous with vous or pourrais-tu with tu."
+      },
+      {
+        "prompt": "They should leave now.",
+        "answer": [
+          "Ils devraient partir maintenant.",
+          "Elles devraient partir maintenant."
+        ],
+        "note": "\"They should\" is ils devraient + infinitive."
+      }
+    ]
+  }
+]

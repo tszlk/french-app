@@ -3,9 +3,10 @@ import { nextVoiceIndex } from '../audio.js';
 import { childSignal, el, onKeys, setChildren, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
 import { boldParts, scoreAnswers, scoreLine } from '../lib/reading.js';
+import { onTranslate } from '../lib/select-speak.js';
 import { segment } from '../lib/words.js';
 import {
-  lookUpPopup, MAX_SELECTION_WORDS, onSelection, selectionBox, TOO_LONG, wordSpan, wordsIn, wordsText,
+  lookUpPopup, MAX_SELECTION_WORDS, selectionBox, TOO_LONG, wordSpan, wordsIn, wordsText,
 } from './look-up.js';
 import { kbd } from './review-card.js';
 
@@ -92,7 +93,7 @@ function questionsStep(root, reading, { signal, band, skippable }) {
         current.choose(OPTION_KEYS.indexOf(e.key));
       }
     });
-    onSelection(() => current?.text ?? null, keys.signal, ({ range }) => {
+    onTranslate(() => current?.text ?? null, keys.signal, ({ range }) => {
       const words = wordsIn(current.text, range);
       if (words.length === 0) return;
       if (words.length > MAX_SELECTION_WORDS) {

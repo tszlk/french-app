@@ -1,0 +1,436 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete with the right possessive pronoun (le mien, la tienne, les nôtres…).",
+    "items": [
+      {
+        "prompt": "Ce n'est pas mon parapluie : ___ est noir. (mine)",
+        "answer": ["le mien"],
+        "en": "That's not my umbrella: mine is black.",
+        "note": "A possessive pronoun agrees with the thing owned, and parapluie is masculine singular."
+      },
+      {
+        "prompt": "J'ai oublié ma calculatrice. Tu me prêtes ___ ? (yours, tu)",
+        "answer": ["la tienne"],
+        "en": "I forgot my calculator. Will you lend me yours?",
+        "note": "Calculatrice is feminine singular, and the owner is tu."
+      },
+      {
+        "prompt": "Mes parents habitent à Lille. Et ___ ? (yours, tu)",
+        "answer": ["les tiens"],
+        "en": "My parents live in Lille. And yours?",
+        "note": "Parents is masculine plural, so tu's pronoun takes the masculine plural form."
+      },
+      {
+        "prompt": "Paul a sa voiture, et Julie a ___. (hers)",
+        "answer": ["la sienne"],
+        "en": "Paul has his car, and Julie has hers.",
+        "note": "The sien forms mean both his and hers; the thing owned (voiture, feminine) decides the form."
+      },
+      {
+        "prompt": "Mes chaussures sont sales, mais ___ sont propres. (his)",
+        "answer": ["les siennes"],
+        "en": "My shoes are dirty, but his are clean.",
+        "note": "Chaussures is feminine plural, so 'his' takes the feminine plural form."
+      },
+      {
+        "prompt": "Votre jardin est plus grand que ___. (ours)",
+        "answer": ["le nôtre"],
+        "en": "Your garden is bigger than ours.",
+        "note": "Jardin is masculine singular; the pronoun for 'ours' has a circumflex on the o."
+      },
+      {
+        "prompt": "Notre maison est vieille, mais ___ est neuve. (yours, vous)",
+        "answer": ["la vôtre"],
+        "en": "Our house is old, but yours is new.",
+        "note": "With vous as owner and a feminine singular noun, use la + the pronoun with a circumflex."
+      },
+      {
+        "prompt": "Nos enfants vont à la même école que ___. (theirs)",
+        "answer": ["les leurs"],
+        "en": "Our children go to the same school as theirs.",
+        "note": "With ils or elles as owners and a plural noun, the pronoun is plural and ends in s."
+      },
+      {
+        "prompt": "Nous avons vendu notre appartement, mais ils ont gardé ___. (theirs)",
+        "answer": ["le leur"],
+        "en": "We sold our flat, but they kept theirs.",
+        "note": "With ils or elles as owners and a singular noun, the pronoun has no s."
+      },
+      {
+        "prompt": "Mes valises sont dans la voiture. Où sont ___ ? (yours, vous)",
+        "answer": ["les vôtres"],
+        "en": "My suitcases are in the car. Where are yours?",
+        "note": "With vous as owner, the plural pronoun is the same for masculine and feminine, with a circumflex."
+      },
+      {
+        "prompt": "Tes idées sont meilleures que ___. (mine)",
+        "answer": ["les miennes"],
+        "en": "Your ideas are better than mine.",
+        "note": "Idées is feminine plural, so 'mine' takes the feminine plural form."
+      },
+      {
+        "prompt": "Je pense souvent à mon grand-père. Tu penses ___ ? (yours, tu, with à)",
+        "answer": ["au tien"],
+        "en": "I often think about my grandfather. Do you think about yours?",
+        "note": "À + le always contracts to au, also in front of a possessive pronoun."
+      },
+      {
+        "prompt": "Tu t'occupes de tes plantes et je m'occupe ___. (mine, with de)",
+        "answer": ["des miennes"],
+        "en": "You look after your plants and I look after mine.",
+        "note": "De + les always contracts to des, also in front of a possessive pronoun."
+      },
+      {
+        "prompt": "Il parle de son projet, pas ___. (yours, vous, with de)",
+        "answer": ["du vôtre"],
+        "en": "He's talking about his project, not yours.",
+        "note": "De + le always contracts to du, also in front of a possessive pronoun."
+      },
+      {
+        "prompt": "J'ai écrit à mes amis ; elle a écrit ___. (hers, with à)",
+        "answer": ["aux siens"],
+        "en": "I wrote to my friends; she wrote to hers.",
+        "note": "À + les contracts to aux, and amis is masculine plural."
+      },
+      {
+        "prompt": "Je téléphone à ma mère. Et toi, tu téléphones ___ ? (yours, tu, with à)",
+        "answer": ["à la tienne"],
+        "en": "I'm phoning my mother. Are you phoning yours?",
+        "note": "À + la never contracts, so the preposition and the article stay separate."
+      },
+      {
+        "prompt": "Ce sac est ___. (mine — use être à)",
+        "answer": ["à moi"],
+        "en": "This bag is mine.",
+        "note": "Être à + a stressed pronoun (moi, toi, lui, elle, nous, vous, eux, elles) shows who owns something."
+      },
+      {
+        "prompt": "Ces lunettes sont ___. (theirs, men — use être à)",
+        "answer": ["à eux"],
+        "en": "These glasses are theirs.",
+        "note": "Être à takes a stressed pronoun, and for 'them' (masculine) that is never leur."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Ce n'est pas ___ chien, c'est le leur.",
+        "options": ["notre", "nôtre"],
+        "answer": ["notre"],
+        "en": "It's not our dog, it's theirs.",
+        "note": "Before a noun, the possessive is an adjective and has no accent."
+      },
+      {
+        "prompt": "Votre voiture est rouge, la ___ est bleue.",
+        "options": ["notre", "nôtre"],
+        "answer": ["nôtre"],
+        "en": "Your car is red, ours is blue.",
+        "note": "After le, la or les, the possessive is a pronoun and takes a circumflex."
+      },
+      {
+        "prompt": "Mon frère a vingt ans. Quel âge a ___ ?",
+        "options": ["le tien", "la tienne", "ton"],
+        "answer": ["le tien"],
+        "en": "My brother is twenty. How old is yours?",
+        "note": "Frère is masculine singular, and a pronoun is needed because no noun follows."
+      },
+      {
+        "prompt": "J'ai mes billets. Tu as ___ ?",
+        "options": ["les tiens", "les tiennes", "le tien"],
+        "answer": ["les tiens"],
+        "en": "I've got my tickets. Have you got yours?",
+        "note": "Billet is masculine, so the plural pronoun is masculine plural."
+      },
+      {
+        "prompt": "Ils aiment leurs voisins, et nous aimons ___.",
+        "options": ["les nôtres", "les notres", "nos"],
+        "answer": ["les nôtres"],
+        "en": "They like their neighbours, and we like ours.",
+        "note": "The pronoun for 'ours' keeps its circumflex in the plural, and nos needs a noun after it."
+      },
+      {
+        "prompt": "Ces gants sont à ___.",
+        "options": ["moi", "me", "mien"],
+        "answer": ["moi"],
+        "en": "These gloves are mine.",
+        "note": "Être à is followed by a stressed pronoun: moi, toi, lui, elle, nous, vous, eux, elles."
+      },
+      {
+        "prompt": "Sa chambre est petite, mais ___ est grande.",
+        "options": ["la leur", "la leurs", "leur"],
+        "answer": ["la leur"],
+        "en": "His room is small, but theirs is big.",
+        "note": "The pronoun for 'theirs' needs an article and has no s when one thing is owned."
+      },
+      {
+        "prompt": "Je m'intéresse à ton avenir et ___.",
+        "options": ["au mien", "à le mien", "du mien"],
+        "answer": ["au mien"],
+        "en": "I'm interested in your future and mine.",
+        "note": "S'intéresser takes à, and à + le always contracts to au."
+      },
+      {
+        "prompt": "Elle a besoin de son ordinateur ; j'ai besoin ___.",
+        "options": ["du mien", "de le mien", "au mien"],
+        "answer": ["du mien"],
+        "en": "She needs her computer; I need mine.",
+        "note": "Avoir besoin takes de, and de + le always contracts to du."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Avoid repeating the noun: replace the second possessive + noun with a possessive pronoun.",
+    "items": [
+      {
+        "prompt": "Ta robe est plus jolie que ma robe.",
+        "answer": ["Ta robe est plus jolie que la mienne."],
+        "en": "Your dress is prettier than mine.",
+        "note": "The pronoun keeps the gender and number of the noun it replaces (robe, feminine singular)."
+      },
+      {
+        "prompt": "Mon vélo est cassé. Je peux prendre ton vélo ?",
+        "answer": ["Mon vélo est cassé. Je peux prendre le tien ?"],
+        "en": "My bike is broken. Can I take yours?",
+        "note": "Ton + a masculine singular noun becomes the masculine singular pronoun for tu."
+      },
+      {
+        "prompt": "Nos professeurs sont sympas. Et vos professeurs ?",
+        "answer": ["Nos professeurs sont sympas. Et les vôtres ?"],
+        "en": "Our teachers are nice. And yours?",
+        "note": "Vos + a plural noun becomes les + the pronoun with a circumflex."
+      },
+      {
+        "prompt": "Leur fille a dix ans, et notre fille a huit ans.",
+        "answer": ["Leur fille a dix ans, et la nôtre a huit ans."],
+        "en": "Their daughter is ten, and ours is eight.",
+        "note": "Notre + a feminine noun becomes la + the pronoun, which takes a circumflex."
+      },
+      {
+        "prompt": "Je parle à mon voisin, et tu parles à ton voisin.",
+        "answer": ["Je parle à mon voisin, et tu parles au tien."],
+        "en": "I'm talking to my neighbour, and you're talking to yours.",
+        "note": "À + le contracts to au in front of the pronoun."
+      },
+      {
+        "prompt": "Elle se souvient de ses vacances, mais pas de nos vacances.",
+        "answer": ["Elle se souvient de ses vacances, mais pas des nôtres."],
+        "en": "She remembers her holiday, but not ours.",
+        "note": "De + les contracts to des in front of the pronoun."
+      },
+      {
+        "prompt": "Notre appartement est plus petit que leur appartement.",
+        "answer": ["Notre appartement est plus petit que le leur."],
+        "en": "Our flat is smaller than theirs.",
+        "note": "Leur + a singular noun becomes le or la + leur, with no s."
+      },
+      {
+        "prompt": "Tes chaussures sont sous le lit, et ses chaussures sont dans l'entrée.",
+        "answer": ["Tes chaussures sont sous le lit, et les siennes sont dans l'entrée."],
+        "en": "Your shoes are under the bed, and his are in the hall.",
+        "note": "Ses + a feminine plural noun becomes the feminine plural pronoun for il or elle."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "sienne / maison / plus / la / est / ma / que / grande",
+        "options": ["sienne", "maison", "plus", "la", "est", "ma", "que", "grande"],
+        "answer": ["Ma maison est plus grande que la sienne.", "La sienne est plus grande que ma maison."],
+        "en": "My house is bigger than his.",
+        "note": "A possessive pronoun always keeps its article: le, la or les."
+      },
+      {
+        "prompt": "sont / lui / clés / à / ces",
+        "options": ["sont", "lui", "clés", "à", "ces"],
+        "answer": ["Ces clés sont à lui."],
+        "en": "These keys are his.",
+        "note": "Être à + a stressed pronoun says who owns something."
+      },
+      {
+        "prompt": "mienne / préfère / à / idée / la / je / ton",
+        "options": ["mienne", "préfère", "à", "idée", "la", "je", "ton"],
+        "answer": ["Je préfère ton idée à la mienne.", "Je préfère la mienne à ton idée."],
+        "en": "I prefer your idea to mine.",
+        "note": "À + la does not contract, and idée is feminine."
+      },
+      {
+        "prompt": "nôtres / jouent / les / leurs / avec / enfants",
+        "options": ["nôtres", "jouent", "les", "leurs", "avec", "enfants"],
+        "answer": ["Leurs enfants jouent avec les nôtres.", "Les nôtres jouent avec leurs enfants."],
+        "en": "Their children play with ours.",
+        "note": "Leurs goes before a noun; the pronoun for 'ours' comes after an article."
+      },
+      {
+        "prompt": "vôtre / parapluie / le / pas / ce / n'est",
+        "options": ["vôtre", "parapluie", "le", "pas", "ce", "n'est"],
+        "answer": ["Ce parapluie n'est pas le vôtre."],
+        "en": "This umbrella isn't yours.",
+        "note": "Ne ... pas goes around est, and the pronoun follows with its article."
+      },
+      {
+        "prompt": "classe / le / fils / même / votre / dans / est / nôtre / que / la",
+        "options": ["classe", "le", "fils", "même", "votre", "dans", "est", "nôtre", "que", "la"],
+        "answer": ["Votre fils est dans la même classe que le nôtre.", "Le nôtre est dans la même classe que votre fils."],
+        "en": "Your son is in the same class as ours.",
+        "note": "Votre (no accent) goes before a noun; nôtre (circumflex) comes after le."
+      },
+      {
+        "prompt": "meilleures / leurs / notes / les / que / sont / mes",
+        "options": ["meilleures", "leurs", "notes", "les", "que", "sont", "mes"],
+        "answer": ["Mes notes sont meilleures que les leurs.", "Les leurs sont meilleures que mes notes."],
+        "en": "My marks are better than theirs.",
+        "note": "With several things owned, the pronoun for 'theirs' is les + leur with an s."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ce n'est pas ton manteau, c'est le notre.",
+        "answer": ["Ce n'est pas ton manteau, c'est le nôtre."],
+        "en": "It's not your coat, it's ours.",
+        "note": "The pronoun after le, la or les takes a circumflex; only the adjective before a noun has none."
+      },
+      {
+        "prompt": "Nôtre professeur est malade.",
+        "answer": ["Notre professeur est malade."],
+        "en": "Our teacher is ill.",
+        "note": "Before a noun, the possessive is an adjective and has no accent."
+      },
+      {
+        "prompt": "J'ai mon passeport. Tu as la tienne ?",
+        "answer": ["J'ai mon passeport. Tu as le tien ?"],
+        "en": "I've got my passport. Have you got yours?",
+        "note": "The pronoun agrees with the thing owned (passeport is masculine), not with the owner."
+      },
+      {
+        "prompt": "Paul a pris ses affaires et Marie a pris les siens.",
+        "answer": ["Paul a pris ses affaires et Marie a pris les siennes."],
+        "en": "Paul took his things and Marie took hers.",
+        "note": "Affaires is feminine plural, and the pronoun must match it."
+      },
+      {
+        "prompt": "Notre voiture est plus rapide que la leurs.",
+        "answer": ["Notre voiture est plus rapide que la leur."],
+        "en": "Our car is faster than theirs.",
+        "note": "The pronoun for 'theirs' takes an s only in the plural, after les."
+      },
+      {
+        "prompt": "Je pense à mes examens. Et toi, tu penses à les tiens ?",
+        "answer": ["Je pense à mes examens. Et toi, tu penses aux tiens ?"],
+        "en": "I'm thinking about my exams. Are you thinking about yours?",
+        "note": "À + les always contracts, also in front of a possessive pronoun."
+      },
+      {
+        "prompt": "Il parle de son voyage et je parle de le mien.",
+        "answer": ["Il parle de son voyage et je parle du mien."],
+        "en": "He's talking about his trip and I'm talking about mine.",
+        "note": "De + le always contracts, also in front of a possessive pronoun."
+      },
+      {
+        "prompt": "Ce stylo est à me.",
+        "answer": ["Ce stylo est à moi."],
+        "en": "This pen is mine.",
+        "note": "Être à takes a stressed pronoun, not an object pronoun."
+      },
+      {
+        "prompt": "Ces vélos sont à leur.",
+        "answer": ["Ces vélos sont à eux.", "Ces vélos sont à elles."],
+        "en": "These bikes are theirs.",
+        "note": "After être à, 'them' is a stressed pronoun, never leur."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use a possessive pronoun or être à.",
+    "items": [
+      {
+        "prompt": "This bike is mine.",
+        "answer": ["Ce vélo est à moi.", "Ce vélo est le mien.", "C'est mon vélo."],
+        "note": "Ownership: être à + stressed pronoun, or le mien agreeing with vélo."
+      },
+      {
+        "prompt": "Your car is red and mine is grey.",
+        "answer": [
+          "Ta voiture est rouge et la mienne est grise.",
+          "Ta voiture est rouge, et la mienne est grise.",
+          "Votre voiture est rouge et la mienne est grise.",
+          "Votre voiture est rouge, et la mienne est grise."
+        ],
+        "note": "The pronoun agrees with voiture (feminine), and so does the adjective after it."
+      },
+      {
+        "prompt": "Our children are older than theirs.",
+        "answer": [
+          "Nos enfants sont plus âgés que les leurs.",
+          "Nos enfants sont plus grands que les leurs."
+        ],
+        "note": "Several things owned by ils or elles: les leurs, with an s."
+      },
+      {
+        "prompt": "Is this your book or mine?",
+        "answer": [
+          "C'est ton livre ou le mien ?",
+          "Est-ce que c'est ton livre ou le mien ?",
+          "Est-ce ton livre ou le mien ?",
+          "C'est votre livre ou le mien ?",
+          "Est-ce que c'est votre livre ou le mien ?",
+          "Est-ce votre livre ou le mien ?",
+          "Ce livre est à toi ou à moi ?",
+          "Ce livre est à vous ou à moi ?"
+        ],
+        "note": "Livre is masculine singular, so 'mine' takes the masculine singular form."
+      },
+      {
+        "prompt": "She thinks about her family, and I think about mine.",
+        "answer": [
+          "Elle pense à sa famille, et je pense à la mienne.",
+          "Elle pense à sa famille et je pense à la mienne.",
+          "Elle pense à sa famille, et moi, je pense à la mienne.",
+          "Elle pense à sa famille, et moi à la mienne."
+        ],
+        "note": "Penser takes à, and à + la doesn't contract."
+      },
+      {
+        "prompt": "We talked about our holidays and theirs.",
+        "answer": [
+          "Nous avons parlé de nos vacances et des leurs.",
+          "On a parlé de nos vacances et des leurs."
+        ],
+        "note": "Parler takes de, and de + les leurs contracts to des leurs."
+      },
+      {
+        "prompt": "These keys aren't ours.",
+        "answer": ["Ces clés ne sont pas à nous.", "Ces clés ne sont pas les nôtres."],
+        "note": "Être à nous, or the plural pronoun for 'ours' with a circumflex."
+      },
+      {
+        "prompt": "Her glasses are on the table. Where are yours?",
+        "answer": [
+          "Ses lunettes sont sur la table. Où sont les tiennes ?",
+          "Ses lunettes sont sur la table. Où sont les vôtres ?",
+          "Ses lunettes sont sur la table, où sont les tiennes ?",
+          "Ses lunettes sont sur la table, où sont les vôtres ?"
+        ],
+        "note": "Lunettes is feminine plural, so 'yours' (tu) takes the feminine plural form."
+      }
+    ]
+  }
+]

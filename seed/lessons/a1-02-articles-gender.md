@@ -1,7 +1,7 @@
 ---
 level: A1
 unit: 3
-order: 2
+order: 4
 title: Articles & gender — le, la, un, une
 ---
 # Articles and gender

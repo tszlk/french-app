@@ -1,4 +1,17 @@
 node_modules/
 .env
+.env.*
+!.env.example
 data/
 reports/
+/.claude/
+/host-app.bat
+/host-app.ps1
+/host-proxy.mjs
+/stop-app-host.bat
+/stop-app-host.ps1
+host-creds.json
+host-app.log
+host-app-err.log
+host-proxy.log
+host-proxy-err.log

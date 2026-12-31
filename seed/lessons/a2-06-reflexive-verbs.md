@@ -1,7 +1,7 @@
 ---
 level: A2
 unit: 24
-order: 6
+order: 7
 title: Reflexive verbs
 ---
 # Reflexive verbs (se lever, se sentir …)

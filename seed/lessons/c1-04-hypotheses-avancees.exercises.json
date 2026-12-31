@@ -1,0 +1,684 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right verb form or expression.",
+    "items": [
+      {
+        "prompt": "Quand bien même il me ___, je ne céderais pas. (supplier, conditionnel)",
+        "answer": [
+          "supplierait"
+        ],
+        "en": "Even if he begged me, I wouldn't give in.",
+        "note": "Quand bien même (even if) takes the conditional, unlike si."
+      },
+      {
+        "prompt": "Prends un parapluie au cas où il ___. (pleuvoir, conditionnel)",
+        "answer": [
+          "pleuvrait"
+        ],
+        "en": "Take an umbrella in case it rains.",
+        "note": "Au cas où is followed by the conditional."
+      },
+      {
+        "prompt": "Tu me l'aurais demandé, je t'___ aidé. (avoir, conditionnel)",
+        "answer": [
+          "aurais"
+        ],
+        "en": "Had you asked me, I would have helped you.",
+        "note": "Two juxtaposed clauses both in the conditional express a hypothesis without si."
+      },
+      {
+        "prompt": "___ temps, je n'ai pas pu terminer. (for lack of)",
+        "answer": [
+          "Faute de"
+        ],
+        "en": "For lack of time, I couldn't finish.",
+        "note": "Faute de + noun without an article means 'for lack of'."
+      },
+      {
+        "prompt": "Serait-il malade, il ___ quand même. (venir, conditionnel)",
+        "answer": [
+          "viendrait"
+        ],
+        "en": "Even if he were ill, he would still come.",
+        "note": "An inverted conditional means 'even if', and the main clause is also in the conditional."
+      },
+      {
+        "prompt": "Dans le cas où vous ___ en retard, prévenez-nous. (être, conditionnel)",
+        "answer": [
+          "seriez"
+        ],
+        "en": "If you are going to be late, let us know.",
+        "note": "Dans le cas où works like au cas où and takes the conditional."
+      },
+      {
+        "prompt": "Il n'a rien dit, ___ quelques mots d'excuse. (except: si ce …)",
+        "answer": [
+          "si ce n'est"
+        ],
+        "en": "He said nothing, except a few words of apology.",
+        "note": "Si ce n'est means 'except' after a negative and contains no pas."
+      },
+      {
+        "prompt": "Dépêche-toi, ___ tu vas rater ton train. (otherwise)",
+        "answer": [
+          "sinon"
+        ],
+        "en": "Hurry up, otherwise you'll miss your train.",
+        "note": "Sinon means 'otherwise, or else' and introduces the consequence."
+      },
+      {
+        "prompt": "Quand même tu me l'___ juré, je ne t'aurais pas cru. (avoir, conditionnel)",
+        "answer": [
+          "aurais"
+        ],
+        "en": "Even if you had sworn it to me, I wouldn't have believed you.",
+        "note": "Quand même (even if) takes the conditional, here the past conditional."
+      },
+      {
+        "prompt": "Il ferait beau demain, nous ___ à la plage. (aller, conditionnel)",
+        "answer": [
+          "irions"
+        ],
+        "en": "If the weather were nice tomorrow, we'd go to the beach.",
+        "note": "In juxtaposed hypothetical clauses, both verbs are in the conditional."
+      },
+      {
+        "prompt": "___ champagne, nous boirons du cidre. (in the absence of: expression with défaut)",
+        "answer": [
+          "À défaut de"
+        ],
+        "en": "Failing champagne, we'll drink cider.",
+        "note": "À défaut de + noun means 'failing, in the absence of', suggesting a substitute."
+      },
+      {
+        "prompt": "J'ai laissé la clé chez le voisin pour le cas où tu ___ plus tôt. (rentrer, conditionnel)",
+        "answer": [
+          "rentrerais"
+        ],
+        "en": "I left the key with the neighbour in case you came home earlier.",
+        "note": "Pour le cas où works like au cas où and takes the conditional."
+      },
+      {
+        "prompt": "Faute d'___ assez travaillé, il a échoué. (avoir, infinitif)",
+        "answer": [
+          "avoir"
+        ],
+        "en": "Through not having worked enough, he failed.",
+        "note": "Faute de can be followed by a past infinitive: faute d'avoir + participle."
+      },
+      {
+        "prompt": "Quand bien même nous ___ le temps, nous n'irions pas. (avoir, conditionnel)",
+        "answer": [
+          "aurions"
+        ],
+        "en": "Even if we had the time, we wouldn't go.",
+        "note": "After quand bien même, use the conditional, never the imparfait."
+      },
+      {
+        "prompt": "Aurait-elle raison, personne ne l'___. (écouter, conditionnel)",
+        "answer": [
+          "écouterait"
+        ],
+        "en": "Even if she were right, nobody would listen to her.",
+        "note": "After an inverted hypothetical clause, the main verb is in the conditional."
+      },
+      {
+        "prompt": "Vous seriez venus plus tôt, vous l'___ vu. (avoir, conditionnel)",
+        "answer": [
+          "auriez"
+        ],
+        "en": "Had you come earlier, you would have seen him.",
+        "note": "Two past conditionals side by side express a past hypothesis without si."
+      },
+      {
+        "prompt": "Au cas où tu ___ besoin de moi, appelle-moi. (avoir, conditionnel)",
+        "answer": [
+          "aurais"
+        ],
+        "en": "In case you need me, call me.",
+        "note": "Au cas où takes the conditional even when the main clause is an imperative."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form or expression.",
+    "items": [
+      {
+        "prompt": "Même si tu ___ des excuses, il ne te pardonnerait pas.",
+        "options": [
+          "faisais",
+          "ferais"
+        ],
+        "answer": [
+          "faisais"
+        ],
+        "en": "Even if you apologised, he wouldn't forgive you.",
+        "note": "Même si follows the si rule: imparfait, never the conditional."
+      },
+      {
+        "prompt": "Quand bien même tu ___ des excuses, il ne te pardonnerait pas.",
+        "options": [
+          "faisais",
+          "ferais"
+        ],
+        "answer": [
+          "ferais"
+        ],
+        "en": "Even if you apologised, he wouldn't forgive you.",
+        "note": "Quand bien même takes the conditional, unlike même si."
+      },
+      {
+        "prompt": "Prends ta veste au cas où il ___ froid ce soir.",
+        "options": [
+          "fait",
+          "fasse",
+          "ferait"
+        ],
+        "answer": [
+          "ferait"
+        ],
+        "en": "Take your jacket in case it's cold tonight.",
+        "note": "Au cas où takes the conditional."
+      },
+      {
+        "prompt": "Appelez ce numéro ___ problème.",
+        "options": [
+          "en cas de",
+          "au cas où"
+        ],
+        "answer": [
+          "en cas de"
+        ],
+        "en": "Call this number if there's a problem.",
+        "note": "Before a noun, use en cas de; au cas où introduces a clause with a verb."
+      },
+      {
+        "prompt": "Ils n'ont pas pu partir en vacances, ___ d'argent.",
+        "options": [
+          "faute",
+          "sinon",
+          "si ce n'est"
+        ],
+        "answer": [
+          "faute"
+        ],
+        "en": "They couldn't go on holiday, for lack of money.",
+        "note": "Faute de + noun without an article means 'for lack of'."
+      },
+      {
+        "prompt": "Personne n'est au courant, ___ sa femme.",
+        "options": [
+          "si ce n'est",
+          "faute de",
+          "au cas où"
+        ],
+        "answer": [
+          "si ce n'est"
+        ],
+        "en": "Nobody knows, except his wife.",
+        "note": "After a negative, si ce n'est means 'except'."
+      },
+      {
+        "prompt": "Partez maintenant, ___ vous serez en retard.",
+        "options": [
+          "sinon",
+          "si ce n'est",
+          "faute de"
+        ],
+        "answer": [
+          "sinon"
+        ],
+        "en": "Leave now, otherwise you'll be late.",
+        "note": "Sinon means 'otherwise' and introduces what will happen if not."
+      },
+      {
+        "prompt": "___ riche, elle ne l'épouserait pas.",
+        "options": [
+          "Serait-il",
+          "Est-il",
+          "Sera-t-il"
+        ],
+        "answer": [
+          "Serait-il"
+        ],
+        "en": "Even if he were rich, she wouldn't marry him.",
+        "note": "An inverted conditional expresses 'even if'; the present or future can't do this."
+      },
+      {
+        "prompt": "Tu m'___ prévenu, je serais venu te chercher.",
+        "options": [
+          "aurais",
+          "avais",
+          "as"
+        ],
+        "answer": [
+          "aurais"
+        ],
+        "en": "Had you warned me, I'd have come to pick you up.",
+        "note": "Without si, both juxtaposed clauses take the conditional."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the structure in brackets.",
+    "items": [
+      {
+        "prompt": "Si tu me l'avais dit, je serais venu. (two conditionals, no si)",
+        "answer": [
+          "Tu me l'aurais dit, je serais venu."
+        ],
+        "en": "Had you told me, I would have come.",
+        "note": "Drop si and put the condition in the conditional too."
+      },
+      {
+        "prompt": "Même s'il pleuvait, nous sortirions. (quand bien même)",
+        "answer": [
+          "Quand bien même il pleuvrait, nous sortirions."
+        ],
+        "en": "Even if it rained, we'd go out.",
+        "note": "Quand bien même takes the conditional where même si takes the imparfait."
+      },
+      {
+        "prompt": "Même s'il était malade, il viendrait. (inversion)",
+        "answer": [
+          "Serait-il malade, il viendrait."
+        ],
+        "en": "Even if he were ill, he would come.",
+        "note": "Drop même si, put the verb in the conditional and invert the subject."
+      },
+      {
+        "prompt": "Prends de l'argent : il y aura peut-être un problème. (au cas où)",
+        "answer": [
+          "Prends de l'argent au cas où il y aurait un problème."
+        ],
+        "en": "Take some money in case there's a problem.",
+        "note": "Au cas où + conditional: il y aurait."
+      },
+      {
+        "prompt": "Comme il n'avait pas de temps, il n'a pas pu venir. (faute de)",
+        "answer": [
+          "Faute de temps, il n'a pas pu venir."
+        ],
+        "en": "For lack of time, he couldn't come.",
+        "note": "Faute de + noun with no article replaces a clause of lack."
+      },
+      {
+        "prompt": "Comme il n'a pas révisé, il a échoué. (faute de + infinitive)",
+        "answer": [
+          "Faute d'avoir révisé, il a échoué."
+        ],
+        "en": "Through not having revised, he failed.",
+        "note": "With the same subject, faute de takes a past infinitive."
+      },
+      {
+        "prompt": "Dépêche-toi ! Si tu ne te dépêches pas, tu seras en retard. (sinon)",
+        "answer": [
+          "Dépêche-toi, sinon tu seras en retard."
+        ],
+        "en": "Hurry up, otherwise you'll be late.",
+        "note": "Sinon replaces the whole clause 'si tu ne le fais pas'."
+      },
+      {
+        "prompt": "Même si elle avait eu raison, personne ne l'aurait écoutée. (quand même)",
+        "answer": [
+          "Quand même elle aurait eu raison, personne ne l'aurait écoutée.",
+          "Quand bien même elle aurait eu raison, personne ne l'aurait écoutée."
+        ],
+        "en": "Even if she had been right, nobody would have listened to her.",
+        "note": "Quand même (even if) takes the past conditional where même si takes the plus-que-parfait."
+      },
+      {
+        "prompt": "S'il n'y a pas de vin, nous boirons de l'eau. (à défaut de)",
+        "answer": [
+          "À défaut de vin, nous boirons de l'eau."
+        ],
+        "en": "Failing wine, we'll drink water.",
+        "note": "À défaut de + noun with no article suggests a substitute."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "au / ferait / prends / cas / pull / il / un / où / froid",
+        "options": [
+          "au",
+          "ferait",
+          "prends",
+          "cas",
+          "pull",
+          "il",
+          "un",
+          "où",
+          "froid"
+        ],
+        "answer": [
+          "Prends un pull au cas où il ferait froid.",
+          "Au cas où il ferait froid prends un pull."
+        ],
+        "en": "Take a jumper in case it's cold.",
+        "note": "Au cas où + conditional comes after the main clause."
+      },
+      {
+        "prompt": "faute / renoncé / il / d'argent / a",
+        "options": [
+          "faute",
+          "renoncé",
+          "il",
+          "d'argent",
+          "a"
+        ],
+        "answer": [
+          "Il a renoncé faute d'argent.",
+          "Faute d'argent il a renoncé."
+        ],
+        "en": "He gave up for lack of money.",
+        "note": "Faute de + noun can close the sentence, with no article."
+      },
+      {
+        "prompt": "serais / numéro / cas / laisse-moi / je / pour / où / ton / le / retard / en",
+        "options": [
+          "serais",
+          "numéro",
+          "cas",
+          "laisse-moi",
+          "je",
+          "pour",
+          "où",
+          "ton",
+          "le",
+          "retard",
+          "en"
+        ],
+        "answer": [
+          "Laisse-moi ton numéro pour le cas où je serais en retard.",
+          "Pour le cas où je serais en retard laisse-moi ton numéro."
+        ],
+        "en": "Leave me your number in case I'm late.",
+        "note": "Pour le cas où is followed by the conditional."
+      },
+      {
+        "prompt": "aurais / dans / appelle-moi / où / un / cas / tu / problème / le",
+        "options": [
+          "aurais",
+          "dans",
+          "appelle-moi",
+          "où",
+          "un",
+          "cas",
+          "tu",
+          "problème",
+          "le"
+        ],
+        "answer": [
+          "Appelle-moi dans le cas où tu aurais un problème.",
+          "Dans le cas où tu aurais un problème appelle-moi."
+        ],
+        "en": "Call me if you have a problem.",
+        "note": "Dans le cas où + conditional."
+      },
+      {
+        "prompt": "travaillé / échoué / faute / il / d'avoir / a",
+        "options": [
+          "travaillé",
+          "échoué",
+          "faute",
+          "il",
+          "d'avoir",
+          "a"
+        ],
+        "answer": [
+          "Il a échoué faute d'avoir travaillé.",
+          "Faute d'avoir travaillé il a échoué."
+        ],
+        "en": "He failed through not having worked.",
+        "note": "Faute de + past infinitive explains a failure."
+      },
+      {
+        "prompt": "était / viendrait / si / malade / elle / même / elle",
+        "options": [
+          "était",
+          "viendrait",
+          "si",
+          "malade",
+          "elle",
+          "même",
+          "elle"
+        ],
+        "answer": [
+          "Elle viendrait même si elle était malade.",
+          "Même si elle était malade elle viendrait."
+        ],
+        "en": "She would come even if she were ill.",
+        "note": "Même si takes the imparfait, while the main clause is in the conditional."
+      },
+      {
+        "prompt": "défaut / cidre / boira / on / champagne / de / à / du",
+        "options": [
+          "défaut",
+          "cidre",
+          "boira",
+          "on",
+          "champagne",
+          "de",
+          "à",
+          "du"
+        ],
+        "answer": [
+          "On boira du cidre à défaut de champagne.",
+          "À défaut de champagne on boira du cidre."
+        ],
+        "en": "We'll drink cider for want of champagne.",
+        "note": "À défaut de + noun introduces what is missing and replaced."
+      },
+      {
+        "prompt": "appellerait / reste / où / je / elle / au / cas / ici",
+        "options": [
+          "appellerait",
+          "reste",
+          "où",
+          "je",
+          "elle",
+          "au",
+          "cas",
+          "ici"
+        ],
+        "answer": [
+          "Je reste ici au cas où elle appellerait.",
+          "Au cas où elle appellerait je reste ici."
+        ],
+        "en": "I'm staying here in case she calls.",
+        "note": "Au cas où + conditional, even after a present main verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Même si tu viendrais, je ne serais pas là.",
+        "answer": [
+          "Même si tu venais, je ne serais pas là."
+        ],
+        "en": "Even if you came, I wouldn't be there.",
+        "note": "Never use the conditional after même si: use the imparfait."
+      },
+      {
+        "prompt": "Quand bien même il pleuvait, nous sortirions.",
+        "answer": [
+          "Quand bien même il pleuvrait, nous sortirions."
+        ],
+        "en": "Even if it rained, we would go out.",
+        "note": "Quand bien même takes the conditional, not the imparfait."
+      },
+      {
+        "prompt": "Au cas où il pleut, prends un parapluie.",
+        "answer": [
+          "Au cas où il pleuvrait, prends un parapluie."
+        ],
+        "en": "In case it rains, take an umbrella.",
+        "note": "In careful French, au cas où takes the conditional."
+      },
+      {
+        "prompt": "Faute du temps, je n'ai pas lu ton article.",
+        "answer": [
+          "Faute de temps, je n'ai pas lu ton article."
+        ],
+        "en": "For lack of time, I haven't read your article.",
+        "note": "Faute de is followed by a noun with no article."
+      },
+      {
+        "prompt": "Tu me l'avais dit, je serais venu.",
+        "answer": [
+          "Tu me l'aurais dit, je serais venu.",
+          "Si tu me l'avais dit, je serais venu."
+        ],
+        "en": "Had you told me, I would have come.",
+        "note": "Without si, both clauses must be in the conditional."
+      },
+      {
+        "prompt": "Serait-il fatigué, il continue quand même.",
+        "answer": [
+          "Serait-il fatigué, il continuerait quand même."
+        ],
+        "en": "Even if he were tired, he would still carry on.",
+        "note": "After an inverted hypothetical clause, the main verb is in the conditional."
+      },
+      {
+        "prompt": "Dans le cas où vous aurez besoin d'aide, appelez-moi.",
+        "answer": [
+          "Dans le cas où vous auriez besoin d'aide, appelez-moi."
+        ],
+        "en": "Should you need help, call me.",
+        "note": "Dans le cas où takes the conditional, not the future."
+      },
+      {
+        "prompt": "Il ne boit rien, si ce n'est pas de l'eau.",
+        "answer": [
+          "Il ne boit rien, si ce n'est de l'eau."
+        ],
+        "en": "He drinks nothing except water.",
+        "note": "Si ce n'est (except) never takes pas."
+      },
+      {
+        "prompt": "Quand bien même tu aies raison, je ne changerais pas d'avis.",
+        "answer": [
+          "Quand bien même tu aurais raison, je ne changerais pas d'avis."
+        ],
+        "en": "Even if you were right, I wouldn't change my mind.",
+        "note": "Quand bien même takes the conditional, not the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the structure the lesson teaches.",
+    "items": [
+      {
+        "prompt": "Even if he begged me, I wouldn't give in.",
+        "answer": [
+          "Quand bien même il me supplierait, je ne céderais pas.",
+          "Quand même il me supplierait, je ne céderais pas.",
+          "Même s'il me suppliait, je ne céderais pas."
+        ],
+        "note": "Quand (bien) même + conditional, or même si + imparfait."
+      },
+      {
+        "prompt": "Take an umbrella in case it rains.",
+        "answer": [
+          "Prends un parapluie au cas où il pleuvrait.",
+          "Prenez un parapluie au cas où il pleuvrait.",
+          "Prends un parapluie dans le cas où il pleuvrait.",
+          "Prenez un parapluie dans le cas où il pleuvrait.",
+          "Prends un parapluie en cas de pluie.",
+          "Prenez un parapluie en cas de pluie."
+        ],
+        "note": "In case + clause = au cas où + conditional; with a noun, en cas de."
+      },
+      {
+        "prompt": "For lack of money, they stayed at home.",
+        "answer": [
+          "Faute d'argent, ils sont restés à la maison.",
+          "Faute d'argent, elles sont restées à la maison.",
+          "Faute d'argent, ils sont restés chez eux.",
+          "Faute d'argent, elles sont restées chez elles.",
+          "Faute d'argent, ils restèrent à la maison.",
+          "Faute d'argent, ils restèrent chez eux."
+        ],
+        "note": "For lack of = faute de + noun with no article."
+      },
+      {
+        "prompt": "Had you told me, I would have come.",
+        "answer": [
+          "Tu me l'aurais dit, je serais venu.",
+          "Tu me l'aurais dit, je serais venue.",
+          "Vous me l'auriez dit, je serais venu.",
+          "Vous me l'auriez dit, je serais venue.",
+          "Si tu me l'avais dit, je serais venu.",
+          "Si tu me l'avais dit, je serais venue.",
+          "Si vous me l'aviez dit, je serais venu.",
+          "Si vous me l'aviez dit, je serais venue."
+        ],
+        "note": "Two past conditionals side by side express a past condition without si."
+      },
+      {
+        "prompt": "Nobody knows, except his wife.",
+        "answer": [
+          "Personne ne le sait, si ce n'est sa femme.",
+          "Personne ne sait, si ce n'est sa femme.",
+          "Personne n'est au courant, si ce n'est sa femme.",
+          "Personne ne le sait, sauf sa femme.",
+          "Personne ne sait, sauf sa femme."
+        ],
+        "note": "After a negative, 'except' can be si ce n'est, with no pas."
+      },
+      {
+        "prompt": "Hurry up, otherwise we'll be late.",
+        "answer": [
+          "Dépêche-toi, sinon nous serons en retard.",
+          "Dépêche-toi, sinon on sera en retard.",
+          "Dépêche-toi, sinon on va être en retard.",
+          "Dépêche-toi, sinon nous allons être en retard.",
+          "Dépêchez-vous, sinon nous serons en retard.",
+          "Dépêchez-vous, sinon on sera en retard.",
+          "Dépêchez-vous, sinon on va être en retard.",
+          "Dépêchez-vous, sinon nous allons être en retard."
+        ],
+        "note": "Otherwise = sinon, followed by the consequence."
+      },
+      {
+        "prompt": "Failing a car, we'll take the train.",
+        "answer": [
+          "À défaut de voiture, nous prendrons le train.",
+          "À défaut de voiture, on prendra le train.",
+          "Faute de voiture, nous prendrons le train.",
+          "Faute de voiture, on prendra le train."
+        ],
+        "note": "Failing + noun = à défaut de + noun with no article."
+      },
+      {
+        "prompt": "Even if he were ill, he would come.",
+        "answer": [
+          "Serait-il malade, il viendrait.",
+          "Serait-il malade, il viendrait quand même.",
+          "Quand bien même il serait malade, il viendrait.",
+          "Quand même il serait malade, il viendrait.",
+          "Même s'il était malade, il viendrait."
+        ],
+        "note": "Even if can be an inverted conditional, quand (bien) même + conditional, or même si + imparfait."
+      }
+    ]
+  }
+]

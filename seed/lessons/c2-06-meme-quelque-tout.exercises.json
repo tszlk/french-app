@@ -1,0 +1,438 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right form of the word in brackets.",
+    "items": [
+      {
+        "prompt": "Mon frère et moi avons les ___ goûts musicaux. (même)",
+        "answer": ["mêmes"],
+        "en": "My brother and I have the same musical tastes.",
+        "note": "Before a noun, même means same and agrees with it."
+      },
+      {
+        "prompt": "Ils ont réparé la voiture eux-___. (même)",
+        "answer": ["mêmes"],
+        "en": "They repaired the car themselves.",
+        "note": "After a pronoun, même means -self and agrees with the pronoun."
+      },
+      {
+        "prompt": "___ les enfants ont compris la blague. (même, = even)",
+        "answer": ["Même"],
+        "en": "Even the children understood the joke.",
+        "note": "Même meaning even is an adverb and never changes."
+      },
+      {
+        "prompt": "Elle a lu ___ romans de cet auteur cet été. (quelque, = a few)",
+        "answer": ["quelques"],
+        "en": "She read a few of this author's novels this summer.",
+        "note": "Quelque meaning a few is an adjective and agrees with its plural noun."
+      },
+      {
+        "prompt": "La salle de concert accueillait ___ trois cents spectateurs. (quelque, = about)",
+        "answer": ["quelque"],
+        "en": "The concert hall held some three hundred spectators.",
+        "note": "Before a number, quelque means about and is an invariable adverb."
+      },
+      {
+        "prompt": "___ efforts que vous fassiez, il ne sera jamais satisfait. (quelque, = whatever)",
+        "answer": ["Quelques"],
+        "en": "Whatever efforts you make, he'll never be satisfied.",
+        "note": "In quelque + noun + que, quelque is an adjective and agrees with the noun."
+      },
+      {
+        "prompt": "___ habiles qu'ils soient, ils ne gagneront pas ce match. (quelque, = however)",
+        "answer": ["Quelque"],
+        "en": "However skilful they may be, they won't win this match.",
+        "note": "In quelque + adjective + que, quelque is an adverb and never changes."
+      },
+      {
+        "prompt": "___ que soient vos raisons, ce retard est inacceptable. (quel que)",
+        "answer": ["Quelles"],
+        "en": "Whatever your reasons, this delay is unacceptable.",
+        "note": "In quel que soit, quel agrees with the subject of être that follows."
+      },
+      {
+        "prompt": "___ que soit le prix, je veux ce tableau. (quel que)",
+        "answer": ["Quel"],
+        "en": "Whatever the price, I want this painting.",
+        "note": "In quel que soit, quel agrees with the subject of être that follows."
+      },
+      {
+        "prompt": "Ma nièce est ___ petite pour son âge. (tout, adverb)",
+        "answer": ["toute"],
+        "en": "My niece is very small for her age.",
+        "note": "The adverb tout agrees only before a feminine adjective starting with a consonant or aspirate h."
+      },
+      {
+        "prompt": "Ils étaient ___ étonnés de nous voir. (tout, adverb)",
+        "answer": ["tout"],
+        "en": "They were quite astonished to see us.",
+        "note": "The adverb tout meaning completely is invariable before a masculine adjective."
+      },
+      {
+        "prompt": "Mes collègues sont ___ venus à mon pot de départ. (tout, pronoun)",
+        "answer": ["tous"],
+        "en": "My colleagues all came to my leaving drinks.",
+        "note": "The pronoun tout agrees with the subject it refers to: ils sont tous."
+      },
+      {
+        "prompt": "Les voisins ont vendu ___ maison de campagne. (possessive)",
+        "answer": ["leur"],
+        "en": "The neighbours sold their country house.",
+        "note": "The possessive leur agrees with the thing owned: one house, no s."
+      },
+      {
+        "prompt": "Je ___ ai téléphoné hier soir. (to them)",
+        "answer": ["leur"],
+        "en": "I phoned them last night.",
+        "note": "The object pronoun leur (to them) never takes an s."
+      },
+      {
+        "prompt": "Les étudiants ont oublié ___ cahiers en classe. (possessive)",
+        "answer": ["leurs"],
+        "en": "The students forgot their exercise books in class.",
+        "note": "The possessive takes an s when the things owned are plural."
+      },
+      {
+        "prompt": "Pendant les vacances, lisez le plus de livres ___. (possible)",
+        "answer": ["possible"],
+        "en": "During the holidays, read as many books as possible.",
+        "note": "After le plus de or le moins de, possible means as is possible and stays invariable."
+      },
+      {
+        "prompt": "Nous avons examiné toutes les solutions ___. (possible)",
+        "answer": ["possibles"],
+        "en": "We looked at all the possible solutions.",
+        "note": "When possible describes the noun itself, it agrees like any adjective."
+      },
+      {
+        "prompt": "Elles sont ___ honteuses de leur erreur. (tout, adverb)",
+        "answer": ["toutes"],
+        "en": "They are thoroughly ashamed of their mistake.",
+        "note": "Honteuses starts with an aspirate h, so the adverb tout agrees with it."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct form.",
+    "items": [
+      {
+        "prompt": "___ que soient les risques, nous continuerons l'expédition.",
+        "options": ["Quels", "Quelques", "Quelque"],
+        "answer": ["Quels"],
+        "en": "Whatever the risks, we will continue the expedition.",
+        "note": "Before the verb être, write quel que in two words, agreeing with the subject."
+      },
+      {
+        "prompt": "___ riches qu'ils soient, ils ne sont pas heureux.",
+        "options": ["Quelque", "Quelques", "Quels"],
+        "answer": ["Quelque"],
+        "en": "However rich they may be, they aren't happy.",
+        "note": "Before an adjective, quelque means however and never takes an s."
+      },
+      {
+        "prompt": "En lisant la lettre, elle était ___ émue.",
+        "options": ["tout", "toute", "toutes"],
+        "answer": ["tout"],
+        "en": "Reading the letter, she was deeply moved.",
+        "note": "Before a feminine adjective beginning with a vowel, the adverb tout stays invariable."
+      },
+      {
+        "prompt": "Le comité a pris les ___ décisions que l'an dernier.",
+        "options": ["même", "mêmes"],
+        "answer": ["mêmes"],
+        "en": "The committee took the same decisions as last year.",
+        "note": "Même meaning same agrees with the noun it precedes."
+      },
+      {
+        "prompt": "Il y avait ___ cinquante invités à la réception.",
+        "options": ["quelque", "quelques"],
+        "answer": ["quelque"],
+        "en": "There were some fifty guests at the reception.",
+        "note": "Before a number, quelque means about and is invariable."
+      },
+      {
+        "prompt": "Le facteur leur a demandé ___ nouvelle adresse.",
+        "options": ["leur", "leurs"],
+        "answer": ["leur"],
+        "en": "The postman asked them for their new address.",
+        "note": "The possessive agrees with the thing owned: one address, no s."
+      },
+      {
+        "prompt": "Les parents accompagnent ___ enfants jusqu'au portail.",
+        "options": ["leur", "leurs"],
+        "answer": ["leurs"],
+        "en": "The parents walk their children to the gate.",
+        "note": "Several things owned: the possessive takes an s."
+      },
+      {
+        "prompt": "Pendant la sieste du bébé, faites le moins de bruit ___.",
+        "options": ["possible", "possibles"],
+        "answer": ["possible"],
+        "en": "During the baby's nap, make as little noise as possible.",
+        "note": "After le moins de, possible means as is possible and is invariable."
+      },
+      {
+        "prompt": "___ les fois que je l'appelle, il est en réunion.",
+        "options": ["Toutes", "Tous", "Tout"],
+        "answer": ["Toutes"],
+        "en": "Every time I call him, he's in a meeting.",
+        "note": "Before a noun, tout is an adjective agreeing with it: fois is feminine plural."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the word or structure in brackets, making every agreement.",
+    "items": [
+      {
+        "prompt": "Vous faites beaucoup d'efforts, mais il reste méfiant. (quelques … que)",
+        "answer": ["Quelques efforts que vous fassiez, il reste méfiant."],
+        "en": "Whatever efforts you make, he remains suspicious.",
+        "note": "Quelque + noun + que agrees with the noun and takes the subjunctive."
+      },
+      {
+        "prompt": "Ils sont très forts, mais ils perdront. (quelque … que)",
+        "answer": ["Quelque forts qu'ils soient, ils perdront."],
+        "en": "However strong they may be, they will lose.",
+        "note": "Quelque + adjective + que is invariable and takes the subjunctive."
+      },
+      {
+        "prompt": "Peu importe le problème, nous le réglerons. (quel que)",
+        "answer": ["Quel que soit le problème, nous le réglerons."],
+        "en": "Whatever the problem, we'll sort it out.",
+        "note": "Quel que soit agrees with the noun after the verb: le problème, masculine singular."
+      },
+      {
+        "prompt": "Peu importent vos raisons, la réponse est non. (quel que)",
+        "answer": ["Quelles que soient vos raisons, la réponse est non."],
+        "en": "Whatever your reasons, the answer is no.",
+        "note": "Quel agrees with the subject of soient: raisons, feminine plural."
+      },
+      {
+        "prompt": "Elle est complètement seule dans cette grande maison. (tout)",
+        "answer": ["Elle est toute seule dans cette grande maison."],
+        "en": "She is all alone in that big house.",
+        "note": "The adverb tout agrees before a feminine adjective starting with a consonant."
+      },
+      {
+        "prompt": "Ils sont complètement surpris par la nouvelle. (tout)",
+        "answer": ["Ils sont tout surpris par la nouvelle."],
+        "en": "They are completely surprised by the news.",
+        "note": "Before a masculine adjective, the adverb tout never changes."
+      },
+      {
+        "prompt": "Chaque homme est mortel. (tout)",
+        "answer": ["Tout homme est mortel."],
+        "en": "Every man is mortal.",
+        "note": "Tout + noun with no article means every, like chaque."
+      },
+      {
+        "prompt": "Lisez autant de livres que possible. (le plus de … possible)",
+        "answer": ["Lisez le plus de livres possible."],
+        "en": "Read as many books as possible.",
+        "note": "After le plus de + noun, possible stays invariable."
+      },
+      {
+        "prompt": "Il y avait environ deux cents candidats. (quelque)",
+        "answer": ["Il y avait quelque deux cents candidats."],
+        "en": "There were some two hundred candidates.",
+        "note": "Quelque meaning about goes before the number and never changes."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "construit / eux-mêmes / Ils / l'ont",
+        "options": ["construit", "eux-mêmes", "Ils", "l'ont"],
+        "answer": ["Ils l'ont construit eux-mêmes."],
+        "en": "They built it themselves.",
+        "note": "Même attached to a pronoun agrees with it: eux-mêmes."
+      },
+      {
+        "prompt": "trompés / experts / Même / sont / se / les",
+        "options": ["trompés", "experts", "Même", "sont", "se", "les"],
+        "answer": ["Même les experts se sont trompés.", "Les experts même se sont trompés."],
+        "en": "Even the experts got it wrong.",
+        "note": "Même meaning even is an invariable adverb."
+      },
+      {
+        "prompt": "soient / l'aiderai / conséquences / que / Je / les / quelles",
+        "options": ["soient", "l'aiderai", "conséquences", "que", "Je", "les", "quelles"],
+        "answer": [
+          "Je l'aiderai quelles que soient les conséquences.",
+          "Quelles que soient les conséquences je l'aiderai."
+        ],
+        "en": "I'll help him whatever the consequences.",
+        "note": "Quel que soit agrees with the subject that follows: les conséquences."
+      },
+      {
+        "prompt": "seule / Elle / restée / toute / est",
+        "options": ["seule", "Elle", "restée", "toute", "est"],
+        "answer": ["Elle est restée toute seule."],
+        "en": "She stayed all alone.",
+        "note": "The adverb tout agrees before a feminine adjective starting with a consonant."
+      },
+      {
+        "prompt": "leurs / avons / Nous / livres / rendu / leur",
+        "options": ["leurs", "avons", "Nous", "livres", "rendu", "leur"],
+        "answer": ["Nous leur avons rendu leurs livres."],
+        "en": "We gave them back their books.",
+        "note": "The pronoun leur goes before the verb and never takes s; the possessive agrees with livres."
+      },
+      {
+        "prompt": "possible / moins / risques / le / Prenez / de",
+        "options": ["possible", "moins", "risques", "le", "Prenez", "de"],
+        "answer": ["Prenez le moins de risques possible."],
+        "en": "Take as few risks as possible.",
+        "note": "Possible comes after the noun and stays invariable after le moins de."
+      },
+      {
+        "prompt": "temps / devant / a / quelque / Il / la / porte / attendu",
+        "options": ["temps", "devant", "a", "quelque", "Il", "la", "porte", "attendu"],
+        "answer": ["Il a attendu quelque temps devant la porte."],
+        "en": "He waited for some time in front of the door.",
+        "note": "With a singular noun, quelque means some and has no s."
+      },
+      {
+        "prompt": "partis / enfants / tous / sont / Les",
+        "options": ["partis", "enfants", "tous", "sont", "Les"],
+        "answer": ["Les enfants sont tous partis.", "Tous les enfants sont partis."],
+        "en": "The children have all left.",
+        "note": "Tous agrees with les enfants, whether it is a pronoun after the verb or an adjective before the noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one agreement or spelling mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Quelques soient vos projets, je vous soutiendrai.",
+        "answer": ["Quels que soient vos projets, je vous soutiendrai."],
+        "en": "Whatever your plans, I'll support you.",
+        "note": "Before the verb être, write quel que in two words, agreeing with the subject."
+      },
+      {
+        "prompt": "En apprenant la vérité, elle était tout honteuse.",
+        "answer": ["En apprenant la vérité, elle était toute honteuse."],
+        "en": "On learning the truth, she was thoroughly ashamed.",
+        "note": "Honteuse starts with an aspirate h, so the adverb tout agrees with it."
+      },
+      {
+        "prompt": "Ma grand-mère est toute étonnée par ce téléphone.",
+        "answer": ["Ma grand-mère est tout étonnée par ce téléphone."],
+        "en": "My grandmother is quite astonished by this phone.",
+        "note": "Before a vowel, the adverb tout stays invariable, even with a feminine adjective."
+      },
+      {
+        "prompt": "Il y avait quelques cent personnes dans la salle.",
+        "answer": ["Il y avait quelque cent personnes dans la salle."],
+        "en": "There were some hundred people in the room.",
+        "note": "Before a number, quelque means about and never takes an s."
+      },
+      {
+        "prompt": "Nous avons les même idées sur la question.",
+        "answer": ["Nous avons les mêmes idées sur la question."],
+        "en": "We have the same ideas on the matter.",
+        "note": "Même meaning same agrees with the noun it precedes."
+      },
+      {
+        "prompt": "Je leurs ai expliqué le problème en détail.",
+        "answer": ["Je leur ai expliqué le problème en détail."],
+        "en": "I explained the problem to them in detail.",
+        "note": "The object pronoun leur (to them) never takes an s."
+      },
+      {
+        "prompt": "Faites le plus d'exercices possibles avant l'examen.",
+        "answer": ["Faites le plus d'exercices possible avant l'examen."],
+        "en": "Do as many exercises as possible before the exam.",
+        "note": "After le plus de + noun, possible stays invariable."
+      },
+      {
+        "prompt": "Quelque intelligents qu'ils sont, ils ont échoué.",
+        "answer": ["Quelque intelligents qu'ils soient, ils ont échoué."],
+        "en": "However intelligent they may be, they failed.",
+        "note": "Quelque … que is always followed by the subjunctive."
+      },
+      {
+        "prompt": "Les jumelles ont tout organisé elles-même.",
+        "answer": ["Les jumelles ont tout organisé elles-mêmes."],
+        "en": "The twins organised everything themselves.",
+        "note": "Même after a plural pronoun agrees: elles-mêmes."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the word in brackets where given.",
+    "items": [
+      {
+        "prompt": "Whatever your reasons, I don't agree. (quel que)",
+        "answer": [
+          "Quelles que soient vos raisons, je ne suis pas d'accord.",
+          "Quelles que soient tes raisons, je ne suis pas d'accord."
+        ],
+        "note": "Quel que soit agrees with the following subject: raisons is feminine plural."
+      },
+      {
+        "prompt": "Even my parents came. (même)",
+        "answer": ["Même mes parents sont venus."],
+        "note": "Même meaning even is an invariable adverb placed before what it stresses."
+      },
+      {
+        "prompt": "She is very small. (tout)",
+        "answer": ["Elle est toute petite."],
+        "note": "The adverb tout agrees before a feminine adjective starting with a consonant."
+      },
+      {
+        "prompt": "About a hundred people came. (quelque)",
+        "answer": ["Quelque cent personnes sont venues."],
+        "note": "Quelque meaning about goes before the number and is invariable."
+      },
+      {
+        "prompt": "However tired they may be, they keep working. (quelque … que)",
+        "answer": [
+          "Quelque fatigués qu'ils soient, ils continuent à travailler.",
+          "Quelque fatigués qu'ils soient, ils continuent de travailler.",
+          "Quelque fatiguées qu'elles soient, elles continuent à travailler.",
+          "Quelque fatiguées qu'elles soient, elles continuent de travailler."
+        ],
+        "note": "Quelque + adjective + que is invariable and takes the subjunctive."
+      },
+      {
+        "prompt": "They did it themselves. (même)",
+        "answer": ["Ils l'ont fait eux-mêmes.", "Elles l'ont fait elles-mêmes."],
+        "note": "Même joined to a plural pronoun agrees: eux-mêmes, elles-mêmes."
+      },
+      {
+        "prompt": "Make as few mistakes as possible. (possible)",
+        "answer": [
+          "Faites le moins d'erreurs possible.",
+          "Fais le moins d'erreurs possible.",
+          "Faites le moins de fautes possible.",
+          "Fais le moins de fautes possible."
+        ],
+        "note": "After le moins de + noun, possible stays invariable."
+      },
+      {
+        "prompt": "The children took their coats. (leur)",
+        "answer": [
+          "Les enfants ont pris leurs manteaux.",
+          "Les enfants ont pris leur manteau."
+        ],
+        "note": "With one thing each, the possessive can be plural (leurs manteaux) or singular (leur manteau)."
+      }
+    ]
+  }
+]

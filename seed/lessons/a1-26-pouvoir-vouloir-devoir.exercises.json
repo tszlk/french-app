@@ -1,0 +1,633 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the present.",
+    "items": [
+      {
+        "prompt": "Je ___ venir avec toi ce soir. (pouvoir)",
+        "answer": [
+          "peux"
+        ],
+        "en": "I can come with you tonight.",
+        "note": "With je, pouvoir ends in -x: je peux."
+      },
+      {
+        "prompt": "Tu ___ un café ? (vouloir)",
+        "answer": [
+          "veux"
+        ],
+        "en": "Do you want a coffee?",
+        "note": "With tu, vouloir ends in -x, just like je: tu veux."
+      },
+      {
+        "prompt": "Nous ___ partir à huit heures. (devoir)",
+        "answer": [
+          "devons"
+        ],
+        "en": "We have to leave at eight o'clock.",
+        "note": "With nous, devoir keeps the stem dev-: nous devons."
+      },
+      {
+        "prompt": "Elle ___ parler à sa mère. (vouloir)",
+        "answer": [
+          "veut"
+        ],
+        "en": "She wants to talk to her mother.",
+        "note": "With il, elle or on, vouloir ends in -t: elle veut."
+      },
+      {
+        "prompt": "Vous ___ fermer la porte, s'il vous plaît ? (pouvoir)",
+        "answer": [
+          "pouvez"
+        ],
+        "en": "Could you close the door, please?",
+        "note": "With vous, pouvoir keeps the stem pouv-: vous pouvez."
+      },
+      {
+        "prompt": "Ils ___ faire leurs devoirs. (devoir)",
+        "answer": [
+          "doivent"
+        ],
+        "en": "They have to do their homework.",
+        "note": "With ils or elles, devoir changes its stem to doiv-: ils doivent."
+      },
+      {
+        "prompt": "Les enfants ___ jouer dans le jardin. (vouloir)",
+        "answer": [
+          "veulent"
+        ],
+        "en": "The children want to play in the garden.",
+        "note": "A plural noun takes the ils form, with the stem veul-: veulent."
+      },
+      {
+        "prompt": "On ___ prendre le bus. (pouvoir)",
+        "answer": [
+          "peut"
+        ],
+        "en": "We can take the bus.",
+        "note": "On takes the il form, which ends in -t: on peut."
+      },
+      {
+        "prompt": "Tu ___ travailler demain ? (devoir)",
+        "answer": [
+          "dois"
+        ],
+        "en": "Do you have to work tomorrow?",
+        "note": "With je or tu, devoir ends in -s, not -x: tu dois."
+      },
+      {
+        "prompt": "Mon frère ___ nager très bien. (savoir)",
+        "answer": [
+          "sait"
+        ],
+        "en": "My brother can swim very well.",
+        "note": "Savoir + infinitive means 'know how to'; with il or elle it is sait."
+      },
+      {
+        "prompt": "Nous ___ aller au cinéma. (vouloir)",
+        "answer": [
+          "voulons"
+        ],
+        "en": "We want to go to the cinema.",
+        "note": "With nous, vouloir keeps the stem voul-: nous voulons."
+      },
+      {
+        "prompt": "Je ___ acheter du pain. (devoir)",
+        "answer": [
+          "dois"
+        ],
+        "en": "I have to buy some bread.",
+        "note": "With je, devoir ends in -s: je dois."
+      },
+      {
+        "prompt": "Mes parents ___ venir dimanche. (pouvoir)",
+        "answer": [
+          "peuvent"
+        ],
+        "en": "My parents can come on Sunday.",
+        "note": "A plural noun takes the ils form, with the stem peuv-: peuvent."
+      },
+      {
+        "prompt": "J'___ danser le samedi soir. (aimer)",
+        "answer": [
+          "aime"
+        ],
+        "en": "I like dancing on Saturday evenings.",
+        "note": "Aimer is followed directly by an infinitive, with no de or à."
+      },
+      {
+        "prompt": "Vous ___ rester à la maison ? (préférer)",
+        "answer": [
+          "préférez"
+        ],
+        "en": "Do you prefer to stay at home?",
+        "note": "Préférer keeps é before -ez: vous préférez."
+      },
+      {
+        "prompt": "Il ___ attendre le bus. (détester)",
+        "answer": [
+          "déteste"
+        ],
+        "en": "He hates waiting for the bus.",
+        "note": "Détester is a regular -er verb followed directly by an infinitive."
+      },
+      {
+        "prompt": "Vous ___ partir maintenant. (devoir)",
+        "answer": [
+          "devez"
+        ],
+        "en": "You have to leave now.",
+        "note": "With vous, devoir keeps the stem dev-: vous devez."
+      },
+      {
+        "prompt": "Je ne ___ pas venir demain. (pouvoir)",
+        "answer": [
+          "peux"
+        ],
+        "en": "I can't come tomorrow.",
+        "note": "Ne ... pas goes around the conjugated verb, which still takes its normal form."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Tu ___ m'aider ?",
+        "options": [
+          "peut",
+          "peux",
+          "peuvent"
+        ],
+        "answer": [
+          "peux"
+        ],
+        "en": "Can you help me?",
+        "note": "With tu, pouvoir ends in -x."
+      },
+      {
+        "prompt": "Ils ___ visiter Paris.",
+        "options": [
+          "veut",
+          "voulez",
+          "veulent"
+        ],
+        "answer": [
+          "veulent"
+        ],
+        "en": "They want to visit Paris.",
+        "note": "With ils, vouloir uses the stem veul- and the ending -ent."
+      },
+      {
+        "prompt": "Elle ___ rentrer avant minuit.",
+        "options": [
+          "doit",
+          "dois",
+          "doivent"
+        ],
+        "answer": [
+          "doit"
+        ],
+        "en": "She has to come home before midnight.",
+        "note": "With il or elle, devoir ends in -t."
+      },
+      {
+        "prompt": "Je veux ___ une glace.",
+        "options": [
+          "mange",
+          "manger",
+          "mangé"
+        ],
+        "answer": [
+          "manger"
+        ],
+        "en": "I want to eat an ice cream.",
+        "note": "After pouvoir, vouloir or devoir, the second verb stays in the infinitive."
+      },
+      {
+        "prompt": "Vous ___ conduire ?",
+        "options": [
+          "savons",
+          "savez",
+          "savent"
+        ],
+        "answer": [
+          "savez"
+        ],
+        "en": "Can you drive? (Do you know how?)",
+        "note": "Savoir + infinitive means 'know how to'; with vous the ending is -ez."
+      },
+      {
+        "prompt": "On ne ___ pas fumer ici.",
+        "options": [
+          "peux",
+          "peut",
+          "peuvent"
+        ],
+        "answer": [
+          "peut"
+        ],
+        "en": "You can't smoke here.",
+        "note": "On takes the il form of the verb."
+      },
+      {
+        "prompt": "Vous ___ partir tôt demain ?",
+        "options": [
+          "devons",
+          "devez",
+          "doivent"
+        ],
+        "answer": [
+          "devez"
+        ],
+        "en": "Do you have to leave early tomorrow?",
+        "note": "With vous, devoir keeps the stem dev-."
+      },
+      {
+        "prompt": "Mon ami préfère ___ à la maison.",
+        "options": [
+          "reste",
+          "restez",
+          "rester"
+        ],
+        "answer": [
+          "rester"
+        ],
+        "en": "My friend prefers to stay at home.",
+        "note": "Préférer, like aimer and détester, is followed by an infinitive."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the present, with ne ... pas where the cue says so.",
+    "items": [
+      {
+        "prompt": "Je (ne pas / pouvoir) ___ venir à ta fête.",
+        "answer": [
+          "ne peux pas"
+        ],
+        "en": "I can't come to your party.",
+        "note": "Ne ... pas goes around the conjugated verb, and the infinitive comes after pas."
+      },
+      {
+        "prompt": "Les enfants (ne pas / vouloir) ___ dormir.",
+        "answer": [
+          "ne veulent pas"
+        ],
+        "en": "The children don't want to sleep.",
+        "note": "Ne ... pas goes around the conjugated verb only, not the infinitive."
+      },
+      {
+        "prompt": "Nous (devoir) ___ travailler samedi.",
+        "answer": [
+          "devons"
+        ],
+        "en": "We have to work on Saturday.",
+        "note": "Nous and vous keep the stem dev-; the other forms use doi-."
+      },
+      {
+        "prompt": "Elle (ne pas / savoir) ___ cuisiner.",
+        "answer": [
+          "ne sait pas"
+        ],
+        "en": "She can't cook.",
+        "note": "Savoir + infinitive means 'know how to'; ne ... pas goes around sait."
+      },
+      {
+        "prompt": "Tu (ne pas / devoir) ___ parler en classe.",
+        "answer": [
+          "ne dois pas"
+        ],
+        "en": "You mustn't talk in class.",
+        "note": "Ne pas devoir means 'must not'; ne ... pas goes around the conjugated verb."
+      },
+      {
+        "prompt": "Vous (vouloir) ___ venir avec nous ?",
+        "answer": [
+          "voulez"
+        ],
+        "en": "Do you want to come with us?",
+        "note": "Nous and vous keep the stem voul-; the other forms use veu-."
+      },
+      {
+        "prompt": "Il (ne pas / aimer) ___ attendre.",
+        "answer": [
+          "n'aime pas"
+        ],
+        "en": "He doesn't like waiting.",
+        "note": "Ne becomes n' before a vowel, and pas follows the conjugated verb."
+      },
+      {
+        "prompt": "Mes amis (pouvoir) ___ dormir chez moi.",
+        "answer": [
+          "peuvent"
+        ],
+        "en": "My friends can sleep at my place.",
+        "note": "Ils and elles use the stem peuv- with the ending -ent."
+      },
+      {
+        "prompt": "On (ne pas / pouvoir) ___ entrer.",
+        "answer": [
+          "ne peut pas"
+        ],
+        "en": "We can't go in.",
+        "note": "On takes the il form; ne ... pas goes around it."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "pas / venir / je / peux / ne",
+        "options": [
+          "pas",
+          "venir",
+          "je",
+          "peux",
+          "ne"
+        ],
+        "answer": [
+          "Je ne peux pas venir."
+        ],
+        "en": "I can't come.",
+        "note": "Ne and pas go around the conjugated verb, and the infinitive comes last."
+      },
+      {
+        "prompt": "faire / devons / courses / nous / les",
+        "options": [
+          "faire",
+          "devons",
+          "courses",
+          "nous",
+          "les"
+        ],
+        "answer": [
+          "Nous devons faire les courses."
+        ],
+        "en": "We have to do the shopping.",
+        "note": "The conjugated verb comes first, then the infinitive and its object."
+      },
+      {
+        "prompt": "le / veut / français / elle / apprendre",
+        "options": [
+          "le",
+          "veut",
+          "français",
+          "elle",
+          "apprendre"
+        ],
+        "answer": [
+          "Elle veut apprendre le français."
+        ],
+        "en": "She wants to learn French.",
+        "note": "Vouloir is followed directly by an infinitive."
+      },
+      {
+        "prompt": "la / ouvrir / tu / fenêtre / peux",
+        "options": [
+          "la",
+          "ouvrir",
+          "tu",
+          "fenêtre",
+          "peux"
+        ],
+        "answer": [
+          "Tu peux ouvrir la fenêtre ?"
+        ],
+        "en": "Can you open the window?",
+        "note": "A question can keep the normal order: subject, verb, infinitive."
+      },
+      {
+        "prompt": "manger / ne / il / pas / veut",
+        "options": [
+          "manger",
+          "ne",
+          "il",
+          "pas",
+          "veut"
+        ],
+        "answer": [
+          "Il ne veut pas manger."
+        ],
+        "en": "He doesn't want to eat.",
+        "note": "Ne ... pas surrounds the conjugated verb; the infinitive comes after pas."
+      },
+      {
+        "prompt": "nager / sait / fils / mon",
+        "options": [
+          "nager",
+          "sait",
+          "fils",
+          "mon"
+        ],
+        "answer": [
+          "Mon fils sait nager."
+        ],
+        "en": "My son can swim.",
+        "note": "Savoir + infinitive means 'know how to'."
+      },
+      {
+        "prompt": "rester / ici / préfèrent / ils",
+        "options": [
+          "rester",
+          "ici",
+          "préfèrent",
+          "ils"
+        ],
+        "answer": [
+          "Ils préfèrent rester ici."
+        ],
+        "en": "They prefer to stay here.",
+        "note": "Préférer is followed directly by an infinitive."
+      },
+      {
+        "prompt": "fumer / pas / vous / devez / ne",
+        "options": [
+          "fumer",
+          "pas",
+          "vous",
+          "devez",
+          "ne"
+        ],
+        "answer": [
+          "Vous ne devez pas fumer."
+        ],
+        "en": "You mustn't smoke.",
+        "note": "Ne pas devoir means 'must not'; ne ... pas goes around devez."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je peut venir demain.",
+        "answer": [
+          "Je peux venir demain."
+        ],
+        "en": "I can come tomorrow.",
+        "note": "With je, pouvoir ends in -x, not -t."
+      },
+      {
+        "prompt": "Nous voulons mangeons au restaurant.",
+        "answer": [
+          "Nous voulons manger au restaurant."
+        ],
+        "en": "We want to eat at the restaurant.",
+        "note": "Only the first verb is conjugated; the second stays in the infinitive."
+      },
+      {
+        "prompt": "Ils doit partir à six heures.",
+        "answer": [
+          "Ils doivent partir à six heures."
+        ],
+        "en": "They have to leave at six o'clock.",
+        "note": "With ils, devoir changes its stem to doiv- and ends in -ent."
+      },
+      {
+        "prompt": "Je ne peux venir pas.",
+        "answer": [
+          "Je ne peux pas venir."
+        ],
+        "en": "I can't come.",
+        "note": "Ne ... pas surrounds only the conjugated verb; the infinitive comes after pas."
+      },
+      {
+        "prompt": "Vous pouvons entrer.",
+        "answer": [
+          "Vous pouvez entrer.",
+          "Nous pouvons entrer."
+        ],
+        "en": "You can come in.",
+        "note": "With vous, pouvoir ends in -ez; -ons goes with nous."
+      },
+      {
+        "prompt": "Elle veux un café.",
+        "answer": [
+          "Elle veut un café."
+        ],
+        "en": "She wants a coffee.",
+        "note": "With il or elle, vouloir ends in -t; -x is for je and tu."
+      },
+      {
+        "prompt": "J'aime de danser.",
+        "answer": [
+          "J'aime danser."
+        ],
+        "en": "I like dancing.",
+        "note": "Aimer is followed directly by an infinitive, with no de."
+      },
+      {
+        "prompt": "Je sais pas nager.",
+        "answer": [
+          "Je ne sais pas nager."
+        ],
+        "en": "I can't swim.",
+        "note": "In written French, a negative needs both ne and pas around the verb."
+      },
+      {
+        "prompt": "Les enfants veut jouer.",
+        "answer": [
+          "Les enfants veulent jouer."
+        ],
+        "en": "The children want to play.",
+        "note": "A plural noun takes the ils form: veulent."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I can't come tonight.",
+        "answer": [
+          "Je ne peux pas venir ce soir.",
+          "Ce soir, je ne peux pas venir."
+        ],
+        "note": "Ne ... pas goes around pouvoir; the infinitive comes after pas."
+      },
+      {
+        "prompt": "We have to work tomorrow.",
+        "answer": [
+          "Nous devons travailler demain.",
+          "On doit travailler demain.",
+          "Demain, nous devons travailler.",
+          "Demain, on doit travailler."
+        ],
+        "note": "Have to = devoir + infinitive."
+      },
+      {
+        "prompt": "Do you want to dance?",
+        "answer": [
+          "Tu veux danser ?",
+          "Est-ce que tu veux danser ?",
+          "Veux-tu danser ?",
+          "Vous voulez danser ?",
+          "Est-ce que vous voulez danser ?",
+          "Voulez-vous danser ?"
+        ],
+        "note": "Want to = vouloir + infinitive."
+      },
+      {
+        "prompt": "She knows how to swim.",
+        "answer": [
+          "Elle sait nager."
+        ],
+        "note": "Know how to = savoir + infinitive, with no word in between."
+      },
+      {
+        "prompt": "They must leave now.",
+        "answer": [
+          "Ils doivent partir maintenant.",
+          "Elles doivent partir maintenant.",
+          "Maintenant, ils doivent partir.",
+          "Maintenant, elles doivent partir."
+        ],
+        "note": "Must = devoir + infinitive; ils and elles use doivent."
+      },
+      {
+        "prompt": "I prefer to stay at home.",
+        "answer": [
+          "Je préfère rester à la maison.",
+          "Je préfère rester chez moi."
+        ],
+        "note": "Préférer is followed directly by an infinitive."
+      },
+      {
+        "prompt": "Can I open the window?",
+        "answer": [
+          "Je peux ouvrir la fenêtre ?",
+          "Est-ce que je peux ouvrir la fenêtre ?",
+          "Puis-je ouvrir la fenêtre ?"
+        ],
+        "note": "Asking permission uses pouvoir + infinitive."
+      },
+      {
+        "prompt": "He doesn't want to eat.",
+        "answer": [
+          "Il ne veut pas manger."
+        ],
+        "note": "Ne ... pas goes around vouloir, and the infinitive stays after pas."
+      },
+      {
+        "prompt": "My children hate waiting.",
+        "answer": [
+          "Mes enfants détestent attendre."
+        ],
+        "note": "Détester is followed directly by an infinitive, where English often uses -ing."
+      }
+    ]
+  }
+]

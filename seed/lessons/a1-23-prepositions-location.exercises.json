@@ -1,0 +1,630 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the missing preposition or the right form of de.",
+    "items": [
+      {
+        "prompt": "Le chat dort ___ le lit. (under)",
+        "answer": [
+          "sous"
+        ],
+        "en": "The cat is sleeping under the bed.",
+        "note": "Sous means under and is followed directly by the noun."
+      },
+      {
+        "prompt": "Ton téléphone est ___ la table. (on)",
+        "answer": [
+          "sur"
+        ],
+        "en": "Your phone is on the table.",
+        "note": "Sur means on, touching, and is followed directly by the noun."
+      },
+      {
+        "prompt": "Les clés sont ___ mon sac. (in)",
+        "answer": [
+          "dans"
+        ],
+        "en": "The keys are in my bag.",
+        "note": "Dans means in or inside and is followed directly by the noun."
+      },
+      {
+        "prompt": "Le bus s'arrête ___ l'école. (in front of)",
+        "answer": [
+          "devant"
+        ],
+        "en": "The bus stops in front of the school.",
+        "note": "Devant means in front of and takes no de."
+      },
+      {
+        "prompt": "Le jardin est ___ la maison. (behind)",
+        "answer": [
+          "derrière"
+        ],
+        "en": "The garden is behind the house.",
+        "note": "Derrière means behind and takes no de."
+      },
+      {
+        "prompt": "Le café est ___ la banque et la poste. (between)",
+        "answer": [
+          "entre"
+        ],
+        "en": "The café is between the bank and the post office.",
+        "note": "Between is entre ... et ..., with no de."
+      },
+      {
+        "prompt": "La pharmacie est à côté ___ cinéma. (de + le)",
+        "answer": [
+          "du"
+        ],
+        "en": "The chemist's is next to the cinema.",
+        "note": "De + le always joins into one word."
+      },
+      {
+        "prompt": "J'habite près ___ magasins. (de + les)",
+        "answer": [
+          "des"
+        ],
+        "en": "I live near the shops.",
+        "note": "De + les always joins into one word."
+      },
+      {
+        "prompt": "L'hôtel est en face ___ gare. (de + la)",
+        "answer": [
+          "de la"
+        ],
+        "en": "The hotel is opposite the station.",
+        "note": "De + la doesn't change: only le and les join with de."
+      },
+      {
+        "prompt": "Le parc est près ___ école. (de + l')",
+        "answer": [
+          "de l'"
+        ],
+        "en": "The park is near the school.",
+        "note": "De + l' doesn't change: only le and les join with de."
+      },
+      {
+        "prompt": "Il y a une lampe ___ la table. (above)",
+        "answer": [
+          "au-dessus de"
+        ],
+        "en": "There's a lamp above the table.",
+        "note": "For above, higher up and not touching, French uses a longer preposition with de, not sur."
+      },
+      {
+        "prompt": "La fontaine est ___ la place. (in the middle of)",
+        "answer": [
+          "au milieu de"
+        ],
+        "en": "The fountain is in the middle of the square.",
+        "note": "In the middle of is a preposition with de, which doesn't change before la."
+      },
+      {
+        "prompt": "Nous habitons ___ centre-ville. (far from + le)",
+        "answer": [
+          "loin du"
+        ],
+        "en": "We live far from the town centre.",
+        "note": "Far from takes de, and de + le joins into du."
+      },
+      {
+        "prompt": "Paul est assis à côté ___ moi. (next to)",
+        "answer": [
+          "de"
+        ],
+        "en": "Paul is sitting next to me.",
+        "note": "À côté de keeps a plain de before moi, toi, lui and the other stressed pronouns."
+      },
+      {
+        "prompt": "La poste est en face ___ hôpital. (de + l')",
+        "answer": [
+          "de l'"
+        ],
+        "en": "The post office is opposite the hospital.",
+        "note": "De + l' doesn't change: only le and les join with de."
+      },
+      {
+        "prompt": "Ma maison est ___ la boulangerie. (next to)",
+        "answer": [
+          "à côté de"
+        ],
+        "en": "My house is next to the baker's.",
+        "note": "Next to is a preposition with de, which doesn't change before la."
+      },
+      {
+        "prompt": "Le supermarché est loin ___ Paris. (far from)",
+        "answer": [
+          "de"
+        ],
+        "en": "The supermarket is far from Paris.",
+        "note": "Before a city or a person's name, use de alone, with no article."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Le restaurant est à côté ___ hôtel.",
+        "options": [
+          "de l'",
+          "du",
+          "de la"
+        ],
+        "answer": [
+          "de l'"
+        ],
+        "en": "The restaurant is next to the hotel.",
+        "note": "Before a vowel or mute h, de + l' doesn't change."
+      },
+      {
+        "prompt": "La voiture est devant ___ maison.",
+        "options": [
+          "de la",
+          "la",
+          "du"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "The car is in front of the house.",
+        "note": "Devant, derrière, sur, sous, dans and entre are followed directly by the noun, with no de."
+      },
+      {
+        "prompt": "J'habite en face ___ parc.",
+        "options": [
+          "de le",
+          "du",
+          "de la"
+        ],
+        "answer": [
+          "du"
+        ],
+        "en": "I live opposite the park.",
+        "note": "De + le always joins into one word."
+      },
+      {
+        "prompt": "Les enfants jouent près ___ arbres.",
+        "options": [
+          "des",
+          "de les",
+          "de"
+        ],
+        "answer": [
+          "des"
+        ],
+        "en": "The children are playing near the trees.",
+        "note": "De + les always joins into one word."
+      },
+      {
+        "prompt": "Le tableau est ___ du canapé.",
+        "options": [
+          "sur",
+          "au-dessus",
+          "sous"
+        ],
+        "answer": [
+          "au-dessus"
+        ],
+        "en": "The painting is above the sofa.",
+        "note": "Only the longer prepositions are followed by de: sur and sous take the noun directly."
+      },
+      {
+        "prompt": "Il pleut ! Viens ___ le parapluie.",
+        "options": [
+          "sous",
+          "sur",
+          "derrière"
+        ],
+        "answer": [
+          "sous"
+        ],
+        "en": "It's raining! Come under the umbrella.",
+        "note": "Sous means under."
+      },
+      {
+        "prompt": "Le lait est froid : il est ___ le frigo.",
+        "options": [
+          "dans",
+          "sur",
+          "sous"
+        ],
+        "answer": [
+          "dans"
+        ],
+        "en": "The milk is cold: it's in the fridge.",
+        "note": "Dans means in or inside."
+      },
+      {
+        "prompt": "La poste est entre la mairie ___ l'église.",
+        "options": [
+          "et",
+          "ou",
+          "de"
+        ],
+        "answer": [
+          "et"
+        ],
+        "en": "The post office is between the town hall and the church.",
+        "note": "Entre ... et ... means between ... and ...."
+      },
+      {
+        "prompt": "Lyon est loin ___ Paris.",
+        "options": [
+          "de",
+          "du",
+          "de la"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "Lyon is far from Paris.",
+        "note": "Before the name of a city, use de alone, with no article."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the place with the noun in brackets, and change de to du, de la, de l' or des as needed.",
+    "items": [
+      {
+        "prompt": "La banque est à côté de la gare. (le marché)",
+        "answer": [
+          "La banque est à côté du marché."
+        ],
+        "en": "The bank is next to the market.",
+        "note": "De + le joins into du."
+      },
+      {
+        "prompt": "J'habite près de la plage. (les magasins)",
+        "answer": [
+          "J'habite près des magasins."
+        ],
+        "en": "I live near the shops.",
+        "note": "De + les joins into des."
+      },
+      {
+        "prompt": "Le café est en face du musée. (la mairie)",
+        "answer": [
+          "Le café est en face de la mairie."
+        ],
+        "en": "The café is opposite the town hall.",
+        "note": "De + la doesn't change."
+      },
+      {
+        "prompt": "L'école est loin du centre. (l'hôpital)",
+        "answer": [
+          "L'école est loin de l'hôpital."
+        ],
+        "en": "The school is far from the hospital.",
+        "note": "De + l' doesn't change."
+      },
+      {
+        "prompt": "Il y a un arbre au milieu du jardin. (la cour)",
+        "answer": [
+          "Il y a un arbre au milieu de la cour."
+        ],
+        "en": "There's a tree in the middle of the courtyard.",
+        "note": "De + la doesn't change."
+      },
+      {
+        "prompt": "Le chat est à côté des chaises. (le canapé)",
+        "answer": [
+          "Le chat est à côté du canapé."
+        ],
+        "en": "The cat is next to the sofa.",
+        "note": "De + le joins into du."
+      },
+      {
+        "prompt": "Nous sommes près de l'église. (le parc)",
+        "answer": [
+          "Nous sommes près du parc."
+        ],
+        "en": "We're near the park.",
+        "note": "De + le joins into du."
+      },
+      {
+        "prompt": "La lampe est au-dessus du lit. (les fauteuils)",
+        "answer": [
+          "La lampe est au-dessus des fauteuils."
+        ],
+        "en": "The lamp is above the armchairs.",
+        "note": "De + les joins into des."
+      },
+      {
+        "prompt": "Le taxi attend en face de l'hôtel. (la gare)",
+        "answer": [
+          "Le taxi attend en face de la gare."
+        ],
+        "en": "The taxi is waiting opposite the station.",
+        "note": "De + la doesn't change."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "table / le / sur / livre / la / est",
+        "options": [
+          "table",
+          "le",
+          "sur",
+          "livre",
+          "la",
+          "est"
+        ],
+        "answer": [
+          "Le livre est sur la table."
+        ],
+        "en": "The book is on the table.",
+        "note": "Sur goes straight before the noun, with no de."
+      },
+      {
+        "prompt": "lit / chat / dort / le / sous / le",
+        "options": [
+          "lit",
+          "chat",
+          "dort",
+          "le",
+          "sous",
+          "le"
+        ],
+        "answer": [
+          "Le chat dort sous le lit."
+        ],
+        "en": "The cat is sleeping under the bed.",
+        "note": "Sous goes straight before the noun, with no de."
+      },
+      {
+        "prompt": "côté / cinéma / j'habite / du / à",
+        "options": [
+          "côté",
+          "cinéma",
+          "j'habite",
+          "du",
+          "à"
+        ],
+        "answer": [
+          "J'habite à côté du cinéma."
+        ],
+        "en": "I live next to the cinema.",
+        "note": "À côté de + le joins into à côté du."
+      },
+      {
+        "prompt": "gare / face / la / pharmacie / en / est / de / la",
+        "options": [
+          "gare",
+          "face",
+          "la",
+          "pharmacie",
+          "en",
+          "est",
+          "de",
+          "la"
+        ],
+        "answer": [
+          "La pharmacie est en face de la gare."
+        ],
+        "en": "The chemist's is opposite the station.",
+        "note": "En face de stays together, and de doesn't change before la."
+      },
+      {
+        "prompt": "clés / sont / mes / où",
+        "options": [
+          "clés",
+          "sont",
+          "mes",
+          "où"
+        ],
+        "answer": [
+          "Où sont mes clés ?"
+        ],
+        "en": "Where are my keys?",
+        "note": "Où sont asks where several things are."
+      },
+      {
+        "prompt": "porte / Marie / la / attend / devant",
+        "options": [
+          "porte",
+          "Marie",
+          "la",
+          "attend",
+          "devant"
+        ],
+        "answer": [
+          "Marie attend devant la porte."
+        ],
+        "en": "Marie is waiting in front of the door.",
+        "note": "Devant goes straight before the noun, with no de."
+      },
+      {
+        "prompt": "magasins / habitent / loin / ils / des",
+        "options": [
+          "magasins",
+          "habitent",
+          "loin",
+          "ils",
+          "des"
+        ],
+        "answer": [
+          "Ils habitent loin des magasins."
+        ],
+        "en": "They live far from the shops.",
+        "note": "Loin de + les joins into loin des."
+      },
+      {
+        "prompt": "Bruxelles / est / Paris / et / Lille / entre",
+        "options": [
+          "Bruxelles",
+          "est",
+          "Paris",
+          "et",
+          "Lille",
+          "entre"
+        ],
+        "answer": [
+          "Lille est entre Paris et Bruxelles.",
+          "Lille est entre Bruxelles et Paris."
+        ],
+        "en": "Lille is between Paris and Brussels.",
+        "note": "Between is entre ... et ..., with no de."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le chat est à côté de le canapé.",
+        "answer": [
+          "Le chat est à côté du canapé."
+        ],
+        "en": "The cat is next to the sofa.",
+        "note": "De + le always joins into one word."
+      },
+      {
+        "prompt": "J'habite près de les magasins.",
+        "answer": [
+          "J'habite près des magasins."
+        ],
+        "en": "I live near the shops.",
+        "note": "De + les always joins into one word."
+      },
+      {
+        "prompt": "La voiture est devant de la maison.",
+        "answer": [
+          "La voiture est devant la maison."
+        ],
+        "en": "The car is in front of the house.",
+        "note": "Devant is followed directly by the noun, with no de."
+      },
+      {
+        "prompt": "Le livre est sous de la table.",
+        "answer": [
+          "Le livre est sous la table."
+        ],
+        "en": "The book is under the table.",
+        "note": "Sous is followed directly by the noun, with no de."
+      },
+      {
+        "prompt": "La gare est loin du ville.",
+        "answer": [
+          "La gare est loin de la ville."
+        ],
+        "en": "The station is far from the town.",
+        "note": "Ville is feminine, and de + la doesn't join into one word."
+      },
+      {
+        "prompt": "Le parc est près de le école.",
+        "answer": [
+          "Le parc est près de l'école."
+        ],
+        "en": "The park is near the school.",
+        "note": "Before a vowel, le becomes l', and de + l' doesn't join into one word."
+      },
+      {
+        "prompt": "Il y a une table à milieu de la salle.",
+        "answer": [
+          "Il y a une table au milieu de la salle."
+        ],
+        "en": "There's a table in the middle of the room.",
+        "note": "In the middle of starts with au: au milieu de."
+      },
+      {
+        "prompt": "La lampe est au-dessus la table.",
+        "answer": [
+          "La lampe est au-dessus de la table."
+        ],
+        "en": "The lamp is above the table.",
+        "note": "Au-dessus needs de before the noun."
+      },
+      {
+        "prompt": "Le café est à côté la banque.",
+        "answer": [
+          "Le café est à côté de la banque."
+        ],
+        "en": "The café is next to the bank.",
+        "note": "À côté needs de before the noun."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "The keys are in my bag.",
+        "answer": [
+          "Les clés sont dans mon sac."
+        ],
+        "note": "Dans means in or inside and takes no de."
+      },
+      {
+        "prompt": "The cat is under the bed.",
+        "answer": [
+          "Le chat est sous le lit."
+        ],
+        "note": "Sous means under and takes no de."
+      },
+      {
+        "prompt": "I live near the station.",
+        "answer": [
+          "J'habite près de la gare."
+        ],
+        "note": "Near is près de, and de doesn't change before la."
+      },
+      {
+        "prompt": "The bank is opposite the cinema.",
+        "answer": [
+          "La banque est en face du cinéma."
+        ],
+        "note": "Opposite is en face de, and de + le joins into du."
+      },
+      {
+        "prompt": "The park is next to the school.",
+        "answer": [
+          "Le parc est à côté de l'école."
+        ],
+        "note": "Next to is à côté de, and de doesn't change before l'."
+      },
+      {
+        "prompt": "He lives far from the shops.",
+        "answer": [
+          "Il habite loin des magasins."
+        ],
+        "note": "Far from is loin de, and de + les joins into des."
+      },
+      {
+        "prompt": "There's a lamp above the bed.",
+        "answer": [
+          "Il y a une lampe au-dessus du lit."
+        ],
+        "note": "Above, not touching, is au-dessus de, and de + le joins into du."
+      },
+      {
+        "prompt": "The café is between the bank and the post office.",
+        "answer": [
+          "Le café est entre la banque et la poste."
+        ],
+        "note": "Between is entre ... et ..., with no de."
+      },
+      {
+        "prompt": "The car is in front of the house.",
+        "answer": [
+          "La voiture est devant la maison."
+        ],
+        "note": "In front of is devant, with no de."
+      }
+    ]
+  }
+]

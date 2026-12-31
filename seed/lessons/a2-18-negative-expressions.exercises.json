@@ -1,0 +1,631 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the negative word or words that match the English cue.",
+    "items": [
+      {
+        "prompt": "Je ne mange ___ de viande. (never)",
+        "answer": [
+          "jamais"
+        ],
+        "en": "I never eat meat.",
+        "note": "Never is ne ... jamais, with jamais in the place of pas."
+      },
+      {
+        "prompt": "Il n'habite ___ à Lyon, il a déménagé. (no longer)",
+        "answer": [
+          "plus"
+        ],
+        "en": "He doesn't live in Lyon any more, he's moved.",
+        "note": "No longer, not any more is ne ... plus."
+      },
+      {
+        "prompt": "Tu ne dis ___ ? (nothing)",
+        "answer": [
+          "rien"
+        ],
+        "en": "Aren't you saying anything?",
+        "note": "Nothing, not anything is ne ... rien."
+      },
+      {
+        "prompt": "Je ne connais ___ dans cette ville. (nobody)",
+        "answer": [
+          "personne"
+        ],
+        "en": "I don't know anybody in this town.",
+        "note": "Nobody, not anybody is ne ... personne."
+      },
+      {
+        "prompt": "Nous n'avons ___ fini nos devoirs. (not yet)",
+        "answer": [
+          "pas encore"
+        ],
+        "en": "We haven't finished our homework yet.",
+        "note": "Not yet is ne ... pas encore, placed like pas before the participle."
+      },
+      {
+        "prompt": "Elle n'a ___ dix euros. (only)",
+        "answer": [
+          "que"
+        ],
+        "en": "She's only got ten euros.",
+        "note": "Only is ne ... que, with que right before the thing it limits."
+      },
+      {
+        "prompt": "Hier soir, je n'ai ___ vu à la télé. (nothing)",
+        "answer": [
+          "rien"
+        ],
+        "en": "Last night I didn't see anything on TV.",
+        "note": "In the passé composé, rien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Je n'ai vu ___ au parc. (nobody)",
+        "answer": [
+          "personne"
+        ],
+        "en": "I didn't see anybody in the park.",
+        "note": "In the passé composé, personne goes after the participle."
+      },
+      {
+        "prompt": "___ n'est venu à la réunion. (nobody)",
+        "answer": [
+          "Personne"
+        ],
+        "en": "Nobody came to the meeting.",
+        "note": "Personne can be the subject: it starts the sentence, keeps ne and has no pas."
+      },
+      {
+        "prompt": "___ ne marche dans cette maison ! (nothing)",
+        "answer": [
+          "Rien"
+        ],
+        "en": "Nothing works in this house!",
+        "note": "Rien can be the subject: it starts the sentence, keeps ne and has no pas."
+      },
+      {
+        "prompt": "Ils n'ont ___ deux enfants. (only)",
+        "answer": [
+          "que"
+        ],
+        "en": "They only have two children.",
+        "note": "Ne ... que means only; que goes right before the thing it limits."
+      },
+      {
+        "prompt": "Mon grand-père n'est ___ allé à l'étranger. (never)",
+        "answer": [
+          "jamais"
+        ],
+        "en": "My grandfather has never been abroad.",
+        "note": "In the passé composé, jamais goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Il n'y a ___ de lait dans le frigo. (no more)",
+        "answer": [
+          "plus"
+        ],
+        "en": "There's no more milk in the fridge.",
+        "note": "No more is ne ... plus, and the article after it becomes de."
+      },
+      {
+        "prompt": "Le train n'est ___ arrivé. (not yet)",
+        "answer": [
+          "pas encore"
+        ],
+        "en": "The train hasn't arrived yet.",
+        "note": "Pas encore goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Vous n'avez ___ oublié ? (nothing)",
+        "answer": [
+          "rien"
+        ],
+        "en": "Haven't you forgotten anything?",
+        "note": "Rien goes before the participle in the passé composé."
+      },
+      {
+        "prompt": "On n'a rencontré ___ sur la plage. (nobody)",
+        "answer": [
+          "personne"
+        ],
+        "en": "We didn't meet anybody on the beach.",
+        "note": "Personne goes after the participle in the passé composé."
+      },
+      {
+        "prompt": "Je ne travaille ___ le matin. (only)",
+        "answer": [
+          "que"
+        ],
+        "en": "I only work in the mornings.",
+        "note": "Ne ... que limits what comes right after que."
+      },
+      {
+        "prompt": "Elle ne fume ___ depuis l'année dernière. (no longer)",
+        "answer": [
+          "plus"
+        ],
+        "en": "She hasn't smoked since last year.",
+        "note": "Ne ... plus says that something has stopped."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right answer.",
+    "items": [
+      {
+        "prompt": "Il n'y a plus ___ pain.",
+        "options": [
+          "du",
+          "le",
+          "de"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "There's no more bread.",
+        "note": "After ne ... plus, du, de la and des become de."
+      },
+      {
+        "prompt": "Elle ne mange que ___ légumes.",
+        "options": [
+          "de",
+          "des",
+          "d'"
+        ],
+        "answer": [
+          "des"
+        ],
+        "en": "She only eats vegetables.",
+        "note": "Ne ... que is not really negative, so the article does not change."
+      },
+      {
+        "prompt": "Personne ___ venu.",
+        "options": [
+          "n'est",
+          "n'est pas",
+          "est"
+        ],
+        "answer": [
+          "n'est"
+        ],
+        "en": "Nobody came.",
+        "note": "With personne as the subject, keep ne but never add pas."
+      },
+      {
+        "prompt": "— Tu es déjà allé au Japon ? — Non, ___ .",
+        "options": [
+          "rien",
+          "jamais",
+          "personne"
+        ],
+        "answer": [
+          "jamais"
+        ],
+        "en": "— Have you ever been to Japan? — No, never.",
+        "note": "Jamais can stand alone as an answer meaning never."
+      },
+      {
+        "prompt": "— Qui t'a appelé ? — ___ .",
+        "options": [
+          "Rien",
+          "Jamais",
+          "Personne"
+        ],
+        "answer": [
+          "Personne"
+        ],
+        "en": "— Who called you? — Nobody.",
+        "note": "Personne can stand alone as an answer meaning nobody."
+      },
+      {
+        "prompt": "— Qu'est-ce que tu veux ? — ___ , merci.",
+        "options": [
+          "Rien",
+          "Personne",
+          "Jamais"
+        ],
+        "answer": [
+          "Rien"
+        ],
+        "en": "— What do you want? — Nothing, thanks.",
+        "note": "Rien can stand alone as an answer meaning nothing."
+      },
+      {
+        "prompt": "Hier au parc, je n'ai ___ .",
+        "options": [
+          "personne vu",
+          "vu personne"
+        ],
+        "answer": [
+          "vu personne"
+        ],
+        "en": "Yesterday in the park, I didn't see anybody.",
+        "note": "In the passé composé, personne goes after the participle."
+      },
+      {
+        "prompt": "Le film était en chinois : nous n'avons ___ .",
+        "options": [
+          "rien compris",
+          "compris rien"
+        ],
+        "answer": [
+          "rien compris"
+        ],
+        "en": "The film was in Chinese: we didn't understand anything.",
+        "note": "In the passé composé, rien goes before the participle."
+      },
+      {
+        "prompt": "Il ne boit jamais ___ alcool.",
+        "options": [
+          "l'",
+          "de l'",
+          "d'"
+        ],
+        "answer": [
+          "d'"
+        ],
+        "en": "He never drinks alcohol.",
+        "note": "After ne ... jamais, de l' becomes d'."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the expression in brackets.",
+    "items": [
+      {
+        "prompt": "Je vais souvent au cinéma. (ne … jamais)",
+        "answer": [
+          "Je ne vais jamais au cinéma."
+        ],
+        "en": "I never go to the cinema.",
+        "note": "Jamais replaces the positive word souvent and goes after the verb."
+      },
+      {
+        "prompt": "Il a encore faim. (ne … plus)",
+        "answer": [
+          "Il n'a plus faim."
+        ],
+        "en": "He isn't hungry any more.",
+        "note": "Ne ... plus is the negative of encore (still); ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "J'ai acheté quelque chose. (ne … rien)",
+        "answer": [
+          "Je n'ai rien acheté."
+        ],
+        "en": "I didn't buy anything.",
+        "note": "Rien replaces quelque chose and goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Nous avons rencontré quelqu'un. (ne … personne)",
+        "answer": [
+          "Nous n'avons rencontré personne."
+        ],
+        "en": "We didn't meet anybody.",
+        "note": "Personne replaces quelqu'un and goes after the participle."
+      },
+      {
+        "prompt": "Elle a déjà mangé. (ne … pas encore)",
+        "answer": [
+          "Elle n'a pas encore mangé."
+        ],
+        "en": "She hasn't eaten yet.",
+        "note": "Pas encore is the negative of déjà and goes before the participle."
+      },
+      {
+        "prompt": "Quelqu'un a téléphoné. (personne)",
+        "answer": [
+          "Personne n'a téléphoné."
+        ],
+        "en": "Nobody phoned.",
+        "note": "Personne as the subject takes ne before the verb and no pas."
+      },
+      {
+        "prompt": "Quelque chose a changé. (rien)",
+        "answer": [
+          "Rien n'a changé."
+        ],
+        "en": "Nothing has changed.",
+        "note": "Rien as the subject takes ne before the verb and no pas."
+      },
+      {
+        "prompt": "Il y a du sucre. (ne … plus)",
+        "answer": [
+          "Il n'y a plus de sucre."
+        ],
+        "en": "There's no more sugar.",
+        "note": "After ne ... plus, du becomes de."
+      },
+      {
+        "prompt": "J'ai un frère. (ne … que)",
+        "answer": [
+          "Je n'ai qu'un frère."
+        ],
+        "en": "I've only got one brother.",
+        "note": "Que goes before the thing it limits, becomes qu' before a vowel, and the article stays."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "mangé / je / rien / n'ai",
+        "options": [
+          "mangé",
+          "je",
+          "rien",
+          "n'ai"
+        ],
+        "answer": [
+          "Je n'ai rien mangé."
+        ],
+        "en": "I haven't eaten anything.",
+        "note": "Rien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "personne / n'a / vu / elle",
+        "options": [
+          "personne",
+          "n'a",
+          "vu",
+          "elle"
+        ],
+        "answer": [
+          "Elle n'a vu personne."
+        ],
+        "en": "She didn't see anybody.",
+        "note": "Personne goes after the participle."
+      },
+      {
+        "prompt": "m'écoute / ne / personne",
+        "options": [
+          "m'écoute",
+          "ne",
+          "personne"
+        ],
+        "answer": [
+          "Personne ne m'écoute."
+        ],
+        "en": "Nobody listens to me.",
+        "note": "Personne as the subject comes first, followed by ne and the verb."
+      },
+      {
+        "prompt": "allés / Espagne / ne / nous / en / jamais / sommes",
+        "options": [
+          "allés",
+          "Espagne",
+          "ne",
+          "nous",
+          "en",
+          "jamais",
+          "sommes"
+        ],
+        "answer": [
+          "Nous ne sommes jamais allés en Espagne."
+        ],
+        "en": "We've never been to Spain.",
+        "note": "Jamais goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "encore / fini / il / pas / n'a",
+        "options": [
+          "encore",
+          "fini",
+          "il",
+          "pas",
+          "n'a"
+        ],
+        "answer": [
+          "Il n'a pas encore fini."
+        ],
+        "en": "He hasn't finished yet.",
+        "note": "Pas encore goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "l'eau / que / bois / de / je / ne",
+        "options": [
+          "l'eau",
+          "que",
+          "bois",
+          "de",
+          "je",
+          "ne"
+        ],
+        "answer": [
+          "Je ne bois que de l'eau."
+        ],
+        "en": "I only drink water.",
+        "note": "After ne ... que, the article de l' stays."
+      },
+      {
+        "prompt": "plus / tu / fumes / ne",
+        "options": [
+          "plus",
+          "tu",
+          "fumes",
+          "ne"
+        ],
+        "answer": [
+          "Tu ne fumes plus ?"
+        ],
+        "en": "Don't you smoke any more?",
+        "note": "Ne goes before the verb and plus after it."
+      },
+      {
+        "prompt": "impossible / rien / n'est",
+        "options": [
+          "impossible",
+          "rien",
+          "n'est"
+        ],
+        "answer": [
+          "Rien n'est impossible."
+        ],
+        "en": "Nothing is impossible.",
+        "note": "Rien as the subject comes first, followed by ne and the verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je ne vais pas jamais à la piscine.",
+        "answer": [
+          "Je ne vais jamais à la piscine."
+        ],
+        "en": "I never go to the swimming pool.",
+        "note": "Jamais replaces pas; the two are never used together."
+      },
+      {
+        "prompt": "Je n'ai vu rien.",
+        "answer": [
+          "Je n'ai rien vu."
+        ],
+        "en": "I didn't see anything.",
+        "note": "Rien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Je n'ai personne vu.",
+        "answer": [
+          "Je n'ai vu personne."
+        ],
+        "en": "I didn't see anybody.",
+        "note": "Personne goes after the participle, unlike rien and jamais."
+      },
+      {
+        "prompt": "Personne n'est pas venu à la fête.",
+        "answer": [
+          "Personne n'est venu à la fête."
+        ],
+        "en": "Nobody came to the party.",
+        "note": "With personne as the subject, keep ne but never add pas."
+      },
+      {
+        "prompt": "Il n'y a plus du café.",
+        "answer": [
+          "Il n'y a plus de café."
+        ],
+        "en": "There's no more coffee.",
+        "note": "After ne ... plus, du becomes de."
+      },
+      {
+        "prompt": "Rien marche dans cet appartement.",
+        "answer": [
+          "Rien ne marche dans cet appartement."
+        ],
+        "en": "Nothing works in this flat.",
+        "note": "Rien as the subject still needs ne before the verb."
+      },
+      {
+        "prompt": "Je ne mange que de légumes.",
+        "answer": [
+          "Je ne mange que des légumes."
+        ],
+        "en": "I only eat vegetables.",
+        "note": "Ne ... que is not really negative, so des does not change to de."
+      },
+      {
+        "prompt": "Elle a rien dit.",
+        "answer": [
+          "Elle n'a rien dit."
+        ],
+        "en": "She didn't say anything.",
+        "note": "In written French, rien needs ne before the verb."
+      },
+      {
+        "prompt": "Nous n'avons encore pas mangé.",
+        "answer": [
+          "Nous n'avons pas encore mangé."
+        ],
+        "en": "We haven't eaten yet.",
+        "note": "Not yet is pas encore, in that order."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I never drink coffee.",
+        "answer": [
+          "Je ne bois jamais de café."
+        ],
+        "note": "After ne ... jamais, du becomes de."
+      },
+      {
+        "prompt": "Nobody came.",
+        "answer": [
+          "Personne n'est venu."
+        ],
+        "note": "Personne as the subject takes ne and a singular verb, with no pas."
+      },
+      {
+        "prompt": "I didn't see anything.",
+        "answer": [
+          "Je n'ai rien vu."
+        ],
+        "note": "Rien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "We didn't meet anyone.",
+        "answer": [
+          "Nous n'avons rencontré personne.",
+          "On n'a rencontré personne."
+        ],
+        "note": "Personne goes after the participle."
+      },
+      {
+        "prompt": "She doesn't work here any more.",
+        "answer": [
+          "Elle ne travaille plus ici."
+        ],
+        "note": "Not any more is ne ... plus."
+      },
+      {
+        "prompt": "He has only one sister.",
+        "answer": [
+          "Il n'a qu'une sœur.",
+          "Il a seulement une sœur.",
+          "Il n'a qu'une seule sœur."
+        ],
+        "note": "Only is ne ... que, with que right before the thing it limits."
+      },
+      {
+        "prompt": "The bus hasn't arrived yet.",
+        "answer": [
+          "Le bus n'est pas encore arrivé.",
+          "L'autobus n'est pas encore arrivé."
+        ],
+        "note": "Pas encore goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "There's no more bread.",
+        "answer": [
+          "Il n'y a plus de pain."
+        ],
+        "note": "After ne ... plus, du becomes de."
+      },
+      {
+        "prompt": "Nothing works.",
+        "answer": [
+          "Rien ne marche.",
+          "Rien ne fonctionne."
+        ],
+        "note": "Rien as the subject takes ne before the verb, with no pas."
+      }
+    ]
+  }
+]

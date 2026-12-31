@@ -1,0 +1,460 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right connector or verb form.",
+    "items": [
+      {
+        "prompt": "Bien qu'il ___ tard, les enfants jouent encore dehors. (être)",
+        "answer": ["soit"],
+        "en": "Although it's late, the children are still playing outside.",
+        "note": "Bien que is always followed by the subjunctive."
+      },
+      {
+        "prompt": "Même si tu ___ raison, tu dois rester poli. (avoir)",
+        "answer": ["as"],
+        "en": "Even if you're right, you must stay polite.",
+        "note": "Même si is followed by the indicative, never the subjunctive."
+      },
+      {
+        "prompt": "___ la pluie, le match a eu lieu. (despite)",
+        "answer": ["Malgré"],
+        "en": "Despite the rain, the match went ahead.",
+        "note": "Before a noun, despite is expressed with malgré."
+      },
+      {
+        "prompt": "J'ai beau ___, je n'y arrive pas. (essayer)",
+        "answer": ["essayer"],
+        "en": "However hard I try, I can't do it.",
+        "note": "Avoir beau is followed by an infinitive."
+      },
+      {
+        "prompt": "Quoique ce livre ___ long, je le lis avec plaisir. (être)",
+        "answer": ["soit"],
+        "en": "Although this book is long, I'm enjoying reading it.",
+        "note": "Quoique means the same as bien que and also takes the subjunctive."
+      },
+      {
+        "prompt": "Il ___ beau crier, personne ne l'entend. (avoir)",
+        "answer": ["a"],
+        "en": "No matter how loud he shouts, nobody hears him.",
+        "note": "In avoir beau, only avoir is conjugated and beau never changes."
+      },
+      {
+        "prompt": "Mon frère adore le sport, ___ je préfère lire. (whereas)",
+        "answer": ["alors que", "tandis que"],
+        "en": "My brother loves sport, whereas I prefer reading.",
+        "note": "To contrast two facts in one sentence, use a connector meaning whereas followed by the indicative."
+      },
+      {
+        "prompt": "___ regarder la télé, tu devrais faire tes devoirs. (instead of)",
+        "answer": ["Au lieu de"],
+        "en": "Instead of watching TV, you should do your homework.",
+        "note": "Instead of + verb is a preposition followed by an infinitive."
+      },
+      {
+        "prompt": "Il a beaucoup révisé ; ___, il a raté son examen. (however)",
+        "answer": ["pourtant", "cependant", "toutefois", "néanmoins"],
+        "en": "He revised a lot; however, he failed his exam.",
+        "note": "An adverb of concession can start the second clause after a semicolon, followed by a comma."
+      },
+      {
+        "prompt": "Le restaurant était cher, mais on a bien mangé ___. (all the same)",
+        "answer": ["quand même"],
+        "en": "The restaurant was expensive, but we ate well all the same.",
+        "note": "The spoken adverb meaning all the same usually comes after the verb or at the end."
+      },
+      {
+        "prompt": "Le loyer est élevé ; ___, les transports sont bon marché. (on the other hand)",
+        "answer": ["en revanche", "par contre"],
+        "en": "The rent is high; on the other hand, transport is cheap.",
+        "note": "To set one fact against another, use a two-word adverb meaning on the other hand."
+      },
+      {
+        "prompt": "Bien que nous ___ partis tôt, nous sommes arrivés en retard. (être)",
+        "answer": ["soyons"],
+        "en": "Although we left early, we arrived late.",
+        "note": "For a finished action after bien que, use the past subjunctive: subjunctive auxiliary + participle."
+      },
+      {
+        "prompt": "Même si elle ne ___ pas, elle viendra à la réunion. (vouloir)",
+        "answer": ["veut"],
+        "en": "Even if she doesn't want to, she'll come to the meeting.",
+        "note": "Même si takes the indicative present for a real possibility."
+      },
+      {
+        "prompt": "Elle est sortie sans manteau ___ le froid. (despite)",
+        "answer": ["malgré"],
+        "en": "She went out without a coat despite the cold.",
+        "note": "A noun after despite needs malgré, not bien que."
+      },
+      {
+        "prompt": "Vous ___ beau protester, la décision est prise. (avoir)",
+        "answer": ["avez"],
+        "en": "However much you protest, the decision has been made.",
+        "note": "In avoir beau, avoir agrees with the subject and beau stays the same."
+      },
+      {
+        "prompt": "Quoiqu'il ___ beaucoup de travail, il prend le temps de nous aider. (avoir)",
+        "answer": ["ait"],
+        "en": "Although he has a lot of work, he takes the time to help us.",
+        "note": "Quoique takes the subjunctive, and avoir has an irregular subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the word or form that fits.",
+    "items": [
+      {
+        "prompt": "___ son âge, mon grand-père fait encore du vélo.",
+        "options": ["Malgré", "Bien que", "Même si"],
+        "answer": ["Malgré"],
+        "en": "Despite his age, my grandfather still goes cycling.",
+        "note": "A noun group needs a preposition; bien que and même si need a whole clause."
+      },
+      {
+        "prompt": "___ il soit malade, il est venu travailler.",
+        "options": ["Malgré", "Bien qu'", "Même s'"],
+        "answer": ["Bien qu'"],
+        "en": "Although he's ill, he came to work.",
+        "note": "A subjunctive verb after the connector points to bien que or quoique."
+      },
+      {
+        "prompt": "___ il pleut, on fera le pique-nique.",
+        "options": ["Même s'", "Bien qu'", "Malgré"],
+        "answer": ["Même s'"],
+        "en": "Even if it rains, we'll have the picnic.",
+        "note": "An indicative verb after the connector points to même si."
+      },
+      {
+        "prompt": "Elle a beau ___, elle ne maigrit pas.",
+        "options": ["faire du sport", "fait du sport", "fasse du sport"],
+        "answer": ["faire du sport"],
+        "en": "No matter how much exercise she does, she doesn't lose weight.",
+        "note": "Avoir beau is always followed by an infinitive."
+      },
+      {
+        "prompt": "Il est resté chez lui ___ venir à la fête.",
+        "options": ["au lieu de", "alors que", "malgré"],
+        "answer": ["au lieu de"],
+        "en": "He stayed at home instead of coming to the party.",
+        "note": "Before an infinitive, use a preposition meaning instead of."
+      },
+      {
+        "prompt": "Bien qu'elle ___ fatiguée, elle continue à courir.",
+        "options": ["est", "soit", "sera"],
+        "answer": ["soit"],
+        "en": "Although she's tired, she keeps running.",
+        "note": "Bien que always takes the subjunctive."
+      },
+      {
+        "prompt": "Même si tu ___ en retard, préviens-moi.",
+        "options": ["es", "sois", "seras"],
+        "answer": ["es"],
+        "en": "Even if you're late, let me know.",
+        "note": "Même si takes the indicative, never the subjunctive or the future."
+      },
+      {
+        "prompt": "Je n'aime pas beaucoup ce film. ___, les acteurs sont excellents.",
+        "options": ["Malgré", "Pourtant", "Bien que"],
+        "answer": ["Pourtant"],
+        "en": "I don't like this film much. Yet the actors are excellent.",
+        "note": "To start a new sentence, use an adverb; malgré and bien que cannot stand alone."
+      },
+      {
+        "prompt": "Il était épuisé, mais il est venu ___.",
+        "options": ["quand même", "malgré", "bien que"],
+        "answer": ["quand même"],
+        "en": "He was exhausted, but he came all the same.",
+        "note": "At the end of a clause, only an adverb fits; malgré and bien que must be followed by something."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the indicative or the subjunctive, depending on the connector.",
+    "items": [
+      {
+        "prompt": "Bien que nous (avoir) ___ peu de temps, nous visiterons le musée.",
+        "answer": ["ayons"],
+        "en": "Although we have little time, we'll visit the museum.",
+        "note": "Bien que takes the subjunctive, and avoir is irregular in the subjunctive."
+      },
+      {
+        "prompt": "Même si vous (partir) ___ maintenant, vous serez en retard.",
+        "answer": ["partez"],
+        "en": "Even if you leave now, you'll be late.",
+        "note": "Même si takes the indicative present."
+      },
+      {
+        "prompt": "Quoiqu'elle (faire) ___ des efforts, ses notes restent basses.",
+        "answer": ["fasse"],
+        "en": "Although she makes an effort, her marks stay low.",
+        "note": "Quoique takes the subjunctive, and faire is irregular in the subjunctive."
+      },
+      {
+        "prompt": "Mon père est calme, alors que ma mère (s'énerver) ___ facilement.",
+        "answer": ["s'énerve"],
+        "en": "My father is calm, whereas my mother gets annoyed easily.",
+        "note": "Alors que, meaning whereas, takes the indicative."
+      },
+      {
+        "prompt": "Bien qu'il (pouvoir) ___ venir, il préfère rester chez lui.",
+        "answer": ["puisse"],
+        "en": "Although he could come, he prefers to stay at home.",
+        "note": "Bien que takes the subjunctive, and pouvoir is irregular in the subjunctive."
+      },
+      {
+        "prompt": "Même s'ils (savoir) ___ la réponse, ils ne disent rien.",
+        "answer": ["savent"],
+        "en": "Even if they know the answer, they say nothing.",
+        "note": "Même si takes the indicative present."
+      },
+      {
+        "prompt": "Tu (avoir beau) ___ pleurer, tu n'auras pas de bonbons.",
+        "answer": ["as beau"],
+        "en": "However much you cry, you won't get any sweets.",
+        "note": "In avoir beau, avoir is conjugated with the subject and beau never changes."
+      },
+      {
+        "prompt": "Bien que je (comprendre) ___ ton point de vue, je ne suis pas d'accord.",
+        "answer": ["comprenne"],
+        "en": "Although I understand your point of view, I don't agree.",
+        "note": "Bien que takes the subjunctive; comprendre uses the stem of ils comprennent."
+      },
+      {
+        "prompt": "Je reste à la maison, tandis que mes amis (aller) ___ au concert.",
+        "answer": ["vont"],
+        "en": "I'm staying at home, while my friends are going to the concert.",
+        "note": "Tandis que, meaning while or whereas, takes the indicative."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence using the connector in brackets.",
+    "items": [
+      {
+        "prompt": "Il pleut, mais nous sortons. (bien que)",
+        "answer": ["Bien qu'il pleuve, nous sortons.", "Nous sortons bien qu'il pleuve."],
+        "en": "Although it's raining, we're going out.",
+        "note": "Bien que introduces the obstacle and puts its verb in the subjunctive."
+      },
+      {
+        "prompt": "Il fait froid, mais elle se baigne. (malgré)",
+        "answer": ["Malgré le froid, elle se baigne.", "Elle se baigne malgré le froid."],
+        "en": "Despite the cold, she goes swimming.",
+        "note": "Malgré needs a noun, so the clause becomes a noun group."
+      },
+      {
+        "prompt": "J'essaie, mais je n'y arrive pas. (avoir beau)",
+        "answer": ["J'ai beau essayer, je n'y arrive pas."],
+        "en": "However hard I try, I can't do it.",
+        "note": "Avoir beau + infinitive goes in the first clause, and the disappointing result follows."
+      },
+      {
+        "prompt": "Elle est riche, mais elle n'est pas heureuse. (bien que)",
+        "answer": ["Bien qu'elle soit riche, elle n'est pas heureuse.", "Elle n'est pas heureuse bien qu'elle soit riche."],
+        "en": "Although she's rich, she isn't happy.",
+        "note": "Bien que takes the subjunctive, and que elides before elle."
+      },
+      {
+        "prompt": "Il travaille beaucoup, mais il gagne peu. (avoir beau)",
+        "answer": ["Il a beau travailler beaucoup, il gagne peu."],
+        "en": "However hard he works, he earns little.",
+        "note": "Avoir is conjugated and the verb of effort becomes an infinitive after beau."
+      },
+      {
+        "prompt": "Il y a des grèves, mais le train part à l'heure. (malgré)",
+        "answer": ["Malgré les grèves, le train part à l'heure.", "Le train part à l'heure malgré les grèves."],
+        "en": "Despite the strikes, the train leaves on time.",
+        "note": "Malgré is followed directly by a noun group, with no verb."
+      },
+      {
+        "prompt": "Tu peux insister, je ne changerai pas d'avis. (même si)",
+        "answer": ["Même si tu insistes, je ne changerai pas d'avis.", "Je ne changerai pas d'avis même si tu insistes."],
+        "en": "Even if you insist, I won't change my mind.",
+        "note": "Même si takes the indicative present, even when the main clause is in the future."
+      },
+      {
+        "prompt": "Il a de la fièvre, mais il veut aller à l'école. (quoique)",
+        "answer": ["Quoiqu'il ait de la fièvre, il veut aller à l'école.", "Il veut aller à l'école quoiqu'il ait de la fièvre."],
+        "en": "Although he has a temperature, he wants to go to school.",
+        "note": "Quoique takes the subjunctive and elides before il."
+      },
+      {
+        "prompt": "Il regarde son téléphone ; il devrait écouter. (au lieu de)",
+        "answer": ["Au lieu d'écouter, il regarde son téléphone.", "Il regarde son téléphone au lieu d'écouter."],
+        "en": "Instead of listening, he's looking at his phone.",
+        "note": "Au lieu de takes an infinitive, and de elides before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Bien qu'il est malade, il va au bureau.",
+        "answer": ["Bien qu'il soit malade, il va au bureau."],
+        "en": "Although he's ill, he goes to the office.",
+        "note": "Bien que is always followed by the subjunctive."
+      },
+      {
+        "prompt": "Même s'il fasse beau, je reste ici.",
+        "answer": ["Même s'il fait beau, je reste ici."],
+        "en": "Even if the weather is nice, I'm staying here.",
+        "note": "Même si never takes the subjunctive."
+      },
+      {
+        "prompt": "Bien que la neige, l'avion a décollé.",
+        "answer": ["Malgré la neige, l'avion a décollé.", "En dépit de la neige, l'avion a décollé."],
+        "en": "Despite the snow, the plane took off.",
+        "note": "Bien que needs a clause; before a noun, use a preposition."
+      },
+      {
+        "prompt": "J'ai beau j'essaie, je n'y arrive pas.",
+        "answer": ["J'ai beau essayer, je n'y arrive pas."],
+        "en": "However hard I try, I can't do it.",
+        "note": "Avoir beau is followed by an infinitive, not a conjugated verb."
+      },
+      {
+        "prompt": "Au lieu de tu travailles, tu dors.",
+        "answer": ["Au lieu de travailler, tu dors."],
+        "en": "Instead of working, you're sleeping.",
+        "note": "Au lieu de takes an infinitive, never a subject and conjugated verb."
+      },
+      {
+        "prompt": "Quoiqu'elle a raison, personne ne l'écoute.",
+        "answer": ["Quoiqu'elle ait raison, personne ne l'écoute."],
+        "en": "Although she's right, nobody listens to her.",
+        "note": "Quoique takes the subjunctive, just like bien que."
+      },
+      {
+        "prompt": "Il fait beau ici, alors qu'il pleuve à Lille.",
+        "answer": ["Il fait beau ici, alors qu'il pleut à Lille."],
+        "en": "The weather's nice here, whereas it's raining in Lille.",
+        "note": "Alors que contrasts two real facts, so it takes the indicative."
+      },
+      {
+        "prompt": "Ils ont beaux essayer, ils échouent toujours.",
+        "answer": ["Ils ont beau essayer, ils échouent toujours."],
+        "en": "However hard they try, they always fail.",
+        "note": "In avoir beau, beau is invariable, whatever the subject."
+      },
+      {
+        "prompt": "Même si elle soit fatiguée, elle sortira ce soir.",
+        "answer": ["Même si elle est fatiguée, elle sortira ce soir."],
+        "en": "Even if she's tired, she'll go out tonight.",
+        "note": "Même si takes the indicative present."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "Although he is tired, he keeps working.",
+        "answer": [
+          "Bien qu'il soit fatigué, il continue à travailler.",
+          "Bien qu'il soit fatigué, il continue de travailler.",
+          "Quoiqu'il soit fatigué, il continue à travailler.",
+          "Quoiqu'il soit fatigué, il continue de travailler.",
+          "Il continue à travailler bien qu'il soit fatigué.",
+          "Il continue de travailler bien qu'il soit fatigué."
+        ],
+        "note": "Although is bien que or quoique, followed by the subjunctive."
+      },
+      {
+        "prompt": "Despite the rain, we went out.",
+        "answer": [
+          "Malgré la pluie, nous sommes sortis.",
+          "Malgré la pluie, nous sommes sorties.",
+          "Malgré la pluie, on est sortis.",
+          "Malgré la pluie, on est sorties.",
+          "Nous sommes sortis malgré la pluie.",
+          "Nous sommes sorties malgré la pluie.",
+          "On est sortis malgré la pluie.",
+          "On est sorties malgré la pluie."
+        ],
+        "note": "Despite + noun is malgré + noun, with no verb after it."
+      },
+      {
+        "prompt": "However hard I try, I can't do it.",
+        "answer": [
+          "J'ai beau essayer, je n'y arrive pas.",
+          "J'ai beau essayer, je n'arrive pas à le faire.",
+          "J'ai beau essayer, je ne peux pas le faire."
+        ],
+        "note": "However hard … is expressed with avoir beau + infinitive in the first clause."
+      },
+      {
+        "prompt": "Even if it rains, we will go.",
+        "answer": [
+          "Même s'il pleut, nous irons.",
+          "Même s'il pleut, on ira.",
+          "Même s'il pleut, nous y irons.",
+          "Même s'il pleut, on y ira.",
+          "Nous irons même s'il pleut.",
+          "On ira même s'il pleut.",
+          "Nous y irons même s'il pleut.",
+          "On y ira même s'il pleut."
+        ],
+        "note": "Même si takes the present indicative, even when the main clause is in the future."
+      },
+      {
+        "prompt": "Instead of complaining, help me.",
+        "answer": [
+          "Au lieu de te plaindre, aide-moi.",
+          "Au lieu de vous plaindre, aidez-moi.",
+          "Au lieu de râler, aide-moi.",
+          "Au lieu de râler, aidez-moi."
+        ],
+        "note": "Instead of + -ing is au lieu de + infinitive, with the reflexive pronoun matching the person."
+      },
+      {
+        "prompt": "She likes the city, whereas he prefers the countryside.",
+        "answer": [
+          "Elle aime la ville, alors qu'il préfère la campagne.",
+          "Elle aime la ville, tandis qu'il préfère la campagne.",
+          "Elle aime la ville, alors que lui préfère la campagne.",
+          "Elle aime la ville, tandis que lui préfère la campagne.",
+          "Elle aime la ville alors qu'il préfère la campagne.",
+          "Elle aime la ville tandis qu'il préfère la campagne."
+        ],
+        "note": "Whereas is alors que or tandis que, followed by the indicative."
+      },
+      {
+        "prompt": "The hotel was expensive; on the other hand, the room was huge.",
+        "answer": [
+          "L'hôtel était cher ; en revanche, la chambre était immense.",
+          "L'hôtel était cher ; par contre, la chambre était immense.",
+          "L'hôtel était cher ; en revanche, la chambre était énorme.",
+          "L'hôtel était cher ; par contre, la chambre était énorme.",
+          "L'hôtel était cher, en revanche la chambre était immense.",
+          "L'hôtel était cher, par contre la chambre était immense.",
+          "L'hôtel était cher. En revanche, la chambre était immense.",
+          "L'hôtel était cher. Par contre, la chambre était immense."
+        ],
+        "note": "On the other hand is en revanche, or par contre in more informal French."
+      },
+      {
+        "prompt": "He's ill, but he came all the same.",
+        "answer": [
+          "Il est malade, mais il est venu quand même.",
+          "Il est malade mais il est venu quand même.",
+          "Il est malade, mais il est quand même venu.",
+          "Il est malade mais il est quand même venu."
+        ],
+        "note": "All the same is quand même, placed after the verb or at the end."
+      }
+    ]
+  }
+]

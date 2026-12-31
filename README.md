@@ -1,8 +1,20 @@
 # Carnet — learn French, one short session a day
 
-A local web app for learning French from zero, built in phases. Phase 1 covers **A1–A2**: 1,545 curated words and phrases, 30 grammar lessons with graded, textbook-style exercises, 12 minimal-pair sound sets and 20 graded readings. Optional imported vocabulary adds about B1–B2, and an optional [reading library](#reading-library) adds about 1,600 texts from free sources (about 1,900 with a free StoryWeaver account), plus stories the tutor writes for you.
+Carnet is a local-first French study app. It combines guided daily practice for beginners with a grammar reference and exercises that go all the way to C2. Start a session to see what to learn next, or jump straight into a lesson, a reading or a conversation.
 
-It runs on your own computer: you start it from a terminal and use it in the browser at <http://localhost:3000>. Your progress is saved in your local PostgreSQL database. A local LLM (Qwen) helps with a few things, but the app works fully without it.
+## What you can do
+
+- **Build and retain vocabulary.** Learn 1,545 curated A1–A2 words and phrases, then review them in both directions with FSRS spaced repetition. Follow your progress with mastery bars and placement checks.
+- **Practise grammar from A1 to C2.** Work through 112 lessons with graded exercises, see where your answers went wrong, retry missed items and revisit them in daily reviews.
+- **Train your ear and practise speaking.** Work through 12 minimal-pair sets, listen at normal or reduced speed, and record yourself shadowing a French sentence so you can compare your delivery.
+- **Read at your level.** Start with 20 graded readings or import a larger library that ranks texts by how much of the vocabulary you already know. Look up words in context, answer comprehension questions and turn useful lookups into review cards.
+- **Get optional tutor help.** An OpenAI-compatible model can assess free-form answers, explain mistakes, generate extra practice and run role-play conversations. Core lessons, reviews and progress tracking work without it.
+
+## Shaped by real learner feedback
+
+Carnet has been used by real learners, and their feedback has shaped the app. Review hints were revised to give learners a second chance without revealing the answer. Grammar exercises gained a way to retry just the items they missed, and readers can highlight a phrase to hear it or look up its meaning in context. The feedback button on every screen lets learners leave a note tied to the exercise, card or reading they were using.
+
+The app runs in your browser at <http://localhost:3000> and stores your progress in your local PostgreSQL database.
 
 ---
 
@@ -26,7 +38,7 @@ npm start          # every time you study
 
 Then open **<http://localhost:3000>**. Leave the terminal window open while you study. Press `Ctrl+C` in it to stop the app. The app only accepts connections from this computer (it listens on `127.0.0.1`; `HOST` in `.env` changes that).
 
-On the first `npm start`, the app creates the `french_app` database, sets up its tables and loads the A1–A2 content. Later starts just reuse it, and your progress is kept.
+On the first `npm start`, the app creates the `french_app` database, sets up its tables and loads the curated course content. Later starts reuse it and keep your progress.
 
 After updating the app, run `npm run seed` once to load its new content: startup only fills an empty database or a missing exercise set.
 
@@ -74,7 +86,7 @@ Press **Start session** (or Enter) on the *Today* screen. The session runs these
 
 ### Lessons and exercises
 
-The **Lessons** page (`#/lessons`) lists the 30 grammar lessons, each with its progress, e.g. *4/6 exercises* (exercises you have finished at least once). Under each lesson's text come **5–6 exercises**, from easy to hard, like a school textbook's: *Exercice 1 · ★ · Fill in the blank* up to ★★★. The seven types are fill in the blank, multiple choice, conjugate, transform, spot and fix the mistake, put the words in order (tap the word tiles in order; tap a placed tile to take it back) and translate into French. Each item shows its English when that doesn't give the answer away.
+The **Lessons** page (`#/lessons`) lists 112 grammar and language-rule lessons from A1 to C2, grouped by level and in teaching order within each level (buttons at the top jump to a level). Lessons tied to a vocabulary unit show the unit, and the session brings those in on their own; the rest you open from this page. Each lesson shows its progress, e.g. *4/6 exercises* (exercises you have finished at least once). Under each lesson's text come **5–6 exercises**, from easy to hard, like a school textbook's: *Exercice 1 · ★ · Fill in the blank* up to ★★★. The seven types are fill in the blank, multiple choice, conjugate, transform, spot and fix the mistake, put the words in order (tap the word tiles in order; tap a placed tile to take it back) and translate into French. Each item shows its English when that doesn't give the answer away. Once you scroll down a lesson or the list, a **↑** button at the bottom left takes you back to the top.
 
 - **Check** marks the whole exercise at once and gives a score such as *6/8*; each exercise shows your last and best scores. In a typed answer, `Enter` moves to the next item and, on the last one, checks. Accents count: *mange* and *mangé* are different words in grammar. A wrong typed answer shows what you wrote with the mistakes marked, then the answer and the rule in one sentence; a wrong multiple-choice or word-order item shows the answer and the rule. A sentence answer that matches none of the accepted ones goes to the tutor; if the tutor is offline, you see the answer and mark yourself with **I was right** / **I was wrong**.
 - **Retry wrong ones** clears only the wrong items so you can try them again. It is for practice: your score stays. **Start again** clears the whole exercise, and its next Check counts as a new score.
@@ -102,7 +114,7 @@ Stretch is the default, and the app remembers your choice. Within a band, the te
 - **Write me a story** (with an optional topic): the tutor writes a new story for the band you picked. It builds the story on your known words and repeats 5–8 of your next new words. It can take a few minutes. If the story misses the band, it is kept anyway and listed under the band it reached. A short notice says so when the story opens, e.g. "Came out as Hard (88%)".
 - **Read an adapted version**: on a text more than one band harder than yours, this button appears under the title. The tutor rewrites the text for your band by elaborating: it explains and splits rather than cuts. For a long text only the opening (up to 400 words) is adapted, and the title gets "(début)". **Show original** goes back to the source.
 
-**While you read.** Tap a word, or highlight a phrase (up to 25 words), to see what it means *in that sentence*. The popup also shows the course's meanings when the course has the word, a 🔊 button, and **EN** for the whole sentence in English. Underlined words are new to you. Storybooks Canada stories have the native recording, with a speed control. Each text's credits (authors, source, licence) are under its title.
+**While you read.** Tap a word, or highlight a phrase (up to 25 words) and press **🌐 Translate**, to see what it means *in that sentence*. The popup also shows the course's meanings when the course has the word, a 🔊 button, and **EN** for the whole sentence in English. Underlined words are new to you. Storybooks Canada stories have the native recording, with a speed control. Each text's credits (authors, source, licence) are under its title.
 
 **After "I've read it".**
 
@@ -174,7 +186,7 @@ The app checks both servers and uses the first one that answers; Settings shows 
 
 ## 5. Audio
 
-Every French word, example and reading sentence can be played with 🔊. **Slow** plays it at 0.75× (adjustable in *Settings*). The app uses the browser's French voices and rotates between them, so your ear meets several speakers. Where Tatoeba has a native speaker's recording of a word or example, that recording plays instead.
+Every French word, example and reading sentence can be played with 🔊. Highlight any French text and a **🔊 Listen | 🌐 Translate** pill appears under it: Listen reads it aloud, Translate shows its English (from the tutor; in a reading, its meaning in the sentence). A single noun or adjective also shows its gender, e.g. *Feminine noun*. Genders come from Lexique (`data/Lexique383.tsv`, loaded into the database on the first start after it is downloaded), so they show even when the tutor is offline; then a course word's English is shown too. **Slow** plays it at 0.75× (adjustable in *Settings*). The app uses the browser's French voices and rotates between them, so your ear meets several speakers. Where Tatoeba has a native speaker's recording of a word or example, that recording plays instead.
 
 **Install a French voice on Windows:** go to **Settings → Time & language → Speech → Add voices → Français (France)**. Then restart the browser. The app's *Settings* page lists the voices it found and lets you star your favourites. The **Microsoft Edge "Natural" voices** (e.g. *Microsoft Denise Online (Natural)*) sound best and are available in Edge. Chrome offers *Google français*.
 
@@ -310,4 +322,4 @@ If one of them misbehaves, leave a 💬 note on that screen.
   - **StoryWeaver** (Pratham Books), [storyweaver.org.in](https://storyweaver.org.in/): story texts licensed **CC BY 4.0**. Its read-along audio (CC BY-NC-ND) is not used.
   - **Vikidia**, [fr.vikidia.org](https://fr.vikidia.org/), read from the [Kiwix](https://download.kiwix.org/zim/vikidia/) offline copy: licensed **CC BY-SA 3.0**.
   - **Wikisource**, [fr.wikisource.org](https://fr.wikisource.org/): the classics are in the **public domain**.
-- Downloaded datasets stay in `data/`, which is not committed to git. The curated A1–A2 content is in `seed/`.
+- Downloaded datasets stay in `data/`, which is not committed to git. The curated course content is in `seed/`.

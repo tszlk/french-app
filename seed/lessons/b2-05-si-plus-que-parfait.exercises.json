@@ -1,0 +1,615 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each si sentence with the verb in the tense it needs.",
+    "items": [
+      {
+        "prompt": "Si j'___, je serais venu. (savoir)",
+        "answer": [
+          "avais su"
+        ],
+        "en": "If I had known, I would have come.",
+        "note": "An unreal past condition takes si + plus-que-parfait (imparfait of avoir or être + participle)."
+      },
+      {
+        "prompt": "Si tu m'avais appelé, je ___ te chercher. (venir)",
+        "answer": [
+          "serais venu",
+          "serais venue"
+        ],
+        "en": "If you had called me, I would have come to fetch you.",
+        "note": "After si + plus-que-parfait, the past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Si nous ___ plus tôt, nous n'aurions pas raté le train. (partir)",
+        "answer": [
+          "étions partis",
+          "étions parties"
+        ],
+        "en": "If we had left earlier, we wouldn't have missed the train.",
+        "note": "Partir takes être, so its plus-que-parfait uses the imparfait of être."
+      },
+      {
+        "prompt": "S'il avait fait beau hier, nous ___ à la plage. (aller)",
+        "answer": [
+          "serions allés",
+          "serions allées"
+        ],
+        "en": "If the weather had been nice yesterday, we would have gone to the beach.",
+        "note": "The past result takes the conditionnel passé; aller takes être."
+      },
+      {
+        "prompt": "Si elle ___ ses clés, elle aurait pu entrer. (prendre)",
+        "answer": [
+          "avait pris"
+        ],
+        "en": "If she had taken her keys, she could have got in.",
+        "note": "With a conditionnel passé in the result, the si clause takes the plus-que-parfait."
+      },
+      {
+        "prompt": "Si vous aviez lu le contrat, vous ___ ce problème. (éviter)",
+        "answer": [
+          "auriez évité"
+        ],
+        "en": "If you had read the contract, you would have avoided this problem.",
+        "note": "After si + plus-que-parfait, the past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Si j'avais pris le train, je ___ déjà à Paris maintenant. (être)",
+        "answer": [
+          "serais"
+        ],
+        "en": "If I had taken the train, I would already be in Paris now.",
+        "note": "A past condition with a present result takes the conditionnel présent."
+      },
+      {
+        "prompt": "Si tu avais dormi davantage, tu ne ___ pas fatigué aujourd'hui. (être)",
+        "answer": [
+          "serais"
+        ],
+        "en": "If you had slept more, you wouldn't be tired today.",
+        "note": "A result about today takes the conditionnel présent, even after a past condition."
+      },
+      {
+        "prompt": "Si elle parlait anglais, elle ___ le poste la semaine dernière. (obtenir)",
+        "answer": [
+          "aurait obtenu"
+        ],
+        "en": "If she spoke English, she would have got the job last week.",
+        "note": "A permanent condition (si + imparfait) can have a past result in the conditionnel passé."
+      },
+      {
+        "prompt": "Si les enfants ___ leurs devoirs, ils pourraient aller jouer maintenant. (finir)",
+        "answer": [
+          "avaient fini"
+        ],
+        "en": "If the children had finished their homework, they could go and play now.",
+        "note": "A past condition takes the plus-que-parfait, even when the result is about now."
+      },
+      {
+        "prompt": "S'il n'___ pas autant mangé, il n'aurait pas mal au ventre. (avoir)",
+        "answer": [
+          "avait"
+        ],
+        "en": "If he hadn't eaten so much, he wouldn't have a stomach ache.",
+        "note": "The plus-que-parfait uses the imparfait of avoir + participle."
+      },
+      {
+        "prompt": "Si tu ___ attention, tu ne te serais pas coupé. (faire)",
+        "answer": [
+          "avais fait"
+        ],
+        "en": "If you had paid attention, you wouldn't have cut yourself.",
+        "note": "An unreal past condition takes the plus-que-parfait."
+      },
+      {
+        "prompt": "Nous aurions gagné le match si notre meilleur joueur ___. (venir)",
+        "answer": [
+          "était venu"
+        ],
+        "en": "We would have won the match if our best player had come.",
+        "note": "The si clause takes the plus-que-parfait even when it comes second."
+      },
+      {
+        "prompt": "Si j'avais eu ton numéro, je t'___. (appeler)",
+        "answer": [
+          "aurais appelé"
+        ],
+        "en": "If I had had your number, I would have called you.",
+        "note": "After si + plus-que-parfait, the past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "S'il pleut demain, nous ___ à la maison. (rester)",
+        "answer": [
+          "resterons",
+          "restons"
+        ],
+        "en": "If it rains tomorrow, we'll stay at home.",
+        "note": "A real possibility takes si + présent, with the future or present in the result."
+      },
+      {
+        "prompt": "Si j'avais plus de temps en ce moment, je ___ plus souvent. (sortir)",
+        "answer": [
+          "sortirais"
+        ],
+        "en": "If I had more time at the moment, I would go out more often.",
+        "note": "An unreal present condition takes si + imparfait and the conditionnel présent."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Si j'___ su, je ne serais pas venu.",
+        "options": [
+          "aurais",
+          "avais"
+        ],
+        "answer": [
+          "avais"
+        ],
+        "en": "If I had known, I wouldn't have come.",
+        "note": "Never use the conditional after si: use the imparfait of avoir."
+      },
+      {
+        "prompt": "Si tu étais venu, tu ___ bien amusé.",
+        "options": [
+          "te serais",
+          "t'aurais",
+          "t'étais"
+        ],
+        "answer": [
+          "te serais"
+        ],
+        "en": "If you had come, you would have had a great time.",
+        "note": "The past result takes the conditionnel passé; pronominal verbs take être."
+      },
+      {
+        "prompt": "Si nous avions pris un taxi, nous ___ déjà arrivés.",
+        "options": [
+          "serions",
+          "étions",
+          "serons"
+        ],
+        "answer": [
+          "serions"
+        ],
+        "en": "If we had taken a taxi, we would already have arrived.",
+        "note": "The result takes the conditional of être + participle."
+      },
+      {
+        "prompt": "Si tu m'avais écouté, tu ne ___ pas dans cette situation aujourd'hui.",
+        "options": [
+          "serais",
+          "aurais été",
+          "étais"
+        ],
+        "answer": [
+          "serais"
+        ],
+        "en": "If you had listened to me, you wouldn't be in this situation today.",
+        "note": "A past condition with a present result takes the conditionnel présent."
+      },
+      {
+        "prompt": "Si Paul était moins timide, il ___ à Julie à la fête hier soir.",
+        "options": [
+          "aurait parlé",
+          "parlerait",
+          "avait parlé"
+        ],
+        "answer": [
+          "aurait parlé"
+        ],
+        "en": "If Paul were less shy, he would have spoken to Julie at the party last night.",
+        "note": "A permanent condition with a past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Si vous ___ réservé, vous auriez eu une table.",
+        "options": [
+          "auriez",
+          "aviez",
+          "avez"
+        ],
+        "answer": [
+          "aviez"
+        ],
+        "en": "If you had booked, you would have had a table.",
+        "note": "The si clause takes the plus-que-parfait: imparfait of avoir + participle."
+      },
+      {
+        "prompt": "S'il fait beau demain, nous ___ un pique-nique.",
+        "options": [
+          "ferions",
+          "ferons",
+          "aurions fait"
+        ],
+        "answer": [
+          "ferons"
+        ],
+        "en": "If it's nice tomorrow, we'll have a picnic.",
+        "note": "A real possibility takes si + présent and the future."
+      },
+      {
+        "prompt": "Si j'avais de l'argent, je ___ un nouveau téléphone.",
+        "options": [
+          "m'achèterais",
+          "m'achèterai",
+          "m'achetais"
+        ],
+        "answer": [
+          "m'achèterais"
+        ],
+        "en": "If I had money, I would buy myself a new phone.",
+        "note": "Si + imparfait takes the conditionnel présent in the result."
+      },
+      {
+        "prompt": "Je t'aurais aidé si tu me l'___ demandé.",
+        "options": [
+          "avais",
+          "aurais",
+          "as"
+        ],
+        "answer": [
+          "avais"
+        ],
+        "en": "I would have helped you if you had asked me.",
+        "note": "The si clause takes the plus-que-parfait, even after the main clause."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the tense the si sentence needs.",
+    "items": [
+      {
+        "prompt": "Si vous (venir) ___ hier, vous auriez rencontré mon frère.",
+        "answer": [
+          "étiez venus",
+          "étiez venu",
+          "étiez venue",
+          "étiez venues"
+        ],
+        "en": "If you had come yesterday, you would have met my brother.",
+        "note": "An unreal past condition takes the plus-que-parfait; venir takes être."
+      },
+      {
+        "prompt": "Si j'avais gagné au loto, je (faire) ___ le tour du monde l'année dernière.",
+        "answer": [
+          "aurais fait"
+        ],
+        "en": "If I had won the lottery, I would have gone round the world last year.",
+        "note": "A past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Si tu avais mis ton réveil, tu (arriver) ___ à l'heure ce matin.",
+        "answer": [
+          "serais arrivé",
+          "serais arrivée"
+        ],
+        "en": "If you had set your alarm, you would have arrived on time this morning.",
+        "note": "A past result takes the conditionnel passé; arriver takes être."
+      },
+      {
+        "prompt": "Si elle avait pris son parapluie, elle (ne pas / être) ___ trempée maintenant.",
+        "answer": [
+          "ne serait pas"
+        ],
+        "en": "If she had taken her umbrella, she wouldn't be soaked now.",
+        "note": "A result about now takes the conditionnel présent."
+      },
+      {
+        "prompt": "Si j'étais plus organisé, j'(finir) ___ ce projet la semaine dernière.",
+        "answer": [
+          "aurais fini"
+        ],
+        "en": "If I were more organised, I would have finished this project last week.",
+        "note": "A permanent condition with a past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "Si nous (partir) ___ à six heures, nous serions déjà arrivés.",
+        "answer": [
+          "étions partis",
+          "étions parties"
+        ],
+        "en": "If we had left at six, we would already have arrived.",
+        "note": "A past condition takes the plus-que-parfait; partir takes être."
+      },
+      {
+        "prompt": "Si le bus (ne pas / tomber) ___ en panne, nous serions arrivés à l'heure.",
+        "answer": [
+          "n'était pas tombé"
+        ],
+        "en": "If the bus hadn't broken down, we would have arrived on time.",
+        "note": "Ne ... pas goes round the auxiliary of the plus-que-parfait."
+      },
+      {
+        "prompt": "Si tu me l'avais demandé hier, je te (prêter) ___ ma voiture.",
+        "answer": [
+          "aurais prêté"
+        ],
+        "en": "If you had asked me yesterday, I would have lent you my car.",
+        "note": "After si + plus-que-parfait, the past result takes the conditionnel passé."
+      },
+      {
+        "prompt": "S'il fait beau ce week-end, on (aller) ___ à la montagne.",
+        "answer": [
+          "ira",
+          "va"
+        ],
+        "en": "If it's nice this weekend, we'll go to the mountains.",
+        "note": "A real possibility takes si + présent and the future (or present) in the result."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Move each sentence into the past: si + plus-que-parfait, then the conditionnel passé.",
+    "items": [
+      {
+        "prompt": "Si j'avais le temps, je viendrais.",
+        "answer": [
+          "Si j'avais eu le temps, je serais venu.",
+          "Si j'avais eu le temps, je serais venue."
+        ],
+        "en": "If I had had the time, I would have come.",
+        "note": "Imparfait becomes plus-que-parfait; conditionnel présent becomes conditionnel passé."
+      },
+      {
+        "prompt": "S'il faisait beau, nous sortirions.",
+        "answer": [
+          "S'il avait fait beau, nous serions sortis.",
+          "S'il avait fait beau, nous serions sorties."
+        ],
+        "en": "If the weather had been nice, we would have gone out.",
+        "note": "Sortir takes être in the conditionnel passé."
+      },
+      {
+        "prompt": "Si tu travaillais plus, tu réussirais.",
+        "answer": [
+          "Si tu avais travaillé plus, tu aurais réussi.",
+          "Si tu avais plus travaillé, tu aurais réussi."
+        ],
+        "en": "If you had worked more, you would have succeeded.",
+        "note": "Both halves use avoir as the auxiliary here."
+      },
+      {
+        "prompt": "Si elle me téléphonait, je lui répondrais.",
+        "answer": [
+          "Si elle m'avait téléphoné, je lui aurais répondu."
+        ],
+        "en": "If she had phoned me, I would have answered her.",
+        "note": "Me becomes m' before the auxiliary avait."
+      },
+      {
+        "prompt": "Si vous preniez le métro, vous arriveriez à l'heure.",
+        "answer": [
+          "Si vous aviez pris le métro, vous seriez arrivés à l'heure.",
+          "Si vous aviez pris le métro, vous seriez arrivé à l'heure.",
+          "Si vous aviez pris le métro, vous seriez arrivée à l'heure.",
+          "Si vous aviez pris le métro, vous seriez arrivées à l'heure."
+        ],
+        "en": "If you had taken the metro, you would have arrived on time.",
+        "note": "Arriver takes être in the conditionnel passé."
+      },
+      {
+        "prompt": "S'ils savaient la vérité, ils seraient en colère.",
+        "answer": [
+          "S'ils avaient su la vérité, ils auraient été en colère."
+        ],
+        "en": "If they had known the truth, they would have been angry.",
+        "note": "Être takes avoir as its auxiliary: aurait été."
+      },
+      {
+        "prompt": "Si je ne me levais pas si tard, je ne raterais pas le bus.",
+        "answer": [
+          "Si je ne m'étais pas levé si tard, je n'aurais pas raté le bus.",
+          "Si je ne m'étais pas levée si tard, je n'aurais pas raté le bus."
+        ],
+        "en": "If I hadn't got up so late, I wouldn't have missed the bus.",
+        "note": "Pronominal verbs take être; ne ... pas goes round the auxiliary."
+      },
+      {
+        "prompt": "Si nous avions une voiture, nous irions à la mer.",
+        "answer": [
+          "Si nous avions eu une voiture, nous serions allés à la mer.",
+          "Si nous avions eu une voiture, nous serions allées à la mer."
+        ],
+        "en": "If we had had a car, we would have gone to the seaside.",
+        "note": "Avoir becomes avions eu; aller takes être."
+      },
+      {
+        "prompt": "Si tu mettais un manteau, tu n'aurais pas froid.",
+        "answer": [
+          "Si tu avais mis un manteau, tu n'aurais pas eu froid."
+        ],
+        "en": "If you had put on a coat, you wouldn't have been cold.",
+        "note": "Avoir froid becomes aurais eu froid."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Si j'aurais su, je serais venu.",
+        "answer": [
+          "Si j'avais su, je serais venu."
+        ],
+        "en": "If I had known, I would have come.",
+        "note": "Never use the conditional after si."
+      },
+      {
+        "prompt": "Si tu m'avais prévenu, je serai venu.",
+        "answer": [
+          "Si tu m'avais prévenu, je serais venu."
+        ],
+        "en": "If you had warned me, I would have come.",
+        "note": "The result needs the conditional (-ais), not the future (-ai)."
+      },
+      {
+        "prompt": "Si nous avions su, nous aurions venus.",
+        "answer": [
+          "Si nous avions su, nous serions venus."
+        ],
+        "en": "If we had known, we would have come.",
+        "note": "Venir takes être."
+      },
+      {
+        "prompt": "Si il avait pris le train, il serait arrivé plus tôt.",
+        "answer": [
+          "S'il avait pris le train, il serait arrivé plus tôt."
+        ],
+        "en": "If he had taken the train, he would have arrived earlier.",
+        "note": "Si + il always becomes s'il."
+      },
+      {
+        "prompt": "Si elle aurait étudié, elle aurait réussi.",
+        "answer": [
+          "Si elle avait étudié, elle aurait réussi."
+        ],
+        "en": "If she had studied, she would have passed.",
+        "note": "The si clause takes the plus-que-parfait, never the conditional."
+      },
+      {
+        "prompt": "Si tu m'écoutais hier, tu n'aurais pas fait cette erreur.",
+        "answer": [
+          "Si tu m'avais écouté hier, tu n'aurais pas fait cette erreur.",
+          "Si tu m'avais écoutée hier, tu n'aurais pas fait cette erreur."
+        ],
+        "en": "If you had listened to me yesterday, you wouldn't have made this mistake.",
+        "note": "A condition about yesterday needs the plus-que-parfait."
+      },
+      {
+        "prompt": "S'il pleuvra demain, nous resterons à la maison.",
+        "answer": [
+          "S'il pleut demain, nous resterons à la maison."
+        ],
+        "en": "If it rains tomorrow, we'll stay at home.",
+        "note": "Never use the future after si: use the present."
+      },
+      {
+        "prompt": "Si vous seriez venus, vous vous seriez amusés.",
+        "answer": [
+          "Si vous étiez venus, vous vous seriez amusés."
+        ],
+        "en": "If you had come, you would have enjoyed yourselves.",
+        "note": "The si clause takes the imparfait of être + participle."
+      },
+      {
+        "prompt": "Si mes amis étaient arrivés à temps, ils auraient vus le début.",
+        "answer": [
+          "Si mes amis étaient arrivés à temps, ils auraient vu le début."
+        ],
+        "en": "If my friends had arrived in time, they would have seen the beginning.",
+        "note": "With avoir, the participle does not agree with the subject."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "If I had known, I would have come.",
+        "answer": [
+          "Si j'avais su, je serais venu.",
+          "Si j'avais su, je serais venue.",
+          "Je serais venu si j'avais su.",
+          "Je serais venue si j'avais su."
+        ],
+        "note": "Si + plus-que-parfait, then the conditionnel passé."
+      },
+      {
+        "prompt": "If it had rained, we would have stayed at home.",
+        "answer": [
+          "S'il avait plu, nous serions restés à la maison.",
+          "S'il avait plu, nous serions restés chez nous.",
+          "S'il avait plu, nous serions restées à la maison.",
+          "S'il avait plu, nous serions restées chez nous.",
+          "S'il avait plu, on serait restés à la maison.",
+          "S'il avait plu, on serait restés chez nous.",
+          "S'il avait plu, on serait restées à la maison.",
+          "S'il avait plu, on serait restées chez nous.",
+          "S'il avait plu, on serait resté à la maison.",
+          "S'il avait plu, on serait resté chez nous."
+        ],
+        "note": "Si + plus-que-parfait, then the conditionnel passé; rester takes être."
+      },
+      {
+        "prompt": "If I had taken the train, I would already be there.",
+        "answer": [
+          "Si j'avais pris le train, je serais déjà là.",
+          "Si j'avais pris le train, je serais déjà arrivé.",
+          "Si j'avais pris le train, je serais déjà arrivée."
+        ],
+        "note": "A past condition with a present result: si + plus-que-parfait, then the conditionnel présent."
+      },
+      {
+        "prompt": "If she had studied, she would have passed her exam.",
+        "answer": [
+          "Si elle avait étudié, elle aurait réussi son examen.",
+          "Si elle avait étudié, elle aurait réussi à son examen.",
+          "Si elle avait travaillé, elle aurait réussi son examen.",
+          "Si elle avait travaillé, elle aurait réussi à son examen.",
+          "Si elle avait révisé, elle aurait réussi son examen.",
+          "Si elle avait révisé, elle aurait réussi à son examen."
+        ],
+        "note": "Si + plus-que-parfait, then the conditionnel passé."
+      },
+      {
+        "prompt": "We would have won if he had played.",
+        "answer": [
+          "Nous aurions gagné s'il avait joué.",
+          "On aurait gagné s'il avait joué.",
+          "S'il avait joué, nous aurions gagné.",
+          "S'il avait joué, on aurait gagné."
+        ],
+        "note": "The si clause takes the plus-que-parfait wherever it comes in the sentence."
+      },
+      {
+        "prompt": "If he were more patient, he would have understood.",
+        "answer": [
+          "S'il était plus patient, il aurait compris."
+        ],
+        "note": "A permanent condition (si + imparfait) with a past result in the conditionnel passé."
+      },
+      {
+        "prompt": "If they had left earlier, they wouldn't have missed the plane.",
+        "answer": [
+          "S'ils étaient partis plus tôt, ils n'auraient pas raté l'avion.",
+          "S'ils étaient partis plus tôt, ils n'auraient pas manqué l'avion.",
+          "Si elles étaient parties plus tôt, elles n'auraient pas raté l'avion.",
+          "Si elles étaient parties plus tôt, elles n'auraient pas manqué l'avion."
+        ],
+        "note": "Si + plus-que-parfait, then the conditionnel passé with ne ... pas round the auxiliary."
+      },
+      {
+        "prompt": "If you had listened to me, you wouldn't be tired now.",
+        "answer": [
+          "Si tu m'avais écouté, tu ne serais pas fatigué maintenant.",
+          "Si tu m'avais écouté, tu ne serais pas fatiguée maintenant.",
+          "Si tu m'avais écoutée, tu ne serais pas fatigué maintenant.",
+          "Si tu m'avais écoutée, tu ne serais pas fatiguée maintenant.",
+          "Si vous m'aviez écouté, vous ne seriez pas fatigué maintenant.",
+          "Si vous m'aviez écouté, vous ne seriez pas fatiguée maintenant.",
+          "Si vous m'aviez écouté, vous ne seriez pas fatigués maintenant.",
+          "Si vous m'aviez écouté, vous ne seriez pas fatiguées maintenant.",
+          "Si vous m'aviez écoutée, vous ne seriez pas fatigué maintenant.",
+          "Si vous m'aviez écoutée, vous ne seriez pas fatiguée maintenant.",
+          "Si vous m'aviez écoutée, vous ne seriez pas fatigués maintenant.",
+          "Si vous m'aviez écoutée, vous ne seriez pas fatiguées maintenant."
+        ],
+        "note": "A past condition with a present result: si + plus-que-parfait, then the conditionnel présent."
+      }
+    ]
+  }
+]

@@ -1,0 +1,634 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the adverb made from the adjective in brackets.",
+    "items": [
+      {
+        "prompt": "Le vieux monsieur marche ___ dans la rue. (lent)",
+        "answer": [
+          "lentement"
+        ],
+        "en": "The old man walks slowly in the street.",
+        "note": "Most adverbs are the feminine adjective + -ment."
+      },
+      {
+        "prompt": "Tu as ___ raison ! (vrai)",
+        "answer": [
+          "vraiment"
+        ],
+        "en": "You're really right!",
+        "note": "When the masculine adjective ends in a vowel, add -ment to the masculine."
+      },
+      {
+        "prompt": "Elle répond ___ au professeur. (poli)",
+        "answer": [
+          "poliment"
+        ],
+        "en": "She answers the teacher politely.",
+        "note": "An adjective ending in -i adds -ment to the masculine form."
+      },
+      {
+        "prompt": "___, il ne pleut pas aujourd'hui. (heureux)",
+        "answer": [
+          "Heureusement"
+        ],
+        "en": "Luckily, it isn't raining today.",
+        "note": "Adjectives in -eux use the feminine -euse + -ment."
+      },
+      {
+        "prompt": "Parle ___, le bébé dort. (doux)",
+        "answer": [
+          "doucement"
+        ],
+        "en": "Speak quietly, the baby is sleeping.",
+        "note": "Take the irregular feminine of doux, then add -ment."
+      },
+      {
+        "prompt": "Il parle ___ l'anglais. (courant)",
+        "answer": [
+          "couramment"
+        ],
+        "en": "He speaks English fluently.",
+        "note": "Adjectives in -ant make adverbs in -amment."
+      },
+      {
+        "prompt": "J'ai vu ce film ___. (récent)",
+        "answer": [
+          "récemment"
+        ],
+        "en": "I saw this film recently.",
+        "note": "Adjectives in -ent make adverbs in -emment."
+      },
+      {
+        "prompt": "Nous attendons ___ le bus. (patient)",
+        "answer": [
+          "patiemment"
+        ],
+        "en": "We are waiting patiently for the bus.",
+        "note": "Adjectives in -ent make adverbs in -emment."
+      },
+      {
+        "prompt": "Le chien joue ___ avec les enfants. (gentil)",
+        "answer": [
+          "gentiment"
+        ],
+        "en": "The dog plays gently with the children.",
+        "note": "Gentil is an exception: it drops the l and the feminine ending before -ment."
+      },
+      {
+        "prompt": "Mon fils travaille ___ à l'école. (sérieux)",
+        "answer": [
+          "sérieusement"
+        ],
+        "en": "My son works seriously at school.",
+        "note": "Adjectives in -eux use the feminine -euse + -ment."
+      },
+      {
+        "prompt": "Merci ___ pour ton aide ! (énorme)",
+        "answer": [
+          "énormément"
+        ],
+        "en": "Thank you so much for your help!",
+        "note": "Énorme is an exception: it takes é before -ment."
+      },
+      {
+        "prompt": "Dis-moi ___ ce que tu veux. (précis)",
+        "answer": [
+          "précisément"
+        ],
+        "en": "Tell me exactly what you want.",
+        "note": "Précis is an exception: it adds -ément to the masculine."
+      },
+      {
+        "prompt": "Il a parlé ___ de son voyage. (bref)",
+        "answer": [
+          "brièvement"
+        ],
+        "en": "He talked briefly about his trip.",
+        "note": "Bref is an exception: its adverb changes the stem to briè-."
+      },
+      {
+        "prompt": "Ce chanteur chante très ___. (bon)",
+        "answer": [
+          "bien"
+        ],
+        "en": "This singer sings very well.",
+        "note": "Bon has an irregular adverb, which does not end in -ment."
+      },
+      {
+        "prompt": "J'ai ___ dormi cette nuit. (mauvais)",
+        "answer": [
+          "mal"
+        ],
+        "en": "I slept badly last night.",
+        "note": "Mauvais has an irregular short adverb, placed before the participle."
+      },
+      {
+        "prompt": "C'est ___ différent. (complet)",
+        "answer": [
+          "complètement"
+        ],
+        "en": "It's completely different.",
+        "note": "Complet has the feminine complète, then add -ment."
+      },
+      {
+        "prompt": "___, je préfère le thé. (personnel)",
+        "answer": [
+          "Personnellement"
+        ],
+        "en": "Personally, I prefer tea.",
+        "note": "Personnel doubles its l in the feminine, and the adverb keeps it."
+      },
+      {
+        "prompt": "Il conduit ___ sous la pluie. (prudent)",
+        "answer": [
+          "prudemment"
+        ],
+        "en": "He drives carefully in the rain.",
+        "note": "Adjectives in -ent make adverbs in -emment."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Il a ___ compris la question.",
+        "options": [
+          "bon",
+          "bien"
+        ],
+        "answer": [
+          "bien"
+        ],
+        "en": "He understood the question well.",
+        "note": "An adverb (bien) describes a verb; an adjective (bon) describes a noun."
+      },
+      {
+        "prompt": "C'est un ___ restaurant.",
+        "options": [
+          "bien",
+          "bon"
+        ],
+        "answer": [
+          "bon"
+        ],
+        "en": "It's a good restaurant.",
+        "note": "An adjective (bon) describes a noun; an adverb (bien) describes a verb."
+      },
+      {
+        "prompt": "— Tu viens ce soir ? — ___ !",
+        "options": [
+          "Évidamment",
+          "Évidemment",
+          "Évidentement"
+        ],
+        "answer": [
+          "Évidemment"
+        ],
+        "en": "— Are you coming tonight? — Of course!",
+        "note": "Évident ends in -ent, so its adverb ends in -emment."
+      },
+      {
+        "prompt": "Elle parle ___ le japonais.",
+        "options": [
+          "couremment",
+          "courantement",
+          "couramment"
+        ],
+        "answer": [
+          "couramment"
+        ],
+        "en": "She speaks Japanese fluently.",
+        "note": "Courant ends in -ant, so its adverb ends in -amment."
+      },
+      {
+        "prompt": "Mon voisin chante ___ et très fort.",
+        "options": [
+          "mauvais",
+          "mal"
+        ],
+        "answer": [
+          "mal"
+        ],
+        "en": "My neighbour sings badly and very loudly.",
+        "note": "Mal is the adverb of mauvais."
+      },
+      {
+        "prompt": "Tu cours plus ___ que moi.",
+        "options": [
+          "vite",
+          "rapide"
+        ],
+        "answer": [
+          "vite"
+        ],
+        "en": "You run faster than me.",
+        "note": "Vite is an adverb; rapide is an adjective that describes a noun."
+      },
+      {
+        "prompt": "Elle danse ___ que sa sœur.",
+        "options": [
+          "meilleur",
+          "mieux"
+        ],
+        "answer": [
+          "mieux"
+        ],
+        "en": "She dances better than her sister.",
+        "note": "Mieux is the adverb (better at doing); meilleur is the adjective."
+      },
+      {
+        "prompt": "Il a joué ___ avec le chat.",
+        "options": [
+          "gentillement",
+          "gentiment"
+        ],
+        "answer": [
+          "gentiment"
+        ],
+        "en": "He played gently with the cat.",
+        "note": "Gentil is an exception and drops its l before -ment."
+      },
+      {
+        "prompt": "Ma grand-mère parle ___ .",
+        "options": [
+          "lente",
+          "lentement"
+        ],
+        "answer": [
+          "lentement"
+        ],
+        "en": "My grandmother speaks slowly.",
+        "note": "A verb is described by an adverb, not an adjective."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the passé composé. Watch where the adverb goes.",
+    "items": [
+      {
+        "prompt": "Je mange bien.",
+        "answer": [
+          "J'ai bien mangé."
+        ],
+        "en": "I ate well.",
+        "note": "Short adverbs like bien go between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Il dort mal.",
+        "answer": [
+          "Il a mal dormi."
+        ],
+        "en": "He slept badly.",
+        "note": "Short adverbs like mal go between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Elle parle lentement.",
+        "answer": [
+          "Elle a parlé lentement."
+        ],
+        "en": "She spoke slowly.",
+        "note": "Most long -ment adverbs go after the participle."
+      },
+      {
+        "prompt": "Nous comprenons bien la leçon.",
+        "answer": [
+          "Nous avons bien compris la leçon."
+        ],
+        "en": "We understood the lesson well.",
+        "note": "Bien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Tu réponds poliment.",
+        "answer": [
+          "Tu as répondu poliment."
+        ],
+        "en": "You answered politely.",
+        "note": "Most long -ment adverbs go after the participle."
+      },
+      {
+        "prompt": "Vous travaillez beaucoup.",
+        "answer": [
+          "Vous avez beaucoup travaillé."
+        ],
+        "en": "You worked a lot.",
+        "note": "Beaucoup is a short common adverb, so it goes before the participle."
+      },
+      {
+        "prompt": "J'oublie complètement son nom.",
+        "answer": [
+          "J'ai complètement oublié son nom."
+        ],
+        "en": "I completely forgot his name.",
+        "note": "A few very common -ment adverbs like complètement go before the participle."
+      },
+      {
+        "prompt": "Ils expliquent clairement le problème.",
+        "answer": [
+          "Ils ont expliqué clairement le problème.",
+          "Ils ont clairement expliqué le problème.",
+          "Ils ont expliqué le problème clairement."
+        ],
+        "en": "They explained the problem clearly.",
+        "note": "A long -ment adverb usually goes after the participle."
+      },
+      {
+        "prompt": "On attend patiemment.",
+        "answer": [
+          "On a attendu patiemment."
+        ],
+        "en": "We waited patiently.",
+        "note": "Most long -ment adverbs go after the participle."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "dormi / bien / j'ai",
+        "options": [
+          "dormi",
+          "bien",
+          "j'ai"
+        ],
+        "answer": [
+          "J'ai bien dormi."
+        ],
+        "en": "I slept well.",
+        "note": "Bien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "l'espagnol / parle / il / couramment",
+        "options": [
+          "l'espagnol",
+          "parle",
+          "il",
+          "couramment"
+        ],
+        "answer": [
+          "Il parle couramment l'espagnol.",
+          "Il parle l'espagnol couramment."
+        ],
+        "en": "He speaks Spanish fluently.",
+        "note": "In a simple tense, the adverb usually goes right after the verb."
+      },
+      {
+        "prompt": "prudemment / elle / très / conduit",
+        "options": [
+          "prudemment",
+          "elle",
+          "très",
+          "conduit"
+        ],
+        "answer": [
+          "Elle conduit très prudemment."
+        ],
+        "en": "She drives very carefully.",
+        "note": "Très goes right before the adverb it strengthens."
+      },
+      {
+        "prompt": "compris / nous / mal / avons",
+        "options": [
+          "compris",
+          "nous",
+          "mal",
+          "avons"
+        ],
+        "answer": [
+          "Nous avons mal compris."
+        ],
+        "en": "We misunderstood.",
+        "note": "Mal goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "film / vraiment / as / ce / tu / aimé",
+        "options": [
+          "film",
+          "vraiment",
+          "as",
+          "ce",
+          "tu",
+          "aimé"
+        ],
+        "answer": [
+          "Tu as vraiment aimé ce film ?"
+        ],
+        "en": "Did you really like this film?",
+        "note": "Vraiment usually goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "gentiment / répondu / a / il",
+        "options": [
+          "gentiment",
+          "répondu",
+          "a",
+          "il"
+        ],
+        "answer": [
+          "Il a répondu gentiment.",
+          "Il a gentiment répondu."
+        ],
+        "en": "He answered kindly.",
+        "note": "A -ment adverb usually goes after the participle."
+      },
+      {
+        "prompt": "moi / mieux / danse / que / elle",
+        "options": [
+          "moi",
+          "mieux",
+          "danse",
+          "que",
+          "elle"
+        ],
+        "answer": [
+          "Elle danse mieux que moi."
+        ],
+        "en": "She dances better than me.",
+        "note": "Mieux, the adverb, goes right after the verb."
+      },
+      {
+        "prompt": "vite / enfants / trop / les / mangent",
+        "options": [
+          "vite",
+          "enfants",
+          "trop",
+          "les",
+          "mangent"
+        ],
+        "answer": [
+          "Les enfants mangent trop vite."
+        ],
+        "en": "The children eat too fast.",
+        "note": "Trop goes right before the adverb it changes."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il parle lent.",
+        "answer": [
+          "Il parle lentement."
+        ],
+        "en": "He speaks slowly.",
+        "note": "A verb is described by an adverb, usually the feminine adjective + -ment."
+      },
+      {
+        "prompt": "Elle chante bon.",
+        "answer": [
+          "Elle chante bien."
+        ],
+        "en": "She sings well.",
+        "note": "Bon is an adjective; the adverb that describes a verb is irregular."
+      },
+      {
+        "prompt": "J'ai mangé bien.",
+        "answer": [
+          "J'ai bien mangé."
+        ],
+        "en": "I ate well.",
+        "note": "Short adverbs like bien go between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Il parle courantment anglais.",
+        "answer": [
+          "Il parle couramment anglais."
+        ],
+        "en": "He speaks English fluently.",
+        "note": "Adjectives in -ant make adverbs in -amment."
+      },
+      {
+        "prompt": "Évidament, je viens.",
+        "answer": [
+          "Évidemment, je viens."
+        ],
+        "en": "Of course I'm coming.",
+        "note": "Évident ends in -ent, so its adverb is spelt -emment."
+      },
+      {
+        "prompt": "Le chien joue gentillement.",
+        "answer": [
+          "Le chien joue gentiment."
+        ],
+        "en": "The dog plays gently.",
+        "note": "Gentil is an exception: its adverb has no ll."
+      },
+      {
+        "prompt": "Nous avons attendu patientement.",
+        "answer": [
+          "Nous avons attendu patiemment."
+        ],
+        "en": "We waited patiently.",
+        "note": "Adjectives in -ent make adverbs in -emment."
+      },
+      {
+        "prompt": "Elle a vraiement aimé le concert.",
+        "answer": [
+          "Elle a vraiment aimé le concert."
+        ],
+        "en": "She really liked the concert.",
+        "note": "Vrai ends in a vowel, so -ment goes straight onto the masculine."
+      },
+      {
+        "prompt": "Tu danses meilleur que moi.",
+        "answer": [
+          "Tu danses mieux que moi."
+        ],
+        "en": "You dance better than me.",
+        "note": "With a verb, better is the adverb mieux, not the adjective meilleur."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use an adverb.",
+    "items": [
+      {
+        "prompt": "She speaks French fluently.",
+        "answer": [
+          "Elle parle couramment le français.",
+          "Elle parle couramment français.",
+          "Elle parle le français couramment.",
+          "Elle parle français couramment."
+        ],
+        "note": "Courant ends in -ant, so its adverb ends in -amment."
+      },
+      {
+        "prompt": "I slept well.",
+        "answer": [
+          "J'ai bien dormi."
+        ],
+        "note": "Bien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Speak slowly, please.",
+        "answer": [
+          "Parle lentement, s'il te plaît.",
+          "Parlez lentement, s'il vous plaît."
+        ],
+        "note": "Lent becomes lente + -ment; the adverb goes after the verb."
+      },
+      {
+        "prompt": "He answered politely.",
+        "answer": [
+          "Il a répondu poliment."
+        ],
+        "note": "Poli ends in a vowel, so it takes -ment directly; the adverb goes after the participle."
+      },
+      {
+        "prompt": "Luckily, the shop was open.",
+        "answer": [
+          "Heureusement, le magasin était ouvert.",
+          "Heureusement, la boutique était ouverte."
+        ],
+        "note": "A sentence adverb like heureusement can start the sentence."
+      },
+      {
+        "prompt": "We waited patiently.",
+        "answer": [
+          "Nous avons attendu patiemment.",
+          "On a attendu patiemment."
+        ],
+        "note": "Patient ends in -ent, so its adverb ends in -emment."
+      },
+      {
+        "prompt": "I've recently moved house.",
+        "answer": [
+          "J'ai récemment déménagé.",
+          "J'ai déménagé récemment."
+        ],
+        "note": "Récent ends in -ent, so its adverb ends in -emment."
+      },
+      {
+        "prompt": "You drive too fast.",
+        "answer": [
+          "Tu conduis trop vite.",
+          "Vous conduisez trop vite.",
+          "Tu conduis trop rapidement.",
+          "Vous conduisez trop rapidement."
+        ],
+        "note": "Fast as an adverb is vite (or rapidement), not the adjective rapide."
+      },
+      {
+        "prompt": "He sings badly.",
+        "answer": [
+          "Il chante mal."
+        ],
+        "note": "The adverb of mauvais is the irregular mal."
+      }
+    ]
+  }
+]

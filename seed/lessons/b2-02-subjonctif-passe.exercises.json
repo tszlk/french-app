@@ -1,0 +1,645 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the subjonctif passé (auxiliary + past participle).",
+    "items": [
+      {
+        "prompt": "Je suis ravi que tu ___ à ma fête. (venir, subjonctif passé)",
+        "answer": [
+          "sois venu",
+          "sois venue"
+        ],
+        "en": "I'm delighted you came to my party.",
+        "note": "Venir takes être, so use the subjunctive of être (que je sois, que tu sois …) + the participle."
+      },
+      {
+        "prompt": "Je doute qu'il ___ tous ses devoirs. (finir, subjonctif passé)",
+        "answer": [
+          "ait fini"
+        ],
+        "en": "I doubt he has finished all his homework.",
+        "note": "Finir takes avoir: que j'aie, qu'il ait … + the participle."
+      },
+      {
+        "prompt": "C'est dommage que vous ___ le début du film. (rater, subjonctif passé)",
+        "answer": [
+          "ayez raté"
+        ],
+        "en": "It's a shame you missed the start of the film.",
+        "note": "With vous, the subjunctive of avoir is ayez, spelt without an i."
+      },
+      {
+        "prompt": "Bien qu'elle ___ toute la nuit, elle est encore fatiguée. (dormir, subjonctif passé)",
+        "answer": [
+          "ait dormi"
+        ],
+        "en": "Although she slept all night, she's still tired.",
+        "note": "Bien que takes the subjunctive; for an earlier action, use the subjonctif passé."
+      },
+      {
+        "prompt": "Je suis désolé que nous ___ en retard hier. (arriver, subjonctif passé)",
+        "answer": [
+          "soyons arrivés",
+          "soyons arrivées"
+        ],
+        "en": "I'm sorry we arrived late yesterday.",
+        "note": "Arriver takes être, and the participle agrees with the subject."
+      },
+      {
+        "prompt": "Il faut que tu ___ ton rapport avant vendredi. (écrire, subjonctif passé)",
+        "answer": [
+          "aies écrit"
+        ],
+        "en": "You need to have written your report by Friday.",
+        "note": "The subjonctif passé can mean \"will have done\" by a point in the future."
+      },
+      {
+        "prompt": "Mes parents sont tristes que je ___ de la maison. (partir, subjonctif passé)",
+        "answer": [
+          "sois parti",
+          "sois partie"
+        ],
+        "en": "My parents are sad that I left home.",
+        "note": "Partir takes être; with je the subjunctive of être is sois."
+      },
+      {
+        "prompt": "Je suis surpris qu'ils ___ si vite. (répondre, subjonctif passé)",
+        "answer": [
+          "aient répondu"
+        ],
+        "en": "I'm surprised they replied so quickly.",
+        "note": "With ils or elles, the subjunctive of avoir is aient."
+      },
+      {
+        "prompt": "Elle a peur que son fils ___ un accident. (avoir, subjonctif passé)",
+        "answer": [
+          "ait eu"
+        ],
+        "en": "She's afraid her son has had an accident.",
+        "note": "Avoir takes avoir as its own auxiliary; its participle is eu."
+      },
+      {
+        "prompt": "Nous sommes contents que vous ___ un bon séjour. (passer, subjonctif passé)",
+        "answer": [
+          "ayez passé"
+        ],
+        "en": "We're glad you had a good stay.",
+        "note": "Passer un séjour has a direct object, so it takes avoir."
+      },
+      {
+        "prompt": "Il est possible que Marie ___ son train. (manquer, subjonctif passé)",
+        "answer": [
+          "ait manqué"
+        ],
+        "en": "Marie may have missed her train.",
+        "note": "Il est possible que takes the subjunctive; an earlier action needs the subjonctif passé."
+      },
+      {
+        "prompt": "Attendez jusqu'à ce que tout le monde ___. (sortir, subjonctif passé)",
+        "answer": [
+          "soit sorti"
+        ],
+        "en": "Wait until everyone has gone out.",
+        "note": "Sortir takes être; tout le monde is singular and masculine."
+      },
+      {
+        "prompt": "Je suis heureuse que mes amies ___ me voir. (venir, subjonctif passé)",
+        "answer": [
+          "soient venues"
+        ],
+        "en": "I'm happy that my friends came to see me.",
+        "note": "With être, the participle agrees with a feminine plural subject: -es."
+      },
+      {
+        "prompt": "Je suis fier que tu ___ ton examen. (réussir, subjonctif passé)",
+        "answer": [
+          "aies réussi"
+        ],
+        "en": "I'm proud that you passed your exam.",
+        "note": "With tu, the subjunctive of avoir is aies, with an s."
+      },
+      {
+        "prompt": "Je suis surprise qu'elle ___ si tôt. (se lever, subjonctif passé)",
+        "answer": [
+          "se soit levée"
+        ],
+        "en": "I'm surprised she got up so early.",
+        "note": "Pronominal verbs take être and agree with the subject."
+      },
+      {
+        "prompt": "Bien que nous ___ beaucoup, nous n'avons pas fini. (travailler, subjonctif passé)",
+        "answer": [
+          "ayons travaillé"
+        ],
+        "en": "Although we worked a lot, we haven't finished.",
+        "note": "With nous, the subjunctive of avoir is ayons, spelt without an i."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Je suis content que mon frère ___ hier.",
+        "options": [
+          "vienne",
+          "soit venu",
+          "est venu"
+        ],
+        "answer": [
+          "soit venu"
+        ],
+        "en": "I'm glad my brother came yesterday.",
+        "note": "An action earlier than the main verb takes the subjonctif passé."
+      },
+      {
+        "prompt": "Je suis contente que tu ___ demain.",
+        "options": [
+          "viennes",
+          "sois venu"
+        ],
+        "answer": [
+          "viennes"
+        ],
+        "en": "I'm glad you're coming tomorrow.",
+        "note": "An action at the same time or later takes the present subjunctive."
+      },
+      {
+        "prompt": "Je regrette que vous ___ si tôt hier soir.",
+        "options": [
+          "soyez partis",
+          "ayez partis",
+          "êtes partis"
+        ],
+        "answer": [
+          "soyez partis"
+        ],
+        "en": "I'm sorry you left so early last night.",
+        "note": "Partir takes être in every compound tense, including the subjonctif passé."
+      },
+      {
+        "prompt": "Bien qu'il ___ beaucoup étudié, il a échoué.",
+        "options": [
+          "ait",
+          "soit",
+          "a"
+        ],
+        "answer": [
+          "ait"
+        ],
+        "en": "Although he studied a lot, he failed.",
+        "note": "Étudier takes avoir, and bien que needs the subjunctive."
+      },
+      {
+        "prompt": "Je suis désolée que ta sœur ___ malade la semaine dernière.",
+        "options": [
+          "ait été",
+          "soit été",
+          "a été"
+        ],
+        "answer": [
+          "ait été"
+        ],
+        "en": "I'm sorry your sister was ill last week.",
+        "note": "Être takes avoir as its auxiliary: été follows a form of avoir."
+      },
+      {
+        "prompt": "Il est dommage qu'elles ne ___ pas venues.",
+        "options": [
+          "soient",
+          "aient",
+          "sont"
+        ],
+        "answer": [
+          "soient"
+        ],
+        "en": "It's a pity they didn't come.",
+        "note": "Venir takes être; ne ... pas goes round the auxiliary."
+      },
+      {
+        "prompt": "C'est bizarre qu'Anne ne se ___ pas réveillée.",
+        "options": [
+          "soit",
+          "ait",
+          "est"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "It's odd that Anne didn't wake up.",
+        "note": "Pronominal verbs take être."
+      },
+      {
+        "prompt": "Je suis surpris que la lettre soit déjà ___.",
+        "options": [
+          "arrivé",
+          "arrivée",
+          "arrivés"
+        ],
+        "answer": [
+          "arrivée"
+        ],
+        "en": "I'm surprised the letter has already arrived.",
+        "note": "With être, the participle agrees with the subject (une lettre)."
+      },
+      {
+        "prompt": "Je doute que les enfants ___ leurs devoirs hier soir.",
+        "options": [
+          "aient fait",
+          "ont fait",
+          "fassent"
+        ],
+        "answer": [
+          "aient fait"
+        ],
+        "en": "I doubt the children did their homework last night.",
+        "note": "Douter que takes the subjunctive, and hier soir makes the action earlier."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the subjonctif passé.",
+    "items": [
+      {
+        "prompt": "Je suis triste que tu (partir) ___ sans dire au revoir.",
+        "answer": [
+          "sois parti",
+          "sois partie"
+        ],
+        "en": "I'm sad you left without saying goodbye.",
+        "note": "Partir takes être; with tu the subjunctive of être is sois."
+      },
+      {
+        "prompt": "Il est possible que nous (se tromper) ___ de route.",
+        "answer": [
+          "nous soyons trompés",
+          "nous soyons trompées"
+        ],
+        "en": "We may have taken the wrong road.",
+        "note": "Pronominal verbs take être: keep the pronoun (nous) before the auxiliary."
+      },
+      {
+        "prompt": "Je suis contente que vous (aimer) ___ le spectacle.",
+        "answer": [
+          "ayez aimé"
+        ],
+        "en": "I'm happy you liked the show.",
+        "note": "Aimer takes avoir; with vous the subjunctive of avoir is ayez."
+      },
+      {
+        "prompt": "Bien qu'ils (prendre) ___ un taxi, ils sont arrivés en retard.",
+        "answer": [
+          "aient pris"
+        ],
+        "en": "Although they took a taxi, they arrived late.",
+        "note": "Prendre takes avoir; its participle is pris."
+      },
+      {
+        "prompt": "Ma mère est fâchée que je (ne pas / téléphoner) ___.",
+        "answer": [
+          "n'aie pas téléphoné"
+        ],
+        "en": "My mother is cross that I didn't phone.",
+        "note": "Ne ... pas goes round the auxiliary; with je the subjunctive of avoir is aie."
+      },
+      {
+        "prompt": "Il faut que les invités (partir) ___ avant minuit.",
+        "answer": [
+          "soient partis"
+        ],
+        "en": "The guests must have left by midnight.",
+        "note": "Here the subjonctif passé means \"will have done\" before a future point."
+      },
+      {
+        "prompt": "Je doute qu'elle (lire) ___ ce roman en entier.",
+        "answer": [
+          "ait lu"
+        ],
+        "en": "I doubt she has read the whole of this novel.",
+        "note": "Lire takes avoir; its participle is lu."
+      },
+      {
+        "prompt": "Nous sommes désolés que tu (tomber) ___ malade pendant les vacances.",
+        "answer": [
+          "sois tombé",
+          "sois tombée"
+        ],
+        "en": "We're sorry you fell ill during the holidays.",
+        "note": "Tomber takes être, and the participle agrees with the subject."
+      },
+      {
+        "prompt": "C'est incroyable qu'il (vendre) ___ sa maison si vite.",
+        "answer": [
+          "ait vendu"
+        ],
+        "en": "It's incredible that he sold his house so quickly.",
+        "note": "Vendre takes avoir; its participle is vendu."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Start with the words in brackets and put the verb in the subjonctif passé.",
+    "items": [
+      {
+        "prompt": "Tu es venu. (Je suis content que)",
+        "answer": [
+          "Je suis content que tu sois venu."
+        ],
+        "en": "I'm glad you came.",
+        "note": "After a feeling, an earlier action takes the subjonctif passé with the same auxiliary."
+      },
+      {
+        "prompt": "Elle a perdu son portefeuille. (Je suis désolé que)",
+        "answer": [
+          "Je suis désolé qu'elle ait perdu son portefeuille."
+        ],
+        "en": "I'm sorry she lost her wallet.",
+        "note": "A passé composé with avoir becomes the subjunctive of avoir + participle."
+      },
+      {
+        "prompt": "Ils sont partis sans nous. (C'est dommage que)",
+        "answer": [
+          "C'est dommage qu'ils soient partis sans nous."
+        ],
+        "en": "It's a shame they left without us.",
+        "note": "A passé composé with être becomes the subjunctive of être + participle."
+      },
+      {
+        "prompt": "Vous avez trouvé un appartement. (Nous sommes ravis que)",
+        "answer": [
+          "Nous sommes ravis que vous ayez trouvé un appartement."
+        ],
+        "en": "We're delighted you found a flat.",
+        "note": "With vous, the subjunctive of avoir is ayez."
+      },
+      {
+        "prompt": "Marie s'est perdue en ville. (J'ai peur que)",
+        "answer": [
+          "J'ai peur que Marie se soit perdue en ville."
+        ],
+        "en": "I'm afraid Marie got lost in town.",
+        "note": "Pronominal verbs keep être and the agreement."
+      },
+      {
+        "prompt": "Tu n'as pas répondu à mon message. (Je suis surpris que)",
+        "answer": [
+          "Je suis surpris que tu n'aies pas répondu à mon message."
+        ],
+        "en": "I'm surprised you didn't answer my message.",
+        "note": "Ne ... pas stays round the auxiliary."
+      },
+      {
+        "prompt": "Le colis est arrivé. (Je doute que)",
+        "answer": [
+          "Je doute que le colis soit arrivé."
+        ],
+        "en": "I doubt the parcel has arrived.",
+        "note": "Douter que takes the subjunctive."
+      },
+      {
+        "prompt": "Nous avons fait une erreur. (Il est possible que)",
+        "answer": [
+          "Il est possible que nous ayons fait une erreur."
+        ],
+        "en": "We may have made a mistake.",
+        "note": "Il est possible que takes the subjunctive."
+      },
+      {
+        "prompt": "Les filles sont rentrées tard. (Leur père est fâché que)",
+        "answer": [
+          "Leur père est fâché que les filles soient rentrées tard."
+        ],
+        "en": "Their father is cross that the girls came home late.",
+        "note": "With être, the participle keeps its agreement with the subject."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je suis content que tu es venu.",
+        "answer": [
+          "Je suis content que tu sois venu."
+        ],
+        "en": "I'm glad you came.",
+        "note": "After a feeling, use the subjunctive, not the indicative."
+      },
+      {
+        "prompt": "Je regrette qu'elle soit parti si tôt.",
+        "answer": [
+          "Je regrette qu'elle soit partie si tôt."
+        ],
+        "en": "I'm sorry she left so early.",
+        "note": "With être, the participle agrees with the subject."
+      },
+      {
+        "prompt": "Bien qu'il soit beaucoup travaillé, il n'a pas fini.",
+        "answer": [
+          "Bien qu'il ait beaucoup travaillé, il n'a pas fini."
+        ],
+        "en": "Although he worked a lot, he hasn't finished.",
+        "note": "Travailler takes avoir, as in the passé composé."
+      },
+      {
+        "prompt": "Il est possible qu'ils se sont trompés de jour.",
+        "answer": [
+          "Il est possible qu'ils se soient trompés de jour."
+        ],
+        "en": "They may have got the wrong day.",
+        "note": "Il est possible que takes the subjunctive."
+      },
+      {
+        "prompt": "Je suis désolé que tu sois été malade.",
+        "answer": [
+          "Je suis désolé que tu aies été malade."
+        ],
+        "en": "I'm sorry you were ill.",
+        "note": "Être takes avoir as its auxiliary."
+      },
+      {
+        "prompt": "C'est dommage que nous ayons arrivés trop tard.",
+        "answer": [
+          "C'est dommage que nous soyons arrivés trop tard.",
+          "C'est dommage que nous soyons arrivées trop tard."
+        ],
+        "en": "It's a pity we arrived too late.",
+        "note": "Arriver takes être."
+      },
+      {
+        "prompt": "Je suis heureux que vous avez aimé le repas.",
+        "answer": [
+          "Je suis heureux que vous ayez aimé le repas."
+        ],
+        "en": "I'm happy you enjoyed the meal.",
+        "note": "After a feeling, use the subjunctive of avoir."
+      },
+      {
+        "prompt": "Je suis contente que tu aie réussi.",
+        "answer": [
+          "Je suis contente que tu aies réussi."
+        ],
+        "en": "I'm happy you succeeded.",
+        "note": "With tu, the subjunctive of avoir ends in -s."
+      },
+      {
+        "prompt": "Mes parents sont fiers que ma sœur ait devenue médecin.",
+        "answer": [
+          "Mes parents sont fiers que ma sœur soit devenue médecin."
+        ],
+        "en": "My parents are proud that my sister became a doctor.",
+        "note": "Devenir takes être."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the subjonctif passé.",
+    "items": [
+      {
+        "prompt": "I'm glad you came.",
+        "answer": [
+          "Je suis content que tu sois venu.",
+          "Je suis content que tu sois venue.",
+          "Je suis content que vous soyez venu.",
+          "Je suis content que vous soyez venue.",
+          "Je suis content que vous soyez venus.",
+          "Je suis content que vous soyez venues.",
+          "Je suis contente que tu sois venu.",
+          "Je suis contente que tu sois venue.",
+          "Je suis contente que vous soyez venu.",
+          "Je suis contente que vous soyez venue.",
+          "Je suis contente que vous soyez venus.",
+          "Je suis contente que vous soyez venues.",
+          "Je suis heureux que tu sois venu.",
+          "Je suis heureux que tu sois venue.",
+          "Je suis heureux que vous soyez venu.",
+          "Je suis heureux que vous soyez venue.",
+          "Je suis heureux que vous soyez venus.",
+          "Je suis heureux que vous soyez venues.",
+          "Je suis heureuse que tu sois venu.",
+          "Je suis heureuse que tu sois venue.",
+          "Je suis heureuse que vous soyez venu.",
+          "Je suis heureuse que vous soyez venue.",
+          "Je suis heureuse que vous soyez venus.",
+          "Je suis heureuse que vous soyez venues.",
+          "Je suis ravi que tu sois venu.",
+          "Je suis ravi que tu sois venue.",
+          "Je suis ravi que vous soyez venu.",
+          "Je suis ravi que vous soyez venue.",
+          "Je suis ravi que vous soyez venus.",
+          "Je suis ravi que vous soyez venues.",
+          "Je suis ravie que tu sois venu.",
+          "Je suis ravie que tu sois venue.",
+          "Je suis ravie que vous soyez venu.",
+          "Je suis ravie que vous soyez venue.",
+          "Je suis ravie que vous soyez venus.",
+          "Je suis ravie que vous soyez venues."
+        ],
+        "note": "After a feeling, an earlier action takes the subjonctif passé; venir takes être."
+      },
+      {
+        "prompt": "It's a shame she left so early.",
+        "answer": [
+          "C'est dommage qu'elle soit partie si tôt.",
+          "C'est dommage qu'elle soit partie aussi tôt.",
+          "C'est dommage qu'elle soit partie tellement tôt.",
+          "Il est dommage qu'elle soit partie si tôt.",
+          "Il est dommage qu'elle soit partie aussi tôt.",
+          "Il est dommage qu'elle soit partie tellement tôt."
+        ],
+        "note": "Partir takes être, and the participle agrees with elle."
+      },
+      {
+        "prompt": "I doubt he has read the book.",
+        "answer": [
+          "Je doute qu'il ait lu le livre.",
+          "Je doute qu'il ait lu ce livre."
+        ],
+        "note": "Douter que takes the subjunctive; lire takes avoir."
+      },
+      {
+        "prompt": "Although we worked a lot, we failed.",
+        "answer": [
+          "Bien que nous ayons beaucoup travaillé, nous avons échoué.",
+          "Quoique nous ayons beaucoup travaillé, nous avons échoué.",
+          "Bien qu'on ait beaucoup travaillé, on a échoué.",
+          "Quoiqu'on ait beaucoup travaillé, on a échoué."
+        ],
+        "note": "Bien que takes the subjunctive; for an earlier action, use the subjonctif passé."
+      },
+      {
+        "prompt": "She's sorry you lost your keys.",
+        "answer": [
+          "Elle est désolée que tu aies perdu tes clés.",
+          "Elle est désolée que vous ayez perdu vos clés."
+        ],
+        "note": "After a feeling, use the subjunctive; perdre takes avoir."
+      },
+      {
+        "prompt": "You need to have finished by noon.",
+        "answer": [
+          "Il faut que tu aies fini avant midi.",
+          "Il faut que tu aies fini pour midi.",
+          "Il faut que tu aies terminé avant midi.",
+          "Il faut que tu aies terminé pour midi.",
+          "Il faut que vous ayez fini avant midi.",
+          "Il faut que vous ayez fini pour midi.",
+          "Il faut que vous ayez terminé avant midi.",
+          "Il faut que vous ayez terminé pour midi."
+        ],
+        "note": "The subjonctif passé can mean \"will have done\" by a future point."
+      },
+      {
+        "prompt": "I'm surprised they haven't called.",
+        "answer": [
+          "Je suis surpris qu'ils n'aient pas appelé.",
+          "Je suis surpris qu'ils n'aient pas téléphoné.",
+          "Je suis surpris qu'elles n'aient pas appelé.",
+          "Je suis surpris qu'elles n'aient pas téléphoné.",
+          "Je suis surprise qu'ils n'aient pas appelé.",
+          "Je suis surprise qu'ils n'aient pas téléphoné.",
+          "Je suis surprise qu'elles n'aient pas appelé.",
+          "Je suis surprise qu'elles n'aient pas téléphoné.",
+          "Je suis étonné qu'ils n'aient pas appelé.",
+          "Je suis étonné qu'ils n'aient pas téléphoné.",
+          "Je suis étonné qu'elles n'aient pas appelé.",
+          "Je suis étonné qu'elles n'aient pas téléphoné.",
+          "Je suis étonnée qu'ils n'aient pas appelé.",
+          "Je suis étonnée qu'ils n'aient pas téléphoné.",
+          "Je suis étonnée qu'elles n'aient pas appelé.",
+          "Je suis étonnée qu'elles n'aient pas téléphoné."
+        ],
+        "note": "Ne ... pas goes round the auxiliary in the subjonctif passé."
+      },
+      {
+        "prompt": "We're happy that our daughter got married.",
+        "answer": [
+          "Nous sommes heureux que notre fille se soit mariée.",
+          "Nous sommes contents que notre fille se soit mariée.",
+          "Nous sommes ravis que notre fille se soit mariée.",
+          "Nous sommes heureuses que notre fille se soit mariée.",
+          "Nous sommes contentes que notre fille se soit mariée.",
+          "Nous sommes ravies que notre fille se soit mariée.",
+          "On est heureux que notre fille se soit mariée.",
+          "On est contents que notre fille se soit mariée.",
+          "On est ravis que notre fille se soit mariée.",
+          "On est heureuses que notre fille se soit mariée.",
+          "On est contentes que notre fille se soit mariée.",
+          "On est ravies que notre fille se soit mariée."
+        ],
+        "note": "Se marier is pronominal, so it takes être and agrees with the subject."
+      }
+    ]
+  }
+]

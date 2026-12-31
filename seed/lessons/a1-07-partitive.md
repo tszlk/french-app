@@ -1,7 +1,7 @@
 ---
 level: A1
 unit: 9
-order: 7
+order: 13
 title: Partitive articles — du, de la, des
 ---
 # Some: du, de la, de l', des

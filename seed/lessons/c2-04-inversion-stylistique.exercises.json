@@ -1,0 +1,451 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the missing word.",
+    "items": [
+      {
+        "prompt": "___ sont ceux qui lisent encore des lettres manuscrites. (few)",
+        "answer": ["Rares"],
+        "en": "Few are those who still read handwritten letters.",
+        "note": "A fronted adjective is followed by être and the subject, and agrees with that subject."
+      },
+      {
+        "prompt": "Grande ___ ma surprise en le voyant. (être, passé simple)",
+        "answer": ["fut"],
+        "en": "Great was my surprise when I saw him.",
+        "note": "After a fronted adjective, être comes next and the noun subject follows it."
+      },
+      {
+        "prompt": "___ est la question. (such)",
+        "answer": ["Telle"],
+        "en": "Such is the question.",
+        "note": "Tel agrees in gender and number with the subject that follows the verb."
+      },
+      {
+        "prompt": "Tels ___ les faits. (être, présent)",
+        "answer": ["sont"],
+        "en": "Such are the facts.",
+        "note": "The verb agrees with the subject placed after it, not with the fronted word."
+      },
+      {
+        "prompt": "Ainsi ___ le vieux sage. (parler, imparfait)",
+        "answer": ["parlait"],
+        "en": "Thus spoke the old sage.",
+        "note": "After ainsi meaning 'thus', a noun subject simply follows the verb."
+      },
+      {
+        "prompt": "Toujours ___-il qu'il n'a pas rendu l'argent. (être, présent)",
+        "answer": ["est"],
+        "en": "The fact remains that he hasn't returned the money.",
+        "note": "'The fact remains that' is a fixed inverted phrase built on être."
+      },
+      {
+        "prompt": "Encore ___-il qu'il accepte notre offre. (falloir, présent)",
+        "answer": ["faut"],
+        "en": "He still has to accept our offer, though.",
+        "note": "'Still, it is necessary that' is a fixed inverted phrase followed by the subjunctive."
+      },
+      {
+        "prompt": "___ à savoir s'il viendra. (rester, présent)",
+        "answer": ["Reste"],
+        "en": "It remains to be seen whether he'll come.",
+        "note": "'It remains to' drops the impersonal il and puts the verb first."
+      },
+      {
+        "prompt": "Peu ___ le prix, je l'achète. (importer, présent)",
+        "answer": ["importe"],
+        "en": "Never mind the price, I'm buying it.",
+        "note": "'Never mind' is peu + importer with the subject after the verb."
+      },
+      {
+        "prompt": "Le roman qu'___ écrit ma tante a eu du succès. (avoir, passé composé)",
+        "answer": ["a"],
+        "en": "The novel my aunt wrote was a success.",
+        "note": "In a relative clause, a noun subject may follow the verb, auxiliary included."
+      },
+      {
+        "prompt": "Sitôt dit, sitôt ___. (faire, participe passé)",
+        "answer": ["fait"],
+        "en": "No sooner said than done.",
+        "note": "This proverb is an ellipsis: two past participles with no subject or auxiliary."
+      },
+      {
+        "prompt": "Chose promise, chose ___. (devoir, participe passé)",
+        "answer": ["due"],
+        "en": "A promise is a promise.",
+        "note": "The participle agrees with chose, and dû loses its circumflex in the feminine."
+      },
+      {
+        "prompt": "À peine ___, il se mit au travail. (arriver, participe passé)",
+        "answer": ["arrivé"],
+        "en": "He had hardly arrived when he got down to work.",
+        "note": "À peine + past participle is an ellipsis whose subject is that of the main clause."
+      },
+      {
+        "prompt": "___, elle s'endormit sur le canapé. (épuiser, participe passé, féminin)",
+        "answer": ["Épuisée"],
+        "en": "Exhausted, she fell asleep on the sofa.",
+        "note": "A detached participle describes the subject of the main clause and agrees with it."
+      },
+      {
+        "prompt": "Nombreux ___ les candidats à ce poste. (être, présent)",
+        "answer": ["sont"],
+        "en": "There are many candidates for this post.",
+        "note": "After a fronted adjective, être agrees with the plural subject that follows."
+      },
+      {
+        "prompt": "À peine ___-il sorti qu'il se mit à pleuvoir. (être, plus-que-parfait)",
+        "answer": ["était"],
+        "en": "He had hardly gone out when it began to rain.",
+        "note": "À peine at the head of a clause triggers inversion of the auxiliary and pronoun."
+      },
+      {
+        "prompt": "Peut-être ___-t-il trop tard pour changer d'avis. (être, présent)",
+        "answer": ["est"],
+        "en": "Perhaps it's too late to change one's mind.",
+        "note": "Bare peut-être at the start of a sentence triggers inversion, with -t- between vowels."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the form careful written French requires.",
+    "items": [
+      {
+        "prompt": "___ sont les mystères de la vie.",
+        "options": ["Tels", "Telles", "Tel"],
+        "answer": ["Tels"],
+        "en": "Such are the mysteries of life.",
+        "note": "Tel agrees with the subject after the verb, here a masculine plural."
+      },
+      {
+        "prompt": "___ est notre conclusion.",
+        "options": ["Telle", "Tel", "Tels"],
+        "answer": ["Telle"],
+        "en": "Such is our conclusion.",
+        "note": "Tel agrees with the subject after the verb, here a feminine singular."
+      },
+      {
+        "prompt": "Peut-être ___ raison, après tout.",
+        "options": ["a-t-il", "a-il", "il a-t-il"],
+        "answer": ["a-t-il"],
+        "en": "Perhaps he's right, after all.",
+        "note": "Inversion after peut-être joins verb and pronoun, with -t- between two vowels."
+      },
+      {
+        "prompt": "Voici la lettre qu'___.",
+        "options": ["a écrite ma sœur", "a écrite elle", "a-t-elle écrite"],
+        "answer": ["a écrite ma sœur"],
+        "en": "Here's the letter my sister wrote.",
+        "note": "Inversion in a relative clause works only with a noun subject, never a pronoun."
+      },
+      {
+        "prompt": "Arrivé en retard, ___",
+        "options": ["je fus grondé par le professeur.", "le professeur me gronda."],
+        "answer": ["je fus grondé par le professeur."],
+        "en": "Having arrived late, I was told off by the teacher.",
+        "note": "A detached participle refers to the subject of the main clause."
+      },
+      {
+        "prompt": "Aussi ___ démissionné le lendemain.",
+        "options": ["a-t-il", "il a", "a-il"],
+        "answer": ["a-t-il"],
+        "en": "He therefore resigned the next day.",
+        "note": "Aussi meaning 'therefore' at the start of a clause takes inversion in careful writing."
+      },
+      {
+        "prompt": "Toujours est-il qu'il ___ sans payer.",
+        "options": ["est parti", "soit parti", "fût parti"],
+        "answer": ["est parti"],
+        "en": "The fact remains that he left without paying.",
+        "note": "'The fact remains that' states a fact, so it takes the indicative."
+      },
+      {
+        "prompt": "Encore faut-il qu'elle ___ d'accord.",
+        "options": ["soit", "est", "sera"],
+        "answer": ["soit"],
+        "en": "She still has to agree, though.",
+        "note": "Falloir que always takes the subjunctive, inverted or not."
+      },
+      {
+        "prompt": "___, ils quittèrent la salle sans un mot.",
+        "options": ["Furieux", "Furieuses", "Furieuse"],
+        "answer": ["Furieux"],
+        "en": "Furious, they left the room without a word.",
+        "note": "A detached adjective agrees with the subject of the main clause, here masculine plural."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence following the cue in brackets, inverting the subject and verb.",
+    "items": [
+      {
+        "prompt": "Ceux qui ont lu ce livre sont rares. (start with Rares)",
+        "answer": ["Rares sont ceux qui ont lu ce livre."],
+        "en": "Few people have read this book.",
+        "note": "Fronted adjective, then être, then the subject with its relative clause."
+      },
+      {
+        "prompt": "Ma déception fut grande. (start with Grande)",
+        "answer": ["Grande fut ma déception."],
+        "en": "Great was my disappointment.",
+        "note": "Fronting the adjective sends the noun subject after the verb."
+      },
+      {
+        "prompt": "C'est ainsi que parlait le prophète. (start with Ainsi)",
+        "answer": ["Ainsi parlait le prophète."],
+        "en": "Thus spoke the prophet.",
+        "note": "After ainsi, a noun subject simply moves after the verb."
+      },
+      {
+        "prompt": "Il a sans doute oublié. (start with Sans doute)",
+        "answer": ["Sans doute a-t-il oublié."],
+        "en": "No doubt he forgot.",
+        "note": "Sans doute at the start triggers inversion of the auxiliary and pronoun."
+      },
+      {
+        "prompt": "Il viendra peut-être ce soir. (start with Peut-être)",
+        "answer": ["Peut-être viendra-t-il ce soir."],
+        "en": "Perhaps he'll come this evening.",
+        "note": "Bare peut-être at the start inverts verb and pronoun, with -t- between vowels."
+      },
+      {
+        "prompt": "Le tableau que mon oncle a peint est au salon. (invert in the relative clause)",
+        "answer": ["Le tableau qu'a peint mon oncle est au salon."],
+        "en": "The painting my uncle did is in the living room.",
+        "note": "In a relative clause, a noun subject can follow the whole verb; que elides before a vowel."
+      },
+      {
+        "prompt": "Elle était à peine sortie que le téléphone sonna. (start with À peine)",
+        "answer": ["À peine était-elle sortie que le téléphone sonna."],
+        "en": "She had hardly gone out when the phone rang.",
+        "note": "À peine at the head of the clause inverts the auxiliary and the pronoun."
+      },
+      {
+        "prompt": "Les invités étaient nombreux. (start with Nombreux)",
+        "answer": ["Nombreux étaient les invités."],
+        "en": "The guests were many.",
+        "note": "The fronted adjective keeps its agreement with the subject now placed after the verb."
+      },
+      {
+        "prompt": "Il a donc refusé. (start with Aussi)",
+        "answer": ["Aussi a-t-il refusé."],
+        "en": "He therefore refused.",
+        "note": "Aussi meaning 'therefore' replaces donc and inverts the auxiliary and pronoun."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "disent / Rares / qui / vérité / les / sont / toujours / gens / la",
+        "options": ["disent", "Rares", "qui", "vérité", "les", "sont", "toujours", "gens", "la"],
+        "answer": ["Rares sont les gens qui disent toujours la vérité."],
+        "en": "Few people always tell the truth.",
+        "note": "Fronted adjective, être, then the subject and its relative clause."
+      },
+      {
+        "prompt": "triste / est / Telle / vérité / la",
+        "options": ["triste", "est", "Telle", "vérité", "la"],
+        "answer": ["Telle est la triste vérité."],
+        "en": "Such is the sad truth.",
+        "note": "Tel comes first, then être, then the subject it agrees with."
+      },
+      {
+        "prompt": "qui / facture / savoir / Reste / paiera / à / la",
+        "options": ["qui", "facture", "savoir", "Reste", "paiera", "à", "la"],
+        "answer": ["Reste à savoir qui paiera la facture."],
+        "en": "It remains to be seen who will pay the bill.",
+        "note": "'It remains to be seen' opens with the verb, then à + infinitive."
+      },
+      {
+        "prompt": "frère / Voici / qu'a / composée / chanson / la / mon",
+        "options": ["frère", "Voici", "qu'a", "composée", "chanson", "la", "mon"],
+        "answer": ["Voici la chanson qu'a composée mon frère."],
+        "en": "Here's the song my brother composed.",
+        "note": "In the relative clause the verb comes before the noun subject."
+      },
+      {
+        "prompt": "joie / des / Grande / enfants / la / fut",
+        "options": ["joie", "des", "Grande", "enfants", "la", "fut"],
+        "answer": ["Grande fut la joie des enfants."],
+        "en": "Great was the children's joy.",
+        "note": "Fronted adjective, then être, then the subject."
+      },
+      {
+        "prompt": "l'a / est-il / personne / Toujours / que / revu / ne",
+        "options": ["l'a", "est-il", "personne", "Toujours", "que", "revu", "ne"],
+        "answer": ["Toujours est-il que personne ne l'a revu."],
+        "en": "The fact remains that nobody has seen him since.",
+        "note": "The fixed phrase comes first, followed by que and an indicative clause."
+      },
+      {
+        "prompt": "histoire / s'achève / Ainsi / notre",
+        "options": ["histoire", "s'achève", "Ainsi", "notre"],
+        "answer": ["Ainsi s'achève notre histoire."],
+        "en": "Thus ends our story.",
+        "note": "After ainsi, the verb comes before its noun subject."
+      },
+      {
+        "prompt": "demain / Peut-être / arrivera-t-elle",
+        "options": ["demain", "Peut-être", "arrivera-t-elle"],
+        "answer": ["Peut-être arrivera-t-elle demain."],
+        "en": "Perhaps she'll arrive tomorrow.",
+        "note": "Bare peut-être comes first and is followed by the inverted verb and pronoun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Telle sont les règles du jeu.",
+        "answer": ["Telles sont les règles du jeu."],
+        "en": "Such are the rules of the game.",
+        "note": "Tel agrees in gender and number with the subject after the verb."
+      },
+      {
+        "prompt": "Peut-être il viendra-t-il demain.",
+        "answer": ["Peut-être viendra-t-il demain."],
+        "en": "Perhaps he'll come tomorrow.",
+        "note": "With a pronoun subject, inversion moves the pronoun after the verb; it is not repeated before it."
+      },
+      {
+        "prompt": "Voici la maison qu'a-t-il achetée.",
+        "answer": ["Voici la maison qu'il a achetée."],
+        "en": "Here's the house he bought.",
+        "note": "A pronoun subject is never inverted in a relative clause."
+      },
+      {
+        "prompt": "Épuisés, elle s'endormit aussitôt.",
+        "answer": ["Épuisée, elle s'endormit aussitôt."],
+        "en": "Exhausted, she fell asleep at once.",
+        "note": "A detached participle agrees with the subject of the main clause."
+      },
+      {
+        "prompt": "Toujours est-il qu'il soit parti sans rien dire.",
+        "answer": ["Toujours est-il qu'il est parti sans rien dire."],
+        "en": "The fact remains that he left without a word.",
+        "note": "'The fact remains that' introduces a fact, so it takes the indicative."
+      },
+      {
+        "prompt": "Chose promise, chose dûe.",
+        "answer": ["Chose promise, chose due."],
+        "en": "A promise is a promise.",
+        "note": "The participle of devoir keeps its circumflex only in the masculine singular."
+      },
+      {
+        "prompt": "Rare sont ceux qui le savent.",
+        "answer": ["Rares sont ceux qui le savent."],
+        "en": "Few people know it.",
+        "note": "A fronted adjective agrees with the plural subject after the verb."
+      },
+      {
+        "prompt": "À peine il était arrivé qu'il repartit.",
+        "answer": ["À peine était-il arrivé qu'il repartit."],
+        "en": "He had hardly arrived when he left again.",
+        "note": "In careful writing, à peine at the head of a clause inverts the auxiliary and pronoun."
+      },
+      {
+        "prompt": "Encore faut-il qu'il le sait.",
+        "answer": ["Encore faut-il qu'il le sache."],
+        "en": "He still has to know about it, though.",
+        "note": "Falloir que takes the subjunctive, even in the inverted phrase."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using inversion or ellipsis.",
+    "items": [
+      {
+        "prompt": "Such is life.",
+        "answer": ["Telle est la vie."],
+        "note": "Tel comes first and agrees with the subject placed after être."
+      },
+      {
+        "prompt": "Few are those who know the answer.",
+        "answer": [
+          "Rares sont ceux qui connaissent la réponse.",
+          "Rares sont les gens qui connaissent la réponse.",
+          "Rares sont les personnes qui connaissent la réponse."
+        ],
+        "note": "Fronted adjective + être + subject, with the adjective agreeing."
+      },
+      {
+        "prompt": "Great was my surprise.",
+        "answer": [
+          "Grande fut ma surprise.",
+          "Grande a été ma surprise.",
+          "Grande était ma surprise."
+        ],
+        "note": "Fronting the adjective sends the noun subject after être."
+      },
+      {
+        "prompt": "No sooner said than done.",
+        "answer": [
+          "Sitôt dit, sitôt fait.",
+          "Aussitôt dit, aussitôt fait."
+        ],
+        "note": "This set phrase is an ellipsis of two past participles."
+      },
+      {
+        "prompt": "Exhausted, he fell asleep.",
+        "answer": [
+          "Épuisé, il s'endormit.",
+          "Épuisé, il s'est endormi.",
+          "Exténué, il s'endormit.",
+          "Exténué, il s'est endormi."
+        ],
+        "note": "A detached participle at the start describes the subject of the main clause and agrees with it."
+      },
+      {
+        "prompt": "It remains to be seen whether she will accept.",
+        "answer": [
+          "Reste à savoir si elle acceptera.",
+          "Il reste à savoir si elle acceptera."
+        ],
+        "note": "'It remains to be seen' is reste à savoir, usually without il."
+      },
+      {
+        "prompt": "The fact remains that he lied.",
+        "answer": [
+          "Toujours est-il qu'il a menti.",
+          "Toujours est-il qu'il avait menti."
+        ],
+        "note": "'The fact remains that' is a fixed inverted phrase followed by the indicative."
+      },
+      {
+        "prompt": "Hardly had he arrived when he left again.",
+        "answer": [
+          "À peine était-il arrivé qu'il repartit.",
+          "À peine était-il arrivé qu'il est reparti.",
+          "À peine était-il arrivé qu'il repartait.",
+          "À peine arrivé, il repartit.",
+          "À peine arrivé, il est reparti."
+        ],
+        "note": "À peine at the head of a clause inverts auxiliary and pronoun and is followed by que."
+      },
+      {
+        "prompt": "This is the book my father wrote.",
+        "answer": [
+          "Voici le livre qu'a écrit mon père.",
+          "Voici le livre que mon père a écrit.",
+          "C'est le livre qu'a écrit mon père.",
+          "C'est le livre que mon père a écrit."
+        ],
+        "note": "In a relative clause, a noun subject may follow the verb."
+      }
+    ]
+  }
+]

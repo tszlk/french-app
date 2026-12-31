@@ -1,0 +1,654 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Fill in the noun formed from the word in brackets, with its definite article (le, la or l').",
+    "items": [
+      {
+        "prompt": "___ du nouveau stade a duré trois ans. (construire)",
+        "answer": [
+          "la construction"
+        ],
+        "en": "The construction of the new stadium took three years.",
+        "note": "Nouns in -tion are feminine and are often formed from verbs: produire → la production."
+      },
+      {
+        "prompt": "___ des loyers inquiète les étudiants. (augmenter)",
+        "answer": [
+          "l'augmentation"
+        ],
+        "en": "The rise in rents worries students.",
+        "note": "Many -er verbs form their noun with -ation, a feminine suffix."
+      },
+      {
+        "prompt": "___ du train a lieu à 18 h. (partir)",
+        "answer": [
+          "le départ"
+        ],
+        "en": "The train leaves at 6 p.m.",
+        "note": "Partir has an irregular noun with no suffix, and it is masculine."
+      },
+      {
+        "prompt": "___ d'un métier n'est jamais facile. (choisir)",
+        "answer": [
+          "le choix"
+        ],
+        "en": "Choosing a career is never easy.",
+        "note": "Choisir has a short irregular noun ending in -x, and it is masculine."
+      },
+      {
+        "prompt": "___ de ce paysage m'a ému. (beau)",
+        "answer": [
+          "la beauté"
+        ],
+        "en": "The beauty of this landscape moved me.",
+        "note": "Many adjectives form a feminine noun in -té; beau uses the stem beau-."
+      },
+      {
+        "prompt": "___ se lisait sur le visage des parents. (fier)",
+        "answer": [
+          "la fierté"
+        ],
+        "en": "Pride could be seen on the parents' faces.",
+        "note": "Adjective + -té gives a feminine noun of quality."
+      },
+      {
+        "prompt": "___ de l'usine a surpris tout le monde. (fermer)",
+        "answer": [
+          "la fermeture"
+        ],
+        "en": "The closure of the factory surprised everyone.",
+        "note": "Some verbs form their noun with -ure, a feminine suffix, like ouvrir → l'ouverture."
+      },
+      {
+        "prompt": "___ de la ville a commencé dans les années 1960. (développer)",
+        "answer": [
+          "le développement"
+        ],
+        "en": "The development of the town began in the 1960s.",
+        "note": "Nouns in -ment formed from verbs are masculine."
+      },
+      {
+        "prompt": "___ des rues se fait la nuit. (nettoyer)",
+        "answer": [
+          "le nettoyage",
+          "le nettoiement"
+        ],
+        "en": "The streets are cleaned at night.",
+        "note": "Nouns in -age formed from verbs are masculine and name an action, like laver → le lavage."
+      },
+      {
+        "prompt": "___ des invités est prévue pour 19 h. (arriver)",
+        "answer": [
+          "l'arrivée"
+        ],
+        "en": "The guests are expected to arrive at 7 p.m.",
+        "note": "Some verbs of movement form a feminine noun in -ée, like entrer → l'entrée."
+      },
+      {
+        "prompt": "___ de cette décision est indiscutable. (sage)",
+        "answer": [
+          "la sagesse"
+        ],
+        "en": "The wisdom of this decision is indisputable.",
+        "note": "Some adjectives form a feminine noun in -esse, like riche → la richesse."
+      },
+      {
+        "prompt": "___ du directeur a choqué les salariés. (franc)",
+        "answer": [
+          "la franchise"
+        ],
+        "en": "The director's frankness shocked the employees.",
+        "note": "Some adjectives form a feminine noun in -ise, like bête → la bêtise."
+      },
+      {
+        "prompt": "___ de la rivière dépasse dix mètres ici. (profond)",
+        "answer": [
+          "la profondeur"
+        ],
+        "en": "The river is more than ten metres deep here.",
+        "note": "Adjectives of size and quality often form a feminine noun in -eur, like large → la largeur."
+      },
+      {
+        "prompt": "___ des ventes a entraîné des licenciements. (baisser)",
+        "answer": [
+          "la baisse"
+        ],
+        "en": "The fall in sales led to redundancies.",
+        "note": "Some verbs form their noun simply by dropping the -r of the infinitive."
+      },
+      {
+        "prompt": "___ du contrat aura lieu demain. (signer)",
+        "answer": [
+          "la signature"
+        ],
+        "en": "The contract will be signed tomorrow.",
+        "note": "The noun is built on the verb stem + -ature, a feminine suffix."
+      },
+      {
+        "prompt": "___ de sa réponse m'a étonné. (rapide)",
+        "answer": [
+          "la rapidité"
+        ],
+        "en": "How quickly he answered surprised me.",
+        "note": "Adjectives ending in -ide often form a feminine noun in -ité."
+      },
+      {
+        "prompt": "___ du voyage nous a pris une semaine. (préparer)",
+        "answer": [
+          "la préparation"
+        ],
+        "en": "Preparing the trip took us a week.",
+        "note": "Verbs in -er often form a feminine noun in -ation."
+      },
+      {
+        "prompt": "___ du château est gratuite le dimanche. (visiter)",
+        "answer": [
+          "la visite"
+        ],
+        "en": "Visiting the castle is free on Sundays.",
+        "note": "Some nouns are just the verb stem + -e, and they are often feminine."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right article.",
+    "items": [
+      {
+        "prompt": "___ lancement du nouveau téléphone aura lieu en mars.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "The new phone will be launched in March.",
+        "note": "Nouns in -ment formed from verbs are masculine."
+      },
+      {
+        "prompt": "J'admire ___ gentillesse de tes parents.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "I admire your parents' kindness.",
+        "note": "Nouns in -esse are feminine."
+      },
+      {
+        "prompt": "___ durée du voyage dépend de la météo.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "The length of the journey depends on the weather.",
+        "note": "Nouns in -ée formed from verbs are feminine."
+      },
+      {
+        "prompt": "Pendant ___ lavage, la machine fait beaucoup de bruit.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "During the wash, the machine makes a lot of noise.",
+        "note": "Nouns in -age formed from verbs are masculine."
+      },
+      {
+        "prompt": "___ blancheur de la neige m'éblouit.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "The whiteness of the snow dazzles me.",
+        "note": "Nouns in -eur naming a quality are feminine."
+      },
+      {
+        "prompt": "C'était ___ bêtise de partir sans manteau.",
+        "options": [
+          "un",
+          "une"
+        ],
+        "answer": [
+          "une"
+        ],
+        "en": "It was a silly thing to go out without a coat.",
+        "note": "Nouns in -ise formed from adjectives are feminine."
+      },
+      {
+        "prompt": "___ certitude d'avoir raison le rend arrogant.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "Being sure he's right makes him arrogant.",
+        "note": "Nouns in -ude are feminine."
+      },
+      {
+        "prompt": "___ chômage des jeunes a baissé cette année.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "Youth unemployment has fallen this year.",
+        "note": "Nouns in -age formed from verbs are masculine, unlike image or plage."
+      },
+      {
+        "prompt": "___ sincérité de ses excuses ne fait aucun doute.",
+        "options": [
+          "le",
+          "la"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "The sincerity of his apology is beyond doubt.",
+        "note": "Nouns in -ité are feminine."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Turn each sentence into a noun phrase (no verb), starting with the noun formed from the verb or adjective.",
+    "items": [
+      {
+        "prompt": "Le gouvernement a décidé de réformer les retraites.",
+        "answer": [
+          "La décision du gouvernement de réformer les retraites."
+        ],
+        "en": "The government's decision to reform pensions.",
+        "note": "The subject of the verb follows the new noun with de (du, de la, des)."
+      },
+      {
+        "prompt": "Les prix ont fortement augmenté.",
+        "answer": [
+          "La forte augmentation des prix."
+        ],
+        "en": "The sharp rise in prices.",
+        "note": "When the verb becomes a noun, its adverb becomes an adjective."
+      },
+      {
+        "prompt": "On a construit un nouvel hôpital.",
+        "answer": [
+          "La construction d'un nouvel hôpital."
+        ],
+        "en": "The construction of a new hospital.",
+        "note": "The object of the verb follows the noun with de."
+      },
+      {
+        "prompt": "Le président est arrivé à Paris.",
+        "answer": [
+          "L'arrivée du président à Paris."
+        ],
+        "en": "The president's arrival in Paris.",
+        "note": "The subject follows with de, and de + le contracts to du."
+      },
+      {
+        "prompt": "Les ventes ont rapidement baissé.",
+        "answer": [
+          "La baisse rapide des ventes.",
+          "La rapide baisse des ventes."
+        ],
+        "en": "The rapid fall in sales.",
+        "note": "The adverb in -ment becomes the matching adjective next to the noun."
+      },
+      {
+        "prompt": "Le directeur a démissionné.",
+        "answer": [
+          "La démission du directeur."
+        ],
+        "en": "The director's resignation.",
+        "note": "Démissionner gives a feminine noun in -sion, and the subject follows with de."
+      },
+      {
+        "prompt": "Les scientifiques ont découvert un nouveau virus.",
+        "answer": [
+          "La découverte d'un nouveau virus par les scientifiques.",
+          "La découverte par les scientifiques d'un nouveau virus."
+        ],
+        "en": "The discovery of a new virus by scientists.",
+        "note": "When there is both an object and a subject, the object takes de and the subject takes par."
+      },
+      {
+        "prompt": "La ville est propre.",
+        "answer": [
+          "La propreté de la ville."
+        ],
+        "en": "The cleanliness of the town.",
+        "note": "An adjective of quality becomes a feminine noun in -té, followed by de."
+      },
+      {
+        "prompt": "Le musée a rouvert.",
+        "answer": [
+          "La réouverture du musée."
+        ],
+        "en": "The reopening of the museum.",
+        "note": "Rouvrir gives a feminine noun in -ure, with the prefix spelled ré-."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a noun phrase or a sentence in nominal style.",
+    "items": [
+      {
+        "prompt": "définitive / des / fermeture / la / usines",
+        "options": [
+          "définitive",
+          "des",
+          "fermeture",
+          "la",
+          "usines"
+        ],
+        "answer": [
+          "La fermeture définitive des usines"
+        ],
+        "en": "The permanent closure of the factories.",
+        "note": "The adjective follows the new noun, and the old subject comes after it with de."
+      },
+      {
+        "prompt": "la / annulé / de / match / à / pluie / cause",
+        "options": [
+          "la",
+          "annulé",
+          "de",
+          "match",
+          "à",
+          "pluie",
+          "cause"
+        ],
+        "answer": [
+          "Match annulé à cause de la pluie",
+          "À cause de la pluie match annulé"
+        ],
+        "en": "Match cancelled because of the rain.",
+        "note": "Parce que + clause becomes à cause de + noun, and headlines drop the article."
+      },
+      {
+        "prompt": "dès / appelé / son / elle / arrivée / m'a",
+        "options": [
+          "dès",
+          "appelé",
+          "son",
+          "elle",
+          "arrivée",
+          "m'a"
+        ],
+        "answer": [
+          "Elle m'a appelé dès son arrivée",
+          "Dès son arrivée elle m'a appelé"
+        ],
+        "en": "She called me as soon as she arrived.",
+        "note": "Dès que + clause becomes dès + possessive + noun."
+      },
+      {
+        "prompt": "ministre / de / l'annonce / du / démission / la",
+        "options": [
+          "ministre",
+          "de",
+          "l'annonce",
+          "du",
+          "démission",
+          "la"
+        ],
+        "answer": [
+          "L'annonce de la démission du ministre"
+        ],
+        "en": "The announcement of the minister's resignation.",
+        "note": "Nouns can be chained with de: each one completes the noun before it."
+      },
+      {
+        "prompt": "leur / calme / après / est / le / revenu / départ",
+        "options": [
+          "leur",
+          "calme",
+          "après",
+          "est",
+          "le",
+          "revenu",
+          "départ"
+        ],
+        "answer": [
+          "Le calme est revenu après leur départ",
+          "Après leur départ le calme est revenu"
+        ],
+        "en": "Things calmed down after they left.",
+        "note": "Après qu'ils sont partis becomes après + possessive + noun."
+      },
+      {
+        "prompt": "grève / fermé / raison / en / la / musée / de",
+        "options": [
+          "grève",
+          "fermé",
+          "raison",
+          "en",
+          "la",
+          "musée",
+          "de"
+        ],
+        "answer": [
+          "Musée fermé en raison de la grève",
+          "En raison de la grève musée fermé"
+        ],
+        "en": "Museum closed due to the strike.",
+        "note": "En raison de + noun replaces a clause of cause in formal and headline style."
+      },
+      {
+        "prompt": "chômage / lente / du / la / réduction",
+        "options": [
+          "chômage",
+          "lente",
+          "du",
+          "la",
+          "réduction"
+        ],
+        "answer": [
+          "La lente réduction du chômage",
+          "La réduction lente du chômage"
+        ],
+        "en": "The slow fall in unemployment.",
+        "note": "The adverb lentement becomes the adjective lente next to the noun."
+      },
+      {
+        "prompt": "départ / appelle-moi / ton / avant",
+        "options": [
+          "départ",
+          "appelle-moi",
+          "ton",
+          "avant"
+        ],
+        "answer": [
+          "Appelle-moi avant ton départ",
+          "Avant ton départ appelle-moi"
+        ],
+        "en": "Call me before you leave.",
+        "note": "Avant que + subjunctive becomes avant + possessive + noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Le construction du métro a pris dix ans.",
+        "answer": [
+          "La construction du métro a pris dix ans."
+        ],
+        "en": "Building the underground took ten years.",
+        "note": "Nouns in -tion are feminine."
+      },
+      {
+        "prompt": "La changement de gouvernement inquiète les marchés.",
+        "answer": [
+          "Le changement de gouvernement inquiète les marchés."
+        ],
+        "en": "The change of government is worrying the markets.",
+        "note": "Nouns in -ment formed from verbs are masculine."
+      },
+      {
+        "prompt": "On a fêté l'arrivé de mon cousin.",
+        "answer": [
+          "On a fêté l'arrivée de mon cousin."
+        ],
+        "en": "We celebrated my cousin's arrival.",
+        "note": "The noun of arrival is feminine and ends in -ée, unlike the past participle."
+      },
+      {
+        "prompt": "La décision de le gouvernement a surpris les syndicats.",
+        "answer": [
+          "La décision du gouvernement a surpris les syndicats."
+        ],
+        "en": "The government's decision surprised the unions.",
+        "note": "The subject after the new noun takes de, which contracts with le."
+      },
+      {
+        "prompt": "Le ministre annonce une fortement augmentation des impôts.",
+        "answer": [
+          "Le ministre annonce une forte augmentation des impôts."
+        ],
+        "en": "The minister announces a sharp rise in taxes.",
+        "note": "A noun is described by an adjective, not an adverb."
+      },
+      {
+        "prompt": "Le lavage de la voiture est gratuite.",
+        "answer": [
+          "Le lavage de la voiture est gratuit."
+        ],
+        "en": "The car wash is free.",
+        "note": "The adjective agrees with the head noun, and nouns in -age are masculine."
+      },
+      {
+        "prompt": "Le chaleur de cet été était insupportable.",
+        "answer": [
+          "La chaleur de cet été était insupportable."
+        ],
+        "en": "The heat this summer was unbearable.",
+        "note": "Nouns in -eur that name a quality are feminine."
+      },
+      {
+        "prompt": "La fermeture du magasin est prévu pour lundi.",
+        "answer": [
+          "La fermeture du magasin est prévue pour lundi."
+        ],
+        "en": "The shop is due to close on Monday.",
+        "note": "Nouns in -ure are feminine, so the participle agrees in the feminine."
+      },
+      {
+        "prompt": "Je regrette beaucoup son partir.",
+        "answer": [
+          "Je regrette beaucoup son départ."
+        ],
+        "en": "I am very sorry he's leaving.",
+        "note": "A possessive needs a real noun, and partir has an irregular one."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using a noun where the English does (headlines need no verb).",
+    "items": [
+      {
+        "prompt": "Rise in fuel prices",
+        "answer": [
+          "Hausse des prix du carburant",
+          "Hausse du prix du carburant",
+          "Augmentation des prix du carburant",
+          "Augmentation du prix du carburant",
+          "Hausse des prix de l'essence",
+          "Augmentation des prix de l'essence"
+        ],
+        "note": "Headlines start with the noun and drop its article."
+      },
+      {
+        "prompt": "Closure of the factory in Lyon",
+        "answer": [
+          "Fermeture de l'usine de Lyon",
+          "Fermeture de l'usine à Lyon"
+        ],
+        "note": "Fermer gives a feminine noun in -ure, and the headline drops the article."
+      },
+      {
+        "prompt": "After his departure, everything changed.",
+        "answer": [
+          "Après son départ, tout a changé."
+        ],
+        "note": "Après + possessive + noun replaces a clause with après que."
+      },
+      {
+        "prompt": "The government's decision surprised everyone.",
+        "answer": [
+          "La décision du gouvernement a surpris tout le monde.",
+          "La décision du gouvernement a étonné tout le monde."
+        ],
+        "note": "The owner of the action follows the noun with de, never with an English-style 's."
+      },
+      {
+        "prompt": "Her kindness touched me.",
+        "answer": [
+          "Sa gentillesse m'a touché.",
+          "Sa gentillesse m'a touchée.",
+          "Sa gentillesse m'a ému.",
+          "Sa gentillesse m'a émue."
+        ],
+        "note": "Gentil forms a feminine noun in -esse."
+      },
+      {
+        "prompt": "The opening of the shops is at nine o'clock.",
+        "answer": [
+          "L'ouverture des magasins est à neuf heures.",
+          "L'ouverture des magasins a lieu à neuf heures.",
+          "L'ouverture des boutiques est à neuf heures."
+        ],
+        "note": "Ouvrir forms a feminine noun in -ure."
+      },
+      {
+        "prompt": "The construction of the bridge will take two years.",
+        "answer": [
+          "La construction du pont prendra deux ans.",
+          "La construction du pont va prendre deux ans.",
+          "La construction du pont durera deux ans."
+        ],
+        "note": "Construire forms a feminine noun in -tion, and its object follows with de."
+      },
+      {
+        "prompt": "Arrest of the suspect in Marseille",
+        "answer": [
+          "Arrestation du suspect à Marseille"
+        ],
+        "note": "Arrêter someone gives a feminine noun in -ation, and headlines drop the first article."
+      },
+      {
+        "prompt": "Despite the rain, the match went ahead.",
+        "answer": [
+          "Malgré la pluie, le match a eu lieu.",
+          "Malgré la pluie, le match s'est déroulé."
+        ],
+        "note": "Malgré + noun replaces bien que + subjunctive."
+      }
+    ]
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the plus-que-parfait (or the missing word).",
+    "items": [
+      {
+        "prompt": "Quand nous sommes arrivés, le film ___. (commencer, plus-que-parfait)",
+        "answer": [
+          "avait commencé"
+        ],
+        "en": "When we arrived, the film had started.",
+        "note": "Plus-que-parfait: avoir in the imparfait plus the past participle."
+      },
+      {
+        "prompt": "Elle était fatiguée parce qu'elle ___ toute la nuit. (travailler, plus-que-parfait)",
+        "answer": [
+          "avait travaillé"
+        ],
+        "en": "She was tired because she had worked all night.",
+        "note": "The earlier action takes the plus-que-parfait: avait + participle."
+      },
+      {
+        "prompt": "Je ne l'ai pas reconnu : il ___ dix kilos. (perdre, plus-que-parfait)",
+        "answer": [
+          "avait perdu"
+        ],
+        "en": "I didn't recognise him: he had lost ten kilos.",
+        "note": "Perdre takes avoir; its participle is perdu."
+      },
+      {
+        "prompt": "Quand je suis rentrée, les enfants ___ à l'école. (partir, plus-que-parfait)",
+        "answer": [
+          "étaient partis"
+        ],
+        "en": "When I got home, the children had left for school.",
+        "note": "Partir takes être, so the participle agrees with the plural subject."
+      },
+      {
+        "prompt": "Tu m'as dit que tu ___ tes clés au bureau. (laisser, plus-que-parfait)",
+        "answer": [
+          "avais laissé"
+        ],
+        "en": "You told me you had left your keys at the office.",
+        "note": "After 'you told me that', an earlier action takes the plus-que-parfait."
+      },
+      {
+        "prompt": "Nous connaissions le quartier : nous y ___ l'année d'avant. (venir, plus-que-parfait)",
+        "answer": [
+          "étions venus",
+          "étions venues"
+        ],
+        "en": "We knew the area: we had come there the year before.",
+        "note": "Venir takes être, so the participle agrees with nous."
+      },
+      {
+        "prompt": "Ils ont mangé tout le gâteau que j'___. (faire, plus-que-parfait)",
+        "answer": [
+          "avais fait"
+        ],
+        "en": "They ate the whole cake I had made.",
+        "note": "Faire takes avoir; le gâteau is masculine, so fait doesn't change."
+      },
+      {
+        "prompt": "Ce matin-là, Marie ___ très tôt. (se lever, plus-que-parfait)",
+        "answer": [
+          "s'était levée"
+        ],
+        "en": "That morning, Marie had got up very early.",
+        "note": "Reflexive verbs take être, and the participle agrees with the subject."
+      },
+      {
+        "prompt": "Vous ___ le livre avant de voir le film ? (lire, plus-que-parfait)",
+        "answer": [
+          "aviez lu"
+        ],
+        "en": "Had you read the book before seeing the film?",
+        "note": "With vous, avoir in the imparfait is aviez."
+      },
+      {
+        "prompt": "Quand la police est arrivée, les voleurs ___. (disparaître, plus-que-parfait)",
+        "answer": [
+          "avaient disparu"
+        ],
+        "en": "When the police arrived, the thieves had disappeared.",
+        "note": "Disparaître takes avoir; its participle is disparu."
+      },
+      {
+        "prompt": "Nous avions ___ dîné quand il a appelé. (already)",
+        "answer": [
+          "déjà"
+        ],
+        "en": "We had already had dinner when he called.",
+        "note": "Déjà goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Le concert n'avait pas ___ commencé. (yet)",
+        "answer": [
+          "encore"
+        ],
+        "en": "The concert hadn't started yet.",
+        "note": "Ne ... pas encore means 'not yet'; encore comes before the participle."
+      },
+      {
+        "prompt": "Si seulement j'___ plus tôt ! (partir, plus-que-parfait)",
+        "answer": [
+          "étais parti",
+          "étais partie"
+        ],
+        "en": "If only I had left earlier!",
+        "note": "Si seulement + plus-que-parfait expresses a regret about the past."
+      },
+      {
+        "prompt": "Si seulement tu ___ mes conseils ! (suivre, plus-que-parfait)",
+        "answer": [
+          "avais suivi"
+        ],
+        "en": "If only you had followed my advice!",
+        "note": "A regret takes si seulement + plus-que-parfait; suivre's participle is suivi."
+      },
+      {
+        "prompt": "Les lettres qu'elle avait ___ étaient dans un tiroir. (écrire, participle)",
+        "answer": [
+          "écrites"
+        ],
+        "en": "The letters she had written were in a drawer.",
+        "note": "With avoir, the participle agrees with a direct object placed before it."
+      },
+      {
+        "prompt": "Avant ma naissance, mes parents ___ en Italie. (vivre, plus-que-parfait)",
+        "answer": [
+          "avaient vécu"
+        ],
+        "en": "Before I was born, my parents had lived in Italy.",
+        "note": "Vivre takes avoir; its participle is vécu."
+      },
+      {
+        "prompt": "Le soir, Léa était contente : elle ___ tous ses devoirs. (finir, plus-que-parfait)",
+        "answer": [
+          "avait fini"
+        ],
+        "en": "In the evening, Léa was pleased: she had finished all her homework.",
+        "note": "The action done before the past moment takes the plus-que-parfait."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Quand je suis arrivé, Marc ___ déjà parti.",
+        "options": [
+          "était",
+          "avait",
+          "est"
+        ],
+        "answer": [
+          "était"
+        ],
+        "en": "When I arrived, Marc had already left.",
+        "note": "Partir takes être, and the plus-que-parfait puts it in the imparfait."
+      },
+      {
+        "prompt": "J'ai perdu le stylo que tu m'___ offert pour mon anniversaire.",
+        "options": [
+          "avais",
+          "étais",
+          "avait"
+        ],
+        "answer": [
+          "avais"
+        ],
+        "en": "I lost the pen you had given me for my birthday.",
+        "note": "Offrir takes avoir; with tu the imparfait is avais."
+      },
+      {
+        "prompt": "Elle ___ couchée quand le téléphone a sonné.",
+        "options": [
+          "s'était",
+          "s'avait",
+          "avait"
+        ],
+        "answer": [
+          "s'était"
+        ],
+        "en": "She had gone to bed when the phone rang.",
+        "note": "Reflexive verbs always take être."
+      },
+      {
+        "prompt": "Les fleurs que tu avais ___ étaient magnifiques.",
+        "options": [
+          "acheté",
+          "achetées",
+          "achetés"
+        ],
+        "answer": [
+          "achetées"
+        ],
+        "en": "The flowers you had bought were beautiful.",
+        "note": "The direct object que (les fleurs, feminine plural) comes before avoir, so the participle agrees."
+      },
+      {
+        "prompt": "Nous avions ___ réservé une table.",
+        "options": [
+          "déjà",
+          "pas",
+          "rien"
+        ],
+        "answer": [
+          "déjà"
+        ],
+        "en": "We had already booked a table.",
+        "note": "Pas and rien need ne; déjà fits between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Ils n'avaient pas ___ fini quand le prof est entré.",
+        "options": [
+          "encore",
+          "jamais",
+          "rien"
+        ],
+        "answer": [
+          "encore"
+        ],
+        "en": "They hadn't finished yet when the teacher came in.",
+        "note": "Ne ... pas encore means 'not yet'."
+      },
+      {
+        "prompt": "Si seulement j'___ la vérité !",
+        "options": [
+          "avais su",
+          "aurais su",
+          "ai su"
+        ],
+        "answer": [
+          "avais su"
+        ],
+        "en": "If only I had known the truth!",
+        "note": "Si seulement takes the plus-que-parfait, never the conditionnel."
+      },
+      {
+        "prompt": "Quand je suis arrivée à la fête, tout le monde ___ déjà mangé.",
+        "options": [
+          "avait",
+          "a",
+          "était"
+        ],
+        "answer": [
+          "avait"
+        ],
+        "en": "When I got to the party, everyone had already eaten.",
+        "note": "Eating came before arriving, so it takes the plus-que-parfait with avoir."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the plus-que-parfait, with any words in the brackets in the right place.",
+    "items": [
+      {
+        "prompt": "Elles (ne pas encore / arriver) ___ quand la réunion a commencé.",
+        "answer": [
+          "n'étaient pas encore arrivées"
+        ],
+        "en": "They hadn't arrived yet when the meeting started.",
+        "note": "Ne goes before the auxiliary, pas encore after it; arriver takes être and agrees."
+      },
+      {
+        "prompt": "Je (déjà / voir) ___ ce film, alors je suis resté à la maison.",
+        "answer": [
+          "avais déjà vu"
+        ],
+        "en": "I had already seen this film, so I stayed at home.",
+        "note": "Déjà goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Nous étions en retard parce que nous (se perdre) ___ en route.",
+        "answer": [
+          "nous étions perdus",
+          "nous étions perdues"
+        ],
+        "en": "We were late because we had got lost on the way.",
+        "note": "Reflexive verbs take être; keep the reflexive pronoun and make the participle agree."
+      },
+      {
+        "prompt": "Tu (oublier) ___ ton parapluie chez moi, alors je te l'ai rapporté.",
+        "answer": [
+          "avais oublié"
+        ],
+        "en": "You had left your umbrella at my place, so I brought it back to you.",
+        "note": "The earlier action takes avoir in the imparfait plus the participle."
+      },
+      {
+        "prompt": "Les enfants (ne jamais / prendre) ___ l'avion avant ce voyage.",
+        "answer": [
+          "n'avaient jamais pris"
+        ],
+        "en": "The children had never flown before this trip.",
+        "note": "Ne ... jamais goes around the auxiliary; prendre's participle is pris."
+      },
+      {
+        "prompt": "On m'a raconté que ma grand-mère (naître) ___ dans un petit village.",
+        "answer": [
+          "était née"
+        ],
+        "en": "I was told that my grandmother had been born in a small village.",
+        "note": "Naître takes être, so née agrees with a female subject."
+      },
+      {
+        "prompt": "Vous (ne rien / manger) ___ avant de partir ?",
+        "answer": [
+          "n'aviez rien mangé"
+        ],
+        "en": "Hadn't you eaten anything before leaving?",
+        "note": "Rien, like pas, goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Il m'a rendu les livres que je lui (prêter) ___.",
+        "answer": [
+          "avais prêtés"
+        ],
+        "en": "He gave me back the books I had lent him.",
+        "note": "Que stands for les livres, a direct object before avoir, so the participle agrees."
+      },
+      {
+        "prompt": "Quand nous sommes arrivés, le magasin (fermer) ___.",
+        "answer": [
+          "avait fermé"
+        ],
+        "en": "When we arrived, the shop had closed.",
+        "note": "Fermer takes avoir; the closing happened before the arrival."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Change each sentence from the passé composé to the plus-que-parfait.",
+    "items": [
+      {
+        "prompt": "Il a fini ses devoirs avant le dîner.",
+        "answer": [
+          "Il avait fini ses devoirs avant le dîner."
+        ],
+        "en": "He had finished his homework before dinner.",
+        "note": "Keep the auxiliary avoir but put it in the imparfait."
+      },
+      {
+        "prompt": "Elle est sortie avec ses copines samedi.",
+        "answer": [
+          "Elle était sortie avec ses copines samedi."
+        ],
+        "en": "She had gone out with her friends on Saturday.",
+        "note": "Keep être and the agreement; only the auxiliary's tense changes."
+      },
+      {
+        "prompt": "Nous nous sommes trompés de route.",
+        "answer": [
+          "Nous nous étions trompés de route."
+        ],
+        "en": "We had taken the wrong road.",
+        "note": "Reflexive verbs keep être, now in the imparfait."
+      },
+      {
+        "prompt": "Je n'ai pas compris la question du professeur.",
+        "answer": [
+          "Je n'avais pas compris la question du professeur."
+        ],
+        "en": "I hadn't understood the teacher's question.",
+        "note": "Ne ... pas stays around the auxiliary."
+      },
+      {
+        "prompt": "Tu as déjà visité Rome ?",
+        "answer": [
+          "Tu avais déjà visité Rome ?"
+        ],
+        "en": "Had you already visited Rome?",
+        "note": "Déjà stays between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Les invités sont arrivés vers vingt heures.",
+        "answer": [
+          "Les invités étaient arrivés vers vingt heures."
+        ],
+        "en": "The guests had arrived around 8 p.m.",
+        "note": "Arriver takes être; with a plural subject, être in the imparfait is étaient."
+      },
+      {
+        "prompt": "Vous avez pris le métro pour venir.",
+        "answer": [
+          "Vous aviez pris le métro pour venir."
+        ],
+        "en": "You had taken the metro to come.",
+        "note": "With vous, avoir in the imparfait is aviez."
+      },
+      {
+        "prompt": "Ils ne sont pas encore rentrés de vacances.",
+        "answer": [
+          "Ils n'étaient pas encore rentrés de vacances."
+        ],
+        "en": "They hadn't come back from holiday yet.",
+        "note": "Ne goes before the auxiliary, pas encore after it."
+      },
+      {
+        "prompt": "Je les ai rangées dans l'armoire.",
+        "answer": [
+          "Je les avais rangées dans l'armoire."
+        ],
+        "en": "I had put them away in the wardrobe.",
+        "note": "The agreement with les, placed before avoir, stays the same."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Quand je suis arrivé, le bus avait déjà parti.",
+        "answer": [
+          "Quand je suis arrivé, le bus était déjà parti."
+        ],
+        "en": "When I arrived, the bus had already left.",
+        "note": "Partir takes être, in the plus-que-parfait as in the passé composé."
+      },
+      {
+        "prompt": "Elle avait déjà mangée quand je suis arrivé.",
+        "answer": [
+          "Elle avait déjà mangé quand je suis arrivé."
+        ],
+        "en": "She had already eaten when I arrived.",
+        "note": "With avoir, the participle doesn't agree with the subject."
+      },
+      {
+        "prompt": "Si seulement j'aurais écouté le professeur !",
+        "answer": [
+          "Si seulement j'avais écouté le professeur !"
+        ],
+        "en": "If only I had listened to the teacher!",
+        "note": "Si seulement takes the plus-que-parfait, never the conditionnel."
+      },
+      {
+        "prompt": "Nous avions pas encore vu la mer.",
+        "answer": [
+          "Nous n'avions pas encore vu la mer."
+        ],
+        "en": "We hadn't seen the sea yet.",
+        "note": "Written French needs ne before the auxiliary."
+      },
+      {
+        "prompt": "Les cartes postales que j'avais écrit sont arrivées.",
+        "answer": [
+          "Les cartes postales que j'avais écrites sont arrivées."
+        ],
+        "en": "The postcards I had written have arrived.",
+        "note": "A direct object before avoir (que = les cartes postales) makes the participle agree."
+      },
+      {
+        "prompt": "Ils s'avaient rencontrés à Lyon.",
+        "answer": [
+          "Ils s'étaient rencontrés à Lyon."
+        ],
+        "en": "They had met in Lyon.",
+        "note": "Reflexive verbs always take être."
+      },
+      {
+        "prompt": "Tu avais fait déjà ta valise quand le taxi est arrivé.",
+        "answer": [
+          "Tu avais déjà fait ta valise quand le taxi est arrivé."
+        ],
+        "en": "You had already packed your suitcase when the taxi arrived.",
+        "note": "Déjà goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Mes sœurs étaient parti en vacances.",
+        "answer": [
+          "Mes sœurs étaient parties en vacances."
+        ],
+        "en": "My sisters had gone on holiday.",
+        "note": "With être, the participle agrees with the subject."
+      },
+      {
+        "prompt": "Il était triste parce qu'il a perdu son chien la veille.",
+        "answer": [
+          "Il était triste parce qu'il avait perdu son chien la veille."
+        ],
+        "en": "He was sad because he had lost his dog the day before.",
+        "note": "An action before another past moment, like la veille, takes the plus-que-parfait."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 3,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "encore / n'avions / nous / mangé / pas",
+        "options": [
+          "encore",
+          "n'avions",
+          "nous",
+          "mangé",
+          "pas"
+        ],
+        "answer": [
+          "Nous n'avions pas encore mangé."
+        ],
+        "en": "We hadn't eaten yet.",
+        "note": "Ne ... pas encore goes around the auxiliary, before the participle."
+      },
+      {
+        "prompt": "tôt / s'était / très / elle / levée",
+        "options": [
+          "tôt",
+          "s'était",
+          "très",
+          "elle",
+          "levée"
+        ],
+        "answer": [
+          "Elle s'était levée très tôt."
+        ],
+        "en": "She had got up very early.",
+        "note": "The reflexive pronoun comes before être, the participle after it."
+      },
+      {
+        "prompt": "leur / avaient / vendu / ils / maison / déjà",
+        "options": [
+          "leur",
+          "avaient",
+          "vendu",
+          "ils",
+          "maison",
+          "déjà"
+        ],
+        "answer": [
+          "Ils avaient déjà vendu leur maison."
+        ],
+        "en": "They had already sold their house.",
+        "note": "Déjà goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "venu / tu / seulement / étais / si",
+        "options": [
+          "venu",
+          "tu",
+          "seulement",
+          "étais",
+          "si"
+        ],
+        "answer": [
+          "Si seulement tu étais venu !"
+        ],
+        "en": "If only you had come!",
+        "note": "Si seulement starts the regret, followed by the plus-que-parfait."
+      },
+      {
+        "prompt": "mon / j'avais / à / oublié / maison / portefeuille / la",
+        "options": [
+          "mon",
+          "j'avais",
+          "à",
+          "oublié",
+          "maison",
+          "portefeuille",
+          "la"
+        ],
+        "answer": [
+          "J'avais oublié mon portefeuille à la maison."
+        ],
+        "en": "I had left my wallet at home.",
+        "note": "The participle comes straight after the auxiliary, then the object."
+      },
+      {
+        "prompt": "rencontré / parents / tu / ses / déjà / avais",
+        "options": [
+          "rencontré",
+          "parents",
+          "tu",
+          "ses",
+          "déjà",
+          "avais"
+        ],
+        "answer": [
+          "Tu avais déjà rencontré ses parents ?"
+        ],
+        "en": "Had you already met his parents?",
+        "note": "Déjà sits between avais and the participle."
+      },
+      {
+        "prompt": "jamais / à / enfants / allés / n'étaient / la / les / mer",
+        "options": [
+          "jamais",
+          "à",
+          "enfants",
+          "allés",
+          "n'étaient",
+          "la",
+          "les",
+          "mer"
+        ],
+        "answer": [
+          "Les enfants n'étaient jamais allés à la mer."
+        ],
+        "en": "The children had never been to the seaside.",
+        "note": "Ne ... jamais goes around the auxiliary être."
+      },
+      {
+        "prompt": "rangés / avais / dans / je / placard / les / le",
+        "options": [
+          "rangés",
+          "avais",
+          "dans",
+          "je",
+          "placard",
+          "les",
+          "le"
+        ],
+        "answer": [
+          "Je les avais rangés dans le placard."
+        ],
+        "en": "I had put them away in the cupboard.",
+        "note": "The object pronoun les comes before the auxiliary, and the participle agrees with it."
+      }
+    ]
+  }
+]

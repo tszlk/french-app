@@ -1,0 +1,571 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the construction and verb in brackets, in the present.",
+    "items": [
+      {
+        "prompt": "Le train ___ : on l'a raté ! (venir de, partir)",
+        "answer": [
+          "vient de partir"
+        ],
+        "en": "The train has just left: we've missed it!",
+        "note": "Venir de + infinitive, with venir in the present, means 'have just done'."
+      },
+      {
+        "prompt": "Chut, le bébé ___ dans sa chambre. (être en train de, dormir)",
+        "answer": [
+          "est en train de dormir"
+        ],
+        "en": "Shh, the baby is sleeping in his room.",
+        "note": "Être en train de + infinitive describes an action in progress right now."
+      },
+      {
+        "prompt": "Nous ___ à la gare. (venir de, arriver)",
+        "answer": [
+          "venons d'arriver"
+        ],
+        "en": "We've just arrived at the station.",
+        "note": "De becomes d' before a vowel: venir d'arriver."
+      },
+      {
+        "prompt": "Je ___ la vaisselle, je te rappelle. (être en train de, faire)",
+        "answer": [
+          "suis en train de faire"
+        ],
+        "en": "I'm doing the washing-up, I'll call you back.",
+        "note": "Être en train de uses être in the present, then de + infinitive."
+      },
+      {
+        "prompt": "Prends ton parapluie, il ___ cet après-midi. (aller, pleuvoir)",
+        "answer": [
+          "va pleuvoir"
+        ],
+        "en": "Take your umbrella, it's going to rain this afternoon.",
+        "note": "Aller in the present + infinitive gives the near future."
+      },
+      {
+        "prompt": "Tu ___ ? Tu as encore les yeux fermés ! (venir de, se réveiller)",
+        "answer": [
+          "viens de te réveiller"
+        ],
+        "en": "Have you just woken up? Your eyes are still closed!",
+        "note": "With a reflexive verb, the pronoun goes before the infinitive and matches the subject."
+      },
+      {
+        "prompt": "Les enfants ___ leurs devoirs dans la cuisine. (être en train de, finir)",
+        "answer": [
+          "sont en train de finir"
+        ],
+        "en": "The children are finishing their homework in the kitchen.",
+        "note": "With a plural subject, être en train de becomes sont en train de."
+      },
+      {
+        "prompt": "Vous ___ ce gâteau ? Il est encore chaud. (venir de, faire)",
+        "answer": [
+          "venez de faire"
+        ],
+        "en": "Have you just made this cake? It's still warm.",
+        "note": "Venir de + infinitive; with vous, venir is venez."
+      },
+      {
+        "prompt": "Le spectacle ___ : asseyez-vous vite ! (être sur le point de, commencer)",
+        "answer": [
+          "est sur le point de commencer"
+        ],
+        "en": "The show is about to start: sit down quickly!",
+        "note": "Être sur le point de + infinitive means 'be about to'."
+      },
+      {
+        "prompt": "Ils ___ un appartement à Lyon l'année prochaine. (aller, acheter)",
+        "answer": [
+          "vont acheter"
+        ],
+        "en": "They're going to buy a flat in Lyon next year.",
+        "note": "The near future is aller in the present + infinitive; with ils, aller is vont."
+      },
+      {
+        "prompt": "Je ___ : je suis encore en pyjama. (venir de, se lever)",
+        "answer": [
+          "viens de me lever"
+        ],
+        "en": "I've just got up: I'm still in my pyjamas.",
+        "note": "The reflexive pronoun matches the subject: je ... me lever."
+      },
+      {
+        "prompt": "Mon père ___ le dîner. (être en train de, préparer)",
+        "answer": [
+          "est en train de préparer"
+        ],
+        "en": "My father is making dinner.",
+        "note": "Être en train de stresses that the action is happening at this moment."
+      },
+      {
+        "prompt": "Nous ___ le week-end à la mer. (aller, passer)",
+        "answer": [
+          "allons passer"
+        ],
+        "en": "We're going to spend the weekend at the seaside.",
+        "note": "The near future is aller in the present + infinitive; with nous, aller is allons."
+      },
+      {
+        "prompt": "Tu ___ un message de Paul. (venir de, recevoir)",
+        "answer": [
+          "viens de recevoir"
+        ],
+        "en": "You've just received a message from Paul.",
+        "note": "Venir de + infinitive is a present form with a past meaning."
+      },
+      {
+        "prompt": "Qu'est-ce que vous ___ ? (être en train de, faire)",
+        "answer": [
+          "êtes en train de faire"
+        ],
+        "en": "What are you doing (right now)?",
+        "note": "With vous, être is êtes, with a circumflex."
+      },
+      {
+        "prompt": "Elles ___ en retard, le bus est bloqué. (aller, arriver)",
+        "answer": [
+          "vont arriver"
+        ],
+        "en": "They're going to be late, the bus is stuck.",
+        "note": "Aller + infinitive never takes de or à before the infinitive."
+      },
+      {
+        "prompt": "Le facteur ___, il y a du courrier. (venir de, passer)",
+        "answer": [
+          "vient de passer"
+        ],
+        "en": "The postman has just been, there's some post.",
+        "note": "Venir de + infinitive tells you something happened a moment ago."
+      },
+      {
+        "prompt": "Nous ___ pour la fête. (être en train de, se préparer)",
+        "answer": [
+          "sommes en train de nous préparer"
+        ],
+        "en": "We're getting ready for the party.",
+        "note": "The reflexive pronoun before the infinitive matches the subject: nous ... nous."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word or form.",
+    "items": [
+      {
+        "prompt": "Il est 7 h 05 et le bus est parti à 7 h. Le bus ___ partir.",
+        "options": [
+          "va",
+          "vient de",
+          "est en train de"
+        ],
+        "answer": [
+          "vient de"
+        ],
+        "en": "It's 7:05 and the bus left at 7:00. The bus has just left.",
+        "note": "An action that happened a moment ago takes venir de."
+      },
+      {
+        "prompt": "Ne fais pas de bruit, papa ___ dormir en ce moment.",
+        "options": [
+          "vient de",
+          "va",
+          "est en train de"
+        ],
+        "answer": [
+          "est en train de"
+        ],
+        "en": "Don't make any noise, dad is sleeping at the moment.",
+        "note": "An action in progress right now takes être en train de."
+      },
+      {
+        "prompt": "Il est 8 h 59 et le cours commence à 9 h. Le cours ___ commencer.",
+        "options": [
+          "va",
+          "vient de",
+          "a"
+        ],
+        "answer": [
+          "va"
+        ],
+        "en": "It's 8:59 and the lesson starts at 9:00. The lesson is going to start.",
+        "note": "An action that is about to happen takes aller + infinitive."
+      },
+      {
+        "prompt": "Elle vient ___ arriver.",
+        "options": [
+          "de",
+          "d'",
+          "à"
+        ],
+        "answer": [
+          "d'"
+        ],
+        "en": "She's just arrived.",
+        "note": "De becomes d' before a vowel or a silent h."
+      },
+      {
+        "prompt": "Je viens de ___ doucher.",
+        "options": [
+          "se",
+          "te",
+          "me"
+        ],
+        "answer": [
+          "me"
+        ],
+        "en": "I've just had a shower.",
+        "note": "The reflexive pronoun before the infinitive matches the subject."
+      },
+      {
+        "prompt": "Tu ___ en train de manger ?",
+        "options": [
+          "as",
+          "es",
+          "vas"
+        ],
+        "answer": [
+          "es"
+        ],
+        "en": "Are you eating?",
+        "note": "En train de always goes with être, never avoir or aller."
+      },
+      {
+        "prompt": "Nous ___ de rentrer de vacances.",
+        "options": [
+          "venez",
+          "venons",
+          "viennent"
+        ],
+        "answer": [
+          "venons"
+        ],
+        "en": "We've just come back from holiday.",
+        "note": "With nous, venir is venons."
+      },
+      {
+        "prompt": "Mes voisins ___ de déménager.",
+        "options": [
+          "vient",
+          "venons",
+          "viennent"
+        ],
+        "answer": [
+          "viennent"
+        ],
+        "en": "My neighbours have just moved house.",
+        "note": "With a plural subject, venir is viennent."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the construction in brackets in the present.",
+    "items": [
+      {
+        "prompt": "Ils (venir de) ___ vendre leur voiture.",
+        "answer": [
+          "viennent de"
+        ],
+        "en": "They've just sold their car.",
+        "note": "With ils, venir is viennent, followed by de + infinitive."
+      },
+      {
+        "prompt": "Je (être en train de) ___ lire ton message.",
+        "answer": [
+          "suis en train de"
+        ],
+        "en": "I'm reading your message.",
+        "note": "With je, être is suis: je suis en train de."
+      },
+      {
+        "prompt": "Tu (aller) ___ voir, c'est très beau.",
+        "answer": [
+          "vas"
+        ],
+        "en": "You'll see, it's very beautiful.",
+        "note": "With tu, aller is vas, followed directly by the infinitive."
+      },
+      {
+        "prompt": "Elle (venir de) ___ trouver un travail.",
+        "answer": [
+          "vient de"
+        ],
+        "en": "She's just found a job.",
+        "note": "With il or elle, venir is vient."
+      },
+      {
+        "prompt": "Nous (être sur le point de) ___ partir.",
+        "answer": [
+          "sommes sur le point de"
+        ],
+        "en": "We're about to leave.",
+        "note": "Être sur le point de keeps être in the present: nous sommes."
+      },
+      {
+        "prompt": "Vous (venir de) ___ manger ?",
+        "answer": [
+          "venez de"
+        ],
+        "en": "Have you just eaten?",
+        "note": "With vous, venir is venez."
+      },
+      {
+        "prompt": "Mes amis (être en train de) ___ jouer aux cartes.",
+        "answer": [
+          "sont en train de"
+        ],
+        "en": "My friends are playing cards.",
+        "note": "With a plural subject, être is sont."
+      },
+      {
+        "prompt": "On (aller) ___ rater le train !",
+        "answer": [
+          "va"
+        ],
+        "en": "We're going to miss the train!",
+        "note": "On takes the il form of aller: on va."
+      },
+      {
+        "prompt": "Je (ne pas / être en train de) ___ dormir, j'écoute.",
+        "answer": [
+          "ne suis pas en train de"
+        ],
+        "en": "I'm not sleeping, I'm listening.",
+        "note": "Ne ... pas goes around the conjugated verb être."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the construction in brackets.",
+    "items": [
+      {
+        "prompt": "Je finis mon travail. (venir de)",
+        "answer": [
+          "Je viens de finir mon travail."
+        ],
+        "en": "I've just finished my work.",
+        "note": "Conjugate venir in the present and put the main verb in the infinitive after de."
+      },
+      {
+        "prompt": "Elle écrit une lettre. (être en train de)",
+        "answer": [
+          "Elle est en train d'écrire une lettre."
+        ],
+        "en": "She's writing a letter.",
+        "note": "De becomes d' before a vowel: en train d'écrire."
+      },
+      {
+        "prompt": "Nous partons en vacances. (aller)",
+        "answer": [
+          "Nous allons partir en vacances."
+        ],
+        "en": "We're going to go on holiday.",
+        "note": "Conjugate aller in the present and put the main verb in the infinitive."
+      },
+      {
+        "prompt": "Ils se marient. (venir de)",
+        "answer": [
+          "Ils viennent de se marier."
+        ],
+        "en": "They've just got married.",
+        "note": "The reflexive pronoun moves with the infinitive and matches the subject."
+      },
+      {
+        "prompt": "Tu te couches. (aller)",
+        "answer": [
+          "Tu vas te coucher."
+        ],
+        "en": "You're going to go to bed.",
+        "note": "The reflexive pronoun goes before the infinitive, after aller."
+      },
+      {
+        "prompt": "Le magasin ferme. (être sur le point de)",
+        "answer": [
+          "Le magasin est sur le point de fermer."
+        ],
+        "en": "The shop is about to close.",
+        "note": "Être sur le point de is followed by an infinitive."
+      },
+      {
+        "prompt": "Vous arrivez. (venir de)",
+        "answer": [
+          "Vous venez d'arriver."
+        ],
+        "en": "You've just arrived.",
+        "note": "De becomes d' before a vowel: venir d'arriver."
+      },
+      {
+        "prompt": "Je m'habille. (être en train de)",
+        "answer": [
+          "Je suis en train de m'habiller."
+        ],
+        "en": "I'm getting dressed.",
+        "note": "The reflexive pronoun stays with the infinitive and matches the subject: je ... m'habiller."
+      },
+      {
+        "prompt": "Il ne pleut pas. (aller)",
+        "answer": [
+          "Il ne va pas pleuvoir."
+        ],
+        "en": "It isn't going to rain.",
+        "note": "Ne ... pas goes around aller, and the infinitive comes after pas."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il vient de arriver.",
+        "answer": [
+          "Il vient d'arriver."
+        ],
+        "en": "He's just arrived.",
+        "note": "De becomes d' before a vowel or a silent h."
+      },
+      {
+        "prompt": "Je viens de se lever.",
+        "answer": [
+          "Je viens de me lever."
+        ],
+        "en": "I've just got up.",
+        "note": "The reflexive pronoun before the infinitive must match the subject."
+      },
+      {
+        "prompt": "Nous sommes en train de mangeons.",
+        "answer": [
+          "Nous sommes en train de manger."
+        ],
+        "en": "We're eating.",
+        "note": "After en train de, the verb stays in the infinitive."
+      },
+      {
+        "prompt": "Elle a en train de travailler.",
+        "answer": [
+          "Elle est en train de travailler."
+        ],
+        "en": "She's working.",
+        "note": "En train de is always used with être."
+      },
+      {
+        "prompt": "Ils vient de partir.",
+        "answer": [
+          "Ils viennent de partir."
+        ],
+        "en": "They've just left.",
+        "note": "With ils, venir is viennent."
+      },
+      {
+        "prompt": "Je vais à acheter du pain.",
+        "answer": [
+          "Je vais acheter du pain."
+        ],
+        "en": "I'm going to buy some bread.",
+        "note": "In the near future, aller is followed directly by the infinitive, with no à."
+      },
+      {
+        "prompt": "Tu viens d'arrivé ?",
+        "answer": [
+          "Tu viens d'arriver ?"
+        ],
+        "en": "Have you just arrived?",
+        "note": "After venir de, use the infinitive (-er), not the past participle (-é)."
+      },
+      {
+        "prompt": "Le film est sur le point commencer.",
+        "answer": [
+          "Le film est sur le point de commencer."
+        ],
+        "en": "The film is about to start.",
+        "note": "Être sur le point needs de before the infinitive."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I've just eaten.",
+        "answer": [
+          "Je viens de manger."
+        ],
+        "note": "Have just done = venir de + infinitive."
+      },
+      {
+        "prompt": "She is in the middle of reading.",
+        "answer": [
+          "Elle est en train de lire."
+        ],
+        "note": "In the middle of doing = être en train de + infinitive."
+      },
+      {
+        "prompt": "We are about to leave.",
+        "answer": [
+          "Nous sommes sur le point de partir.",
+          "On est sur le point de partir."
+        ],
+        "note": "About to = être sur le point de + infinitive."
+      },
+      {
+        "prompt": "They have just arrived.",
+        "answer": [
+          "Ils viennent d'arriver.",
+          "Elles viennent d'arriver."
+        ],
+        "note": "Venir de + infinitive; de becomes d' before a vowel."
+      },
+      {
+        "prompt": "I'm going to call my mother.",
+        "answer": [
+          "Je vais appeler ma mère.",
+          "Je vais téléphoner à ma mère."
+        ],
+        "note": "Going to = aller in the present + infinitive."
+      },
+      {
+        "prompt": "He has just got up.",
+        "answer": [
+          "Il vient de se lever."
+        ],
+        "note": "With a reflexive verb, the pronoun goes before the infinitive: se lever."
+      },
+      {
+        "prompt": "What are you in the middle of doing?",
+        "answer": [
+          "Qu'est-ce que tu es en train de faire ?",
+          "Qu'est-ce que vous êtes en train de faire ?",
+          "Tu es en train de faire quoi ?",
+          "Vous êtes en train de faire quoi ?"
+        ],
+        "note": "In the middle of doing = être en train de + infinitive."
+      },
+      {
+        "prompt": "The shop has just closed.",
+        "answer": [
+          "Le magasin vient de fermer.",
+          "La boutique vient de fermer."
+        ],
+        "note": "Has just done = venir de + infinitive, with venir in the present."
+      },
+      {
+        "prompt": "We're not going to wait.",
+        "answer": [
+          "Nous n'allons pas attendre.",
+          "On ne va pas attendre."
+        ],
+        "note": "Ne ... pas goes around aller, and the infinitive comes after pas."
+      }
+    ]
+  }
+]

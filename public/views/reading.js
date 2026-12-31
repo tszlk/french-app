@@ -4,10 +4,11 @@ import { BANDS, bandIndex } from '../lib/bands.js';
 import { childSignal, el, onKeys, toast } from '../lib/dom.js';
 import { shouldHandleKey } from '../lib/keys.js';
 import { bandChip, creditParts, offersAdaptation } from '../lib/reading.js';
+import { onTranslate } from '../lib/select-speak.js';
 import { splitSentences } from '../lib/sentences.js';
 import { setFeedbackContext } from './feedback.js';
 import {
-  lookUpPopup, MAX_SELECTION_WORDS, onSelection, selectionBox, TOO_LONG, wordSpan, wordsIn, wordsText,
+  lookUpPopup, MAX_SELECTION_WORDS, selectionBox, TOO_LONG, wordSpan, wordsIn, wordsText,
 } from './look-up.js';
 import { runAfterReading } from './reading-after.js';
 import { kbd } from './review-card.js';
@@ -97,7 +98,7 @@ export function readingStep(root, reading, { signal, band = 'stretch', after = '
       creditLine(reading),
       meta,
       reading.audioUrl ? audioPlayer(reading.audioUrl, keys.signal) : null,
-      el('p', { class: 'muted small' }, 'Tap a word or select a phrase for its meaning in the sentence. Underlined words are new to you. 🔊 reads a sentence aloud.'),
+      el('p', { class: 'muted small' }, 'Tap a word, or select a phrase and press 🌐 Translate, for its meaning in the sentence. Underlined words are new to you. 🔊 reads a sentence aloud.'),
       body,
       english,
       el('div', { class: 'card-actions' }, englishBtn, doneBtn));
@@ -115,7 +116,7 @@ export function readingStep(root, reading, { signal, band = 'stretch', after = '
         if (!e.repeat) done();
       }
     });
-    onSelection(() => body, keys.signal, ({ range }) => {
+    onTranslate(() => body, keys.signal, ({ range }) => {
       const words = wordsIn(body, range);
       if (words.length === 0) return;
       if (words.length > MAX_SELECTION_WORDS) {

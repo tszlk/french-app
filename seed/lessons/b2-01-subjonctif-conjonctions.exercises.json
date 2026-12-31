@@ -1,0 +1,598 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the subjunctive or the indicative, as the conjunction requires.",
+    "items": [
+      {
+        "prompt": "Je t'explique encore une fois pour que tu ___. (comprendre)",
+        "answer": [
+          "comprennes"
+        ],
+        "en": "I'll explain once more so that you understand.",
+        "note": "Pour que (so that) introduces a goal, so it always takes the subjunctive."
+      },
+      {
+        "prompt": "Bien qu'il ___ malade, il est allé travailler. (être)",
+        "answer": [
+          "soit"
+        ],
+        "en": "Although he is ill, he went to work.",
+        "note": "Bien que (although) always takes the subjunctive; être becomes que je sois, qu'il soit."
+      },
+      {
+        "prompt": "Rentrons vite avant qu'il ___. (pleuvoir)",
+        "answer": [
+          "pleuve",
+          "ne pleuve"
+        ],
+        "en": "Let's get home quickly before it rains.",
+        "note": "Avant que takes the subjunctive, because the event has not happened yet."
+      },
+      {
+        "prompt": "Je resterai avec toi jusqu'à ce que ta mère ___. (revenir)",
+        "answer": [
+          "revienne"
+        ],
+        "en": "I will stay with you until your mother comes back.",
+        "note": "Jusqu'à ce que (until) always takes the subjunctive."
+      },
+      {
+        "prompt": "On fera un pique-nique, à moins qu'il ___ mauvais. (faire)",
+        "answer": [
+          "fasse",
+          "ne fasse"
+        ],
+        "en": "We'll have a picnic, unless the weather is bad.",
+        "note": "À moins que (unless) takes the subjunctive; faire has the irregular stem fass-."
+      },
+      {
+        "prompt": "Elle est sortie sans que ses parents le ___. (savoir)",
+        "answer": [
+          "sachent"
+        ],
+        "en": "She went out without her parents knowing.",
+        "note": "Sans que takes the subjunctive; savoir has the irregular stem sach-."
+      },
+      {
+        "prompt": "Parle moins fort, de peur que le bébé ne se ___. (réveiller)",
+        "answer": [
+          "réveille"
+        ],
+        "en": "Speak more quietly, in case the baby wakes up.",
+        "note": "De peur que takes the subjunctive, and the ne after it is not a negative."
+      },
+      {
+        "prompt": "Je te prête mon vélo à condition que tu me le ___ demain. (rendre)",
+        "answer": [
+          "rendes"
+        ],
+        "en": "I'll lend you my bike on condition that you give it back tomorrow.",
+        "note": "À condition que takes the subjunctive: que tu + stem + -es."
+      },
+      {
+        "prompt": "Pourvu qu'il ___ beau pour le mariage ! (faire)",
+        "answer": [
+          "fasse"
+        ],
+        "en": "Let's hope the weather is nice for the wedding!",
+        "note": "Pourvu que on its own means \"let's hope\" and takes the subjunctive."
+      },
+      {
+        "prompt": "Quoiqu'elle ___ peu de temps, elle nous aide toujours. (avoir)",
+        "answer": [
+          "ait"
+        ],
+        "en": "Although she has little time, she always helps us.",
+        "note": "Quoique means although and takes the subjunctive; avoir becomes que j'aie, qu'il ait."
+      },
+      {
+        "prompt": "Le professeur répète afin que tous les élèves ___ prendre des notes. (pouvoir)",
+        "answer": [
+          "puissent"
+        ],
+        "en": "The teacher repeats so that all the pupils can take notes.",
+        "note": "Afin que (so that) takes the subjunctive; pouvoir has the irregular stem puiss-."
+      },
+      {
+        "prompt": "Je m'occupe des enfants pendant que tu ___ les courses. (faire)",
+        "answer": [
+          "fais"
+        ],
+        "en": "I'll look after the children while you do the shopping.",
+        "note": "Pendant que introduces a fact happening at the same time, so it takes the indicative."
+      },
+      {
+        "prompt": "Il est de mauvaise humeur parce qu'il ___ mal dormi. (avoir)",
+        "answer": [
+          "a"
+        ],
+        "en": "He's in a bad mood because he slept badly.",
+        "note": "Parce que gives a real cause, so it takes the indicative."
+      },
+      {
+        "prompt": "Envoie-moi un message dès que tu ___ à l'aéroport. (être)",
+        "answer": [
+          "seras",
+          "arriveras"
+        ],
+        "en": "Send me a message as soon as you get to the airport.",
+        "note": "Dès que takes the indicative, in the future when the main clause is about the future."
+      },
+      {
+        "prompt": "Moi, je reste à la maison alors que mes amis ___ au concert. (aller)",
+        "answer": [
+          "vont"
+        ],
+        "en": "I'm staying at home, whereas my friends are going to the concert.",
+        "note": "Alors que (whereas) contrasts two facts, so it takes the indicative."
+      },
+      {
+        "prompt": "Finissons ce dossier avant que le directeur ne ___. (venir)",
+        "answer": [
+          "vienne"
+        ],
+        "en": "Let's finish this file before the manager comes.",
+        "note": "Avant que takes the subjunctive, and the ne that may follow it is not a negative."
+      },
+      {
+        "prompt": "On range la salle après que tout le monde ___ parti. (être)",
+        "answer": [
+          "est"
+        ],
+        "en": "We tidy the room after everyone has left.",
+        "note": "Après que introduces something that has really happened, so it takes the indicative."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form: subjunctive, indicative or infinitive.",
+    "items": [
+      {
+        "prompt": "Je t'attendrai jusqu'à ce que tu ___ prêt.",
+        "options": [
+          "es",
+          "sois",
+          "seras"
+        ],
+        "answer": [
+          "sois"
+        ],
+        "en": "I will wait for you until you are ready.",
+        "note": "Jusqu'à ce que always takes the subjunctive."
+      },
+      {
+        "prompt": "Il est content parce que tu ___ là.",
+        "options": [
+          "es",
+          "sois"
+        ],
+        "answer": [
+          "es"
+        ],
+        "en": "He's happy because you're here.",
+        "note": "Parce que gives a real cause and takes the indicative."
+      },
+      {
+        "prompt": "Je lis le journal pendant que tu ___ ta douche.",
+        "options": [
+          "prends",
+          "prennes"
+        ],
+        "answer": [
+          "prends"
+        ],
+        "en": "I read the paper while you have your shower.",
+        "note": "Pendant que takes the indicative."
+      },
+      {
+        "prompt": "Bien qu'elle ___ riche, elle vit simplement.",
+        "options": [
+          "est",
+          "soit",
+          "sera"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "Although she is rich, she lives simply.",
+        "note": "Bien que always takes the subjunctive, even for a real fact."
+      },
+      {
+        "prompt": "Je me lève tôt ___ arriver à l'heure au bureau.",
+        "options": [
+          "pour que",
+          "pour",
+          "afin que"
+        ],
+        "answer": [
+          "pour"
+        ],
+        "en": "I get up early to get to the office on time.",
+        "note": "With the same subject in both parts, use pour + infinitive, not pour que."
+      },
+      {
+        "prompt": "Il est sorti de la réunion sans ___ un mot.",
+        "options": [
+          "dire",
+          "qu'il dise",
+          "dise"
+        ],
+        "answer": [
+          "dire"
+        ],
+        "en": "He left the meeting without saying a word.",
+        "note": "With the same subject, sans is followed by an infinitive."
+      },
+      {
+        "prompt": "Je vous le dis maintenant pour que vous le ___.",
+        "options": [
+          "savez",
+          "sachiez",
+          "saurez"
+        ],
+        "answer": [
+          "sachiez"
+        ],
+        "en": "I'm telling you now so that you know.",
+        "note": "Pour que takes the subjunctive; savoir has the stem sach-."
+      },
+      {
+        "prompt": "Dès que nous ___ les résultats, nous vous écrirons.",
+        "options": [
+          "aurons",
+          "ayons"
+        ],
+        "answer": [
+          "aurons"
+        ],
+        "en": "As soon as we have the results, we will write to you.",
+        "note": "Dès que takes the indicative, in the future when the main verb is in the future."
+      },
+      {
+        "prompt": "Elle travaille dur ___ ses enfants puissent faire des études.",
+        "options": [
+          "afin que",
+          "afin de",
+          "parce que"
+        ],
+        "answer": [
+          "afin que"
+        ],
+        "en": "She works hard so that her children can go to university.",
+        "note": "Before a different subject and a subjunctive verb, use afin que."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the present subjunctive or the indicative, as the conjunction requires.",
+    "items": [
+      {
+        "prompt": "Bien que nous (être) ___ en retard, le professeur ne dit rien.",
+        "answer": [
+          "soyons"
+        ],
+        "en": "Although we are late, the teacher says nothing.",
+        "note": "Bien que takes the subjunctive; être has the irregular forms sois, soit, soyons, soyez."
+      },
+      {
+        "prompt": "Restez chez nous jusqu'à ce que vous (trouver) ___ un appartement.",
+        "answer": [
+          "trouviez"
+        ],
+        "en": "Stay with us until you find a flat.",
+        "note": "Jusqu'à ce que takes the subjunctive; with vous the ending is -iez."
+      },
+      {
+        "prompt": "On peut aller au cinéma, à moins que tu (vouloir) ___ rester ici.",
+        "answer": [
+          "veuilles",
+          "ne veuilles"
+        ],
+        "en": "We can go to the cinema, unless you want to stay here.",
+        "note": "À moins que takes the subjunctive; vouloir has the stem veuill- except with nous and vous."
+      },
+      {
+        "prompt": "Il a pris ma voiture sans que je le (savoir) ___.",
+        "answer": [
+          "sache"
+        ],
+        "en": "He took my car without my knowing.",
+        "note": "Sans que takes the subjunctive; savoir has the stem sach-."
+      },
+      {
+        "prompt": "Les enfants regardent un film pendant que leurs parents (faire) ___ le ménage.",
+        "answer": [
+          "font"
+        ],
+        "en": "The children watch a film while their parents do the housework.",
+        "note": "Pendant que describes a fact, so it takes the indicative."
+      },
+      {
+        "prompt": "Je te prête ce roman à condition que tu le (lire) ___ avant lundi.",
+        "answer": [
+          "lises"
+        ],
+        "en": "I'll lend you this novel on condition that you read it before Monday.",
+        "note": "À condition que takes the subjunctive: que tu + stem from ils lisent + -es."
+      },
+      {
+        "prompt": "Couvre bien le bébé de crainte qu'il (avoir) ___ froid.",
+        "answer": [
+          "ait",
+          "n'ait"
+        ],
+        "en": "Wrap the baby up well in case he gets cold.",
+        "note": "De crainte que takes the subjunctive; avoir becomes que j'aie, qu'il ait."
+      },
+      {
+        "prompt": "Je ne viens pas ce soir parce que je (devoir) ___ travailler.",
+        "answer": [
+          "dois"
+        ],
+        "en": "I'm not coming tonight because I have to work.",
+        "note": "Parce que gives a real cause and takes the indicative."
+      },
+      {
+        "prompt": "Pourvu que le train (partir) ___ à l'heure !",
+        "answer": [
+          "parte"
+        ],
+        "en": "Let's hope the train leaves on time!",
+        "note": "Pourvu que takes the subjunctive: stem from ils partent + -e."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two sentences with the word in brackets. Use the subjunctive, the indicative or an infinitive as needed.",
+    "items": [
+      {
+        "prompt": "Je parle fort. Tout le monde m'entend. (pour que)",
+        "answer": [
+          "Je parle fort pour que tout le monde m'entende."
+        ],
+        "en": "I speak loudly so that everyone hears me.",
+        "note": "Pour que introduces a goal and takes the subjunctive."
+      },
+      {
+        "prompt": "Il fait froid. Nous sortons. (bien que)",
+        "answer": [
+          "Bien qu'il fasse froid, nous sortons.",
+          "Nous sortons bien qu'il fasse froid.",
+          "Nous sortons, bien qu'il fasse froid."
+        ],
+        "en": "Although it is cold, we are going out.",
+        "note": "Bien que takes the subjunctive; faire has the stem fass-."
+      },
+      {
+        "prompt": "Je me lave les mains. Ensuite, je mange. (avant de)",
+        "answer": [
+          "Je me lave les mains avant de manger."
+        ],
+        "en": "I wash my hands before eating.",
+        "note": "With the same subject, avant de is followed by an infinitive."
+      },
+      {
+        "prompt": "Elle est partie. Elle n'a rien dit. (sans)",
+        "answer": [
+          "Elle est partie sans rien dire."
+        ],
+        "en": "She left without saying anything.",
+        "note": "With the same subject, use sans + infinitive; rien goes before the infinitive."
+      },
+      {
+        "prompt": "Je reste ici. Tu reviens. (jusqu'à ce que)",
+        "answer": [
+          "Je reste ici jusqu'à ce que tu reviennes."
+        ],
+        "en": "I'm staying here until you come back.",
+        "note": "Jusqu'à ce que always takes the subjunctive."
+      },
+      {
+        "prompt": "Il travaille le soir. Il veut payer ses études. (pour)",
+        "answer": [
+          "Il travaille le soir pour payer ses études."
+        ],
+        "en": "He works in the evenings to pay for his studies.",
+        "note": "With the same subject, pour is followed by an infinitive."
+      },
+      {
+        "prompt": "On ira à la plage. Il fait beau. (à condition que)",
+        "answer": [
+          "On ira à la plage à condition qu'il fasse beau."
+        ],
+        "en": "We'll go to the beach on condition that the weather is nice.",
+        "note": "À condition que takes the subjunctive."
+      },
+      {
+        "prompt": "Je pars tôt. Je ne veux pas rater le train. (de peur de)",
+        "answer": [
+          "Je pars tôt de peur de rater le train."
+        ],
+        "en": "I'm leaving early for fear of missing the train.",
+        "note": "With the same subject, de peur de is followed by an infinitive."
+      },
+      {
+        "prompt": "Les enfants jouent. Leur mère prépare le repas. (pendant que)",
+        "answer": [
+          "Les enfants jouent pendant que leur mère prépare le repas.",
+          "Pendant que leur mère prépare le repas, les enfants jouent."
+        ],
+        "en": "The children play while their mother makes the meal.",
+        "note": "Pendant que introduces a fact and takes the indicative."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with the mood after the conjunction. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Bien qu'il est tard, je ne suis pas fatigué.",
+        "answer": [
+          "Bien qu'il soit tard, je ne suis pas fatigué."
+        ],
+        "en": "Although it's late, I'm not tired.",
+        "note": "Bien que always takes the subjunctive, even for a real fact."
+      },
+      {
+        "prompt": "Je lui ai écrit pour qu'il sait la vérité.",
+        "answer": [
+          "Je lui ai écrit pour qu'il sache la vérité."
+        ],
+        "en": "I wrote to him so that he would know the truth.",
+        "note": "Pour que takes the subjunctive; savoir has the stem sach-."
+      },
+      {
+        "prompt": "Je fais mes devoirs avant que je sorte.",
+        "answer": [
+          "Je fais mes devoirs avant de sortir."
+        ],
+        "en": "I do my homework before going out.",
+        "note": "When both verbs have the same subject, use avant de + infinitive instead of avant que."
+      },
+      {
+        "prompt": "Elle est partie sans qu'elle dise au revoir.",
+        "answer": [
+          "Elle est partie sans dire au revoir."
+        ],
+        "en": "She left without saying goodbye.",
+        "note": "When both verbs have the same subject, use sans + infinitive instead of sans que."
+      },
+      {
+        "prompt": "Il est en retard parce que son bus soit tombé en panne.",
+        "answer": [
+          "Il est en retard parce que son bus est tombé en panne."
+        ],
+        "en": "He's late because his bus broke down.",
+        "note": "Parce que gives a real cause and takes the indicative."
+      },
+      {
+        "prompt": "Je range la cuisine pendant que tu mettes la table.",
+        "answer": [
+          "Je range la cuisine pendant que tu mets la table."
+        ],
+        "en": "I tidy the kitchen while you lay the table.",
+        "note": "Pendant que takes the indicative."
+      },
+      {
+        "prompt": "Restez ici jusqu'à ce que le médecin arrivera.",
+        "answer": [
+          "Restez ici jusqu'à ce que le médecin arrive."
+        ],
+        "en": "Stay here until the doctor arrives.",
+        "note": "Jusqu'à ce que takes the subjunctive, never the future."
+      },
+      {
+        "prompt": "Je viendrai à condition que tu viens aussi.",
+        "answer": [
+          "Je viendrai à condition que tu viennes aussi."
+        ],
+        "en": "I'll come on condition that you come too.",
+        "note": "À condition que takes the subjunctive; venir has the stem vienn- except with nous and vous."
+      },
+      {
+        "prompt": "Je vous prête la salle pourvu que vous la rangez après.",
+        "answer": [
+          "Je vous prête la salle pourvu que vous la rangiez après."
+        ],
+        "en": "I'll lend you the room provided you tidy it afterwards.",
+        "note": "Pourvu que takes the subjunctive; with vous the ending is -iez."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Choose the subjunctive, the indicative or an infinitive.",
+    "items": [
+      {
+        "prompt": "Although it is late, they are still working.",
+        "answer": [
+          "Bien qu'il soit tard, ils travaillent encore.",
+          "Bien qu'il soit tard, ils travaillent toujours.",
+          "Bien qu'il soit tard, elles travaillent encore.",
+          "Bien qu'il soit tard, elles travaillent toujours.",
+          "Quoiqu'il soit tard, ils travaillent encore.",
+          "Quoiqu'il soit tard, ils travaillent toujours.",
+          "Quoiqu'il soit tard, elles travaillent encore.",
+          "Quoiqu'il soit tard, elles travaillent toujours."
+        ],
+        "note": "Bien que and quoique always take the subjunctive."
+      },
+      {
+        "prompt": "Call me before you leave.",
+        "answer": [
+          "Appelle-moi avant de partir.",
+          "Appelez-moi avant de partir.",
+          "Téléphone-moi avant de partir.",
+          "Téléphonez-moi avant de partir."
+        ],
+        "note": "Same subject in both parts: use avant de + infinitive, not avant que."
+      },
+      {
+        "prompt": "Wait here until I come back.",
+        "answer": [
+          "Attends ici jusqu'à ce que je revienne.",
+          "Attendez ici jusqu'à ce que je revienne.",
+          "Attends-moi ici jusqu'à ce que je revienne.",
+          "Attendez-moi ici jusqu'à ce que je revienne."
+        ],
+        "note": "Jusqu'à ce que takes the subjunctive."
+      },
+      {
+        "prompt": "He left without saying anything.",
+        "answer": [
+          "Il est parti sans rien dire.",
+          "Il s'en est allé sans rien dire."
+        ],
+        "note": "Same subject: sans + infinitive, with rien before the infinitive."
+      },
+      {
+        "prompt": "The children went out without their mother seeing them.",
+        "answer": [
+          "Les enfants sont sortis sans que leur mère les voie."
+        ],
+        "note": "Different subjects: sans que + subjunctive."
+      },
+      {
+        "prompt": "We'll go out unless it rains.",
+        "answer": [
+          "Nous sortirons à moins qu'il pleuve.",
+          "Nous sortirons à moins qu'il ne pleuve.",
+          "On sortira à moins qu'il pleuve.",
+          "On sortira à moins qu'il ne pleuve.",
+          "Nous allons sortir à moins qu'il pleuve.",
+          "Nous allons sortir à moins qu'il ne pleuve.",
+          "On va sortir à moins qu'il pleuve.",
+          "On va sortir à moins qu'il ne pleuve."
+        ],
+        "note": "À moins que takes the subjunctive, with an optional ne that is not negative."
+      },
+      {
+        "prompt": "I'm leaving early because I'm tired.",
+        "answer": [
+          "Je pars tôt parce que je suis fatigué.",
+          "Je pars tôt parce que je suis fatiguée."
+        ],
+        "note": "Parce que gives a real cause and takes the indicative."
+      },
+      {
+        "prompt": "Let's hope it's sunny tomorrow!",
+        "answer": [
+          "Pourvu qu'il fasse beau demain !",
+          "Pourvu qu'il y ait du soleil demain !",
+          "Espérons qu'il fera beau demain !"
+        ],
+        "note": "Pourvu que on its own means \"let's hope\" and takes the subjunctive."
+      }
+    ]
+  }
+]

@@ -1,0 +1,599 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right form.",
+    "items": [
+      {
+        "prompt": "Il ___ réserver une table pour ce soir. (falloir)",
+        "answer": [
+          "faut"
+        ],
+        "en": "You have to book a table for tonight.",
+        "note": "Il faut + infinitive means \"you have to\"; the verb only exists with il."
+      },
+      {
+        "prompt": "Il ___ deux heures pour aller à Lyon en train. (falloir)",
+        "answer": [
+          "faut"
+        ],
+        "en": "It takes two hours to get to Lyon by train.",
+        "note": "Il faut + an amount of time means \"it takes\"."
+      },
+      {
+        "prompt": "Je ___ partir à six heures demain. (devoir)",
+        "answer": [
+          "dois"
+        ],
+        "en": "I have to leave at six tomorrow.",
+        "note": "Devoir in the present: je dois, tu dois, il doit."
+      },
+      {
+        "prompt": "Nous ___ finir ce projet avant vendredi. (devoir)",
+        "answer": [
+          "devons"
+        ],
+        "en": "We have to finish this project before Friday.",
+        "note": "Devoir in the present with nous: nous devons."
+      },
+      {
+        "prompt": "Les élèves ___ porter un uniforme. (devoir)",
+        "answer": [
+          "doivent"
+        ],
+        "en": "The pupils have to wear a uniform.",
+        "note": "Devoir in the present with a plural subject: ils doivent."
+      },
+      {
+        "prompt": "Vous ___ remplir ce formulaire. (devoir)",
+        "answer": [
+          "devez"
+        ],
+        "en": "You have to fill in this form.",
+        "note": "Devoir in the present with vous: vous devez."
+      },
+      {
+        "prompt": "Tu ___ faire attention à la route. (devoir)",
+        "answer": [
+          "dois"
+        ],
+        "en": "You have to watch the road.",
+        "note": "Devoir in the present with tu: tu dois, with an s."
+      },
+      {
+        "prompt": "Elle ___ prendre ses médicaments le matin. (devoir)",
+        "answer": [
+          "doit"
+        ],
+        "en": "She has to take her medicine in the morning.",
+        "note": "Devoir in the present with il or elle: doit, with a t."
+      },
+      {
+        "prompt": "J'ai ___ d'un nouveau téléphone. (need)",
+        "answer": [
+          "besoin"
+        ],
+        "en": "I need a new phone.",
+        "note": "To need is avoir besoin de + noun."
+      },
+      {
+        "prompt": "Nous avons besoin ___ vacances. (preposition)",
+        "answer": [
+          "de"
+        ],
+        "en": "We need a holiday.",
+        "note": "Avoir besoin is always followed by de, and des disappears after it."
+      },
+      {
+        "prompt": "Il ne ___ pas courir dans les couloirs. (falloir)",
+        "answer": [
+          "faut"
+        ],
+        "en": "You mustn't run in the corridors.",
+        "note": "Il ne faut pas means \"must not\": it forbids something."
+      },
+      {
+        "prompt": "Hier, j'ai ___ rester à la maison. (devoir, passé composé)",
+        "answer": [
+          "dû"
+        ],
+        "en": "Yesterday I had to stay at home.",
+        "note": "The past participle of devoir is dû, with a circumflex."
+      },
+      {
+        "prompt": "Quand j'étais petit, il ___ se coucher à huit heures. (falloir, imparfait)",
+        "answer": [
+          "fallait"
+        ],
+        "en": "When I was little, we had to go to bed at eight.",
+        "note": "Il faut becomes il fallait in the imparfait."
+      },
+      {
+        "prompt": "Demain, il ___ se lever tôt. (falloir, futur simple)",
+        "answer": [
+          "faudra"
+        ],
+        "en": "Tomorrow we'll have to get up early.",
+        "note": "Il faut becomes il faudra in the futur simple."
+      },
+      {
+        "prompt": "Pas ___ de réserver, le restaurant est presque vide. (need)",
+        "answer": [
+          "besoin"
+        ],
+        "en": "No need to book, the restaurant is almost empty.",
+        "note": "Pas besoin de + infinitive means \"no need to\": it isn't necessary."
+      },
+      {
+        "prompt": "Il n'est pas ___ de venir avant midi. (necessary)",
+        "answer": [
+          "nécessaire"
+        ],
+        "en": "You don't have to come before noon.",
+        "note": "Il n'est pas nécessaire de + infinitive means \"you don't have to\"."
+      },
+      {
+        "prompt": "Tu ___ être fatigué après ce voyage. (devoir, guess)",
+        "answer": [
+          "dois"
+        ],
+        "en": "You must be tired after that journey.",
+        "note": "Devoir + être can express a guess: \"you must be\"."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right expression.",
+    "items": [
+      {
+        "prompt": "Le musée est gratuit : ___ payer.",
+        "options": [
+          "il ne faut pas",
+          "pas besoin de"
+        ],
+        "answer": [
+          "pas besoin de"
+        ],
+        "en": "The museum is free: no need to pay.",
+        "note": "When something isn't necessary, use pas besoin de; il ne faut pas forbids."
+      },
+      {
+        "prompt": "C'est dangereux : ___ toucher ce câble.",
+        "options": [
+          "pas besoin de",
+          "il ne faut pas"
+        ],
+        "answer": [
+          "il ne faut pas"
+        ],
+        "en": "It's dangerous: you mustn't touch this cable.",
+        "note": "To forbid something (\"must not\"), use il ne faut pas."
+      },
+      {
+        "prompt": "Nous ___ partir maintenant.",
+        "options": [
+          "doivent",
+          "devons",
+          "devez"
+        ],
+        "answer": [
+          "devons"
+        ],
+        "en": "We have to leave now.",
+        "note": "Devoir with nous: nous devons."
+      },
+      {
+        "prompt": "Pour aller à l'aéroport, ___ une heure.",
+        "options": [
+          "il doit",
+          "il a besoin",
+          "il faut"
+        ],
+        "answer": [
+          "il faut"
+        ],
+        "en": "It takes an hour to get to the airport.",
+        "note": "Il faut + an amount of time means \"it takes\"."
+      },
+      {
+        "prompt": "J'ai besoin ___ taxi.",
+        "options": [
+          "un",
+          "d'un",
+          "de un"
+        ],
+        "answer": [
+          "d'un"
+        ],
+        "en": "I need a taxi.",
+        "note": "Avoir besoin takes de, which becomes d' before un or une."
+      },
+      {
+        "prompt": "Tu n'___ pas besoin de venir demain.",
+        "options": [
+          "es",
+          "dois",
+          "as"
+        ],
+        "answer": [
+          "as"
+        ],
+        "en": "You don't need to come tomorrow.",
+        "note": "Besoin goes with avoir: tu n'as pas besoin de."
+      },
+      {
+        "prompt": "Ils ___ arriver vers midi.",
+        "options": [
+          "doivent",
+          "doit",
+          "devons"
+        ],
+        "answer": [
+          "doivent"
+        ],
+        "en": "They are supposed to arrive around noon.",
+        "note": "Devoir with ils: ils doivent."
+      },
+      {
+        "prompt": "À la bibliothèque, ___ parler fort.",
+        "options": [
+          "il n'est pas nécessaire de",
+          "il ne faut pas"
+        ],
+        "answer": [
+          "il ne faut pas"
+        ],
+        "en": "In the library, you mustn't talk loudly.",
+        "note": "A rule that forbids something uses il ne faut pas (\"must not\")."
+      },
+      {
+        "prompt": "Il ___ de la patience avec les enfants.",
+        "options": [
+          "doit",
+          "faut",
+          "a besoin"
+        ],
+        "answer": [
+          "faut"
+        ],
+        "en": "You need patience with children.",
+        "note": "Il faut + a noun says what is needed."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the form given.",
+    "items": [
+      {
+        "prompt": "Mes parents (devoir, présent) ___ travailler samedi.",
+        "answer": [
+          "doivent"
+        ],
+        "en": "My parents have to work on Saturday.",
+        "note": "Devoir with a plural subject: doivent, with a v."
+      },
+      {
+        "prompt": "Je (ne pas / devoir) ___ oublier mon passeport.",
+        "answer": [
+          "ne dois pas"
+        ],
+        "en": "I mustn't forget my passport.",
+        "note": "Ne ... pas goes around the conjugated verb: je ne dois pas means \"I must not\"."
+      },
+      {
+        "prompt": "Vous (devoir, présent) ___ signer ici, madame.",
+        "answer": [
+          "devez"
+        ],
+        "en": "You have to sign here, madam.",
+        "note": "Devoir with vous: devez."
+      },
+      {
+        "prompt": "Nous (devoir, passé composé) ___ attendre une heure.",
+        "answer": [
+          "avons dû"
+        ],
+        "en": "We had to wait an hour.",
+        "note": "Devoir takes avoir in the passé composé, and its participle is dû."
+      },
+      {
+        "prompt": "Elle (devoir, passé composé) ___ annuler son voyage.",
+        "answer": [
+          "a dû"
+        ],
+        "en": "She had to cancel her trip.",
+        "note": "Passé composé of devoir: avoir + dû."
+      },
+      {
+        "prompt": "Tu (devoir, futur simple) ___ te lever tôt demain.",
+        "answer": [
+          "devras"
+        ],
+        "en": "You'll have to get up early tomorrow.",
+        "note": "The futur simple stem of devoir is devr-."
+      },
+      {
+        "prompt": "On (devoir, présent) ___ respecter les règles.",
+        "answer": [
+          "doit"
+        ],
+        "en": "You have to follow the rules.",
+        "note": "On takes the il form: on doit."
+      },
+      {
+        "prompt": "Les enfants (avoir besoin, présent) ___ de dormir.",
+        "answer": [
+          "ont besoin"
+        ],
+        "en": "The children need to sleep.",
+        "note": "In avoir besoin de, only avoir is conjugated."
+      },
+      {
+        "prompt": "Je (devoir, imparfait) ___ prendre le bus tous les matins.",
+        "answer": [
+          "devais"
+        ],
+        "en": "I used to have to take the bus every morning.",
+        "note": "Imparfait of devoir: nous devons → dev- + -ais."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with devoir and the subject in brackets.",
+    "items": [
+      {
+        "prompt": "Il faut partir maintenant. (nous)",
+        "answer": [
+          "Nous devons partir maintenant."
+        ],
+        "en": "We have to leave now.",
+        "note": "Il faut is impersonal; devoir lets you say who has to do it."
+      },
+      {
+        "prompt": "Il faut parler plus fort. (tu)",
+        "answer": [
+          "Tu dois parler plus fort."
+        ],
+        "en": "You have to speak louder.",
+        "note": "Devoir + infinitive, with the subject's form of devoir."
+      },
+      {
+        "prompt": "Il faut payer à la caisse. (vous)",
+        "answer": [
+          "Vous devez payer à la caisse."
+        ],
+        "en": "You have to pay at the till.",
+        "note": "Devoir + infinitive, with the subject's form of devoir."
+      },
+      {
+        "prompt": "Il faut étudier pour l'examen. (je)",
+        "answer": [
+          "Je dois étudier pour l'examen."
+        ],
+        "en": "I have to study for the exam.",
+        "note": "Devoir + infinitive, with the subject's form of devoir."
+      },
+      {
+        "prompt": "Il ne faut pas oublier les billets. (ils)",
+        "answer": [
+          "Ils ne doivent pas oublier les billets."
+        ],
+        "en": "They mustn't forget the tickets.",
+        "note": "Il ne faut pas = ne + devoir + pas + infinitive: \"must not\"."
+      },
+      {
+        "prompt": "Il faut éteindre son téléphone. (elle)",
+        "answer": [
+          "Elle doit éteindre son téléphone."
+        ],
+        "en": "She has to switch off her phone.",
+        "note": "Devoir + infinitive, with the subject's form of devoir."
+      },
+      {
+        "prompt": "Il faut rentrer avant minuit. (on)",
+        "answer": [
+          "On doit rentrer avant minuit."
+        ],
+        "en": "We have to be home before midnight.",
+        "note": "On takes the il form of devoir."
+      },
+      {
+        "prompt": "Il ne faut pas manger en classe. (les élèves)",
+        "answer": [
+          "Les élèves ne doivent pas manger en classe."
+        ],
+        "en": "Pupils mustn't eat in class.",
+        "note": "Ne ... pas goes around the conjugated form of devoir."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous faut partir tout de suite.",
+        "answer": [
+          "Il faut partir tout de suite.",
+          "Nous devons partir tout de suite."
+        ],
+        "en": "We have to leave right away.",
+        "note": "Falloir only exists with il; to name the subject, use devoir."
+      },
+      {
+        "prompt": "Il faut de réserver une chambre.",
+        "answer": [
+          "Il faut réserver une chambre."
+        ],
+        "en": "You have to book a room.",
+        "note": "Il faut is followed directly by the infinitive, with no de."
+      },
+      {
+        "prompt": "J'ai besoin un parapluie.",
+        "answer": [
+          "J'ai besoin d'un parapluie."
+        ],
+        "en": "I need an umbrella.",
+        "note": "Avoir besoin always takes de (d' before a vowel)."
+      },
+      {
+        "prompt": "Ils doit rentrer à la maison.",
+        "answer": [
+          "Ils doivent rentrer à la maison."
+        ],
+        "en": "They have to go home.",
+        "note": "Devoir with ils is doivent."
+      },
+      {
+        "prompt": "Vous devez pas fumer ici.",
+        "answer": [
+          "Vous ne devez pas fumer ici."
+        ],
+        "en": "You mustn't smoke here.",
+        "note": "In written French, the negative needs both ne and pas around devoir."
+      },
+      {
+        "prompt": "Hier, j'ai du travailler tard.",
+        "answer": [
+          "Hier, j'ai dû travailler tard."
+        ],
+        "en": "Yesterday I had to work late.",
+        "note": "The past participle of devoir keeps its circumflex: dû."
+      },
+      {
+        "prompt": "Elle est besoin de se reposer.",
+        "answer": [
+          "Elle a besoin de se reposer."
+        ],
+        "en": "She needs to rest.",
+        "note": "Besoin goes with avoir, not être."
+      },
+      {
+        "prompt": "La porte est ouverte, il ne faut pas sonner.",
+        "answer": [
+          "La porte est ouverte, pas besoin de sonner.",
+          "La porte est ouverte, il n'est pas nécessaire de sonner.",
+          "La porte est ouverte, ce n'est pas nécessaire de sonner.",
+          "La porte est ouverte, tu n'as pas besoin de sonner.",
+          "La porte est ouverte, vous n'avez pas besoin de sonner.",
+          "La porte est ouverte, on n'a pas besoin de sonner.",
+          "La porte est ouverte, ce n'est pas la peine de sonner."
+        ],
+        "en": "The door is open, no need to ring.",
+        "note": "Il ne faut pas forbids; for \"no need to\", use pas besoin de or il n'est pas nécessaire de."
+      },
+      {
+        "prompt": "Je dois de partir à midi.",
+        "answer": [
+          "Je dois partir à midi."
+        ],
+        "en": "I have to leave at noon.",
+        "note": "Devoir is followed directly by the infinitive, with no de."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "You must not smoke here.",
+        "answer": [
+          "Il ne faut pas fumer ici.",
+          "Tu ne dois pas fumer ici.",
+          "Vous ne devez pas fumer ici.",
+          "On ne doit pas fumer ici."
+        ],
+        "note": "\"Must not\" is il ne faut pas or ne + devoir + pas."
+      },
+      {
+        "prompt": "You don't have to come.",
+        "answer": [
+          "Tu n'as pas besoin de venir.",
+          "Vous n'avez pas besoin de venir.",
+          "Pas besoin de venir.",
+          "Il n'est pas nécessaire de venir.",
+          "Ce n'est pas la peine de venir.",
+          "Tu n'es pas obligé de venir.",
+          "Tu n'es pas obligée de venir.",
+          "Vous n'êtes pas obligé de venir.",
+          "Vous n'êtes pas obligée de venir.",
+          "Vous n'êtes pas obligés de venir.",
+          "Vous n'êtes pas obligées de venir."
+        ],
+        "note": "\"Don't have to\" is pas besoin de or il n'est pas nécessaire de, never il ne faut pas."
+      },
+      {
+        "prompt": "I have to work tomorrow.",
+        "answer": [
+          "Je dois travailler demain.",
+          "Demain, je dois travailler.",
+          "Il faut que je travaille demain."
+        ],
+        "note": "To say who has to do something, use devoir + infinitive."
+      },
+      {
+        "prompt": "It takes time.",
+        "answer": [
+          "Il faut du temps.",
+          "Ça prend du temps.",
+          "Cela prend du temps."
+        ],
+        "note": "Il faut + a noun means \"it takes\" or \"you need\"."
+      },
+      {
+        "prompt": "We need a new car.",
+        "answer": [
+          "Nous avons besoin d'une nouvelle voiture.",
+          "On a besoin d'une nouvelle voiture.",
+          "Il nous faut une nouvelle voiture."
+        ],
+        "note": "To need + a noun is avoir besoin de, with d' before une."
+      },
+      {
+        "prompt": "She had to leave early.",
+        "answer": [
+          "Elle a dû partir tôt.",
+          "Elle a dû partir de bonne heure."
+        ],
+        "note": "Passé composé of devoir: avoir + dû."
+      },
+      {
+        "prompt": "He must be tired.",
+        "answer": [
+          "Il doit être fatigué."
+        ],
+        "note": "Devoir + être expresses a guess: \"must be\"."
+      },
+      {
+        "prompt": "I need to sleep.",
+        "answer": [
+          "J'ai besoin de dormir."
+        ],
+        "note": "To need to + verb is avoir besoin de + infinitive."
+      },
+      {
+        "prompt": "You have to book in advance.",
+        "answer": [
+          "Il faut réserver à l'avance.",
+          "Il faut réserver en avance.",
+          "Tu dois réserver à l'avance.",
+          "Tu dois réserver en avance.",
+          "Vous devez réserver à l'avance.",
+          "Vous devez réserver en avance.",
+          "On doit réserver à l'avance.",
+          "On doit réserver en avance."
+        ],
+        "note": "A general obligation is il faut + infinitive (or devoir)."
+      }
+    ]
+  }
+]

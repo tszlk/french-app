@@ -1,0 +1,666 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the French for the word in brackets.",
+    "items": [
+      {
+        "prompt": "Je fais du sport ___ les jours. (every)",
+        "answer": [
+          "tous"
+        ],
+        "en": "I do sport every day.",
+        "note": "Before a masculine plural noun, \"every / all\" is tous: tous les + noun."
+      },
+      {
+        "prompt": "Il a plu ___ la journée. (all)",
+        "answer": [
+          "toute"
+        ],
+        "en": "It rained all day.",
+        "note": "Before a feminine singular noun, tout becomes toute."
+      },
+      {
+        "prompt": "___ le monde est d'accord. (everybody)",
+        "answer": [
+          "Tout"
+        ],
+        "en": "Everybody agrees.",
+        "note": "Everybody is tout le monde, which takes a singular verb."
+      },
+      {
+        "prompt": "Elle regarde la télé ___ les soirs. (every)",
+        "answer": [
+          "tous"
+        ],
+        "en": "She watches TV every evening.",
+        "note": "Soir is masculine, so \"every evening\" is tous les soirs."
+      },
+      {
+        "prompt": "J'ai lu ___ ses lettres. (all)",
+        "answer": [
+          "toutes"
+        ],
+        "en": "I read all her letters.",
+        "note": "Before a feminine plural noun, tout becomes toutes."
+      },
+      {
+        "prompt": "Est-ce que ___ va bien ? (everything)",
+        "answer": [
+          "tout"
+        ],
+        "en": "Is everything all right?",
+        "note": "As a pronoun, tout means \"everything\" and takes a singular verb."
+      },
+      {
+        "prompt": "J'ai ___ compris. (everything)",
+        "answer": [
+          "tout"
+        ],
+        "en": "I understood everything.",
+        "note": "In the passé composé, the pronoun tout goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Il y a ___ dans le jardin ? (someone)",
+        "answer": [
+          "quelqu'un"
+        ],
+        "en": "Is there someone in the garden?",
+        "note": "Someone is quelqu'un, written with an apostrophe."
+      },
+      {
+        "prompt": "J'ai envie de ___ de sucré. (something)",
+        "answer": [
+          "quelque chose"
+        ],
+        "en": "I feel like something sweet.",
+        "note": "Something is quelque chose, and an adjective after it is introduced by de."
+      },
+      {
+        "prompt": "J'ai perdu mes clés, mais elles sont ___ dans la maison. (somewhere)",
+        "answer": [
+          "quelque part"
+        ],
+        "en": "I've lost my keys, but they are somewhere in the house.",
+        "note": "Somewhere is quelque part, two words."
+      },
+      {
+        "prompt": "___ élève a son propre ordinateur. (each)",
+        "answer": [
+          "Chaque"
+        ],
+        "en": "Each pupil has their own computer.",
+        "note": "Each / every + a singular noun is chaque, which never changes."
+      },
+      {
+        "prompt": "Nous restons ___ jours à Lyon. (a few)",
+        "answer": [
+          "quelques"
+        ],
+        "en": "We're staying a few days in Lyon.",
+        "note": "A few + a plural noun is quelques, with an s."
+      },
+      {
+        "prompt": "Je l'ai appelé ___ fois, mais il ne répond pas. (several)",
+        "answer": [
+          "plusieurs"
+        ],
+        "en": "I called him several times, but he isn't answering.",
+        "note": "Several is plusieurs, the same for masculine and feminine nouns."
+      },
+      {
+        "prompt": "Tu veux une ___ tasse de thé ? (other)",
+        "answer": [
+          "autre"
+        ],
+        "en": "Do you want another cup of tea?",
+        "note": "Another is un autre / une autre + a singular noun."
+      },
+      {
+        "prompt": "Je n'ai vu ___ à la gare. (nobody)",
+        "answer": [
+          "personne"
+        ],
+        "en": "I didn't see anybody at the station.",
+        "note": "Nobody is ne ... personne, and personne comes after the past participle."
+      },
+      {
+        "prompt": "Il n'y a ___ dans le frigo. (nothing)",
+        "answer": [
+          "rien"
+        ],
+        "en": "There's nothing in the fridge.",
+        "note": "Nothing is ne ... rien, with rien in the place of pas."
+      },
+      {
+        "prompt": "Mes cousins sont ___ venus à la fête. (all of them)",
+        "answer": [
+          "tous"
+        ],
+        "en": "My cousins all came to the party.",
+        "note": "The pronoun \"all of them\" for a masculine group goes after the auxiliary, and its s is pronounced."
+      },
+      {
+        "prompt": "Ce week-end, je ne vais ___. (nowhere)",
+        "answer": [
+          "nulle part"
+        ],
+        "en": "This weekend, I'm not going anywhere.",
+        "note": "Nowhere is ne ... nulle part, with nulle part in the place of pas."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "Elle travaille ___ la semaine.",
+        "options": [
+          "tout",
+          "toute",
+          "tous"
+        ],
+        "answer": [
+          "toute"
+        ],
+        "en": "She works all week.",
+        "note": "Semaine is feminine singular, so \"all\" takes the form toute."
+      },
+      {
+        "prompt": "Nous avons mangé ___ le gâteau.",
+        "options": [
+          "tous",
+          "toute",
+          "tout"
+        ],
+        "answer": [
+          "tout"
+        ],
+        "en": "We ate the whole cake.",
+        "note": "Before a masculine singular noun, \"the whole\" is tout le."
+      },
+      {
+        "prompt": "___ les filles sont parties.",
+        "options": [
+          "Tous",
+          "Toutes",
+          "Toute"
+        ],
+        "answer": [
+          "Toutes"
+        ],
+        "en": "All the girls have left.",
+        "note": "Filles is feminine plural, so \"all\" takes the form toutes."
+      },
+      {
+        "prompt": "J'ai acheté ___ pommes pour la tarte.",
+        "options": [
+          "quelques",
+          "chaque",
+          "quelque"
+        ],
+        "answer": [
+          "quelques"
+        ],
+        "en": "I bought a few apples for the tart.",
+        "note": "A few + a plural noun is quelques."
+      },
+      {
+        "prompt": "___ matin, il boit un café.",
+        "options": [
+          "Quelques",
+          "Plusieurs",
+          "Chaque"
+        ],
+        "answer": [
+          "Chaque"
+        ],
+        "en": "Every morning, he drinks a coffee.",
+        "note": "Every + a singular noun is chaque."
+      },
+      {
+        "prompt": "Je n'ai ___ fait ce week-end.",
+        "options": [
+          "personne",
+          "rien",
+          "nulle part"
+        ],
+        "answer": [
+          "rien"
+        ],
+        "en": "I didn't do anything this weekend.",
+        "note": "Nothing is ne ... rien, and rien comes before the past participle."
+      },
+      {
+        "prompt": "J'ai ___ idées pour le week-end.",
+        "options": [
+          "des autres",
+          "autres",
+          "d'autres"
+        ],
+        "answer": [
+          "d'autres"
+        ],
+        "en": "I have other ideas for the weekend.",
+        "note": "Other + a plural noun is d'autres: des + autres becomes d'autres."
+      },
+      {
+        "prompt": "J'ai vu quelque chose de ___.",
+        "options": [
+          "belle",
+          "beau",
+          "beaux"
+        ],
+        "answer": [
+          "beau"
+        ],
+        "en": "I saw something beautiful.",
+        "note": "After quelque chose de, the adjective is always masculine singular."
+      },
+      {
+        "prompt": "Mes sœurs ? Elles sont ___ blondes.",
+        "options": [
+          "tout",
+          "tous",
+          "toutes"
+        ],
+        "answer": [
+          "toutes"
+        ],
+        "en": "My sisters? They're all blonde.",
+        "note": "For a group of women, \"all of them\" is toutes."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Make each sentence negative with personne, rien or nulle part.",
+    "items": [
+      {
+        "prompt": "Je vois quelqu'un dans la rue.",
+        "answer": [
+          "Je ne vois personne dans la rue."
+        ],
+        "en": "I can't see anybody in the street.",
+        "note": "The opposite of quelqu'un is ne ... personne."
+      },
+      {
+        "prompt": "Elle cherche quelque chose.",
+        "answer": [
+          "Elle ne cherche rien."
+        ],
+        "en": "She isn't looking for anything.",
+        "note": "The opposite of quelque chose is ne ... rien."
+      },
+      {
+        "prompt": "Nous allons quelque part ce soir.",
+        "answer": [
+          "Nous n'allons nulle part ce soir."
+        ],
+        "en": "We aren't going anywhere tonight.",
+        "note": "The opposite of quelque part is ne ... nulle part; ne becomes n' before a vowel."
+      },
+      {
+        "prompt": "Quelqu'un a téléphoné.",
+        "answer": [
+          "Personne n'a téléphoné."
+        ],
+        "en": "Nobody phoned.",
+        "note": "As the subject, personne comes first and still needs ne, but never pas."
+      },
+      {
+        "prompt": "J'ai acheté quelque chose au marché.",
+        "answer": [
+          "Je n'ai rien acheté au marché."
+        ],
+        "en": "I didn't buy anything at the market.",
+        "note": "In the passé composé, rien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "Il a rencontré quelqu'un à la soirée.",
+        "answer": [
+          "Il n'a rencontré personne à la soirée."
+        ],
+        "en": "He didn't meet anyone at the party.",
+        "note": "In the passé composé, personne goes after the past participle."
+      },
+      {
+        "prompt": "Quelque chose a changé.",
+        "answer": [
+          "Rien n'a changé."
+        ],
+        "en": "Nothing has changed.",
+        "note": "As the subject, rien comes first and still needs ne, but never pas."
+      },
+      {
+        "prompt": "J'ai vu quelque chose d'étrange.",
+        "answer": [
+          "Je n'ai rien vu d'étrange."
+        ],
+        "en": "I didn't see anything strange.",
+        "note": "Rien goes before the participle, and de + adjective stays after it."
+      },
+      {
+        "prompt": "Ils sont partis quelque part en août.",
+        "answer": [
+          "Ils ne sont partis nulle part en août."
+        ],
+        "en": "They didn't go anywhere in August.",
+        "note": "In the passé composé, nulle part goes after the past participle."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "les / cours / je / jours / tous",
+        "options": [
+          "les",
+          "cours",
+          "je",
+          "jours",
+          "tous"
+        ],
+        "answer": [
+          "Je cours tous les jours.",
+          "Tous les jours je cours."
+        ],
+        "en": "I run every day.",
+        "note": "\"Every day\" is tous les jours."
+      },
+      {
+        "prompt": "nuit / dormi / il / toute / a / la",
+        "options": [
+          "nuit",
+          "dormi",
+          "il",
+          "toute",
+          "a",
+          "la"
+        ],
+        "answer": [
+          "Il a dormi toute la nuit."
+        ],
+        "en": "He slept all night.",
+        "note": "Nuit is feminine, so \"all night\" is toute la nuit."
+      },
+      {
+        "prompt": "compris / rien / je / n'ai",
+        "options": [
+          "compris",
+          "rien",
+          "je",
+          "n'ai"
+        ],
+        "answer": [
+          "Je n'ai rien compris."
+        ],
+        "en": "I didn't understand anything.",
+        "note": "Rien goes between the auxiliary and the participle."
+      },
+      {
+        "prompt": "chose / lu / quelque / j'ai / d'intéressant",
+        "options": [
+          "chose",
+          "lu",
+          "quelque",
+          "j'ai",
+          "d'intéressant"
+        ],
+        "answer": [
+          "J'ai lu quelque chose d'intéressant."
+        ],
+        "en": "I read something interesting.",
+        "note": "Quelque chose + de (d') + a masculine adjective: something interesting."
+      },
+      {
+        "prompt": "hier / venu / personne / n'est",
+        "options": [
+          "hier",
+          "venu",
+          "personne",
+          "n'est"
+        ],
+        "answer": [
+          "Personne n'est venu hier.",
+          "Hier personne n'est venu."
+        ],
+        "en": "Nobody came yesterday.",
+        "note": "As the subject, personne comes first and needs ne, without pas."
+      },
+      {
+        "prompt": "amis / mes / tous / sont / là",
+        "options": [
+          "amis",
+          "mes",
+          "tous",
+          "sont",
+          "là"
+        ],
+        "answer": [
+          "Mes amis sont tous là.",
+          "Tous mes amis sont là."
+        ],
+        "en": "My friends are all here.",
+        "note": "Tous goes before mes amis as an adjective, or after the verb as a pronoun."
+      },
+      {
+        "prompt": "livres / a / elle / plusieurs / acheté",
+        "options": [
+          "livres",
+          "a",
+          "elle",
+          "plusieurs",
+          "acheté"
+        ],
+        "answer": [
+          "Elle a acheté plusieurs livres."
+        ],
+        "en": "She bought several books.",
+        "note": "Plusieurs goes directly before a plural noun, with no article."
+      },
+      {
+        "prompt": "lunettes / nulle / je / mes / part / trouve / ne",
+        "options": [
+          "lunettes",
+          "nulle",
+          "je",
+          "mes",
+          "part",
+          "trouve",
+          "ne"
+        ],
+        "answer": [
+          "Je ne trouve mes lunettes nulle part."
+        ],
+        "en": "I can't find my glasses anywhere.",
+        "note": "Nulle part goes at the end, in place of an adverb of place."
+      },
+      {
+        "prompt": "question / une / élève / chaque / pose",
+        "options": [
+          "question",
+          "une",
+          "élève",
+          "chaque",
+          "pose"
+        ],
+        "answer": [
+          "Chaque élève pose une question."
+        ],
+        "en": "Each pupil asks a question.",
+        "note": "Chaque + a singular noun takes a singular verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Tout les enfants aiment le chocolat.",
+        "answer": [
+          "Tous les enfants aiment le chocolat."
+        ],
+        "en": "All children like chocolate.",
+        "note": "Before a masculine plural noun, \"all\" takes the form tous."
+      },
+      {
+        "prompt": "Je travaille tout la journée.",
+        "answer": [
+          "Je travaille toute la journée."
+        ],
+        "en": "I work all day.",
+        "note": "Before a feminine singular noun, \"all\" takes the form toute."
+      },
+      {
+        "prompt": "J'ai quelques question.",
+        "answer": [
+          "J'ai quelques questions."
+        ],
+        "en": "I have a few questions.",
+        "note": "Quelques is always followed by a plural noun."
+      },
+      {
+        "prompt": "Chaque élèves a un cahier.",
+        "answer": [
+          "Chaque élève a un cahier."
+        ],
+        "en": "Each pupil has a notebook.",
+        "note": "Chaque is always followed by a singular noun."
+      },
+      {
+        "prompt": "Je n'ai vu rien d'intéressant au musée.",
+        "answer": [
+          "Je n'ai rien vu d'intéressant au musée."
+        ],
+        "en": "I didn't see anything interesting at the museum.",
+        "note": "In the passé composé, rien goes before the past participle."
+      },
+      {
+        "prompt": "Personne n'est pas venu.",
+        "answer": [
+          "Personne n'est venu."
+        ],
+        "en": "Nobody came.",
+        "note": "Personne already makes the sentence negative, so pas is not used."
+      },
+      {
+        "prompt": "Il y a quelque chose intéressant à la télé.",
+        "answer": [
+          "Il y a quelque chose d'intéressant à la télé."
+        ],
+        "en": "There's something interesting on TV.",
+        "note": "An adjective after quelque chose needs de (d' before a vowel)."
+      },
+      {
+        "prompt": "J'ai des autres projets.",
+        "answer": [
+          "J'ai d'autres projets."
+        ],
+        "en": "I have other plans.",
+        "note": "Des + autres becomes d'autres."
+      },
+      {
+        "prompt": "Tout le monde sont là.",
+        "answer": [
+          "Tout le monde est là."
+        ],
+        "en": "Everybody is here.",
+        "note": "Tout le monde is grammatically singular and takes a singular verb."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "We go to the market every Saturday.",
+        "answer": [
+          "Nous allons au marché tous les samedis.",
+          "On va au marché tous les samedis.",
+          "Nous allons au marché chaque samedi.",
+          "On va au marché chaque samedi.",
+          "Tous les samedis, nous allons au marché.",
+          "Tous les samedis, on va au marché.",
+          "Chaque samedi, nous allons au marché.",
+          "Chaque samedi, on va au marché."
+        ],
+        "note": "Every + day is tous les + plural noun, or chaque + singular noun."
+      },
+      {
+        "prompt": "There's nobody at home.",
+        "answer": [
+          "Il n'y a personne à la maison."
+        ],
+        "note": "Nobody is ne ... personne; with il y a: il n'y a personne."
+      },
+      {
+        "prompt": "I have something important to tell you.",
+        "answer": [
+          "J'ai quelque chose d'important à te dire.",
+          "J'ai quelque chose d'important à vous dire."
+        ],
+        "note": "Quelque chose + de (d') + a masculine adjective."
+      },
+      {
+        "prompt": "Everybody is here.",
+        "answer": [
+          "Tout le monde est là.",
+          "Tout le monde est ici."
+        ],
+        "note": "Everybody is tout le monde, with a singular verb."
+      },
+      {
+        "prompt": "She ate the whole pizza.",
+        "answer": [
+          "Elle a mangé toute la pizza.",
+          "Elle a mangé la pizza entière."
+        ],
+        "note": "Before a feminine singular noun, \"the whole\" is toute la."
+      },
+      {
+        "prompt": "I'm not going anywhere.",
+        "answer": [
+          "Je ne vais nulle part."
+        ],
+        "note": "Not anywhere is ne ... nulle part."
+      },
+      {
+        "prompt": "He has a few friends in Paris.",
+        "answer": [
+          "Il a quelques amis à Paris."
+        ],
+        "note": "A few + a plural noun is quelques."
+      },
+      {
+        "prompt": "Nothing is impossible.",
+        "answer": [
+          "Rien n'est impossible."
+        ],
+        "note": "As the subject, rien comes first with ne, and no pas."
+      },
+      {
+        "prompt": "Do you want another coffee?",
+        "answer": [
+          "Tu veux un autre café ?",
+          "Est-ce que tu veux un autre café ?",
+          "Veux-tu un autre café ?",
+          "Vous voulez un autre café ?",
+          "Est-ce que vous voulez un autre café ?",
+          "Voulez-vous un autre café ?"
+        ],
+        "note": "Another + a masculine noun is un autre."
+      }
+    ]
+  }
+]

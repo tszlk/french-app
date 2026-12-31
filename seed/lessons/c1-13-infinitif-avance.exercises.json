@@ -1,0 +1,659 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the missing word.",
+    "items": [
+      {
+        "prompt": "Après ___ dîné, nous sommes allés nous promener. (avoir or être)",
+        "answer": [
+          "avoir"
+        ],
+        "en": "After having dinner, we went for a walk.",
+        "note": "Après takes the past infinitive, with the same auxiliary as in the passé composé."
+      },
+      {
+        "prompt": "Après être ___, elle a appelé sa mère. (arriver, past participle)",
+        "answer": [
+          "arrivée"
+        ],
+        "en": "After arriving, she called her mother.",
+        "note": "With être, the participle of a past infinitive agrees with the subject."
+      },
+      {
+        "prompt": "Merci d'___ venus si nombreux ! (avoir or être)",
+        "answer": [
+          "être"
+        ],
+        "en": "Thank you for coming in such numbers!",
+        "note": "Venir takes être, so its past infinitive is être venu."
+      },
+      {
+        "prompt": "Je regrette de ne pas l'___ vu avant son départ. (avoir or être)",
+        "answer": [
+          "avoir"
+        ],
+        "en": "I regret not having seen him before he left.",
+        "note": "Regretter de takes the past infinitive for an earlier action."
+      },
+      {
+        "prompt": "J'entends les voisins ___ dans l'escalier. (parler)",
+        "answer": [
+          "parler"
+        ],
+        "en": "I can hear the neighbours talking on the stairs.",
+        "note": "After a verb of perception, the second verb stays in the infinitive."
+      },
+      {
+        "prompt": "Les oiseaux ? Je ___ entends chanter tous les matins. (them)",
+        "answer": [
+          "les"
+        ],
+        "en": "The birds? I hear them singing every morning.",
+        "note": "A pronoun standing for the subject of the infinitive goes before the perception verb."
+      },
+      {
+        "prompt": "Je suis tellement surpris que je ne sais pas ___ dire. (what)",
+        "answer": [
+          "quoi"
+        ],
+        "en": "I'm so surprised I don't know what to say.",
+        "note": "After ne pas savoir, 'what' before an infinitive is quoi."
+      },
+      {
+        "prompt": "___ faire ? Le dernier train est déjà parti. (what)",
+        "answer": [
+          "Que"
+        ],
+        "en": "What can we do? The last train has already gone.",
+        "note": "A direct infinitive question uses que for 'what'."
+      },
+      {
+        "prompt": "Perdu dans la ville, il ne savait plus ___ aller. (where)",
+        "answer": [
+          "où"
+        ],
+        "en": "Lost in the city, he no longer knew where to go.",
+        "note": "Question words like où stay the same before an infinitive."
+      },
+      {
+        "prompt": "___ pas se pencher par la fenêtre. (negative instruction)",
+        "answer": [
+          "Ne"
+        ],
+        "en": "Do not lean out of the window.",
+        "note": "In an infinitive instruction, ne and pas both go before the verb."
+      },
+      {
+        "prompt": "Bien ___ avant emploi. (agiter)",
+        "answer": [
+          "agiter"
+        ],
+        "en": "Shake well before use.",
+        "note": "Instructions on labels, signs and in recipes use the infinitive."
+      },
+      {
+        "prompt": "Le garagiste m'a conseillé de ___ prendre l'autoroute avec ce pneu. (not)",
+        "answer": [
+          "ne pas"
+        ],
+        "en": "The mechanic advised me not to take the motorway with this tyre.",
+        "note": "With an infinitive, ne pas goes as a block before the verb."
+      },
+      {
+        "prompt": "Je m'en veux de ne pas ___ écouté. (you, avoir)",
+        "answer": [
+          "t'avoir"
+        ],
+        "en": "I'm annoyed with myself for not listening to you.",
+        "note": "With a past infinitive, the object pronoun goes right before avoir."
+      },
+      {
+        "prompt": "___ seul à l'étranger, c'est une vraie aventure. (voyager)",
+        "answer": [
+          "Voyager"
+        ],
+        "en": "Travelling alone abroad is a real adventure.",
+        "note": "The infinitive can be the subject of a sentence, like an English -ing form."
+      },
+      {
+        "prompt": "De ma fenêtre, j'ai vu ___ la neige toute la nuit. (tomber)",
+        "answer": [
+          "tomber"
+        ],
+        "en": "From my window, I watched the snow fall all night.",
+        "note": "After a perception verb, an infinitive without an object can come before its subject."
+      },
+      {
+        "prompt": "Après s'être ___, ils ont pris le petit-déjeuner. (lever, past participle)",
+        "answer": [
+          "levés"
+        ],
+        "en": "After getting up, they had breakfast.",
+        "note": "Reflexive verbs take être, so the participle agrees with the subject."
+      },
+      {
+        "prompt": "Avoir ___ son anniversaire ! Quelle honte ! (oublier, past participle)",
+        "answer": [
+          "oublié"
+        ],
+        "en": "To have forgotten her birthday! How shameful!",
+        "note": "A past infinitive on its own can express reproach or indignation."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Après ___ la lettre, il l'a déchirée.",
+        "options": [
+          "avoir lu",
+          "lire",
+          "il a lu"
+        ],
+        "answer": [
+          "avoir lu"
+        ],
+        "en": "After reading the letter, he tore it up.",
+        "note": "Après is followed by the past infinitive."
+      },
+      {
+        "prompt": "Je les ai vus ___ le bus ce matin.",
+        "options": [
+          "prendre",
+          "prennent",
+          "pris"
+        ],
+        "answer": [
+          "prendre"
+        ],
+        "en": "I saw them catch the bus this morning.",
+        "note": "After a verb of perception, the second verb is an infinitive."
+      },
+      {
+        "prompt": "À qui ___ pour obtenir un visa ?",
+        "options": [
+          "s'adresser",
+          "s'adresse",
+          "adresser"
+        ],
+        "answer": [
+          "s'adresser"
+        ],
+        "en": "Who should one ask to get a visa?",
+        "note": "An infinitive question keeps the reflexive pronoun of the verb."
+      },
+      {
+        "prompt": "Merci de m'___ aidé hier soir.",
+        "options": [
+          "avoir",
+          "être",
+          "as"
+        ],
+        "answer": [
+          "avoir"
+        ],
+        "en": "Thank you for helping me last night.",
+        "note": "Aider takes avoir, so its past infinitive is avoir aidé."
+      },
+      {
+        "prompt": "Il regrette de ___ prévenue plus tôt.",
+        "options": [
+          "ne pas l'avoir",
+          "ne pas avoir l'",
+          "l'avoir ne pas"
+        ],
+        "answer": [
+          "ne pas l'avoir"
+        ],
+        "en": "He regrets not having warned her earlier.",
+        "note": "Ne pas comes first, then the pronoun, then avoir."
+      },
+      {
+        "prompt": "Sur le panneau : « ___ marcher sur la pelouse. »",
+        "options": [
+          "Ne pas",
+          "Pas ne",
+          "Ne"
+        ],
+        "answer": [
+          "Ne pas"
+        ],
+        "en": "On the sign: 'Keep off the grass.'",
+        "note": "A negative instruction puts ne pas together before the infinitive."
+      },
+      {
+        "prompt": "Hier, au parc, j'ai regardé ___.",
+        "options": [
+          "les enfants jouer au ballon",
+          "jouer les enfants au ballon",
+          "jouer au ballon les enfants"
+        ],
+        "answer": [
+          "les enfants jouer au ballon"
+        ],
+        "en": "Yesterday, in the park, I watched the children playing ball.",
+        "note": "When the infinitive has its own complement, its subject comes first."
+      },
+      {
+        "prompt": "Je ne sais pas ___ faire de tous ces vieux livres.",
+        "options": [
+          "quoi",
+          "que",
+          "ce que"
+        ],
+        "answer": [
+          "quoi"
+        ],
+        "en": "I don't know what to do with all these old books.",
+        "note": "After ne pas savoir, 'what' + infinitive is quoi."
+      },
+      {
+        "prompt": "Après ___ couchée tard, elle a dormi jusqu'à midi.",
+        "options": [
+          "s'être",
+          "s'avoir",
+          "être"
+        ],
+        "answer": [
+          "s'être"
+        ],
+        "en": "After going to bed late, she slept until noon.",
+        "note": "Reflexive verbs form the past infinitive with être and keep their pronoun."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence as asked in brackets.",
+    "items": [
+      {
+        "prompt": "J'entends les oiseaux. Ils chantent. (one sentence with an infinitive)",
+        "answer": [
+          "J'entends les oiseaux chanter.",
+          "J'entends chanter les oiseaux."
+        ],
+        "en": "I can hear the birds singing.",
+        "note": "After a perception verb, the second verb becomes an infinitive."
+      },
+      {
+        "prompt": "Je vois les enfants. Ils mangent une glace. (one sentence with an infinitive)",
+        "answer": [
+          "Je vois les enfants manger une glace."
+        ],
+        "en": "I can see the children eating an ice cream.",
+        "note": "When the infinitive has an object, its subject must come before it."
+      },
+      {
+        "prompt": "Elle a vu Paul. Il partait. (one sentence, replace Paul with a pronoun)",
+        "answer": [
+          "Elle l'a vu partir."
+        ],
+        "en": "She saw him leave.",
+        "note": "The pronoun for the infinitive's subject goes before the perception verb."
+      },
+      {
+        "prompt": "Je ne sais pas ce que je dois faire. (infinitive)",
+        "answer": [
+          "Je ne sais pas quoi faire.",
+          "Je ne sais que faire."
+        ],
+        "en": "I don't know what to do.",
+        "note": "Ce que je dois becomes quoi + infinitive after ne pas savoir."
+      },
+      {
+        "prompt": "Il faut bien mélanger la pâte. (recipe instruction)",
+        "answer": [
+          "Bien mélanger la pâte."
+        ],
+        "en": "Mix the dough well.",
+        "note": "Recipes give instructions with the infinitive."
+      },
+      {
+        "prompt": "Ne fumez pas. (sign)",
+        "answer": [
+          "Ne pas fumer."
+        ],
+        "en": "No smoking.",
+        "note": "On signs, ne pas goes together before the infinitive."
+      },
+      {
+        "prompt": "Il a fini son travail, puis il est sorti. (après + past infinitive)",
+        "answer": [
+          "Après avoir fini son travail, il est sorti."
+        ],
+        "en": "After finishing his work, he went out.",
+        "note": "The earlier action becomes après + past infinitive, with the same subject as the main verb."
+      },
+      {
+        "prompt": "Je regrette : je ne l'ai pas appelé. (one sentence, past infinitive)",
+        "answer": [
+          "Je regrette de ne pas l'avoir appelé.",
+          "Je regrette de ne l'avoir pas appelé."
+        ],
+        "en": "I regret not having called him.",
+        "note": "Regretter de + past infinitive, with ne pas before the pronoun and avoir."
+      },
+      {
+        "prompt": "Où est-ce que nous devons aller ? (infinitive question)",
+        "answer": [
+          "Où aller ?"
+        ],
+        "en": "Where should we go?",
+        "note": "An infinitive question keeps only the question word and the infinitive."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "tomber / la / j'ai / neige / vu",
+        "options": [
+          "tomber",
+          "la",
+          "j'ai",
+          "neige",
+          "vu"
+        ],
+        "answer": [
+          "J'ai vu tomber la neige.",
+          "J'ai vu la neige tomber."
+        ],
+        "en": "I saw the snow falling.",
+        "note": "Without an object, the infinitive can come before or after its subject."
+      },
+      {
+        "prompt": "chanter / les / entends / je",
+        "options": [
+          "chanter",
+          "les",
+          "entends",
+          "je"
+        ],
+        "answer": [
+          "Je les entends chanter."
+        ],
+        "en": "I can hear them singing.",
+        "note": "The pronoun goes before the perception verb, not before the infinitive."
+      },
+      {
+        "prompt": "l'avoir / regrette / pas / de / je / vu / ne",
+        "options": [
+          "l'avoir",
+          "regrette",
+          "pas",
+          "de",
+          "je",
+          "vu",
+          "ne"
+        ],
+        "answer": [
+          "Je regrette de ne pas l'avoir vu.",
+          "Je regrette de ne l'avoir pas vu."
+        ],
+        "en": "I regret not having seen him.",
+        "note": "Ne pas goes before the pronoun and avoir."
+      },
+      {
+        "prompt": "dire / sais / quoi / ne / pas / je",
+        "options": [
+          "dire",
+          "sais",
+          "quoi",
+          "ne",
+          "pas",
+          "je"
+        ],
+        "answer": [
+          "Je ne sais pas quoi dire."
+        ],
+        "en": "I don't know what to say.",
+        "note": "Quoi + infinitive follows ne pas savoir."
+      },
+      {
+        "prompt": "toucher / le / ne / pas",
+        "options": [
+          "toucher",
+          "le",
+          "ne",
+          "pas"
+        ],
+        "answer": [
+          "Ne pas le toucher."
+        ],
+        "en": "Do not touch it.",
+        "note": "Ne pas comes first, then the pronoun, then the infinitive."
+      },
+      {
+        "prompt": "venus / à / d'être / merci / tous",
+        "options": [
+          "venus",
+          "à",
+          "d'être",
+          "merci",
+          "tous"
+        ],
+        "answer": [
+          "Merci à tous d'être venus."
+        ],
+        "en": "Thank you all for coming.",
+        "note": "Merci de takes the past infinitive: d'être venus."
+      },
+      {
+        "prompt": "emploi / agiter / avant / bien",
+        "options": [
+          "emploi",
+          "agiter",
+          "avant",
+          "bien"
+        ],
+        "answer": [
+          "Bien agiter avant emploi."
+        ],
+        "en": "Shake well before use.",
+        "note": "In instructions, the adverb bien goes before the infinitive."
+      },
+      {
+        "prompt": "partir / l'ai / je / vu / ne / pas",
+        "options": [
+          "partir",
+          "l'ai",
+          "je",
+          "vu",
+          "ne",
+          "pas"
+        ],
+        "answer": [
+          "Je ne l'ai pas vu partir."
+        ],
+        "en": "I didn't see him leave.",
+        "note": "The negation goes around the conjugated perception verb and its pronoun."
+      },
+      {
+        "prompt": "mangé / après / ils / avoir / partis / sont",
+        "options": [
+          "mangé",
+          "après",
+          "ils",
+          "avoir",
+          "partis",
+          "sont"
+        ],
+        "answer": [
+          "Après avoir mangé ils sont partis.",
+          "Ils sont partis après avoir mangé."
+        ],
+        "en": "After eating, they left.",
+        "note": "Après + past infinitive shares its subject with the main verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with an infinitive. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Après avoir arrivé, il a téléphoné à sa femme.",
+        "answer": [
+          "Après être arrivé, il a téléphoné à sa femme."
+        ],
+        "en": "After arriving, he phoned his wife.",
+        "note": "Arriver takes être, in the past infinitive as in the passé composé."
+      },
+      {
+        "prompt": "Il m'a demandé de ne fumer pas dans la voiture.",
+        "answer": [
+          "Il m'a demandé de ne pas fumer dans la voiture."
+        ],
+        "en": "He asked me not to smoke in the car.",
+        "note": "With an infinitive, ne pas goes together before the verb."
+      },
+      {
+        "prompt": "Merci d'avoir venu si vite.",
+        "answer": [
+          "Merci d'être venu si vite.",
+          "Merci d'être venue si vite.",
+          "Merci d'être venus si vite.",
+          "Merci d'être venues si vite."
+        ],
+        "en": "Thank you for coming so quickly.",
+        "note": "Venir takes être, so its past infinitive is être venu."
+      },
+      {
+        "prompt": "J'ai vu manger les enfants une glace.",
+        "answer": [
+          "J'ai vu les enfants manger une glace."
+        ],
+        "en": "I saw the children eating an ice cream.",
+        "note": "When the infinitive has an object, its subject must come before it."
+      },
+      {
+        "prompt": "Je ne sais pas que dire.",
+        "answer": [
+          "Je ne sais pas quoi dire.",
+          "Je ne sais que dire."
+        ],
+        "en": "I don't know what to say.",
+        "note": "With ne pas savoir, 'what' + infinitive is quoi; que is used only without pas."
+      },
+      {
+        "prompt": "Les musiciens ? Je leur entends jouer tous les soirs.",
+        "answer": [
+          "Les musiciens ? Je les entends jouer tous les soirs."
+        ],
+        "en": "The musicians? I hear them playing every evening.",
+        "note": "The subject of the infinitive is a direct object of the perception verb."
+      },
+      {
+        "prompt": "Après s'avoir levée, elle a pris une douche.",
+        "answer": [
+          "Après s'être levée, elle a pris une douche."
+        ],
+        "en": "After getting up, she had a shower.",
+        "note": "Reflexive verbs form the past infinitive with être."
+      },
+      {
+        "prompt": "Quoi faire dans une telle situation ?",
+        "answer": [
+          "Que faire dans une telle situation ?"
+        ],
+        "en": "What should one do in such a situation?",
+        "note": "A direct infinitive question uses que, not quoi, for 'what'."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using an infinitive construction.",
+    "items": [
+      {
+        "prompt": "I heard the children laughing.",
+        "answer": [
+          "J'ai entendu les enfants rire.",
+          "J'ai entendu rire les enfants."
+        ],
+        "note": "After a perception verb, the second verb is an infinitive."
+      },
+      {
+        "prompt": "What to say?",
+        "answer": [
+          "Que dire ?"
+        ],
+        "note": "A direct infinitive question uses que for 'what'."
+      },
+      {
+        "prompt": "Thank you for calling me.",
+        "answer": [
+          "Merci de m'avoir appelé.",
+          "Merci de m'avoir appelée.",
+          "Merci de m'avoir téléphoné.",
+          "Merci de m'avoir appelé !",
+          "Merci de m'avoir appelée !"
+        ],
+        "note": "Merci de takes the past infinitive, with the pronoun before avoir."
+      },
+      {
+        "prompt": "Do not lean out of the window.",
+        "answer": [
+          "Ne pas se pencher par la fenêtre.",
+          "Ne pas se pencher à la fenêtre.",
+          "Ne pas se pencher au-dehors."
+        ],
+        "note": "A sign puts ne pas before the infinitive and keeps the reflexive pronoun."
+      },
+      {
+        "prompt": "After getting up, she had a coffee.",
+        "answer": [
+          "Après s'être levée, elle a pris un café.",
+          "Après s'être levée, elle a bu un café."
+        ],
+        "note": "Après + past infinitive; reflexive verbs take être and agree with the subject."
+      },
+      {
+        "prompt": "I regret not having seen her.",
+        "answer": [
+          "Je regrette de ne pas l'avoir vue.",
+          "Je regrette de ne l'avoir pas vue."
+        ],
+        "note": "Ne pas goes before l'avoir, and the participle agrees with the preceding l' (her)."
+      },
+      {
+        "prompt": "I don't know where to go.",
+        "answer": [
+          "Je ne sais pas où aller."
+        ],
+        "note": "Où keeps its form before an infinitive."
+      },
+      {
+        "prompt": "I watched the snow falling.",
+        "answer": [
+          "J'ai regardé la neige tomber.",
+          "J'ai regardé tomber la neige.",
+          "Je regardais la neige tomber.",
+          "Je regardais tomber la neige."
+        ],
+        "note": "Without an object, the infinitive can come before or after its subject."
+      },
+      {
+        "prompt": "Smoking is bad for your health.",
+        "answer": [
+          "Fumer est mauvais pour la santé.",
+          "Fumer nuit à la santé.",
+          "Fumer, c'est mauvais pour la santé.",
+          "Fumer est mauvais pour ta santé.",
+          "Fumer est mauvais pour votre santé."
+        ],
+        "note": "An infinitive can be the subject where English uses an -ing form."
+      }
+    ]
+  }
+]

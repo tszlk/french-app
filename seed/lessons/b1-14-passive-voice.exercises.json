@@ -1,0 +1,433 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the passive (être + participle) in the tense given.",
+    "items": [
+      {
+        "prompt": "Ce pont ___ en 1890. (construire, passé composé)",
+        "answer": ["a été construit"],
+        "en": "This bridge was built in 1890.",
+        "note": "Passé composé passive: avoir + été + participle, agreeing with the subject."
+      },
+      {
+        "prompt": "Le courrier ___ tous les matins. (distribuer, présent)",
+        "answer": ["est distribué"],
+        "en": "The post is delivered every morning.",
+        "note": "Present passive: être in the present + participle, agreeing with the subject."
+      },
+      {
+        "prompt": "Les résultats de l'examen ___ vendredi. (publier, futur)",
+        "answer": ["seront publiés"],
+        "en": "The exam results will be published on Friday.",
+        "note": "Future passive: être in the future + participle; résultats is masculine plural."
+      },
+      {
+        "prompt": "Les fenêtres ___ hier. (nettoyer, passé composé)",
+        "answer": ["ont été nettoyées"],
+        "en": "The windows were cleaned yesterday.",
+        "note": "Été never changes, but the participle agrees with fenêtres (feminine plural)."
+      },
+      {
+        "prompt": "Autrefois, les lettres ___ à la main. (écrire, imparfait)",
+        "answer": ["étaient écrites"],
+        "en": "In the past, letters were written by hand.",
+        "note": "Imparfait passive: être in the imparfait + participle agreeing with the subject."
+      },
+      {
+        "prompt": "La réunion ___ à jeudi. (reporter, passé composé)",
+        "answer": ["a été reportée"],
+        "en": "The meeting was postponed to Thursday.",
+        "note": "Passé composé passive: avoir + été + participle; réunion is feminine."
+      },
+      {
+        "prompt": "Le voleur ___ par la police. (arrêter, passé composé)",
+        "answer": ["a été arrêté"],
+        "en": "The thief was arrested by the police.",
+        "note": "The doer of the action comes after par; the passé composé uses a été."
+      },
+      {
+        "prompt": "Les invités ___ par le directeur. (accueillir, futur)",
+        "answer": ["seront accueillis"],
+        "en": "The guests will be welcomed by the director.",
+        "note": "Future passive: être in the future + participle; invités is masculine plural."
+      },
+      {
+        "prompt": "Ma voiture ___ au garage chaque année. (vérifier, présent)",
+        "answer": ["est vérifiée"],
+        "en": "My car is checked at the garage every year.",
+        "note": "Present passive: être + participle agreeing with voiture (feminine)."
+      },
+      {
+        "prompt": "Ce professeur ___ de tous ses élèves. (respecter, présent)",
+        "answer": ["est respecté"],
+        "en": "This teacher is respected by all his pupils.",
+        "note": "With verbs of feeling like respecter or aimer, the doer comes after de."
+      },
+      {
+        "prompt": "Le sommet ___ de neige toute l'année. (couvrir, présent)",
+        "answer": ["est couvert"],
+        "en": "The summit is covered with snow all year round.",
+        "note": "Verbs of description like couvrir take de, and the participle agrees with sommet."
+      },
+      {
+        "prompt": "Les enfants ___ par une baby-sitter le mercredi. (garder, imparfait)",
+        "answer": ["étaient gardés"],
+        "en": "The children were looked after by a babysitter on Wednesdays.",
+        "note": "A habit in the past: être in the imparfait + participle agreeing with the subject."
+      },
+      {
+        "prompt": "Le vélo de Sami ___ devant l'école. (voler, passé composé)",
+        "answer": ["a été volé"],
+        "en": "Sami's bike was stolen in front of the school.",
+        "note": "Passé composé passive: avoir + été + participle; vélo is masculine singular."
+      },
+      {
+        "prompt": "Cette maison ___ par un architecte célèbre. (dessiner, passé composé)",
+        "answer": ["a été dessinée"],
+        "en": "This house was designed by a famous architect.",
+        "note": "The participle agrees with the subject maison, not with the doer."
+      },
+      {
+        "prompt": "Les élèves ___ demain matin. (interroger, futur)",
+        "answer": ["seront interrogés"],
+        "en": "The pupils will be tested tomorrow morning.",
+        "note": "Future passive: être in the future + participle; élèves here is masculine plural."
+      },
+      {
+        "prompt": "Le dîner ___ par mon père ce soir. (préparer, futur)",
+        "answer": ["sera préparé"],
+        "en": "Dinner will be made by my father tonight.",
+        "note": "Future passive: être in the future + participle agreeing with the subject."
+      },
+      {
+        "prompt": "La salle ___ de monde. (remplir, imparfait)",
+        "answer": ["était remplie"],
+        "en": "The room was full of people.",
+        "note": "Description verbs like remplir take de; the participle agrees with salle."
+      },
+      {
+        "prompt": "La nouvelle piscine ___ le mois prochain. (ouvrir, futur proche)",
+        "answer": ["va être ouverte"],
+        "en": "The new swimming pool is going to be opened next month.",
+        "note": "Futur proche passive: aller + être + participle agreeing with the subject."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word or form.",
+    "items": [
+      {
+        "prompt": "Ce chanteur est aimé ___ tous.",
+        "options": ["de", "par"],
+        "answer": ["de"],
+        "en": "This singer is loved by everyone.",
+        "note": "After verbs of feeling like aimer, the doer is introduced by de."
+      },
+      {
+        "prompt": "La lettre a été signée ___ le directeur.",
+        "options": ["de", "par"],
+        "answer": ["par"],
+        "en": "The letter was signed by the director.",
+        "note": "For an action and the person who does it, use par."
+      },
+      {
+        "prompt": "La table était couverte ___ papiers.",
+        "options": ["de", "par", "des"],
+        "answer": ["de"],
+        "en": "The table was covered with papers.",
+        "note": "Description verbs like couvrir take de, and des disappears after it."
+      },
+      {
+        "prompt": "Le vase a été cassé ___ le chat.",
+        "options": ["de", "par"],
+        "answer": ["par"],
+        "en": "The vase was broken by the cat.",
+        "note": "For an action and the one who does it, use par."
+      },
+      {
+        "prompt": "Les fenêtres de la cuisine ont été ___.",
+        "options": ["réparé", "réparés", "réparées"],
+        "answer": ["réparées"],
+        "en": "The kitchen windows have been repaired.",
+        "note": "In the passive, the participle agrees with the subject (fenêtres, feminine plural)."
+      },
+      {
+        "prompt": "Ma sœur a été ___ à l'université.",
+        "options": ["acceptée", "accepté", "acceptées"],
+        "answer": ["acceptée"],
+        "en": "My sister has been accepted at university.",
+        "note": "Été never changes, but the participle agrees with the subject."
+      },
+      {
+        "prompt": "Ce modèle ___ très bien en ce moment.",
+        "options": ["se vend", "est vendu", "vend"],
+        "answer": ["se vend"],
+        "en": "This model is selling very well at the moment.",
+        "note": "The pronominal passive (se + verb) describes how things generally happen."
+      },
+      {
+        "prompt": "Il ___ voler son téléphone dans le métro.",
+        "options": ["s'est fait", "a été", "s'est"],
+        "answer": ["s'est fait"],
+        "en": "He had his phone stolen in the metro.",
+        "note": "Se faire + infinitive says that something happened to someone."
+      },
+      {
+        "prompt": "Le gâteau ___ par ma grand-mère hier.",
+        "options": ["a été fait", "était fait", "est fait"],
+        "answer": ["a été fait"],
+        "en": "The cake was made by my grandmother yesterday.",
+        "note": "A single completed action in the past takes the passé composé: a été + participle."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in the passive. Keep the same tense.",
+    "items": [
+      {
+        "prompt": "Le facteur apporte le courrier.",
+        "answer": ["Le courrier est apporté par le facteur."],
+        "en": "The mail is brought by the postman.",
+        "note": "The object becomes the subject, être takes the tense, and the doer comes after par."
+      },
+      {
+        "prompt": "Les pompiers ont sauvé les enfants.",
+        "answer": ["Les enfants ont été sauvés par les pompiers."],
+        "en": "The children were saved by the firefighters.",
+        "note": "Passé composé active becomes avoir + été + participle agreeing with the new subject."
+      },
+      {
+        "prompt": "Un célèbre architecte construira le musée.",
+        "answer": ["Le musée sera construit par un célèbre architecte."],
+        "en": "The museum will be built by a famous architect.",
+        "note": "Future active becomes être in the future + participle."
+      },
+      {
+        "prompt": "Ma mère faisait toutes les robes.",
+        "answer": ["Toutes les robes étaient faites par ma mère."],
+        "en": "All the dresses were made by my mother.",
+        "note": "Imparfait active becomes être in the imparfait + participle agreeing with robes."
+      },
+      {
+        "prompt": "Tous les voisins connaissent cette femme.",
+        "answer": ["Cette femme est connue de tous les voisins."],
+        "en": "This woman is known by all the neighbours.",
+        "note": "Verbs of knowing and feeling introduce the doer with de rather than par."
+      },
+      {
+        "prompt": "La neige couvre les toits.",
+        "answer": ["Les toits sont couverts de neige.", "Les toits sont couverts par la neige."],
+        "en": "The roofs are covered with snow.",
+        "note": "Description verbs like couvrir usually take de, with no article after it."
+      },
+      {
+        "prompt": "Le maire a inauguré la nouvelle bibliothèque.",
+        "answer": ["La nouvelle bibliothèque a été inaugurée par le maire."],
+        "en": "The new library was opened by the mayor.",
+        "note": "The participle agrees with the new subject, bibliothèque (feminine)."
+      },
+      {
+        "prompt": "Le jury va annoncer les résultats.",
+        "answer": ["Les résultats vont être annoncés par le jury."],
+        "en": "The results are going to be announced by the jury.",
+        "note": "Futur proche active becomes aller + être + participle."
+      },
+      {
+        "prompt": "Un chien a mordu ma voisine.",
+        "answer": ["Ma voisine a été mordue par un chien."],
+        "en": "My neighbour was bitten by a dog.",
+        "note": "The participle agrees with the new subject, voisine (feminine)."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "envoyée / hier / a / la / été / lettre",
+        "options": ["envoyée", "hier", "a", "la", "été", "lettre"],
+        "answer": ["La lettre a été envoyée hier.", "Hier la lettre a été envoyée."],
+        "en": "The letter was sent yesterday.",
+        "note": "Passé composé passive: a + été + participle, in that order."
+      },
+      {
+        "prompt": "personnes / lu / ce / par / millions / est / roman / de / des",
+        "options": ["personnes", "lu", "ce", "par", "millions", "est", "roman", "de", "des"],
+        "answer": ["Ce roman est lu par des millions de personnes."],
+        "en": "This novel is read by millions of people.",
+        "note": "The doer comes last, after par."
+      },
+      {
+        "prompt": "sac / fait / elle / son / voler / s'est",
+        "options": ["sac", "fait", "elle", "son", "voler", "s'est"],
+        "answer": ["Elle s'est fait voler son sac."],
+        "en": "She had her bag stolen.",
+        "note": "Se faire + infinitive: the infinitive comes right after fait."
+      },
+      {
+        "prompt": "froid / se / plat / mange / ce",
+        "options": ["froid", "se", "plat", "mange", "ce"],
+        "answer": ["Ce plat se mange froid."],
+        "en": "This dish is eaten cold.",
+        "note": "The pronominal passive (se + verb) states a general truth about a thing."
+      },
+      {
+        "prompt": "prochaine / vendue / maison / l'année / sera / la",
+        "options": ["prochaine", "vendue", "maison", "l'année", "sera", "la"],
+        "answer": ["La maison sera vendue l'année prochaine.", "L'année prochaine la maison sera vendue."],
+        "en": "The house will be sold next year.",
+        "note": "Future passive: sera + participle agreeing with maison."
+      },
+      {
+        "prompt": "montagnes / était / village / de / le / entouré",
+        "options": ["montagnes", "était", "village", "de", "le", "entouré"],
+        "answer": ["Le village était entouré de montagnes."],
+        "en": "The village was surrounded by mountains.",
+        "note": "Description verbs like entourer take de, with no article after it."
+      },
+      {
+        "prompt": "soir / gagnants / annoncés / ce / les / seront",
+        "options": ["soir", "gagnants", "annoncés", "ce", "les", "seront"],
+        "answer": ["Les gagnants seront annoncés ce soir.", "Ce soir les gagnants seront annoncés."],
+        "en": "The winners will be announced tonight.",
+        "note": "Future passive: seront + participle agreeing with gagnants."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "La porte a été ouvert par le gardien.",
+        "answer": ["La porte a été ouverte par le gardien."],
+        "en": "The door was opened by the caretaker.",
+        "note": "In the passive, the participle agrees with the subject."
+      },
+      {
+        "prompt": "Les tableaux ont étés volés.",
+        "answer": ["Les tableaux ont été volés."],
+        "en": "The paintings were stolen.",
+        "note": "Été never agrees; only the main participle does."
+      },
+      {
+        "prompt": "Ce château a construit au Moyen Âge.",
+        "answer": ["Ce château a été construit au Moyen Âge."],
+        "en": "This castle was built in the Middle Ages.",
+        "note": "The passé composé passive needs été between avoir and the participle."
+      },
+      {
+        "prompt": "Les toits sont couverts par neige.",
+        "answer": ["Les toits sont couverts de neige.", "Les toits sont couverts par la neige."],
+        "en": "The roofs are covered with snow.",
+        "note": "Description verbs like couvrir take de, with no article after it."
+      },
+      {
+        "prompt": "Cette chanson a été écrit par mon frère.",
+        "answer": ["Cette chanson a été écrite par mon frère."],
+        "en": "This song was written by my brother.",
+        "note": "The participle agrees with the subject, here chanson (feminine), and écrite sounds its t."
+      },
+      {
+        "prompt": "Les résultats seront publié demain.",
+        "answer": ["Les résultats seront publiés demain."],
+        "en": "The results will be published tomorrow.",
+        "note": "The participle agrees with the subject in every tense of the passive."
+      },
+      {
+        "prompt": "Elle s'est faite voler son portefeuille.",
+        "answer": ["Elle s'est fait voler son portefeuille."],
+        "en": "She had her wallet stolen.",
+        "note": "In se faire + infinitive, fait never agrees."
+      },
+      {
+        "prompt": "La réunion est été annulée.",
+        "answer": ["La réunion a été annulée."],
+        "en": "The meeting was cancelled.",
+        "note": "Être takes avoir in the passé composé, so the passive is avoir + été + participle."
+      },
+      {
+        "prompt": "Les enfants étaient gardé par leur tante.",
+        "answer": ["Les enfants étaient gardés par leur tante."],
+        "en": "The children were looked after by their aunt.",
+        "note": "The participle agrees with a plural subject."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "The museum was built in 1950.",
+        "answer": [
+          "Le musée a été construit en 1950.",
+          "On a construit le musée en 1950."
+        ],
+        "note": "A completed past action: a été + participle, or on + active."
+      },
+      {
+        "prompt": "The letters will be sent tomorrow.",
+        "answer": [
+          "Les lettres seront envoyées demain.",
+          "Les lettres vont être envoyées demain.",
+          "On enverra les lettres demain."
+        ],
+        "note": "Future passive: seront + participle agreeing with lettres."
+      },
+      {
+        "prompt": "This singer is loved by everyone.",
+        "answer": [
+          "Ce chanteur est aimé de tous.",
+          "Ce chanteur est aimé de tout le monde.",
+          "Cette chanteuse est aimée de tous.",
+          "Cette chanteuse est aimée de tout le monde."
+        ],
+        "note": "After verbs of feeling like aimer, 'by' is de."
+      },
+      {
+        "prompt": "The windows were broken by the storm.",
+        "answer": [
+          "Les fenêtres ont été cassées par la tempête.",
+          "Les vitres ont été cassées par la tempête."
+        ],
+        "note": "An action and its cause: a été + participle agreeing with the subject, then par."
+      },
+      {
+        "prompt": "She had her bag stolen.",
+        "answer": [
+          "Elle s'est fait voler son sac.",
+          "On lui a volé son sac."
+        ],
+        "note": "Something unpleasant happening to someone: se faire + infinitive, with fait unchanged."
+      },
+      {
+        "prompt": "This book sells well.",
+        "answer": ["Ce livre se vend bien."],
+        "note": "A general fact about a thing: the pronominal passive, se + verb."
+      },
+      {
+        "prompt": "I was told to wait.",
+        "answer": ["On m'a dit d'attendre."],
+        "note": "Dire à has no direct person object, so 'I was told' is on + active."
+      },
+      {
+        "prompt": "The mountains were covered with snow.",
+        "answer": [
+          "Les montagnes étaient couvertes de neige.",
+          "Les montagnes ont été couvertes de neige."
+        ],
+        "note": "A description in the past: était + participle, with de after couvert."
+      }
+    ]
+  }
+]

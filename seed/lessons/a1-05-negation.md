@@ -1,7 +1,7 @@
 ---
 level: A1
 unit: 7
-order: 5
+order: 10
 title: Negation — ne ... pas
 ---
 # Saying "not": ne ... pas

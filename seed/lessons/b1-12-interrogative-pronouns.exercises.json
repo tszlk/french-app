@@ -1,0 +1,459 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each question with the right question word or phrase.",
+    "items": [
+      {
+        "prompt": "___ tu fais ce week-end ? (what)",
+        "answer": ["Qu'est-ce que"],
+        "en": "What are you doing this weekend?",
+        "note": "Without inversion, 'what' as the object needs the long form: thing + object."
+      },
+      {
+        "prompt": "___ s'est passé hier soir ? (what)",
+        "answer": ["Qu'est-ce qui"],
+        "en": "What happened last night?",
+        "note": "When 'what' is the subject of the verb, only the long form exists: thing + subject."
+      },
+      {
+        "prompt": "___ vas-tu préparer pour le dîner ? (what)",
+        "answer": ["Que"],
+        "en": "What are you going to make for dinner?",
+        "note": "With inversion, 'what' as the object is the short form, placed first."
+      },
+      {
+        "prompt": "___ as-tu invité à ta fête ? (who)",
+        "answer": ["Qui"],
+        "en": "Who did you invite to your party?",
+        "note": "A person, subject or object, is asked about with the short form, which never elides."
+      },
+      {
+        "prompt": "___ vous attendez ? (who)",
+        "answer": ["Qui est-ce que"],
+        "en": "Who are you waiting for?",
+        "note": "Without inversion, a person as the object needs the long form: person + object."
+      },
+      {
+        "prompt": "___ veut encore du café ? (who)",
+        "answer": ["Qui", "Qui est-ce qui"],
+        "en": "Who wants more coffee?",
+        "note": "A person as the subject: short form or long form (person + subject), with a singular verb."
+      },
+      {
+        "prompt": "Tu penses à ___ ? (what)",
+        "answer": ["quoi"],
+        "en": "What are you thinking about?",
+        "note": "After a preposition, 'what' has a special form, never que."
+      },
+      {
+        "prompt": "De ___ avez-vous besoin ? (what)",
+        "answer": ["quoi"],
+        "en": "What do you need?",
+        "note": "After a preposition, 'what' has a special form, never que."
+      },
+      {
+        "prompt": "Avec ___ pars-tu en vacances ? (who)",
+        "answer": ["qui"],
+        "en": "Who are you going on holiday with?",
+        "note": "After a preposition, a person is asked about with the same word as 'who' on its own."
+      },
+      {
+        "prompt": "J'ai deux sacs. ___ veux-tu ? (which one)",
+        "answer": ["Lequel"],
+        "en": "I have two bags. Which one do you want?",
+        "note": "'Which one' replaces the noun and agrees with it: sac is masculine singular."
+      },
+      {
+        "prompt": "Il y a trois robes. ___ préfères-tu ? (which one)",
+        "answer": ["Laquelle"],
+        "en": "There are three dresses. Which one do you prefer?",
+        "note": "'Which one' agrees with the noun it replaces: robe is feminine singular."
+      },
+      {
+        "prompt": "Parmi ces gâteaux, ___ sont sans sucre ? (which ones)",
+        "answer": ["lesquels"],
+        "en": "Which of these cakes are sugar-free?",
+        "note": "'Which ones' agrees with the noun it replaces: gâteaux is masculine plural."
+      },
+      {
+        "prompt": "Je cherche des chaussures. ___ me conseillez-vous ? (which ones)",
+        "answer": ["Lesquelles"],
+        "en": "I'm looking for shoes. Which ones do you recommend?",
+        "note": "'Which ones' agrees with the noun it replaces: chaussures is feminine plural."
+      },
+      {
+        "prompt": "Tu parles d'un de tes cousins ? ___ ? (which one, with de)",
+        "answer": ["Duquel"],
+        "en": "You're talking about one of your cousins? Which one?",
+        "note": "De + lequel contracts, just as de + le becomes du."
+      },
+      {
+        "prompt": "Elle pense à une de ses amies. — À ___ ? (which one)",
+        "answer": ["laquelle"],
+        "en": "She's thinking about one of her friends. — Which one?",
+        "note": "Amie is feminine, and à + the feminine form never contracts."
+      },
+      {
+        "prompt": "Il y a plusieurs musées ici. ___ allez-vous ? (to which one)",
+        "answer": ["Auquel"],
+        "en": "There are several museums here. Which one are you going to?",
+        "note": "À + lequel contracts, just as à + le becomes au."
+      },
+      {
+        "prompt": "___ film as-tu vu au cinéma ? (which)",
+        "answer": ["Quel"],
+        "en": "Which film did you see at the cinema?",
+        "note": "Before a noun, use the adjective quel, agreeing with the noun; lequel stands alone."
+      },
+      {
+        "prompt": "___ est ta saison préférée ? (what / which)",
+        "answer": ["Quelle"],
+        "en": "What's your favourite season?",
+        "note": "Before être + noun, use the adjective quel, agreeing with the noun after être."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right question word.",
+    "items": [
+      {
+        "prompt": "___ fait ce bruit bizarre ?",
+        "options": ["Qu'est-ce que", "Qu'est-ce qui", "Que"],
+        "answer": ["Qu'est-ce qui"],
+        "en": "What's making that strange noise?",
+        "note": "'What' is the subject of fait, so the long form ends in qui."
+      },
+      {
+        "prompt": "___ elle a dit ?",
+        "options": ["Qu'est-ce qu'", "Qu'est-ce qui", "Que"],
+        "answer": ["Qu'est-ce qu'"],
+        "en": "What did she say?",
+        "note": "Elle is the subject, so 'what' is the object; que elides before a vowel."
+      },
+      {
+        "prompt": "___ est-ce que tu as rencontré à la soirée ?",
+        "options": ["Qui", "Que", "Quoi"],
+        "answer": ["Qui"],
+        "en": "Who did you meet at the party?",
+        "note": "The first word of the est-ce form says person or thing; here it's a person."
+      },
+      {
+        "prompt": "Tu as besoin de ___ pour ton gâteau ?",
+        "options": ["que", "quoi", "qu'est-ce que"],
+        "answer": ["quoi"],
+        "en": "What do you need for your cake?",
+        "note": "After a preposition, 'what' is always quoi."
+      },
+      {
+        "prompt": "___ de ces deux chemises est la moins chère ?",
+        "options": ["Quelle", "Laquelle", "Lequel"],
+        "answer": ["Laquelle"],
+        "en": "Which of these two shirts is the cheapest?",
+        "note": "'Which one of' is lequel + de, agreeing with the noun: chemise is feminine."
+      },
+      {
+        "prompt": "___ chemise vas-tu mettre ce soir ?",
+        "options": ["Quelle", "Laquelle", "Lequel"],
+        "answer": ["Quelle"],
+        "en": "Which shirt are you going to wear tonight?",
+        "note": "Before a noun, use the adjective quel, not lequel."
+      },
+      {
+        "prompt": "___ penses-tu de ce film ?",
+        "options": ["Que", "Quoi", "Qui"],
+        "answer": ["Que"],
+        "en": "What do you think of this film?",
+        "note": "With inversion, 'what' as the object is que; quoi can't start this question."
+      },
+      {
+        "prompt": "Il y a deux livres sur la table. ___ est à toi ?",
+        "options": ["Quel", "Lequel", "Qui"],
+        "answer": ["Lequel"],
+        "en": "There are two books on the table. Which one is yours?",
+        "note": "With no noun after it, 'which one' is lequel, agreeing with livre."
+      },
+      {
+        "prompt": "Ces questions sont difficiles. ___ veux-tu répondre en premier ?",
+        "options": ["Auxquelles", "Auxquels", "Desquelles"],
+        "answer": ["Auxquelles"],
+        "en": "These questions are hard. Which ones do you want to answer first?",
+        "note": "Répondre takes à, which contracts with lesquelles; questions is feminine plural."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each question with est-ce que or est-ce qui and normal word order.",
+    "items": [
+      {
+        "prompt": "Qui cherches-tu dans la foule ?",
+        "answer": ["Qui est-ce que tu cherches dans la foule ?"],
+        "en": "Who are you looking for in the crowd?",
+        "note": "A person as the object: person + object, then subject + verb."
+      },
+      {
+        "prompt": "Que regardez-vous à la télé ?",
+        "answer": ["Qu'est-ce que vous regardez à la télé ?"],
+        "en": "What are you watching on TV?",
+        "note": "A thing as the object: que becomes qu'est-ce que, then subject + verb."
+      },
+      {
+        "prompt": "Qui a téléphoné ce matin ?",
+        "answer": ["Qui est-ce qui a téléphoné ce matin ?"],
+        "en": "Who phoned this morning?",
+        "note": "A person as the subject: the long form ends in qui, and the verb follows directly."
+      },
+      {
+        "prompt": "Qu'as-tu oublié à l'hôtel ?",
+        "answer": ["Qu'est-ce que tu as oublié à l'hôtel ?"],
+        "en": "What did you forget at the hotel?",
+        "note": "A thing as the object: the long form ends in que, then subject + verb."
+      },
+      {
+        "prompt": "Avec qui travaille-t-elle ?",
+        "answer": ["Avec qui est-ce qu'elle travaille ?"],
+        "en": "Who does she work with?",
+        "note": "Keep preposition + qui at the front, add est-ce que (qu' before a vowel), then subject + verb."
+      },
+      {
+        "prompt": "À quoi penses-tu en ce moment ?",
+        "answer": ["À quoi est-ce que tu penses en ce moment ?"],
+        "en": "What are you thinking about right now?",
+        "note": "Keep preposition + quoi at the front, then est-ce que + subject + verb."
+      },
+      {
+        "prompt": "Lequel préfère-t-il ?",
+        "answer": ["Lequel est-ce qu'il préfère ?"],
+        "en": "Which one does he prefer?",
+        "note": "Lequel stays at the front; est-ce que becomes est-ce qu' before il."
+      },
+      {
+        "prompt": "Que veulent les enfants pour Noël ?",
+        "answer": ["Qu'est-ce que les enfants veulent pour Noël ?"],
+        "en": "What do the children want for Christmas?",
+        "note": "After the long form, the noun subject goes back before its verb."
+      },
+      {
+        "prompt": "De quoi parlent-ils depuis une heure ?",
+        "answer": ["De quoi est-ce qu'ils parlent depuis une heure ?"],
+        "en": "What have they been talking about for an hour?",
+        "note": "Keep preposition + quoi at the front, then est-ce qu' + subject + verb."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a question.",
+    "items": [
+      {
+        "prompt": "passe / qui / qu'est-ce / se",
+        "options": ["passe", "qui", "qu'est-ce", "se"],
+        "answer": ["Qu'est-ce qui se passe ?"],
+        "en": "What's happening?",
+        "note": "'What' is the subject of se passe, so the long form ends in qui."
+      },
+      {
+        "prompt": "joues / est-ce / avec / tu / qui / que",
+        "options": ["joues", "est-ce", "avec", "tu", "qui", "que"],
+        "answer": ["Avec qui est-ce que tu joues ?"],
+        "en": "Who are you playing with?",
+        "note": "The preposition comes first in French, never at the end of the question."
+      },
+      {
+        "prompt": "peur / as-tu / quoi / de",
+        "options": ["peur", "as-tu", "quoi", "de"],
+        "answer": ["De quoi as-tu peur ?"],
+        "en": "What are you afraid of?",
+        "note": "Avoir peur takes de, and de + 'what' goes to the front."
+      },
+      {
+        "prompt": "films / préfères-tu / de / lequel / ces",
+        "options": ["films", "préfères-tu", "de", "lequel", "ces"],
+        "answer": ["Lequel de ces films préfères-tu ?"],
+        "en": "Which of these films do you prefer?",
+        "note": "'Which one of' is lequel + de + the noun, at the start of the question."
+      },
+      {
+        "prompt": "cherches / que / tu / qu'est-ce",
+        "options": ["cherches", "que", "tu", "qu'est-ce"],
+        "answer": ["Qu'est-ce que tu cherches ?"],
+        "en": "What are you looking for?",
+        "note": "The long form for a thing as object, then subject + verb."
+      },
+      {
+        "prompt": "pense-t-elle / laquelle / à",
+        "options": ["pense-t-elle", "laquelle", "à"],
+        "answer": ["À laquelle pense-t-elle ?"],
+        "en": "Which one is she thinking about?",
+        "note": "À + laquelle doesn't contract, and it goes to the front."
+      },
+      {
+        "prompt": "sert / ça / quoi / à",
+        "options": ["sert", "ça", "quoi", "à"],
+        "answer": ["À quoi ça sert ?", "Ça sert à quoi ?"],
+        "en": "What's it for?",
+        "note": "After a preposition, 'what' is quoi, at the front or, in speech, at the end."
+      },
+      {
+        "prompt": "gagné / est-ce / a / qui / qui",
+        "options": ["gagné", "est-ce", "a", "qui", "qui"],
+        "answer": ["Qui est-ce qui a gagné ?"],
+        "en": "Who won?",
+        "note": "A person as the subject: person + subject, then the verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each question has one mistake. Write the corrected question.",
+    "items": [
+      {
+        "prompt": "Qu'est-ce que se passe dans la rue ?",
+        "answer": ["Qu'est-ce qui se passe dans la rue ?"],
+        "en": "What's going on in the street?",
+        "note": "When 'what' is the subject of the verb, the long form ends in qui."
+      },
+      {
+        "prompt": "Que tu fais ce soir ?",
+        "answer": ["Qu'est-ce que tu fais ce soir ?", "Que fais-tu ce soir ?"],
+        "en": "What are you doing tonight?",
+        "note": "Que needs inversion; without inversion, use the long form."
+      },
+      {
+        "prompt": "De que parles-tu ?",
+        "answer": ["De quoi parles-tu ?"],
+        "en": "What are you talking about?",
+        "note": "After a preposition, 'what' is never que."
+      },
+      {
+        "prompt": "Qui est-ce qui tu attends ?",
+        "answer": ["Qui est-ce que tu attends ?"],
+        "en": "Who are you waiting for?",
+        "note": "Tu is the subject, so 'who' is the object and the long form ends in que."
+      },
+      {
+        "prompt": "Lequel robe préfères-tu ?",
+        "answer": ["Quelle robe préfères-tu ?"],
+        "en": "Which dress do you prefer?",
+        "note": "Before a noun, use the adjective quel, agreeing with the noun."
+      },
+      {
+        "prompt": "Il y a deux gâteaux. Quel veux-tu ?",
+        "answer": ["Il y a deux gâteaux. Lequel veux-tu ?"],
+        "en": "There are two cakes. Which one do you want?",
+        "note": "Quel can't stand alone; 'which one' without a noun is lequel."
+      },
+      {
+        "prompt": "À lequel de tes amis as-tu écrit ?",
+        "answer": ["Auquel de tes amis as-tu écrit ?"],
+        "en": "Which of your friends did you write to?",
+        "note": "À + lequel always contracts, just as à + le does."
+      },
+      {
+        "prompt": "Qui est-ce que a appelé ?",
+        "answer": ["Qui est-ce qui a appelé ?", "Qui a appelé ?"],
+        "en": "Who called?",
+        "note": "'Who' is the subject of a appelé, so the long form ends in qui."
+      },
+      {
+        "prompt": "Qu'est-ce qui vous voulez manger ?",
+        "answer": ["Qu'est-ce que vous voulez manger ?"],
+        "en": "What do you want to eat?",
+        "note": "Vous is the subject, so 'what' is the object and the long form ends in que."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "What are you doing?",
+        "answer": [
+          "Qu'est-ce que tu fais ?",
+          "Que fais-tu ?",
+          "Tu fais quoi ?",
+          "Qu'est-ce que vous faites ?",
+          "Que faites-vous ?",
+          "Vous faites quoi ?"
+        ],
+        "note": "'What' as the object: que + inversion, qu'est-ce que, or quoi at the end in speech."
+      },
+      {
+        "prompt": "Who's coming tonight?",
+        "answer": ["Qui vient ce soir ?", "Qui est-ce qui vient ce soir ?"],
+        "note": "'Who' as the subject: qui or qui est-ce qui, with a singular verb."
+      },
+      {
+        "prompt": "What's happening?",
+        "answer": ["Qu'est-ce qui se passe ?", "Que se passe-t-il ?"],
+        "note": "'What' as the subject needs qu'est-ce qui (or que + impersonal il)."
+      },
+      {
+        "prompt": "What are you thinking about?",
+        "answer": [
+          "À quoi penses-tu ?",
+          "À quoi est-ce que tu penses ?",
+          "Tu penses à quoi ?",
+          "À quoi pensez-vous ?",
+          "À quoi est-ce que vous pensez ?",
+          "Vous pensez à quoi ?"
+        ],
+        "note": "Penser takes à, and after a preposition 'what' is quoi."
+      },
+      {
+        "prompt": "Who are you talking to?",
+        "answer": [
+          "À qui parles-tu ?",
+          "À qui est-ce que tu parles ?",
+          "Tu parles à qui ?",
+          "À qui parlez-vous ?",
+          "À qui est-ce que vous parlez ?",
+          "Vous parlez à qui ?"
+        ],
+        "note": "The preposition goes in front of qui, never at the end of the question."
+      },
+      {
+        "prompt": "Which of these bags is yours?",
+        "answer": [
+          "Lequel de ces sacs est à toi ?",
+          "Lequel de ces sacs est le tien ?",
+          "Lequel de ces sacs est à vous ?",
+          "Lequel de ces sacs est le vôtre ?"
+        ],
+        "note": "'Which one of' is lequel + de, agreeing with sac (masculine)."
+      },
+      {
+        "prompt": "Which film do you want to see?",
+        "answer": [
+          "Quel film veux-tu voir ?",
+          "Quel film est-ce que tu veux voir ?",
+          "Tu veux voir quel film ?",
+          "Quel film voulez-vous voir ?",
+          "Quel film est-ce que vous voulez voir ?",
+          "Vous voulez voir quel film ?"
+        ],
+        "note": "Before a noun, 'which' is the adjective quel, agreeing with the noun."
+      },
+      {
+        "prompt": "What do you need?",
+        "answer": [
+          "De quoi as-tu besoin ?",
+          "De quoi est-ce que tu as besoin ?",
+          "Tu as besoin de quoi ?",
+          "De quoi avez-vous besoin ?",
+          "De quoi est-ce que vous avez besoin ?",
+          "Vous avez besoin de quoi ?"
+        ],
+        "note": "Avoir besoin takes de, and after a preposition 'what' is quoi."
+      }
+    ]
+  }
+]

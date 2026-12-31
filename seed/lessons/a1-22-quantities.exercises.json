@@ -1,0 +1,642 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the missing word or words.",
+    "items": [
+      {
+        "prompt": "Il y a beaucoup ___ voitures dans cette rue. (des)",
+        "answer": [
+          "de"
+        ],
+        "en": "There are a lot of cars in this street.",
+        "note": "After a word of quantity, des becomes de with no article."
+      },
+      {
+        "prompt": "Je voudrais un kilo ___ oranges. (des)",
+        "answer": [
+          "d'"
+        ],
+        "en": "I'd like a kilo of oranges.",
+        "note": "After a quantity, use de, which becomes d' before a vowel."
+      },
+      {
+        "prompt": "Tu veux un peu ___ lait ? (du)",
+        "answer": [
+          "de"
+        ],
+        "en": "Do you want a little milk?",
+        "note": "After a word of quantity, du becomes de with no article."
+      },
+      {
+        "prompt": "Elle boit trop ___ café. (du)",
+        "answer": [
+          "de"
+        ],
+        "en": "She drinks too much coffee.",
+        "note": "After a word of quantity, du becomes de with no article."
+      },
+      {
+        "prompt": "Nous avons assez ___ argent pour le voyage. (de l')",
+        "answer": [
+          "d'"
+        ],
+        "en": "We have enough money for the trip.",
+        "note": "After a quantity, de l' becomes d' with no article."
+      },
+      {
+        "prompt": "___ de sœurs est-ce que tu as ? (how many)",
+        "answer": [
+          "combien"
+        ],
+        "en": "How many sisters do you have?",
+        "note": "Combien de asks how much or how many, with no article before the noun."
+      },
+      {
+        "prompt": "Une bouteille ___ eau minérale, s'il vous plaît. (de l')",
+        "answer": [
+          "d'"
+        ],
+        "en": "A bottle of mineral water, please.",
+        "note": "After a container, de l' becomes d' with no article."
+      },
+      {
+        "prompt": "Je mange une tranche ___ jambon. (du)",
+        "answer": [
+          "de"
+        ],
+        "en": "I'm eating a slice of ham.",
+        "note": "After a measure or container, du becomes de with no article."
+      },
+      {
+        "prompt": "Mon frère mange ___. (a lot)",
+        "answer": [
+          "beaucoup"
+        ],
+        "en": "My brother eats a lot.",
+        "note": "With no noun after it, the word for a lot comes straight after the verb, with no de."
+      },
+      {
+        "prompt": "Cette maison est ___ grande. (very)",
+        "answer": [
+          "très"
+        ],
+        "en": "This house is very big.",
+        "note": "Before an adjective, very is très; beaucoup goes with a verb or with de and a noun."
+      },
+      {
+        "prompt": "Il y a ___ monde au marché. (a lot of)",
+        "answer": [
+          "beaucoup de"
+        ],
+        "en": "There are a lot of people at the market.",
+        "note": "Before a noun, a lot of is beaucoup de with no article."
+      },
+      {
+        "prompt": "Désolé, j'ai ___ temps aujourd'hui. (little, hardly any)",
+        "answer": [
+          "peu de"
+        ],
+        "en": "Sorry, I have very little time today.",
+        "note": "Peu de means hardly any, while un peu de means a little, some."
+      },
+      {
+        "prompt": "Je voudrais ___ sucre dans mon thé. (a little)",
+        "answer": [
+          "un peu de"
+        ],
+        "en": "I'd like a little sugar in my tea.",
+        "note": "Un peu de means a little, some, while peu de means hardly any."
+      },
+      {
+        "prompt": "Un verre ___ vin rouge, s'il te plaît. (du)",
+        "answer": [
+          "de"
+        ],
+        "en": "A glass of red wine, please.",
+        "note": "After a measure or container, du becomes de with no article."
+      },
+      {
+        "prompt": "Il nous faut ___ temps pour finir. (more)",
+        "answer": [
+          "plus de"
+        ],
+        "en": "We need more time to finish.",
+        "note": "Before a noun, more is plus de with no article."
+      },
+      {
+        "prompt": "Achète un paquet ___ biscuits. (des)",
+        "answer": [
+          "de"
+        ],
+        "en": "Buy a packet of biscuits.",
+        "note": "After a measure or container, des becomes de with no article."
+      },
+      {
+        "prompt": "Ma mère travaille ___. (too much)",
+        "answer": [
+          "trop"
+        ],
+        "en": "My mother works too much.",
+        "note": "With no noun after it, the word for too much comes after the verb, with no de."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word or words.",
+    "items": [
+      {
+        "prompt": "J'ai beaucoup ___ amis.",
+        "options": [
+          "des",
+          "de",
+          "d'"
+        ],
+        "answer": [
+          "d'"
+        ],
+        "en": "I have a lot of friends.",
+        "note": "After a quantity, use de, which becomes d' before a vowel."
+      },
+      {
+        "prompt": "Elle est ___ fatiguée.",
+        "options": [
+          "très",
+          "beaucoup",
+          "beaucoup de"
+        ],
+        "answer": [
+          "très"
+        ],
+        "en": "She is very tired.",
+        "note": "Before an adjective, very is très."
+      },
+      {
+        "prompt": "J'aime ___ cette chanson.",
+        "options": [
+          "très",
+          "beaucoup"
+        ],
+        "answer": [
+          "beaucoup"
+        ],
+        "en": "I like this song a lot.",
+        "note": "With a verb, a lot is beaucoup; très only goes before an adjective or adverb."
+      },
+      {
+        "prompt": "Je voudrais un litre ___ lait.",
+        "options": [
+          "du",
+          "de",
+          "le"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "I'd like a litre of milk.",
+        "note": "After a measure or container, use de with no article."
+      },
+      {
+        "prompt": "Il y a ___ neige ce matin.",
+        "options": [
+          "beaucoup",
+          "beaucoup de",
+          "très"
+        ],
+        "answer": [
+          "beaucoup de"
+        ],
+        "en": "There's a lot of snow this morning.",
+        "note": "Before a noun, a lot of needs de."
+      },
+      {
+        "prompt": "Tu as ___ frères ?",
+        "options": [
+          "combien",
+          "combien de",
+          "combien des"
+        ],
+        "answer": [
+          "combien de"
+        ],
+        "en": "How many brothers have you got?",
+        "note": "Before a noun, combien needs de with no article."
+      },
+      {
+        "prompt": "Merci ___ !",
+        "options": [
+          "très",
+          "beaucoup",
+          "très beaucoup"
+        ],
+        "answer": [
+          "beaucoup"
+        ],
+        "en": "Thank you very much!",
+        "note": "Very much is beaucoup on its own; très never goes with beaucoup."
+      },
+      {
+        "prompt": "J'ai ___ soif !",
+        "options": [
+          "très",
+          "beaucoup",
+          "beaucoup de"
+        ],
+        "answer": [
+          "très"
+        ],
+        "en": "I'm very thirsty!",
+        "note": "With avoir faim, soif and peur, French uses the word for very, not a lot."
+      },
+      {
+        "prompt": "Elle achète cinq cents grammes ___ beurre.",
+        "options": [
+          "du",
+          "de",
+          "le"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "She's buying 500 grams of butter.",
+        "note": "After a measure or container, use de with no article."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Add the quantity in brackets and make the changes needed.",
+    "items": [
+      {
+        "prompt": "Je mange des pommes. (beaucoup)",
+        "answer": [
+          "Je mange beaucoup de pommes."
+        ],
+        "en": "I eat a lot of apples.",
+        "note": "After a word of quantity, des becomes de with no article."
+      },
+      {
+        "prompt": "Elle boit du café. (trop)",
+        "answer": [
+          "Elle boit trop de café."
+        ],
+        "en": "She drinks too much coffee.",
+        "note": "After a word of quantity, du becomes de with no article."
+      },
+      {
+        "prompt": "Nous avons de l'argent. (assez)",
+        "answer": [
+          "Nous avons assez d'argent."
+        ],
+        "en": "We have enough money.",
+        "note": "After a word of quantity, de l' becomes d' with no article."
+      },
+      {
+        "prompt": "Il met du sel. (un peu)",
+        "answer": [
+          "Il met un peu de sel."
+        ],
+        "en": "He puts in a little salt.",
+        "note": "After a word of quantity, du becomes de with no article."
+      },
+      {
+        "prompt": "J'achète des œufs. (une boîte)",
+        "answer": [
+          "J'achète une boîte d'œufs."
+        ],
+        "en": "I'm buying a box of eggs.",
+        "note": "After a container, des becomes de, or d' before a vowel."
+      },
+      {
+        "prompt": "Tu veux de l'eau ? (un verre)",
+        "answer": [
+          "Tu veux un verre d'eau ?"
+        ],
+        "en": "Do you want a glass of water?",
+        "note": "After a container, de l' becomes d' with no article."
+      },
+      {
+        "prompt": "Il y a des touristes. (peu)",
+        "answer": [
+          "Il y a peu de touristes."
+        ],
+        "en": "There are few tourists.",
+        "note": "After a word of quantity, des becomes de with no article."
+      },
+      {
+        "prompt": "Je prends du fromage. (un morceau)",
+        "answer": [
+          "Je prends un morceau de fromage."
+        ],
+        "en": "I'm having a piece of cheese.",
+        "note": "After a measure, du becomes de with no article."
+      },
+      {
+        "prompt": "Vous avez des enfants ? (combien)",
+        "answer": [
+          "Combien d'enfants avez-vous ?",
+          "Vous avez combien d'enfants ?",
+          "Combien d'enfants est-ce que vous avez ?"
+        ],
+        "en": "How many children do you have?",
+        "note": "Combien de asks how many, and de becomes d' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "pommes / mange / de / il / beaucoup",
+        "options": [
+          "pommes",
+          "mange",
+          "de",
+          "il",
+          "beaucoup"
+        ],
+        "answer": [
+          "Il mange beaucoup de pommes."
+        ],
+        "en": "He eats a lot of apples.",
+        "note": "Beaucoup de comes after the verb and right before the noun."
+      },
+      {
+        "prompt": "peu / thé / tu / de / un / veux",
+        "options": [
+          "peu",
+          "thé",
+          "tu",
+          "de",
+          "un",
+          "veux"
+        ],
+        "answer": [
+          "Tu veux un peu de thé ?"
+        ],
+        "en": "Would you like a little tea?",
+        "note": "Un peu de goes right before the noun, with no article."
+      },
+      {
+        "prompt": "vin / une / achetons / de / nous / bouteille",
+        "options": [
+          "vin",
+          "une",
+          "achetons",
+          "de",
+          "nous",
+          "bouteille"
+        ],
+        "answer": [
+          "Nous achetons une bouteille de vin."
+        ],
+        "en": "We're buying a bottle of wine.",
+        "note": "After a container, use de with no article."
+      },
+      {
+        "prompt": "de / combien / as / cousins / tu",
+        "options": [
+          "de",
+          "combien",
+          "as",
+          "cousins",
+          "tu"
+        ],
+        "answer": [
+          "Tu as combien de cousins ?",
+          "Combien de cousins tu as ?"
+        ],
+        "en": "How many cousins have you got?",
+        "note": "Combien de stays together, right before the noun."
+      },
+      {
+        "prompt": "film / beaucoup / ce / j'aime",
+        "options": [
+          "film",
+          "beaucoup",
+          "ce",
+          "j'aime"
+        ],
+        "answer": [
+          "J'aime beaucoup ce film."
+        ],
+        "en": "I like this film a lot.",
+        "note": "Beaucoup on its own goes right after the verb."
+      },
+      {
+        "prompt": "chère / voiture / est / très / cette",
+        "options": [
+          "chère",
+          "voiture",
+          "est",
+          "très",
+          "cette"
+        ],
+        "answer": [
+          "Cette voiture est très chère."
+        ],
+        "en": "This car is very expensive.",
+        "note": "Très goes right before the adjective."
+      },
+      {
+        "prompt": "temps / pas / il / de / assez / n'a",
+        "options": [
+          "temps",
+          "pas",
+          "il",
+          "de",
+          "assez",
+          "n'a"
+        ],
+        "answer": [
+          "Il n'a pas assez de temps."
+        ],
+        "en": "He doesn't have enough time.",
+        "note": "Assez de goes right before the noun, after ne ... pas."
+      },
+      {
+        "prompt": "jambon / voudrais / tranches / je / de / deux",
+        "options": [
+          "jambon",
+          "voudrais",
+          "tranches",
+          "je",
+          "de",
+          "deux"
+        ],
+        "answer": [
+          "Je voudrais deux tranches de jambon."
+        ],
+        "en": "I'd like two slices of ham.",
+        "note": "After a measure, use de with no article."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il y a beaucoup des voitures.",
+        "answer": [
+          "Il y a beaucoup de voitures."
+        ],
+        "en": "There are a lot of cars.",
+        "note": "After a word of quantity, use de with no article."
+      },
+      {
+        "prompt": "Je voudrais une bouteille de l'eau.",
+        "answer": [
+          "Je voudrais une bouteille d'eau."
+        ],
+        "en": "I'd like a bottle of water.",
+        "note": "After a container, use de, or d' before a vowel, with no article."
+      },
+      {
+        "prompt": "Elle mange trop du chocolat.",
+        "answer": [
+          "Elle mange trop de chocolat."
+        ],
+        "en": "She eats too much chocolate.",
+        "note": "After a word of quantity, use de with no article."
+      },
+      {
+        "prompt": "Il est beaucoup grand.",
+        "answer": [
+          "Il est très grand."
+        ],
+        "en": "He is very tall.",
+        "note": "Before an adjective, very is très, not beaucoup."
+      },
+      {
+        "prompt": "J'aime très le cinéma.",
+        "answer": [
+          "J'aime beaucoup le cinéma."
+        ],
+        "en": "I like the cinema a lot.",
+        "note": "With a verb, a lot is beaucoup; très only goes before an adjective or adverb."
+      },
+      {
+        "prompt": "Tu as combien des frères ?",
+        "answer": [
+          "Tu as combien de frères ?"
+        ],
+        "en": "How many brothers have you got?",
+        "note": "After combien, use de with no article."
+      },
+      {
+        "prompt": "Nous avons assez de l'argent.",
+        "answer": [
+          "Nous avons assez d'argent."
+        ],
+        "en": "We have enough money.",
+        "note": "After a word of quantity, use de, or d' before a vowel, with no article."
+      },
+      {
+        "prompt": "Merci très beaucoup !",
+        "answer": [
+          "Merci beaucoup !"
+        ],
+        "en": "Thank you very much!",
+        "note": "Très never goes with beaucoup."
+      },
+      {
+        "prompt": "Je voudrais une tasse du café.",
+        "answer": [
+          "Je voudrais une tasse de café."
+        ],
+        "en": "I'd like a cup of coffee.",
+        "note": "After a container, use de with no article."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I have a lot of friends.",
+        "answer": [
+          "J'ai beaucoup d'amis.",
+          "J'ai beaucoup d'amies."
+        ],
+        "note": "After beaucoup, use de, or d' before a vowel, with no article."
+      },
+      {
+        "prompt": "He eats a lot.",
+        "answer": [
+          "Il mange beaucoup."
+        ],
+        "note": "With no noun after it, a lot is beaucoup on its own, after the verb."
+      },
+      {
+        "prompt": "Two bottles of water, please.",
+        "answer": [
+          "Deux bouteilles d'eau, s'il vous plaît.",
+          "Deux bouteilles d'eau, s'il te plaît.",
+          "Deux bouteilles d'eau s'il vous plaît.",
+          "Deux bouteilles d'eau s'il te plaît."
+        ],
+        "note": "After a container, use de, or d' before a vowel, with no article."
+      },
+      {
+        "prompt": "How many brothers do you have?",
+        "answer": [
+          "Combien de frères as-tu ?",
+          "Combien de frères avez-vous ?",
+          "Tu as combien de frères ?",
+          "Vous avez combien de frères ?",
+          "Combien de frères est-ce que tu as ?",
+          "Combien de frères est-ce que vous avez ?"
+        ],
+        "note": "Combien de asks how many, with no article before the noun."
+      },
+      {
+        "prompt": "There's too much salt.",
+        "answer": [
+          "Il y a trop de sel."
+        ],
+        "note": "After trop, use de with no article."
+      },
+      {
+        "prompt": "I'd like a kilo of tomatoes, please.",
+        "answer": [
+          "Je voudrais un kilo de tomates, s'il vous plaît.",
+          "Je voudrais un kilo de tomates, s'il te plaît.",
+          "Je voudrais un kilo de tomates s'il vous plaît.",
+          "Je voudrais un kilo de tomates s'il te plaît."
+        ],
+        "note": "After a measure, use de with no article."
+      },
+      {
+        "prompt": "We don't have enough time.",
+        "answer": [
+          "Nous n'avons pas assez de temps.",
+          "On n'a pas assez de temps."
+        ],
+        "note": "After assez, use de with no article."
+      },
+      {
+        "prompt": "She is very tired.",
+        "answer": [
+          "Elle est très fatiguée."
+        ],
+        "note": "Before an adjective, very is très."
+      },
+      {
+        "prompt": "I'd like a little bread.",
+        "answer": [
+          "Je voudrais un peu de pain."
+        ],
+        "note": "A little is un peu de, with no article before the noun."
+      }
+    ]
+  }
+]

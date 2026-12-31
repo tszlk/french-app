@@ -1,0 +1,635 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Fill in the word(s) in brackets, adding an article only if one is needed.",
+    "items": [
+      {
+        "prompt": "Nous partons toujours en ___ dans les Alpes. (hiver)",
+        "answer": [
+          "hiver"
+        ],
+        "en": "We always go to the Alps in winter.",
+        "note": "En is followed by a bare noun, with no article."
+      },
+      {
+        "prompt": "Elle voyage dans ___ de son père. (voiture)",
+        "answer": [
+          "la voiture"
+        ],
+        "en": "She travels in her father's car.",
+        "note": "Unlike en, the preposition dans needs an article before the noun."
+      },
+      {
+        "prompt": "Il écoute ses patients avec ___ . (patience)",
+        "answer": [
+          "patience"
+        ],
+        "en": "He listens to his patients patiently.",
+        "note": "Avec + an abstract noun on its own works like an adverb and takes no article."
+      },
+      {
+        "prompt": "Elle a répondu avec ___ remarquable. (patience)",
+        "answer": [
+          "une patience"
+        ],
+        "en": "She answered with remarkable patience.",
+        "note": "When the abstract noun after avec has an adjective, the article comes back."
+      },
+      {
+        "prompt": "Mon frère est ___ à Lyon. (médecin)",
+        "answer": [
+          "médecin"
+        ],
+        "en": "My brother is a doctor in Lyon.",
+        "note": "After être, a profession works like an adjective and takes no article."
+      },
+      {
+        "prompt": "C'est ___ très connu dans le quartier. (médecin)",
+        "answer": [
+          "un médecin"
+        ],
+        "en": "He's a very well-known doctor in the area.",
+        "note": "After c'est, a profession needs an article."
+      },
+      {
+        "prompt": "Sa femme est ___ , elle vient de Lisbonne. (portugais)",
+        "answer": [
+          "portugaise"
+        ],
+        "en": "His wife is Portuguese; she comes from Lisbon.",
+        "note": "After être, a nationality is an adjective: no article, no capital, and it agrees."
+      },
+      {
+        "prompt": "Je n'ai ni ___ ni sœur. (frère)",
+        "answer": [
+          "frère"
+        ],
+        "en": "I have neither a brother nor a sister.",
+        "note": "Ni … ni drops un, une and des."
+      },
+      {
+        "prompt": "Il ne mange ni ___ ni poisson. (viande)",
+        "answer": [
+          "viande"
+        ],
+        "en": "He eats neither meat nor fish.",
+        "note": "Ni … ni drops the partitive du, de la."
+      },
+      {
+        "prompt": "Elle n'aime ni ___ ni le cinéma. (théâtre)",
+        "answer": [
+          "le théâtre"
+        ],
+        "en": "She likes neither the theatre nor the cinema.",
+        "note": "Ni … ni keeps the definite articles le, la, les."
+      },
+      {
+        "prompt": "Tu veux une tasse de ___ ? (thé)",
+        "answer": [
+          "thé"
+        ],
+        "en": "Would you like a cup of tea?",
+        "note": "Container + de + contents: the contents take no article."
+      },
+      {
+        "prompt": "Je prendrais bien une glace à ___ . (vanille)",
+        "answer": [
+          "la vanille"
+        ],
+        "en": "I'd love a vanilla ice cream.",
+        "note": "A flavour or ingredient after à keeps its article (au, à la, aux)."
+      },
+      {
+        "prompt": "N'oublie pas de faire ___ en traversant. (attention)",
+        "answer": [
+          "attention"
+        ],
+        "en": "Don't forget to be careful when you cross.",
+        "note": "Many verb + noun phrases like faire peur or avoir faim have no article."
+      },
+      {
+        "prompt": "J'ai ___ terrible, on mange ? (faim)",
+        "answer": [
+          "une faim"
+        ],
+        "en": "I'm terribly hungry, shall we eat?",
+        "note": "In a phrase like avoir faim, an adjective on the noun brings the article back."
+      },
+      {
+        "prompt": "Ferme la fenêtre, tu vas prendre ___ . (froid)",
+        "answer": [
+          "froid"
+        ],
+        "en": "Close the window, you'll catch cold.",
+        "note": "Prendre froid is a fixed phrase with a bare noun."
+      },
+      {
+        "prompt": "Elle a ___ amis à Montréal. (bon)",
+        "answer": [
+          "de bons"
+        ],
+        "en": "She has good friends in Montreal.",
+        "note": "In careful French, des becomes de before an adjective placed in front of a plural noun."
+      },
+      {
+        "prompt": "Il y avait ___ partout dans la rue. (jeunes gens)",
+        "answer": [
+          "des jeunes gens"
+        ],
+        "en": "There were young people all over the street.",
+        "note": "Des stays when adjective + noun form one fixed unit."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right option.",
+    "items": [
+      {
+        "prompt": "Elle est ___ dans un grand cabinet.",
+        "options": [
+          "avocate",
+          "une avocate"
+        ],
+        "answer": [
+          "avocate"
+        ],
+        "en": "She's a lawyer in a big firm.",
+        "note": "After être, a profession takes no article."
+      },
+      {
+        "prompt": "C'est ___ brillante.",
+        "options": [
+          "avocate",
+          "une avocate"
+        ],
+        "answer": [
+          "une avocate"
+        ],
+        "en": "She's a brilliant lawyer.",
+        "note": "After c'est, and with an adjective, the profession needs an article."
+      },
+      {
+        "prompt": "Il range les verres ___ dans le placard du haut.",
+        "options": [
+          "de vin",
+          "à vin"
+        ],
+        "answer": [
+          "à vin"
+        ],
+        "en": "He keeps the wine glasses in the top cupboard.",
+        "note": "À tells you what an object is for; de tells you what it contains."
+      },
+      {
+        "prompt": "Elle a bu un verre ___ avant le dîner.",
+        "options": [
+          "de vin",
+          "à vin"
+        ],
+        "answer": [
+          "de vin"
+        ],
+        "en": "She had a glass of wine before dinner.",
+        "note": "De + bare noun gives the contents of a container."
+      },
+      {
+        "prompt": "J'ai acheté ___ petits pois surgelés.",
+        "options": [
+          "de",
+          "des"
+        ],
+        "answer": [
+          "des"
+        ],
+        "en": "I bought some frozen peas.",
+        "note": "When adjective + noun form one fixed unit, des does not change."
+      },
+      {
+        "prompt": "Nous avons visité ___ beaux villages.",
+        "options": [
+          "de",
+          "des"
+        ],
+        "answer": [
+          "de"
+        ],
+        "en": "We visited some beautiful villages.",
+        "note": "In careful French, an adjective before a plural noun turns des into de."
+      },
+      {
+        "prompt": "Ils sont partis sans ___ .",
+        "options": [
+          "argent",
+          "de l'argent",
+          "l'argent"
+        ],
+        "answer": [
+          "argent"
+        ],
+        "en": "They left without any money.",
+        "note": "Sans is usually followed by a bare noun."
+      },
+      {
+        "prompt": "Le chat a eu ___ bleue pendant l'orage.",
+        "options": [
+          "peur",
+          "une peur"
+        ],
+        "answer": [
+          "une peur"
+        ],
+        "en": "The cat was scared stiff during the storm.",
+        "note": "Avoir peur has no article, but an adjective on peur brings one back."
+      },
+      {
+        "prompt": "Il fait tout avec ___ .",
+        "options": [
+          "soin",
+          "le soin",
+          "du soin"
+        ],
+        "answer": [
+          "soin"
+        ],
+        "en": "He does everything carefully.",
+        "note": "Avec + abstract noun alone means 'in a … way' and takes no article."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the change in brackets, adjusting the article.",
+    "items": [
+      {
+        "prompt": "Il est professeur. (add: excellent, before the noun)",
+        "answer": [
+          "C'est un excellent professeur."
+        ],
+        "en": "He's an excellent teacher.",
+        "note": "Once a profession has an adjective, use c'est un / une."
+      },
+      {
+        "prompt": "Elle a parlé avec calme. (add: étonnant)",
+        "answer": [
+          "Elle a parlé avec un calme étonnant."
+        ],
+        "en": "She spoke with astonishing calm.",
+        "note": "After avec, an abstract noun with an adjective takes an article."
+      },
+      {
+        "prompt": "J'ai faim. (add: de loup)",
+        "answer": [
+          "J'ai une faim de loup."
+        ],
+        "en": "I'm ravenous.",
+        "note": "A complement on the noun of a phrase like avoir faim brings the article back."
+      },
+      {
+        "prompt": "J'ai des amis. (add: vieux, before the noun)",
+        "answer": [
+          "J'ai de vieux amis."
+        ],
+        "en": "I have old friends.",
+        "note": "An adjective placed before a plural noun turns des into de."
+      },
+      {
+        "prompt": "Je n'ai pas de frère et pas de sœur. (use ni … ni)",
+        "answer": [
+          "Je n'ai ni frère ni sœur."
+        ],
+        "en": "I have neither a brother nor a sister.",
+        "note": "Ni … ni replaces pas, and the nouns lose their article."
+      },
+      {
+        "prompt": "Elle ne prend pas de sucre et pas de lait. (use ni … ni)",
+        "answer": [
+          "Elle ne prend ni sucre ni lait."
+        ],
+        "en": "She takes neither sugar nor milk.",
+        "note": "With ni … ni, partitive nouns are bare."
+      },
+      {
+        "prompt": "Elle est italienne. (start with C'est)",
+        "answer": [
+          "C'est une Italienne."
+        ],
+        "en": "She's Italian.",
+        "note": "After c'est, a nationality becomes a noun with an article and a capital letter."
+      },
+      {
+        "prompt": "Il a des projets. (add: autres, before the noun)",
+        "answer": [
+          "Il a d'autres projets."
+        ],
+        "en": "He has other plans.",
+        "note": "Autres comes before the noun, so des becomes de, elided before the vowel."
+      },
+      {
+        "prompt": "Il est devenu ingénieur. (add: brillant)",
+        "answer": [
+          "Il est devenu un brillant ingénieur.",
+          "Il est devenu un ingénieur brillant."
+        ],
+        "en": "He became a brilliant engineer.",
+        "note": "After devenir, a profession is bare unless it has an adjective."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order.",
+    "items": [
+      {
+        "prompt": "est / oncle / médecin / mon",
+        "options": [
+          "est",
+          "oncle",
+          "médecin",
+          "mon"
+        ],
+        "answer": [
+          "Mon oncle est médecin"
+        ],
+        "en": "My uncle is a doctor.",
+        "note": "After être, a profession takes no article."
+      },
+      {
+        "prompt": "excellent / c'est / médecin / un",
+        "options": [
+          "excellent",
+          "c'est",
+          "médecin",
+          "un"
+        ],
+        "answer": [
+          "C'est un excellent médecin"
+        ],
+        "en": "He's an excellent doctor.",
+        "note": "C'est + article is used when the profession has an adjective."
+      },
+      {
+        "prompt": "lait / ni / prend / il / sucre / ne / ni",
+        "options": [
+          "lait",
+          "ni",
+          "prend",
+          "il",
+          "sucre",
+          "ne",
+          "ni"
+        ],
+        "answer": [
+          "Il ne prend ni sucre ni lait",
+          "Il ne prend ni lait ni sucre"
+        ],
+        "en": "He takes neither sugar nor milk.",
+        "note": "Ne goes before the verb, and each bare noun follows its own ni."
+      },
+      {
+        "prompt": "brosse / tu / ta / oublié / dents / as / à",
+        "options": [
+          "brosse",
+          "tu",
+          "ta",
+          "oublié",
+          "dents",
+          "as",
+          "à"
+        ],
+        "answer": [
+          "Tu as oublié ta brosse à dents"
+        ],
+        "en": "You've forgotten your toothbrush.",
+        "note": "Noun + à + bare noun says what an object is for."
+      },
+      {
+        "prompt": "patience / tout / il / avec / explique",
+        "options": [
+          "patience",
+          "tout",
+          "il",
+          "avec",
+          "explique"
+        ],
+        "answer": [
+          "Il explique tout avec patience"
+        ],
+        "en": "He explains everything patiently.",
+        "note": "Avec + bare abstract noun works like an adverb at the end of the sentence."
+      },
+      {
+        "prompt": "amis / nous / bons / avons / de",
+        "options": [
+          "amis",
+          "nous",
+          "bons",
+          "avons",
+          "de"
+        ],
+        "answer": [
+          "Nous avons de bons amis"
+        ],
+        "en": "We have good friends.",
+        "note": "De replaces des before an adjective placed in front of a plural noun."
+      },
+      {
+        "prompt": "vont / hiver / skier / ils / en",
+        "options": [
+          "vont",
+          "hiver",
+          "skier",
+          "ils",
+          "en"
+        ],
+        "answer": [
+          "Ils vont skier en hiver",
+          "En hiver ils vont skier"
+        ],
+        "en": "They go skiing in winter.",
+        "note": "Seasons after en take no article."
+      },
+      {
+        "prompt": "voisin / porté / elle / plainte / a / son / contre",
+        "options": [
+          "voisin",
+          "porté",
+          "elle",
+          "plainte",
+          "a",
+          "son",
+          "contre"
+        ],
+        "answer": [
+          "Elle a porté plainte contre son voisin"
+        ],
+        "en": "She filed a complaint against her neighbour.",
+        "note": "Porter plainte is a fixed phrase with a bare noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with an article. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Mon père est un ingénieur chez Renault.",
+        "answer": [
+          "Mon père est ingénieur chez Renault."
+        ],
+        "en": "My father is an engineer at Renault.",
+        "note": "After être, a profession on its own takes no article."
+      },
+      {
+        "prompt": "Elle va au bureau en la voiture.",
+        "answer": [
+          "Elle va au bureau en voiture."
+        ],
+        "en": "She drives to the office.",
+        "note": "En is followed by a bare noun."
+      },
+      {
+        "prompt": "Je n'ai ni des frères ni des sœurs.",
+        "answer": [
+          "Je n'ai ni frères ni sœurs.",
+          "Je n'ai ni frère ni sœur."
+        ],
+        "en": "I have no brothers or sisters.",
+        "note": "Ni … ni drops the indefinite article."
+      },
+      {
+        "prompt": "J'ai soif, donne-moi un verre à eau.",
+        "answer": [
+          "J'ai soif, donne-moi un verre d'eau."
+        ],
+        "en": "I'm thirsty, give me a glass of water.",
+        "note": "A container full of something takes de, not à."
+      },
+      {
+        "prompt": "Nous avons des bons amis à Québec.",
+        "answer": [
+          "Nous avons de bons amis à Québec."
+        ],
+        "en": "We have good friends in Quebec City.",
+        "note": "In careful French, des becomes de before an adjective in front of a plural noun."
+      },
+      {
+        "prompt": "Fais l'attention, la route est glissante.",
+        "answer": [
+          "Fais attention, la route est glissante."
+        ],
+        "en": "Be careful, the road is slippery.",
+        "note": "Faire attention is a fixed phrase with a bare noun."
+      },
+      {
+        "prompt": "Il est un excellent cuisinier.",
+        "answer": [
+          "C'est un excellent cuisinier."
+        ],
+        "en": "He's an excellent cook.",
+        "note": "A profession with an adjective is introduced by c'est un, not il est un."
+      },
+      {
+        "prompt": "J'ai eu peur bleue en voyant l'araignée.",
+        "answer": [
+          "J'ai eu une peur bleue en voyant l'araignée."
+        ],
+        "en": "I was scared stiff when I saw the spider.",
+        "note": "An adjective on the noun of avoir peur brings the article back."
+      },
+      {
+        "prompt": "Elle a fait ce travail avec du soin.",
+        "answer": [
+          "Elle a fait ce travail avec soin."
+        ],
+        "en": "She did this work carefully.",
+        "note": "Avec + an abstract noun on its own takes no article."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "My sister is a nurse.",
+        "answer": [
+          "Ma sœur est infirmière."
+        ],
+        "note": "After être, a profession takes no article in French."
+      },
+      {
+        "prompt": "He's a very good nurse.",
+        "answer": [
+          "C'est un très bon infirmier."
+        ],
+        "note": "With an adjective, the profession is introduced by c'est un."
+      },
+      {
+        "prompt": "We go to work by train.",
+        "answer": [
+          "Nous allons au travail en train.",
+          "On va au travail en train.",
+          "Nous allons travailler en train.",
+          "On va travailler en train."
+        ],
+        "note": "Means of transport after en take no article."
+      },
+      {
+        "prompt": "She answered without hesitation.",
+        "answer": [
+          "Elle a répondu sans hésitation.",
+          "Elle a répondu sans hésiter."
+        ],
+        "note": "Sans + abstract noun takes no article."
+      },
+      {
+        "prompt": "I'm thirsty and I'm cold.",
+        "answer": [
+          "J'ai soif et j'ai froid.",
+          "J'ai soif et froid."
+        ],
+        "note": "Avoir + bare noun expresses many physical states."
+      },
+      {
+        "prompt": "He has neither a car nor a bike.",
+        "answer": [
+          "Il n'a ni voiture ni vélo.",
+          "Il n'a ni voiture ni bicyclette."
+        ],
+        "note": "Ni … ni drops un and une."
+      },
+      {
+        "prompt": "I'd like a cup of tea, please.",
+        "answer": [
+          "Je voudrais une tasse de thé, s'il vous plaît.",
+          "Je voudrais une tasse de thé, s'il te plaît.",
+          "J'aimerais une tasse de thé, s'il vous plaît.",
+          "J'aimerais une tasse de thé, s'il te plaît."
+        ],
+        "note": "A container + de + bare noun gives what is in it."
+      },
+      {
+        "prompt": "She has other ideas.",
+        "answer": [
+          "Elle a d'autres idées."
+        ],
+        "note": "Before autres, des becomes d'."
+      },
+      {
+        "prompt": "Be careful, you're going to catch cold!",
+        "answer": [
+          "Fais attention, tu vas prendre froid !",
+          "Faites attention, vous allez prendre froid !"
+        ],
+        "note": "Faire attention and prendre froid are fixed phrases with bare nouns."
+      }
+    ]
+  }
+]

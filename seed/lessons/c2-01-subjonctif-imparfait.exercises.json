@@ -1,0 +1,434 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the imperfect or pluperfect subjunctive.",
+    "items": [
+      {
+        "prompt": "Il fallait qu'il ___ prudent. (être, subjonctif imparfait)",
+        "answer": ["fût"],
+        "en": "He had to be careful.",
+        "note": "Être: tu fus → fuss-; the il form drops the s and takes a circumflex."
+      },
+      {
+        "prompt": "Bien qu'elle ___ raison, personne ne l'écouta. (avoir, subjonctif imparfait)",
+        "answer": ["eût"],
+        "en": "Although she was right, nobody listened to her.",
+        "note": "Avoir: tu eus → euss-; the il form is eu- plus a circumflex and t."
+      },
+      {
+        "prompt": "Le roi ordonna qu'on ___ venir le médecin. (faire, subjonctif imparfait)",
+        "answer": ["fît"],
+        "en": "The king ordered that the doctor be sent for.",
+        "note": "Faire: tu fis → fiss-; the il form takes a circumflex on the i."
+      },
+      {
+        "prompt": "Elle attendait qu'il ___ la chercher. (venir, subjonctif imparfait)",
+        "answer": ["vînt"],
+        "en": "She was waiting for him to come and fetch her.",
+        "note": "Venir: tu vins → vinss-; the il form keeps the n and puts a circumflex on the i."
+      },
+      {
+        "prompt": "On exigea qu'il ___ devant tout le village. (chanter, subjonctif imparfait)",
+        "answer": ["chantât"],
+        "en": "They demanded that he sing in front of the whole village.",
+        "note": "-er verbs: tu chantas → chantass-; the il form ends in -ât."
+      },
+      {
+        "prompt": "Il fallait que nous ___ avant l'aube. (partir, subjonctif imparfait)",
+        "answer": ["partissions"],
+        "en": "We had to leave before dawn.",
+        "note": "Partir: tu partis → partiss-; the nous ending is -ssions."
+      },
+      {
+        "prompt": "Je craignais que vous ne ___ la vérité. (savoir, subjonctif imparfait)",
+        "answer": ["sussiez"],
+        "en": "I was afraid you might know the truth.",
+        "note": "Savoir: tu sus → suss-; the vous ending is -ssiez."
+      },
+      {
+        "prompt": "Il voulait que ses fils ___ médecins. (devenir, subjonctif imparfait)",
+        "answer": ["devinssent"],
+        "en": "He wanted his sons to become doctors.",
+        "note": "Devenir follows venir: tu devins → devinss-; the ils ending is -ssent."
+      },
+      {
+        "prompt": "Quoiqu'il ___ beaucoup, il ne gagnait presque rien. (travailler, subjonctif imparfait)",
+        "answer": ["travaillât"],
+        "en": "Although he worked hard, he earned almost nothing.",
+        "note": "The il form of an -er verb in the imperfect subjunctive ends in -ât."
+      },
+      {
+        "prompt": "Il attendit que la nuit ___. (tomber, subjonctif plus-que-parfait)",
+        "answer": ["fût tombée"],
+        "en": "He waited until night had fallen.",
+        "note": "Pluperfect subjunctive = imperfect subjunctive of être or avoir + past participle, agreeing as usual."
+      },
+      {
+        "prompt": "Je doutais qu'elle ___ la lettre. (lire, subjonctif plus-que-parfait)",
+        "answer": ["eût lu"],
+        "en": "I doubted that she had read the letter.",
+        "note": "Lire takes avoir, so the pluperfect subjunctive is the imperfect subjunctive of avoir + lu."
+      },
+      {
+        "prompt": "Bien qu'ils ___ très tôt, ils arrivèrent en retard. (partir, subjonctif plus-que-parfait)",
+        "answer": ["fussent partis"],
+        "en": "Although they had left very early, they arrived late.",
+        "note": "Partir takes être, and the participle agrees with the plural subject."
+      },
+      {
+        "prompt": "Il fallait qu'elle ___ une décision. (prendre, subjonctif imparfait)",
+        "answer": ["prît"],
+        "en": "She had to make a decision.",
+        "note": "Prendre: tu pris → priss-; the il form takes a circumflex on the i."
+      },
+      {
+        "prompt": "Nous souhaitions qu'il ___ heureux. (vivre, subjonctif imparfait)",
+        "answer": ["vécût"],
+        "en": "We wished him to live happily.",
+        "note": "Vivre: tu vécus → vécuss-; the il form ends in -ût."
+      },
+      {
+        "prompt": "Elle partit sans qu'on ___ la retenir. (pouvoir, subjonctif imparfait)",
+        "answer": ["pût"],
+        "en": "She left without anyone being able to hold her back.",
+        "note": "Pouvoir: tu pus → puss-; the il form is p- plus û and t."
+      },
+      {
+        "prompt": "Il fallait que tu ___ tes devoirs avant le dîner. (finir, subjonctif imparfait)",
+        "answer": ["finisses"],
+        "en": "You had to finish your homework before dinner.",
+        "note": "For finir, every imperfect subjunctive form except the il form looks like the present subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form: passé simple (indicative) or imperfect subjunctive.",
+    "items": [
+      {
+        "prompt": "Bien qu'il ___ malade, il se rendit au bureau.",
+        "options": ["fut", "fût"],
+        "answer": ["fût"],
+        "en": "Although he was ill, he went to the office.",
+        "note": "Bien que takes the subjunctive, and the il form of the imperfect subjunctive has a circumflex."
+      },
+      {
+        "prompt": "Il ___ malade toute la semaine.",
+        "options": ["fut", "fût"],
+        "answer": ["fut"],
+        "en": "He was ill all week.",
+        "note": "A plain past fact in a main clause is passé simple, with no circumflex."
+      },
+      {
+        "prompt": "Je voulais qu'elle ___ là.",
+        "options": ["fût", "fut", "était"],
+        "answer": ["fût"],
+        "en": "I wanted her to be there.",
+        "note": "Vouloir que takes the subjunctive; after a past main verb, classical style uses the imperfect subjunctive."
+      },
+      {
+        "prompt": "Il ___ peur et s'enfuit.",
+        "options": ["eut", "eût"],
+        "answer": ["eut"],
+        "en": "He got scared and ran away.",
+        "note": "A narrated event is passé simple: no que, no subjunctive, no circumflex."
+      },
+      {
+        "prompt": "Il était nécessaire qu'il ___ ses excuses.",
+        "options": ["fît", "fit"],
+        "answer": ["fît"],
+        "en": "It was necessary for him to apologise.",
+        "note": "Il était nécessaire que takes the subjunctive, so the il form carries a circumflex."
+      },
+      {
+        "prompt": "Quand il ___ fini, il sortit.",
+        "options": ["eut", "eût"],
+        "answer": ["eut"],
+        "en": "When he had finished, he went out.",
+        "note": "After quand, the passé antérieur is indicative: its auxiliary has no circumflex."
+      },
+      {
+        "prompt": "Je ne croyais pas qu'il ___ si tôt.",
+        "options": ["vînt", "vint", "viendra"],
+        "answer": ["vînt"],
+        "en": "I didn't think he would come so early.",
+        "note": "Ne pas croire que takes the subjunctive; in a past context the classical form is the imperfect subjunctive."
+      },
+      {
+        "prompt": "Victor Hugo ___ en 1802 et mourut en 1885.",
+        "options": ["naquit", "naquît"],
+        "answer": ["naquit"],
+        "en": "Victor Hugo was born in 1802 and died in 1885.",
+        "note": "Biographical facts are told in the passé simple, which has no circumflex."
+      },
+      {
+        "prompt": "On attendait que le ministre ___ la parole.",
+        "options": ["prît", "prit"],
+        "answer": ["prît"],
+        "en": "Everyone was waiting for the minister to speak.",
+        "note": "Attendre que takes the subjunctive, so the il form takes a circumflex."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the imperfect subjunctive.",
+    "items": [
+      {
+        "prompt": "Il aurait fallu que vous (répondre) ___ à sa lettre.",
+        "answer": ["répondissiez"],
+        "en": "You should have answered his letter.",
+        "note": "Répondre: tu répondis → répondiss-; the vous ending is -ssiez."
+      },
+      {
+        "prompt": "Le professeur exigeait que nous (lire) ___ un roman par semaine.",
+        "answer": ["lussions"],
+        "en": "The teacher demanded that we read a novel a week.",
+        "note": "Lire: tu lus → luss-; the nous ending is -ssions."
+      },
+      {
+        "prompt": "Elle tremblait que son fils ne (mourir) ___ à la guerre.",
+        "answer": ["mourût"],
+        "en": "She trembled at the thought that her son might die in the war.",
+        "note": "Mourir: tu mourus → mouruss-; the il form ends in -ût."
+      },
+      {
+        "prompt": "Il n'était pas certain que ses amis le (croire) ___.",
+        "answer": ["crussent"],
+        "en": "He wasn't sure his friends would believe him.",
+        "note": "Croire: tu crus → cruss-; the ils ending is -ssent."
+      },
+      {
+        "prompt": "Je ne pensais pas que tu (connaître) ___ cet auteur.",
+        "answer": ["connusses"],
+        "en": "I didn't think you knew this author.",
+        "note": "Connaître: tu connus → connuss-; the tu ending is -sses."
+      },
+      {
+        "prompt": "Il fallut que j'(aller) ___ moi-même à la mairie.",
+        "answer": ["allasse"],
+        "en": "I had to go to the town hall myself.",
+        "note": "Aller: tu allas → allass-; the je ending is -sse."
+      },
+      {
+        "prompt": "Ils partirent avant que le jour ne (paraître) ___.",
+        "answer": ["parût"],
+        "en": "They left before daybreak.",
+        "note": "Paraître: tu parus → paruss-; the il form ends in -ût."
+      },
+      {
+        "prompt": "On souhaitait que les élèves (écrire) ___ sans fautes.",
+        "answer": ["écrivissent"],
+        "en": "They wanted the pupils to write without mistakes.",
+        "note": "Écrire: tu écrivis → écriviss-; the ils ending is -ssent."
+      },
+      {
+        "prompt": "Il aurait voulu que je (tenir) ___ ma promesse.",
+        "answer": ["tinsse"],
+        "en": "He would have liked me to keep my promise.",
+        "note": "Tenir follows venir: tu tins → tinss-; the je ending is -sse."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in classical style: use the imperfect or pluperfect subjunctive.",
+    "items": [
+      {
+        "prompt": "Je voulais qu'il vienne.",
+        "answer": ["Je voulais qu'il vînt."],
+        "en": "I wanted him to come.",
+        "note": "After a past main verb, a simultaneous or later action takes the imperfect subjunctive in classical style."
+      },
+      {
+        "prompt": "Il fallait qu'elle soit là à midi.",
+        "answer": ["Il fallait qu'elle fût là à midi."],
+        "en": "She had to be there at noon.",
+        "note": "The present subjunctive of être becomes its imperfect subjunctive after a past main verb."
+      },
+      {
+        "prompt": "Bien qu'il ait faim, il ne mangeait pas.",
+        "answer": ["Bien qu'il eût faim, il ne mangeait pas."],
+        "en": "Although he was hungry, he wasn't eating.",
+        "note": "In a past narrative, bien que is followed by the imperfect subjunctive in classical style."
+      },
+      {
+        "prompt": "Je doutais qu'il soit parti.",
+        "answer": ["Je doutais qu'il fût parti."],
+        "en": "I doubted that he had left.",
+        "note": "An earlier action after a past main verb takes the pluperfect subjunctive: imperfect subjunctive auxiliary + participle."
+      },
+      {
+        "prompt": "Elle regrettait qu'il ait menti.",
+        "answer": ["Elle regrettait qu'il eût menti."],
+        "en": "She regretted that he had lied.",
+        "note": "The past subjunctive becomes the pluperfect subjunctive: only the auxiliary changes."
+      },
+      {
+        "prompt": "On craignait qu'il ne fasse froid.",
+        "answer": ["On craignait qu'il ne fît froid."],
+        "en": "People were afraid it would be cold.",
+        "note": "Faire has the imperfect subjunctive stem fiss-, with a circumflex in the il form."
+      },
+      {
+        "prompt": "Il partit sans que personne le voie.",
+        "answer": ["Il partit sans que personne le vît."],
+        "en": "He left without anyone seeing him.",
+        "note": "Voir: tu vis → viss-; the il form takes a circumflex on the i."
+      },
+      {
+        "prompt": "Nous n'étions pas sûrs qu'ils aient compris.",
+        "answer": ["Nous n'étions pas sûrs qu'ils eussent compris."],
+        "en": "We weren't sure they had understood.",
+        "note": "The ils form of avoir in the imperfect subjunctive ends in -ssent and has no circumflex."
+      },
+      {
+        "prompt": "Le roi voulait que son fils puisse régner.",
+        "answer": ["Le roi voulait que son fils pût régner."],
+        "en": "The king wanted his son to be able to reign.",
+        "note": "Pouvoir: tu pus → puss-; the il form takes a circumflex on the u."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with the passé simple or the imperfect subjunctive. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Il fallait qu'il fut présent.",
+        "answer": ["Il fallait qu'il fût présent."],
+        "en": "He had to be present.",
+        "note": "After il fallait que the verb is subjunctive, and the il form needs a circumflex."
+      },
+      {
+        "prompt": "Il eût faim et mangea tout le pain.",
+        "answer": ["Il eut faim et mangea tout le pain."],
+        "en": "He got hungry and ate all the bread.",
+        "note": "A narrated event in a main clause is passé simple, which never takes a circumflex in the il form."
+      },
+      {
+        "prompt": "Bien qu'elle chantat faux, on l'applaudit.",
+        "answer": ["Bien qu'elle chantât faux, on l'applaudit."],
+        "en": "Although she sang out of tune, she was applauded.",
+        "note": "The il form of an -er verb in the imperfect subjunctive ends in -ât with a circumflex."
+      },
+      {
+        "prompt": "Je voulais que vous vinssez.",
+        "answer": ["Je voulais que vous vinssiez."],
+        "en": "I wanted you to come.",
+        "note": "The vous ending of the imperfect subjunctive is -ssiez."
+      },
+      {
+        "prompt": "Quoiqu'ils fussent arrivé tôt, ils attendirent.",
+        "answer": ["Quoiqu'ils fussent arrivés tôt, ils attendirent."],
+        "en": "Although they had arrived early, they waited.",
+        "note": "With être as auxiliary, the past participle agrees with the subject, in the subjunctive too."
+      },
+      {
+        "prompt": "Il était nécessaire que nous partîmes.",
+        "answer": ["Il était nécessaire que nous partissions."],
+        "en": "It was necessary for us to leave.",
+        "note": "Il était nécessaire que needs the subjunctive, not the passé simple: the nous ending is -ssions."
+      },
+      {
+        "prompt": "Il attendit qu'elle eut fini de parler.",
+        "answer": ["Il attendit qu'elle eût fini de parler."],
+        "en": "He waited until she had finished speaking.",
+        "note": "Attendre que takes the subjunctive, so the auxiliary of the pluperfect subjunctive has a circumflex."
+      },
+      {
+        "prompt": "Il fallait qu'ils eûssent du courage.",
+        "answer": ["Il fallait qu'ils eussent du courage."],
+        "en": "They had to be brave.",
+        "note": "Only the il form of the imperfect subjunctive has a circumflex; the plural has none."
+      },
+      {
+        "prompt": "Le jour où il fût élu, il remercia ses électeurs.",
+        "answer": ["Le jour où il fut élu, il remercia ses électeurs."],
+        "en": "The day he was elected, he thanked his voters.",
+        "note": "Le jour où introduces a fact, so the verb is indicative passé simple, with no circumflex."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French in classical literary style, using the imperfect or pluperfect subjunctive.",
+    "items": [
+      {
+        "prompt": "I wanted him to come.",
+        "answer": ["Je voulais qu'il vînt."],
+        "note": "After a past main verb, classical style puts a later action in the imperfect subjunctive."
+      },
+      {
+        "prompt": "It was necessary for her to be there.",
+        "answer": [
+          "Il fallait qu'elle fût là.",
+          "Il était nécessaire qu'elle fût là.",
+          "Il fallut qu'elle fût là."
+        ],
+        "note": "Il fallait que takes the subjunctive; être's il form in the imperfect subjunctive carries a circumflex."
+      },
+      {
+        "prompt": "Although he was right, he said nothing.",
+        "answer": [
+          "Bien qu'il eût raison, il ne dit rien.",
+          "Quoiqu'il eût raison, il ne dit rien.",
+          "Bien qu'il eût raison, il ne disait rien.",
+          "Quoiqu'il eût raison, il ne disait rien."
+        ],
+        "note": "Bien que and quoique take the subjunctive; in a past narrative, classical style uses the imperfect subjunctive."
+      },
+      {
+        "prompt": "She left without anyone seeing her.",
+        "answer": [
+          "Elle partit sans que personne la vît.",
+          "Elle s'en alla sans que personne la vît.",
+          "Elle partit sans que quiconque la vît.",
+          "Elle s'en alla sans que quiconque la vît."
+        ],
+        "note": "Sans que takes the subjunctive; voir has the imperfect subjunctive stem viss-."
+      },
+      {
+        "prompt": "I doubted that he had finished.",
+        "answer": [
+          "Je doutais qu'il eût fini.",
+          "Je doutais qu'il eût terminé."
+        ],
+        "note": "An action earlier than a past main verb takes the pluperfect subjunctive."
+      },
+      {
+        "prompt": "We were waiting for night to fall.",
+        "answer": [
+          "Nous attendions que la nuit tombât.",
+          "On attendait que la nuit tombât."
+        ],
+        "note": "Attendre que takes the subjunctive; the il form of an -er verb ends in -ât."
+      },
+      {
+        "prompt": "He feared that his friends had left.",
+        "answer": [
+          "Il craignait que ses amis ne fussent partis.",
+          "Il craignait que ses amis fussent partis.",
+          "Il avait peur que ses amis ne fussent partis.",
+          "Il avait peur que ses amis fussent partis."
+        ],
+        "note": "An earlier action after craindre in the past takes the pluperfect subjunctive, with the expletive ne optional."
+      },
+      {
+        "prompt": "The king ordered that the doors be opened.",
+        "answer": [
+          "Le roi ordonna qu'on ouvrît les portes.",
+          "Le roi ordonna que l'on ouvrît les portes.",
+          "Le roi ordonna que les portes fussent ouvertes."
+        ],
+        "note": "Ordonner que takes the subjunctive; ouvrir has the imperfect subjunctive stem ouvriss-."
+      }
+    ]
+  }
+]

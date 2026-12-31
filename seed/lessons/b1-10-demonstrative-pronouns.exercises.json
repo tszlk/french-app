@@ -1,0 +1,646 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with celui, celle, ceux or celles (or ça where there is no noun).",
+    "items": [
+      {
+        "prompt": "J'aime bien cette robe, mais je préfère ___-là.",
+        "answer": [
+          "celle"
+        ],
+        "en": "I like this dress, but I prefer that one.",
+        "note": "Robe is feminine singular, so the pronoun is celle."
+      },
+      {
+        "prompt": "Ce n'est pas mon stylo, c'est ___ de Marc.",
+        "answer": [
+          "celui"
+        ],
+        "en": "It's not my pen, it's Marc's.",
+        "note": "Stylo is masculine singular, so the pronoun is celui; de + name shows the owner."
+      },
+      {
+        "prompt": "Mes chaussures sont noires ; ___ de ma sœur sont blanches.",
+        "answer": [
+          "celles"
+        ],
+        "en": "My shoes are black; my sister's are white.",
+        "note": "Chaussures is feminine plural, so the pronoun is celles."
+      },
+      {
+        "prompt": "Les gâteaux de ma grand-mère sont meilleurs que ___ de la boulangerie.",
+        "answer": [
+          "ceux"
+        ],
+        "en": "My grandmother's cakes are better than the bakery's.",
+        "note": "Gâteaux is masculine plural, so the pronoun is ceux."
+      },
+      {
+        "prompt": "Quel livre veux-tu ? ___-ci ou celui-là ?",
+        "answer": [
+          "celui"
+        ],
+        "en": "Which book do you want? This one or that one?",
+        "note": "Livre is masculine singular, so the pronoun is celui."
+      },
+      {
+        "prompt": "Parmi toutes ces chansons, ___ que je préfère est la dernière.",
+        "answer": [
+          "celle"
+        ],
+        "en": "Of all these songs, the one I prefer is the last one.",
+        "note": "Chanson is feminine singular, so the pronoun is celle."
+      },
+      {
+        "prompt": "Les invités ? ___ qui veulent partir peuvent partir.",
+        "answer": [
+          "ceux"
+        ],
+        "en": "The guests? Those who want to leave can leave.",
+        "note": "Invités is masculine plural, so the pronoun is ceux."
+      },
+      {
+        "prompt": "Le train de 8 heures est plein ; prends ___ de 9 heures.",
+        "answer": [
+          "celui"
+        ],
+        "en": "The 8 o'clock train is full; take the 9 o'clock one.",
+        "note": "Train is masculine singular, so the pronoun is celui."
+      },
+      {
+        "prompt": "Ces photos sont belles, mais ___ que tu as prises en Italie sont superbes.",
+        "answer": [
+          "celles"
+        ],
+        "en": "These photos are nice, but the ones you took in Italy are superb.",
+        "note": "Photos is feminine plural, so the pronoun is celles."
+      },
+      {
+        "prompt": "Mon appartement est petit ; ___ de mes parents est immense.",
+        "answer": [
+          "celui"
+        ],
+        "en": "My flat is small; my parents' is huge.",
+        "note": "Appartement is masculine singular, so the pronoun is celui."
+      },
+      {
+        "prompt": "Tu connais cette étudiante ? — Laquelle ? ___ qui porte des lunettes ?",
+        "answer": [
+          "celle"
+        ],
+        "en": "Do you know that student? — Which one? The one who wears glasses?",
+        "note": "Étudiante is feminine singular, so the pronoun is celle."
+      },
+      {
+        "prompt": "Voici deux pulls : ___-ci est en laine, celui-là est en coton.",
+        "answer": [
+          "celui"
+        ],
+        "en": "Here are two jumpers: this one is wool, that one is cotton.",
+        "note": "Pull is masculine singular, so the pronoun is celui."
+      },
+      {
+        "prompt": "De tous mes cadeaux, ___ dont je suis le plus content, c'est le vélo.",
+        "answer": [
+          "celui"
+        ],
+        "en": "Of all my presents, the one I'm happiest about is the bike.",
+        "note": "Cadeau is masculine singular, so the pronoun is celui."
+      },
+      {
+        "prompt": "Mes amis et ___ de mon frère jouent au foot ensemble.",
+        "answer": [
+          "ceux"
+        ],
+        "en": "My friends and my brother's play football together.",
+        "note": "Amis is masculine plural, so the pronoun is ceux."
+      },
+      {
+        "prompt": "Cette voiture est à toi ? — Non, c'est ___ de mon voisin.",
+        "answer": [
+          "celle"
+        ],
+        "en": "Is this car yours? — No, it's my neighbour's.",
+        "note": "The pronoun agrees with the noun replaced (voiture, feminine), not with the owner."
+      },
+      {
+        "prompt": "Ne mange pas ces pommes, mange ___-là.",
+        "answer": [
+          "celles"
+        ],
+        "en": "Don't eat these apples, eat those ones.",
+        "note": "Pommes is feminine plural, so the pronoun is celles."
+      },
+      {
+        "prompt": "Tu peux répéter ? Je n'ai pas compris ___. (that, spoken)",
+        "answer": [
+          "ça",
+          "cela"
+        ],
+        "en": "Can you repeat that? I didn't understand that.",
+        "note": "With no particular noun, use the neutral ça in speech (cela in careful French)."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun.",
+    "items": [
+      {
+        "prompt": "Ces gants ne sont pas à moi, ce sont ___ de Julie.",
+        "options": [
+          "ceux",
+          "celles",
+          "celui"
+        ],
+        "answer": [
+          "ceux"
+        ],
+        "en": "These gloves aren't mine, they're Julie's.",
+        "note": "Gants is masculine plural, so use ceux, whoever owns them."
+      },
+      {
+        "prompt": "Je n'aime pas cette chemise, je préfère ___ que tu portais hier.",
+        "options": [
+          "celle",
+          "celui",
+          "ceux"
+        ],
+        "answer": [
+          "celle"
+        ],
+        "en": "I don't like this shirt, I prefer the one you were wearing yesterday.",
+        "note": "Chemise is feminine singular, so use celle."
+      },
+      {
+        "prompt": "Les meilleurs joueurs sont ___ qui s'entraînent tous les jours.",
+        "options": [
+          "ceux",
+          "celles",
+          "ce"
+        ],
+        "answer": [
+          "ceux"
+        ],
+        "en": "The best players are the ones who train every day.",
+        "note": "Joueurs is masculine plural, so use ceux."
+      },
+      {
+        "prompt": "Ma moto ? Non, c'est ___ de mon père.",
+        "options": [
+          "celui",
+          "celle"
+        ],
+        "answer": [
+          "celle"
+        ],
+        "en": "My motorbike? No, it's my father's.",
+        "note": "The pronoun agrees with the noun replaced (moto, feminine), not with the owner."
+      },
+      {
+        "prompt": "Tu veux ce gâteau-ci ou ___ ?",
+        "options": [
+          "celui-là",
+          "celle-là",
+          "cela"
+        ],
+        "answer": [
+          "celui-là"
+        ],
+        "en": "Do you want this cake or that one?",
+        "note": "Gâteau is masculine singular, so use celui-là."
+      },
+      {
+        "prompt": "Qu'est-ce que tu penses de mon idée ? — ___ me plaît beaucoup !",
+        "options": [
+          "Ça",
+          "Celui",
+          "Celle"
+        ],
+        "answer": [
+          "Ça"
+        ],
+        "en": "What do you think of my idea? — I really like it!",
+        "note": "Celui and celle never stand alone; to refer to an idea in general, use ça."
+      },
+      {
+        "prompt": "Lisez ___ avant de signer : c'est important.",
+        "options": [
+          "ceci",
+          "celui",
+          "ceux"
+        ],
+        "answer": [
+          "ceci"
+        ],
+        "en": "Read this before signing: it matters.",
+        "note": "Ceci points to something with no named noun, often what comes next."
+      },
+      {
+        "prompt": "Parmi ces romans, ___ dont je me souviens le mieux est le premier.",
+        "options": [
+          "celui",
+          "ceux",
+          "celle"
+        ],
+        "answer": [
+          "celui"
+        ],
+        "en": "Of these novels, the one I remember best is the first.",
+        "note": "Roman is masculine singular, so use celui."
+      },
+      {
+        "prompt": "J'ai trouvé les clés de la maison, mais pas ___ de la voiture.",
+        "options": [
+          "ceux",
+          "celles",
+          "celle"
+        ],
+        "answer": [
+          "celles"
+        ],
+        "en": "I found the house keys, but not the car keys.",
+        "note": "Clés is feminine plural, so use celles."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the repeated noun with celui, celle, ceux or celles.",
+    "items": [
+      {
+        "prompt": "Ce n'est pas mon sac, c'est le sac de Sophie.",
+        "answer": [
+          "Ce n'est pas mon sac, c'est celui de Sophie."
+        ],
+        "en": "It's not my bag, it's Sophie's.",
+        "note": "Le sac (masculine singular) becomes celui."
+      },
+      {
+        "prompt": "J'aime ces bottes, mais je préfère les bottes que tu as achetées.",
+        "answer": [
+          "J'aime ces bottes, mais je préfère celles que tu as achetées."
+        ],
+        "en": "I like these boots, but I prefer the ones you bought.",
+        "note": "Les bottes (feminine plural) becomes celles."
+      },
+      {
+        "prompt": "Ma maison est plus grande que la maison de mes voisins.",
+        "answer": [
+          "Ma maison est plus grande que celle de mes voisins."
+        ],
+        "en": "My house is bigger than my neighbours'.",
+        "note": "La maison (feminine singular) becomes celle."
+      },
+      {
+        "prompt": "Quelle veste veux-tu ? Cette veste-ci ou cette veste-là ?",
+        "answer": [
+          "Quelle veste veux-tu ? Celle-ci ou celle-là ?"
+        ],
+        "en": "Which jacket do you want? This one or that one?",
+        "note": "Cette veste-ci becomes celle-ci."
+      },
+      {
+        "prompt": "Mes résultats sont meilleurs que les résultats de l'année dernière.",
+        "answer": [
+          "Mes résultats sont meilleurs que ceux de l'année dernière."
+        ],
+        "en": "My results are better than last year's.",
+        "note": "Les résultats (masculine plural) becomes ceux."
+      },
+      {
+        "prompt": "De toutes mes cousines, la cousine que je préfère est Léa.",
+        "answer": [
+          "De toutes mes cousines, celle que je préfère est Léa."
+        ],
+        "en": "Of all my cousins, the one I like best is Léa.",
+        "note": "La cousine (feminine singular) becomes celle."
+      },
+      {
+        "prompt": "Ces dessins sont jolis, mais les dessins dont je suis le plus fier sont à la maison.",
+        "answer": [
+          "Ces dessins sont jolis, mais ceux dont je suis le plus fier sont à la maison."
+        ],
+        "en": "These drawings are nice, but the ones I'm proudest of are at home.",
+        "note": "Les dessins (masculine plural) becomes ceux."
+      },
+      {
+        "prompt": "Le bus de 7 heures est souvent en retard, mais le bus de 8 heures est à l'heure.",
+        "answer": [
+          "Le bus de 7 heures est souvent en retard, mais celui de 8 heures est à l'heure."
+        ],
+        "en": "The 7 o'clock bus is often late, but the 8 o'clock one is on time.",
+        "note": "Le bus (masculine singular) becomes celui."
+      },
+      {
+        "prompt": "Les étudiantes qui ont fini peuvent sortir.",
+        "answer": [
+          "Celles qui ont fini peuvent sortir."
+        ],
+        "en": "Those who have finished can leave.",
+        "note": "Les étudiantes (feminine plural) becomes celles."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "de / celui / c'est / mon / frère",
+        "options": [
+          "de",
+          "celui",
+          "c'est",
+          "mon",
+          "frère"
+        ],
+        "answer": [
+          "C'est celui de mon frère."
+        ],
+        "en": "It's my brother's.",
+        "note": "Celui de + a person shows the owner."
+      },
+      {
+        "prompt": "rouge / que / celle / c'est / préfère, / la / je",
+        "options": [
+          "rouge",
+          "que",
+          "celle",
+          "c'est",
+          "préfère,",
+          "la",
+          "je"
+        ],
+        "answer": [
+          "Celle que je préfère, c'est la rouge."
+        ],
+        "en": "The one I prefer is the red one.",
+        "note": "Celle que puts the thing you prefer first; que is followed by a subject + verb."
+      },
+      {
+        "prompt": "qui / ceux / venir / veulent / bienvenus / sont / les",
+        "options": [
+          "qui",
+          "ceux",
+          "venir",
+          "veulent",
+          "bienvenus",
+          "sont",
+          "les"
+        ],
+        "answer": [
+          "Ceux qui veulent venir sont les bienvenus."
+        ],
+        "en": "Those who want to come are welcome.",
+        "note": "Ceux qui is followed directly by a verb."
+      },
+      {
+        "prompt": "celui-là / veux / ou / tu / celui-ci",
+        "options": [
+          "celui-là",
+          "veux",
+          "ou",
+          "tu",
+          "celui-ci"
+        ],
+        "answer": [
+          "Tu veux celui-ci ou celui-là ?",
+          "Tu veux celui-là ou celui-ci ?"
+        ],
+        "en": "Do you want this one or that one?",
+        "note": "Celui-ci and celui-là mean this one and that one."
+      },
+      {
+        "prompt": "ça / plaît / me / beaucoup",
+        "options": [
+          "ça",
+          "plaît",
+          "me",
+          "beaucoup"
+        ],
+        "answer": [
+          "Ça me plaît beaucoup."
+        ],
+        "en": "I like it a lot.",
+        "note": "With no particular noun, use the neutral ça."
+      },
+      {
+        "prompt": "parles / c'est / dont / celle / tu",
+        "options": [
+          "parles",
+          "c'est",
+          "dont",
+          "celle",
+          "tu"
+        ],
+        "answer": [
+          "C'est celle dont tu parles ?"
+        ],
+        "en": "Is it the one you're talking about?",
+        "note": "Parler de takes dont: celle dont."
+      },
+      {
+        "prompt": "ceux / sont / de / meilleurs / que / mes / gâteaux / ma / mère",
+        "options": [
+          "ceux",
+          "sont",
+          "de",
+          "meilleurs",
+          "que",
+          "mes",
+          "gâteaux",
+          "ma",
+          "mère"
+        ],
+        "answer": [
+          "Mes gâteaux sont meilleurs que ceux de ma mère.",
+          "Ceux de ma mère sont meilleurs que mes gâteaux."
+        ],
+        "en": "My cakes are better than my mother's.",
+        "note": "Ceux de + a person replaces les gâteaux de + that person."
+      },
+      {
+        "prompt": "cela / de / dépend / météo / la",
+        "options": [
+          "cela",
+          "de",
+          "dépend",
+          "météo",
+          "la"
+        ],
+        "answer": [
+          "Cela dépend de la météo."
+        ],
+        "en": "It depends on the weather.",
+        "note": "Cela refers to a situation, not a particular noun."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a demonstrative pronoun. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Ce n'est pas ma valise, c'est celui de Paul.",
+        "answer": [
+          "Ce n'est pas ma valise, c'est celle de Paul."
+        ],
+        "en": "It's not my suitcase, it's Paul's.",
+        "note": "The pronoun agrees with the noun replaced, valise (feminine)."
+      },
+      {
+        "prompt": "Mes enfants et celles de mon frère vont à la même école.",
+        "answer": [
+          "Mes enfants et ceux de mon frère vont à la même école."
+        ],
+        "en": "My children and my brother's go to the same school.",
+        "note": "Enfants is treated as masculine plural, so use ceux."
+      },
+      {
+        "prompt": "Je préfère celle-ci robe.",
+        "answer": [
+          "Je préfère cette robe-ci.",
+          "Je préfère celle-ci."
+        ],
+        "en": "I prefer this dress.",
+        "note": "Celle-ci is a pronoun and replaces the noun; before a noun use cette."
+      },
+      {
+        "prompt": "Celui qui je préfère est le bleu.",
+        "answer": [
+          "Celui que je préfère est le bleu."
+        ],
+        "en": "The one I prefer is the blue one.",
+        "note": "A subject + verb follows, so use que after celui."
+      },
+      {
+        "prompt": "Ceux que veulent du café peuvent se servir.",
+        "answer": [
+          "Ceux qui veulent du café peuvent se servir."
+        ],
+        "en": "Those who want coffee can help themselves.",
+        "note": "A verb follows directly, so use qui after ceux."
+      },
+      {
+        "prompt": "Ce livre est celui que je t'ai parlé.",
+        "answer": [
+          "Ce livre est celui dont je t'ai parlé."
+        ],
+        "en": "This book is the one I told you about.",
+        "note": "Parler de takes dont: celui dont."
+      },
+      {
+        "prompt": "Le vélo de Marc est plus rapide que celui-là de Julie.",
+        "answer": [
+          "Le vélo de Marc est plus rapide que celui de Julie."
+        ],
+        "en": "Marc's bike is faster than Julie's.",
+        "note": "Before de + owner, use celui alone, without -là."
+      },
+      {
+        "prompt": "Celui me plaît beaucoup.",
+        "answer": [
+          "Ça me plaît beaucoup.",
+          "Cela me plaît beaucoup.",
+          "Celui-ci me plaît beaucoup.",
+          "Celui-là me plaît beaucoup."
+        ],
+        "en": "I like it a lot.",
+        "note": "Celui never stands alone: add -ci or -là, or use ça for no particular noun."
+      },
+      {
+        "prompt": "Ces fleurs sont plus belles que ceux du jardin.",
+        "answer": [
+          "Ces fleurs sont plus belles que celles du jardin."
+        ],
+        "en": "These flowers are prettier than the ones in the garden.",
+        "note": "Fleurs is feminine plural, so use celles."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French using a demonstrative pronoun.",
+    "items": [
+      {
+        "prompt": "It's not my phone, it's my sister's.",
+        "answer": [
+          "Ce n'est pas mon téléphone, c'est celui de ma sœur.",
+          "Ce n'est pas mon portable, c'est celui de ma sœur."
+        ],
+        "note": "Celui de + a person means that person's."
+      },
+      {
+        "prompt": "Which shoes? These ones or those ones?",
+        "answer": [
+          "Quelles chaussures ? Celles-ci ou celles-là ?"
+        ],
+        "note": "Chaussures is feminine plural: celles-ci, celles-là."
+      },
+      {
+        "prompt": "Those who are tired can go home.",
+        "answer": [
+          "Ceux qui sont fatigués peuvent rentrer.",
+          "Ceux qui sont fatigués peuvent rentrer chez eux.",
+          "Ceux qui sont fatigués peuvent rentrer à la maison.",
+          "Celles qui sont fatiguées peuvent rentrer.",
+          "Celles qui sont fatiguées peuvent rentrer chez elles.",
+          "Celles qui sont fatiguées peuvent rentrer à la maison."
+        ],
+        "note": "Ceux qui (or celles qui) is followed directly by a verb."
+      },
+      {
+        "prompt": "I prefer the one you bought. (the dress)",
+        "answer": [
+          "Je préfère celle que tu as achetée.",
+          "Je préfère celle que vous avez achetée."
+        ],
+        "note": "Robe is feminine: celle que; the participle agrees with celle."
+      },
+      {
+        "prompt": "I don't like that.",
+        "answer": [
+          "Je n'aime pas ça.",
+          "Je n'aime pas cela."
+        ],
+        "note": "With no particular noun, use ça (or cela)."
+      },
+      {
+        "prompt": "My car is older than my brother's.",
+        "answer": [
+          "Ma voiture est plus vieille que celle de mon frère.",
+          "Ma voiture est plus ancienne que celle de mon frère."
+        ],
+        "note": "Voiture is feminine: celle de + owner."
+      },
+      {
+        "prompt": "That's the one I prefer. (the song)",
+        "answer": [
+          "C'est celle que je préfère."
+        ],
+        "note": "Chanson is feminine: celle que."
+      },
+      {
+        "prompt": "Take the 9 o'clock train, not the 10 o'clock one.",
+        "answer": [
+          "Prends le train de 9 heures, pas celui de 10 heures.",
+          "Prends le train de neuf heures, pas celui de dix heures.",
+          "Prends le train de 9 h, pas celui de 10 h.",
+          "Prends le train de 9h, pas celui de 10h.",
+          "Prenez le train de 9 heures, pas celui de 10 heures.",
+          "Prenez le train de neuf heures, pas celui de dix heures.",
+          "Prenez le train de 9 h, pas celui de 10 h.",
+          "Prenez le train de 9h, pas celui de 10h."
+        ],
+        "note": "Train is masculine: celui de + the time."
+      }
+    ]
+  }
+]

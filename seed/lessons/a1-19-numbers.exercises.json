@@ -1,0 +1,548 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the number in words.",
+    "items": [
+      {
+        "prompt": "J'ai ___ ans. (16)",
+        "answer": [
+          "seize"
+        ],
+        "en": "I'm sixteen.",
+        "note": "The numbers 11 to 16 each have their own word."
+      },
+      {
+        "prompt": "Il y a ___ élèves dans la classe. (25)",
+        "answer": [
+          "vingt-cinq"
+        ],
+        "en": "There are twenty-five pupils in the class.",
+        "note": "Join the ten and the unit with a hyphen."
+      },
+      {
+        "prompt": "Mon grand-père a ___ ans. (80)",
+        "answer": [
+          "quatre-vingts"
+        ],
+        "en": "My grandfather is eighty.",
+        "note": "80 is four twenties and takes an -s when nothing comes after it."
+      },
+      {
+        "prompt": "La chambre ___ est au premier étage. (17)",
+        "answer": [
+          "dix-sept"
+        ],
+        "en": "Room seventeen is on the first floor.",
+        "note": "17, 18 and 19 are ten plus the unit, with a hyphen."
+      },
+      {
+        "prompt": "Il y a ___ jours en mars. (31)",
+        "answer": [
+          "trente et un",
+          "trente-et-un"
+        ],
+        "en": "There are thirty-one days in March.",
+        "note": "For 21, 31, 41, 51 and 61, add et un."
+      },
+      {
+        "prompt": "Ma tante a ___ ans. (71)",
+        "answer": [
+          "soixante et onze",
+          "soixante-et-onze"
+        ],
+        "en": "My aunt is seventy-one.",
+        "note": "71 is sixty plus eleven, joined with et."
+      },
+      {
+        "prompt": "Le livre coûte ___ euros. (15)",
+        "answer": [
+          "quinze"
+        ],
+        "en": "The book costs fifteen euros.",
+        "note": "The numbers 11 to 16 each have their own word."
+      },
+      {
+        "prompt": "Elle habite au numéro ___. (94)",
+        "answer": [
+          "quatre-vingt-quatorze"
+        ],
+        "en": "She lives at number ninety-four.",
+        "note": "90 to 99 are four twenties plus 10 to 19."
+      },
+      {
+        "prompt": "Mon père a ___ ans. (45)",
+        "answer": [
+          "quarante-cinq"
+        ],
+        "en": "My father is forty-five.",
+        "note": "Join the ten and the unit with a hyphen."
+      },
+      {
+        "prompt": "Il y a ___ minutes dans une heure. (60)",
+        "answer": [
+          "soixante"
+        ],
+        "en": "There are sixty minutes in an hour.",
+        "note": "The tens are vingt, trente, quarante, cinquante, soixante."
+      },
+      {
+        "prompt": "Ma grand-mère a ___ ans. (81)",
+        "answer": [
+          "quatre-vingt-un"
+        ],
+        "en": "My grandmother is eighty-one.",
+        "note": "Unlike 21 to 71, 81 has no et, and quatre-vingt loses its -s."
+      },
+      {
+        "prompt": "Le train part dans ___ minutes. (12)",
+        "answer": [
+          "douze"
+        ],
+        "en": "The train leaves in twelve minutes.",
+        "note": "The numbers 11 to 16 each have their own word."
+      },
+      {
+        "prompt": "Il y a ___ personnes dans la salle. (70)",
+        "answer": [
+          "soixante-dix"
+        ],
+        "en": "There are seventy people in the room.",
+        "note": "70 is sixty plus ten."
+      },
+      {
+        "prompt": "J'ai ___ euros dans mon sac. (90)",
+        "answer": [
+          "quatre-vingt-dix"
+        ],
+        "en": "I have ninety euros in my bag.",
+        "note": "90 is four twenties plus ten."
+      },
+      {
+        "prompt": "Nous sommes ___ dans le groupe. (13)",
+        "answer": [
+          "treize"
+        ],
+        "en": "There are thirteen of us in the group.",
+        "note": "The numbers 11 to 16 each have their own word."
+      },
+      {
+        "prompt": "Ma cousine a ___ ans. (19)",
+        "answer": [
+          "dix-neuf"
+        ],
+        "en": "My cousin is nineteen.",
+        "note": "17, 18 and 19 are ten plus the unit, with a hyphen."
+      },
+      {
+        "prompt": "Il y a ___ pages dans ce livre. (100)",
+        "answer": [
+          "cent"
+        ],
+        "en": "There are a hundred pages in this book.",
+        "note": "A hundred is cent, with no un in front."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the correct spelling.",
+    "items": [
+      {
+        "prompt": "Which is 80?",
+        "options": [
+          "quatre-vingt",
+          "quatre-vingts"
+        ],
+        "answer": [
+          "quatre-vingts"
+        ],
+        "note": "Quatre-vingts takes an -s only when no other number follows it."
+      },
+      {
+        "prompt": "Which is 81?",
+        "options": [
+          "quatre-vingts-un",
+          "quatre-vingt-un",
+          "quatre-vingt et un"
+        ],
+        "answer": [
+          "quatre-vingt-un"
+        ],
+        "note": "Unlike 21 to 71, 81 has no et, and quatre-vingt loses its -s."
+      },
+      {
+        "prompt": "Which is 21?",
+        "options": [
+          "vingt-un",
+          "vingt et un"
+        ],
+        "answer": [
+          "vingt et un"
+        ],
+        "note": "For 21, 31, 41, 51, 61 and 71, the 1 is joined with et."
+      },
+      {
+        "prompt": "Which is 70?",
+        "options": [
+          "soixante-dix",
+          "soixante et dix"
+        ],
+        "answer": [
+          "soixante-dix"
+        ],
+        "note": "Et is only used with un and onze: 70 is just sixty plus ten."
+      },
+      {
+        "prompt": "Which is 75?",
+        "options": [
+          "soixante-cinq",
+          "soixante-quinze",
+          "quatre-vingt-quinze"
+        ],
+        "answer": [
+          "soixante-quinze"
+        ],
+        "note": "70 to 79 are sixty plus 10 to 19."
+      },
+      {
+        "prompt": "Which is 96?",
+        "options": [
+          "quatre-vingt-seize",
+          "quatre-vingts-seize",
+          "soixante-seize"
+        ],
+        "answer": [
+          "quatre-vingt-seize"
+        ],
+        "note": "90 to 99 are four twenties plus 10 to 19, with no -s on vingt."
+      },
+      {
+        "prompt": "Which is 14?",
+        "options": [
+          "quatre",
+          "quarante",
+          "quatorze"
+        ],
+        "answer": [
+          "quatorze"
+        ],
+        "note": "The numbers 11 to 16 each have their own word."
+      },
+      {
+        "prompt": "Which is 60?",
+        "options": [
+          "seize",
+          "soixante",
+          "six"
+        ],
+        "answer": [
+          "soixante"
+        ],
+        "note": "The tens are vingt, trente, quarante, cinquante, soixante."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Add the numbers and write the result in words.",
+    "items": [
+      {
+        "prompt": "dix + sept",
+        "answer": [
+          "dix-sept"
+        ],
+        "note": "17, 18 and 19 are ten plus the unit, with a hyphen."
+      },
+      {
+        "prompt": "soixante + dix",
+        "answer": [
+          "soixante-dix"
+        ],
+        "note": "70 is said as sixty plus ten."
+      },
+      {
+        "prompt": "cinquante + cinquante",
+        "answer": [
+          "cent"
+        ],
+        "note": "A hundred is cent, with no un in front."
+      },
+      {
+        "prompt": "quatre-vingts + un",
+        "answer": [
+          "quatre-vingt-un"
+        ],
+        "note": "Unlike 21 to 71, 81 has no et, and quatre-vingt loses its -s."
+      },
+      {
+        "prompt": "soixante + onze",
+        "answer": [
+          "soixante et onze",
+          "soixante-et-onze"
+        ],
+        "note": "71 is sixty plus eleven, joined with et."
+      },
+      {
+        "prompt": "trente + trente",
+        "answer": [
+          "soixante"
+        ],
+        "note": "The tens are vingt, trente, quarante, cinquante, soixante."
+      },
+      {
+        "prompt": "quatre-vingts + dix",
+        "answer": [
+          "quatre-vingt-dix"
+        ],
+        "note": "90 is four twenties plus ten, with no -s on vingt."
+      },
+      {
+        "prompt": "quarante + quarante",
+        "answer": [
+          "quatre-vingts"
+        ],
+        "note": "80 is four twenties and takes an -s when nothing comes after it."
+      },
+      {
+        "prompt": "dix + dix + un",
+        "answer": [
+          "vingt et un",
+          "vingt-et-un"
+        ],
+        "note": "For 21, 31, 41, 51 and 61, add et un."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 2,
+    "instruction": "Each sentence has one mistake in a number. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'ai vingt-un ans.",
+        "answer": [
+          "J'ai vingt et un ans.",
+          "J'ai vingt-et-un ans."
+        ],
+        "en": "I'm twenty-one.",
+        "note": "For 21, 31, 41, 51 and 61, the 1 is joined with et."
+      },
+      {
+        "prompt": "Mon grand-père a quatre-vingt ans.",
+        "answer": [
+          "Mon grand-père a quatre-vingts ans."
+        ],
+        "en": "My grandfather is eighty.",
+        "note": "Quatre-vingts takes an -s when no other number follows it."
+      },
+      {
+        "prompt": "Elle a quatre-vingts-deux ans.",
+        "answer": [
+          "Elle a quatre-vingt-deux ans."
+        ],
+        "en": "She's eighty-two.",
+        "note": "Quatre-vingt loses its -s when another number follows it."
+      },
+      {
+        "prompt": "Il y a soixante-onze élèves.",
+        "answer": [
+          "Il y a soixante et onze élèves.",
+          "Il y a soixante-et-onze élèves."
+        ],
+        "en": "There are seventy-one pupils.",
+        "note": "71 is sixty plus eleven, joined with et."
+      },
+      {
+        "prompt": "Le livre coûte quatre-vingt et un euros.",
+        "answer": [
+          "Le livre coûte quatre-vingt-un euros."
+        ],
+        "en": "The book costs eighty-one euros.",
+        "note": "Unlike 21 to 71, 81 has no et."
+      },
+      {
+        "prompt": "Ma mère a quarante deux ans.",
+        "answer": [
+          "Ma mère a quarante-deux ans."
+        ],
+        "en": "My mother is forty-two.",
+        "note": "Join the ten and the unit with a hyphen."
+      },
+      {
+        "prompt": "Il y a trente et deux pages.",
+        "answer": [
+          "Il y a trente-deux pages."
+        ],
+        "en": "There are thirty-two pages.",
+        "note": "Et is only used with un and onze; other units take a hyphen."
+      },
+      {
+        "prompt": "Je prends le bus quatre-vingt-dix-un.",
+        "answer": [
+          "Je prends le bus quatre-vingt-onze."
+        ],
+        "en": "I'm taking the number ninety-one bus.",
+        "note": "91 is four twenties plus eleven."
+      },
+      {
+        "prompt": "Il a dixsept ans.",
+        "answer": [
+          "Il a dix-sept ans."
+        ],
+        "en": "He's seventeen.",
+        "note": "17, 18 and 19 are ten plus the unit, with a hyphen."
+      }
+    ]
+  },
+  {
+    "type": "fill",
+    "level": 3,
+    "instruction": "Write the number in words. Watch out for une and the -s of quatre-vingts.",
+    "items": [
+      {
+        "prompt": "Il y a ___ filles dans l'équipe. (21)",
+        "answer": [
+          "vingt et une",
+          "vingt-et-une"
+        ],
+        "en": "There are twenty-one girls in the team.",
+        "note": "Before a feminine noun, un becomes une, also in 21, 31 … 61."
+      },
+      {
+        "prompt": "J'ai encore ___ pages à lire. (61)",
+        "answer": [
+          "soixante et une",
+          "soixante-et-une"
+        ],
+        "en": "I still have sixty-one pages to read.",
+        "note": "Before a feminine noun, un becomes une, also in 21, 31 … 61."
+      },
+      {
+        "prompt": "Mon oncle a ___ ans. (77)",
+        "answer": [
+          "soixante-dix-sept"
+        ],
+        "en": "My uncle is seventy-seven.",
+        "note": "70 to 79 are sixty plus 10 to 19."
+      },
+      {
+        "prompt": "Il y a ___ chaises dans la salle. (88)",
+        "answer": [
+          "quatre-vingt-huit"
+        ],
+        "en": "There are eighty-eight chairs in the room.",
+        "note": "Quatre-vingt loses its -s when another number follows it."
+      },
+      {
+        "prompt": "Elle a ___ élèves cette année. (99)",
+        "answer": [
+          "quatre-vingt-dix-neuf"
+        ],
+        "en": "She has ninety-nine pupils this year.",
+        "note": "90 to 99 are four twenties plus 10 to 19."
+      },
+      {
+        "prompt": "On a ___ euros pour la fête. (55)",
+        "answer": [
+          "cinquante-cinq"
+        ],
+        "en": "We have fifty-five euros for the party.",
+        "note": "Join the ten and the unit with a hyphen."
+      },
+      {
+        "prompt": "Le magasin ouvre dans ___ minutes. (41)",
+        "answer": [
+          "quarante et une",
+          "quarante-et-une"
+        ],
+        "en": "The shop opens in forty-one minutes.",
+        "note": "Before a feminine noun, un becomes une, also in 21, 31 … 61."
+      },
+      {
+        "prompt": "Ma grand-mère a ___ ans. (92)",
+        "answer": [
+          "quatre-vingt-douze"
+        ],
+        "en": "My grandmother is ninety-two.",
+        "note": "90 to 99 are four twenties plus 10 to 19."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Write the numbers in words.",
+    "items": [
+      {
+        "prompt": "My brother is 18.",
+        "answer": [
+          "Mon frère a dix-huit ans."
+        ],
+        "note": "French uses avoir + number + ans for age; 18 is ten plus eight."
+      },
+      {
+        "prompt": "My grandmother is 85.",
+        "answer": [
+          "Ma grand-mère a quatre-vingt-cinq ans."
+        ],
+        "note": "Quatre-vingt loses its -s when another number follows it."
+      },
+      {
+        "prompt": "There are 30 days in April.",
+        "answer": [
+          "Il y a trente jours en avril.",
+          "Avril a trente jours."
+        ],
+        "note": "The tens are vingt, trente, quarante, cinquante, soixante."
+      },
+      {
+        "prompt": "The book costs 72 euros.",
+        "answer": [
+          "Le livre coûte soixante-douze euros."
+        ],
+        "note": "70 to 79 are sixty plus 10 to 19."
+      },
+      {
+        "prompt": "We have 80 euros.",
+        "answer": [
+          "Nous avons quatre-vingts euros.",
+          "On a quatre-vingts euros."
+        ],
+        "note": "Quatre-vingts takes an -s when no other number follows it."
+      },
+      {
+        "prompt": "There are 21 girls in the class.",
+        "answer": [
+          "Il y a vingt et une filles dans la classe.",
+          "Il y a vingt-et-une filles dans la classe."
+        ],
+        "note": "Before a feminine noun, un becomes une, also in 21, 31 … 61."
+      },
+      {
+        "prompt": "He lives at number 46.",
+        "answer": [
+          "Il habite au numéro quarante-six.",
+          "Il habite au quarante-six."
+        ],
+        "note": "Join the ten and the unit with a hyphen."
+      },
+      {
+        "prompt": "There are 100 people.",
+        "answer": [
+          "Il y a cent personnes."
+        ],
+        "note": "A hundred is cent, with no un in front."
+      },
+      {
+        "prompt": "My father is 53.",
+        "answer": [
+          "Mon père a cinquante-trois ans."
+        ],
+        "note": "French uses avoir + number + ans for age."
+      }
+    ]
+  }
+]

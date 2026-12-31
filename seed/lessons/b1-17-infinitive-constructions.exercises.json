@@ -1,0 +1,474 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence using the cue in brackets.",
+    "items": [
+      {
+        "prompt": "Lave-toi les mains ___ passer à table. (before)",
+        "answer": ["avant de"],
+        "en": "Wash your hands before sitting down to eat.",
+        "note": "Before + -ing is avant de + infinitive."
+      },
+      {
+        "prompt": "___ avoir mangé, nous avons fait la vaisselle. (after)",
+        "answer": ["Après"],
+        "en": "After eating, we did the washing-up.",
+        "note": "After + -ing is après + past infinitive (avoir or être + past participle)."
+      },
+      {
+        "prompt": "Il est entré ___ frapper à la porte. (without)",
+        "answer": ["sans"],
+        "en": "He came in without knocking on the door.",
+        "note": "Without + -ing is sans + infinitive, with no de."
+      },
+      {
+        "prompt": "Je fais des économies ___ partir en voyage. (in order to, one word)",
+        "answer": ["pour"],
+        "en": "I'm saving up to go travelling.",
+        "note": "In order to is pour (or afin de) + infinitive."
+      },
+      {
+        "prompt": "___ te plaindre, aide-moi ! (instead of)",
+        "answer": ["Au lieu de"],
+        "en": "Instead of complaining, help me!",
+        "note": "Instead of + -ing is au lieu de + infinitive."
+      },
+      {
+        "prompt": "Après ___ arrivés à la gare, ils ont cherché un taxi. (avoir or être)",
+        "answer": ["être"],
+        "en": "After arriving at the station, they looked for a taxi.",
+        "note": "The past infinitive uses the same auxiliary as the passé composé, so verbs like arriver take être."
+      },
+      {
+        "prompt": "Après ___ fini ses devoirs, Léa est sortie jouer. (avoir or être)",
+        "answer": ["avoir"],
+        "en": "After finishing her homework, Léa went out to play.",
+        "note": "The past infinitive uses the same auxiliary as the passé composé, so most verbs take avoir."
+      },
+      {
+        "prompt": "Après être ___, elles sont allées au restaurant. (sortir, past participle)",
+        "answer": ["sorties"],
+        "en": "After going out, they went to a restaurant.",
+        "note": "With être, the past participle agrees with the subject of the sentence."
+      },
+      {
+        "prompt": "Après avoir ___ le film, on en a parlé pendant des heures. (voir, past participle)",
+        "answer": ["vu"],
+        "en": "After seeing the film, we talked about it for hours.",
+        "note": "Après avoir + past participle: the participle of voir is vu."
+      },
+      {
+        "prompt": "Avant de ___ faire, lis bien les instructions. (pronoun for 'it')",
+        "answer": ["le"],
+        "en": "Before doing it, read the instructions carefully.",
+        "note": "An object pronoun goes just before the infinitive it belongs to."
+      },
+      {
+        "prompt": "Il m'a dit de ___ venir avant huit heures. (not)",
+        "answer": ["ne pas"],
+        "en": "He told me not to come before eight o'clock.",
+        "note": "With an infinitive, ne pas stays together in front of it."
+      },
+      {
+        "prompt": "J'ai décidé de ___ manger de sucre. (no longer)",
+        "answer": ["ne plus"],
+        "en": "I've decided not to eat sugar any more.",
+        "note": "With an infinitive, ne plus stays together in front of it."
+      },
+      {
+        "prompt": "Elle est passée sans ___ dire bonjour. (pronoun for 'to me')",
+        "answer": ["me"],
+        "en": "She went past without saying hello to me.",
+        "note": "An object pronoun goes just before the infinitive, even after sans."
+      },
+      {
+        "prompt": "Nous parlons doucement afin de ___ réveiller les enfants. (not)",
+        "answer": ["ne pas"],
+        "en": "We're speaking quietly so as not to wake the children.",
+        "note": "With an infinitive, ne pas stays together in front of it."
+      },
+      {
+        "prompt": "Après ___ levée, elle a pris une douche. (se lever, past infinitive)",
+        "answer": ["s'être"],
+        "en": "After getting up, she had a shower.",
+        "note": "Reflexive verbs make their past infinitive with être, and the pronoun matches the subject."
+      },
+      {
+        "prompt": "Avant de ___ coucher, je lis toujours un peu. (reflexive pronoun)",
+        "answer": ["me"],
+        "en": "Before going to bed, I always read a little.",
+        "note": "A reflexive infinitive keeps a pronoun that matches the subject of the sentence."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form.",
+    "items": [
+      {
+        "prompt": "Après ___ dîné, ils ont regardé un film.",
+        "options": ["avoir", "être"],
+        "answer": ["avoir"],
+        "en": "After having dinner, they watched a film.",
+        "note": "The past infinitive uses the passé composé auxiliary: dîner takes avoir."
+      },
+      {
+        "prompt": "Après ___ rentrées, elles ont préparé le dîner.",
+        "options": ["avoir", "être"],
+        "answer": ["être"],
+        "en": "After getting home, they made dinner.",
+        "note": "The past infinitive uses the passé composé auxiliary: rentrer takes être."
+      },
+      {
+        "prompt": "Après être ___, mon frère a appelé notre mère.",
+        "options": ["arrivé", "arrivée", "arrivés"],
+        "answer": ["arrivé"],
+        "en": "After arriving, my brother called our mother.",
+        "note": "With être, the participle agrees with the subject: one man takes no ending."
+      },
+      {
+        "prompt": "Il m'a demandé ___.",
+        "options": ["de ne pas l'attendre", "de ne l'attendre pas", "de pas ne l'attendre"],
+        "answer": ["de ne pas l'attendre"],
+        "en": "He asked me not to wait for him.",
+        "note": "Ne pas comes together before the pronoun and the infinitive."
+      },
+      {
+        "prompt": "J'ai acheté des fleurs ___ à ma mère.",
+        "options": ["pour offrir les", "pour les offrir", "les pour offrir"],
+        "answer": ["pour les offrir"],
+        "en": "I bought flowers to give to my mother.",
+        "note": "The object pronoun goes between pour and the infinitive."
+      },
+      {
+        "prompt": "Ne pars pas ___ dire au revoir !",
+        "options": ["sans de", "avant", "sans"],
+        "answer": ["sans"],
+        "en": "Don't leave without saying goodbye!",
+        "note": "Sans is followed directly by the infinitive, while avant needs de."
+      },
+      {
+        "prompt": "Après ___, on est allés au cinéma.",
+        "options": ["manger", "avoir mangé", "mangé"],
+        "answer": ["avoir mangé"],
+        "en": "After eating, we went to the cinema.",
+        "note": "Après is followed by the past infinitive: avoir or être + past participle."
+      },
+      {
+        "prompt": "___ prendre la voiture, prenez le bus.",
+        "options": ["Au lieu", "Au lieu de", "À la place"],
+        "answer": ["Au lieu de"],
+        "en": "Instead of taking the car, take the bus.",
+        "note": "Instead of + -ing is au lieu de + infinitive."
+      },
+      {
+        "prompt": "Il faut réserver ___ avoir une table le samedi.",
+        "options": ["de", "à", "pour"],
+        "answer": ["pour"],
+        "en": "You have to book to get a table on Saturdays.",
+        "note": "Purpose (in order to) is pour + infinitive."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Join the two sentences using the word in brackets and an infinitive.",
+    "items": [
+      {
+        "prompt": "Elle a fini son travail. Puis elle est rentrée. (après)",
+        "answer": [
+          "Après avoir fini son travail, elle est rentrée.",
+          "Elle est rentrée après avoir fini son travail."
+        ],
+        "en": "After finishing her work, she went home.",
+        "note": "Après + past infinitive, with the passé composé auxiliary: finir takes avoir."
+      },
+      {
+        "prompt": "Nous sommes arrivés à l'hôtel. Puis nous avons dîné. (après)",
+        "answer": [
+          "Après être arrivés à l'hôtel, nous avons dîné.",
+          "Nous avons dîné après être arrivés à l'hôtel."
+        ],
+        "en": "After arriving at the hotel, we had dinner.",
+        "note": "Arriver takes être, so the participle agrees with the subject nous."
+      },
+      {
+        "prompt": "Je me suis réveillé. Puis j'ai bu un café. (après)",
+        "answer": [
+          "Après m'être réveillé, j'ai bu un café.",
+          "J'ai bu un café après m'être réveillé."
+        ],
+        "en": "After waking up, I had a coffee.",
+        "note": "A reflexive past infinitive is être + participle, with a pronoun that matches the subject."
+      },
+      {
+        "prompt": "Réfléchis. Ensuite, réponds. (avant de)",
+        "answer": ["Réfléchis avant de répondre."],
+        "en": "Think before answering.",
+        "note": "Avant de is followed by the present infinitive."
+      },
+      {
+        "prompt": "Il est parti. Il n'a pas payé. (sans)",
+        "answer": ["Il est parti sans payer."],
+        "en": "He left without paying.",
+        "note": "Sans + infinitive already means 'without …ing', so no ne pas is needed."
+      },
+      {
+        "prompt": "Elle a lu la lettre. Puis elle l'a déchirée. (après)",
+        "answer": [
+          "Après avoir lu la lettre, elle l'a déchirée.",
+          "Elle l'a déchirée après avoir lu la lettre."
+        ],
+        "en": "After reading the letter, she tore it up.",
+        "note": "Après + past infinitive: lire takes avoir, so après avoir lu."
+      },
+      {
+        "prompt": "D'abord, je vais manger. Ensuite, je vais le faire. (avant de)",
+        "answer": [
+          "Je vais manger avant de le faire.",
+          "Avant de le faire, je vais manger."
+        ],
+        "en": "I'm going to eat before doing it.",
+        "note": "The object pronoun goes between avant de and the infinitive."
+      },
+      {
+        "prompt": "Il m'a dit : « Ne viens pas. » (Il m'a dit de …)",
+        "answer": ["Il m'a dit de ne pas venir."],
+        "en": "He told me not to come.",
+        "note": "A negative order becomes de + ne pas + infinitive."
+      },
+      {
+        "prompt": "Elle m'a dit : « Ne t'inquiète pas. » (Elle m'a dit de …)",
+        "answer": ["Elle m'a dit de ne pas m'inquiéter."],
+        "en": "She told me not to worry.",
+        "note": "Ne pas goes before the reflexive pronoun, which now matches the person told (me)."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "ne / Il / partir / de / m'a / pas / conseillé",
+        "options": ["ne", "Il", "partir", "de", "m'a", "pas", "conseillé"],
+        "answer": ["Il m'a conseillé de ne pas partir."],
+        "en": "He advised me not to leave.",
+        "note": "With an infinitive, ne pas stays together in front of it."
+      },
+      {
+        "prompt": "après / une / Nous / mangé / avons / sieste / avoir / fait",
+        "options": ["après", "une", "Nous", "mangé", "avons", "sieste", "avoir", "fait"],
+        "answer": [
+          "Nous avons fait une sieste après avoir mangé.",
+          "Après avoir mangé nous avons fait une sieste."
+        ],
+        "en": "We had a nap after eating.",
+        "note": "Après is followed by the past infinitive: avoir + past participle."
+      },
+      {
+        "prompt": "plus / J'ai / le / de / voir / ne / décidé",
+        "options": ["plus", "J'ai", "le", "de", "voir", "ne", "décidé"],
+        "answer": ["J'ai décidé de ne plus le voir."],
+        "en": "I decided not to see him any more.",
+        "note": "Ne plus comes before the pronoun, and the pronoun comes before the infinitive."
+      },
+      {
+        "prompt": "dire / partie / au / Elle / sans / revoir / est",
+        "options": ["dire", "partie", "au", "Elle", "sans", "revoir", "est"],
+        "answer": [
+          "Elle est partie sans dire au revoir.",
+          "Sans dire au revoir elle est partie."
+        ],
+        "en": "She left without saying goodbye.",
+        "note": "Sans is followed directly by the infinitive."
+      },
+      {
+        "prompt": "fenêtre / de / Ferme / sortir / la / avant",
+        "options": ["fenêtre", "de", "Ferme", "sortir", "la", "avant"],
+        "answer": [
+          "Ferme la fenêtre avant de sortir.",
+          "Avant de sortir ferme la fenêtre."
+        ],
+        "en": "Close the window before going out.",
+        "note": "Before + -ing is avant de + infinitive."
+      },
+      {
+        "prompt": "allés / sont / cinéma / Ils / être / rentrés / au / après",
+        "options": ["allés", "sont", "cinéma", "Ils", "être", "rentrés", "au", "après"],
+        "answer": [
+          "Ils sont rentrés après être allés au cinéma.",
+          "Après être allés au cinéma ils sont rentrés."
+        ],
+        "en": "They came home after going to the cinema.",
+        "note": "Aller takes être, so après être allés agrees with ils."
+      },
+      {
+        "prompt": "penser / ne / Il / y / de / pas / essaie",
+        "options": ["penser", "ne", "Il", "y", "de", "pas", "essaie"],
+        "answer": ["Il essaie de ne pas y penser."],
+        "en": "He tries not to think about it.",
+        "note": "The order is de + ne pas + pronoun + infinitive."
+      },
+      {
+        "prompt": "reposer / lieu / Elle / se / de / travaille / au",
+        "options": ["reposer", "lieu", "Elle", "se", "de", "travaille", "au"],
+        "answer": [
+          "Elle travaille au lieu de se reposer.",
+          "Au lieu de se reposer elle travaille."
+        ],
+        "en": "She's working instead of resting.",
+        "note": "Instead of + -ing is au lieu de + infinitive."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Après manger, nous sommes sortis.",
+        "answer": ["Après avoir mangé, nous sommes sortis."],
+        "en": "After eating, we went out.",
+        "note": "Après is followed by the past infinitive, not the present infinitive."
+      },
+      {
+        "prompt": "Après avoir arrivé, il a téléphoné à sa femme.",
+        "answer": ["Après être arrivé, il a téléphoné à sa femme."],
+        "en": "After arriving, he phoned his wife.",
+        "note": "The past infinitive keeps the passé composé auxiliary, and arriver takes être."
+      },
+      {
+        "prompt": "Il m'a dit de pas venir.",
+        "answer": ["Il m'a dit de ne pas venir."],
+        "en": "He told me not to come.",
+        "note": "In writing, the negative infinitive needs both ne and pas."
+      },
+      {
+        "prompt": "Elle a promis de ne rentrer pas tard.",
+        "answer": ["Elle a promis de ne pas rentrer tard."],
+        "en": "She promised not to come home late.",
+        "note": "With an infinitive, ne pas stays together in front of it."
+      },
+      {
+        "prompt": "Avant de faire le, lis les instructions.",
+        "answer": ["Avant de le faire, lis les instructions."],
+        "en": "Before doing it, read the instructions.",
+        "note": "The object pronoun goes before the infinitive, not after it."
+      },
+      {
+        "prompt": "Avant sortir, mets ton manteau.",
+        "answer": ["Avant de sortir, mets ton manteau."],
+        "en": "Before going out, put your coat on.",
+        "note": "Avant needs de before an infinitive."
+      },
+      {
+        "prompt": "Elle a répondu sans de réfléchir.",
+        "answer": ["Elle a répondu sans réfléchir."],
+        "en": "She answered without thinking.",
+        "note": "Sans is followed directly by the infinitive, with no de."
+      },
+      {
+        "prompt": "Après être sortis, ma sœur a fermé la porte à clé.",
+        "answer": ["Après être sortie, ma sœur a fermé la porte à clé."],
+        "en": "After going out, my sister locked the door.",
+        "note": "With être, the participle agrees with the subject of the main verb."
+      },
+      {
+        "prompt": "Après s'être habillé, je suis parti.",
+        "answer": ["Après m'être habillé, je suis parti."],
+        "en": "After getting dressed, I left.",
+        "note": "The reflexive pronoun of the infinitive matches the subject of the sentence."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use an infinitive construction.",
+    "items": [
+      {
+        "prompt": "Think before speaking.",
+        "answer": ["Réfléchis avant de parler.", "Réfléchissez avant de parler."],
+        "note": "Before + -ing is avant de + infinitive."
+      },
+      {
+        "prompt": "After eating, we left.",
+        "answer": [
+          "Après avoir mangé, nous sommes partis.",
+          "Après avoir mangé, nous sommes parties.",
+          "Après avoir mangé, on est partis.",
+          "Après avoir mangé, on est parties.",
+          "Nous sommes partis après avoir mangé.",
+          "Nous sommes parties après avoir mangé.",
+          "On est partis après avoir mangé.",
+          "On est parties après avoir mangé."
+        ],
+        "note": "After + -ing is après + past infinitive: après avoir mangé."
+      },
+      {
+        "prompt": "She left without saying anything.",
+        "answer": [
+          "Elle est partie sans rien dire.",
+          "Elle est sortie sans rien dire."
+        ],
+        "note": "Rien goes before the infinitive, and sans replaces ne."
+      },
+      {
+        "prompt": "He told me not to wait.",
+        "answer": ["Il m'a dit de ne pas attendre."],
+        "note": "A negative instruction is de + ne pas + infinitive."
+      },
+      {
+        "prompt": "I'm saving money to buy a car.",
+        "answer": [
+          "J'économise pour acheter une voiture.",
+          "J'économise de l'argent pour acheter une voiture.",
+          "Je fais des économies pour acheter une voiture.",
+          "J'économise afin d'acheter une voiture.",
+          "J'économise de l'argent afin d'acheter une voiture.",
+          "Je fais des économies afin d'acheter une voiture.",
+          "Je mets de l'argent de côté pour acheter une voiture."
+        ],
+        "note": "Purpose (to, in order to) is pour or afin de + infinitive."
+      },
+      {
+        "prompt": "After arriving, they phoned us.",
+        "answer": [
+          "Après être arrivés, ils nous ont téléphoné.",
+          "Après être arrivées, elles nous ont téléphoné.",
+          "Ils nous ont téléphoné après être arrivés.",
+          "Elles nous ont téléphoné après être arrivées.",
+          "Après être arrivés, ils nous ont appelés.",
+          "Après être arrivées, elles nous ont appelés."
+        ],
+        "note": "Arriver takes être in the past infinitive, and the participle agrees with the subject."
+      },
+      {
+        "prompt": "Instead of complaining, help me!",
+        "answer": [
+          "Au lieu de te plaindre, aide-moi !",
+          "Au lieu de vous plaindre, aidez-moi !",
+          "Au lieu de râler, aide-moi !",
+          "Au lieu de râler, aidez-moi !"
+        ],
+        "note": "Au lieu de + infinitive; a reflexive infinitive takes the pronoun of the person spoken to."
+      },
+      {
+        "prompt": "Call me before doing it.",
+        "answer": [
+          "Appelle-moi avant de le faire.",
+          "Appelez-moi avant de le faire.",
+          "Téléphone-moi avant de le faire.",
+          "Téléphonez-moi avant de le faire."
+        ],
+        "note": "The object pronoun goes between avant de and the infinitive."
+      }
+    ]
+  }
+]

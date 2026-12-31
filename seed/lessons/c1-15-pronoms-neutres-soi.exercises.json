@@ -1,0 +1,658 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right pronoun: le, l', y, en, soi or a stressed pronoun.",
+    "items": [
+      {
+        "prompt": "Tu es fatiguée ? — Oui, je ___ suis.",
+        "answer": [
+          "le"
+        ],
+        "en": "Are you tired? — Yes, I am.",
+        "note": "Neutral le replaces an adjective and never changes for feminine or plural."
+      },
+      {
+        "prompt": "Les valises sont prêtes ? — Oui, elles ___ sont.",
+        "answer": [
+          "le"
+        ],
+        "en": "Are the suitcases ready? — Yes, they are.",
+        "note": "Neutral le stands for the adjective, so it stays le even after a feminine plural subject."
+      },
+      {
+        "prompt": "Elle a démissionné ? — Je ___ savais depuis une semaine.",
+        "answer": [
+          "le"
+        ],
+        "en": "She resigned? — I've known for a week.",
+        "note": "Neutral le can stand for a whole clause or piece of news."
+      },
+      {
+        "prompt": "Quand il pleut, on est bien chez ___.",
+        "answer": [
+          "soi"
+        ],
+        "en": "When it rains, it's nice to be at home.",
+        "note": "After on, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "Dans ce métier, c'est chacun pour ___.",
+        "answer": [
+          "soi"
+        ],
+        "en": "In this job, it's everyone for themselves.",
+        "note": "After chacun, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "Pour réussir, il faut avoir confiance en ___.",
+        "answer": [
+          "soi"
+        ],
+        "en": "To succeed, you have to believe in yourself.",
+        "note": "With an impersonal subject like il faut, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "Paul est rentré chez ___ à minuit.",
+        "answer": [
+          "lui"
+        ],
+        "en": "Paul went home at midnight.",
+        "note": "With a specific person as subject, use lui or elle, not soi."
+      },
+      {
+        "prompt": "Tu penses à ton entretien ? — Oui, j'___ pense sans arrêt.",
+        "answer": [
+          "y"
+        ],
+        "en": "Are you thinking about your interview? — Yes, I think about it all the time.",
+        "note": "Y replaces à + a thing or idea."
+      },
+      {
+        "prompt": "Tu es sûr qu'il viendra ? — J'___ suis certain.",
+        "answer": [
+          "en"
+        ],
+        "en": "Are you sure he'll come? — I'm certain of it.",
+        "note": "En replaces de + a clause: être certain de ça."
+      },
+      {
+        "prompt": "Tu te souviens de ce qu'il a dit ? — Non, je ne m'___ souviens pas.",
+        "answer": [
+          "en"
+        ],
+        "en": "Do you remember what he said? — No, I don't remember.",
+        "note": "Se souvenir de keeps en for an idea; it can't simply be left out."
+      },
+      {
+        "prompt": "Il est plus tard que tu ne ___ crois.",
+        "answer": [
+          "le"
+        ],
+        "en": "It's later than you think.",
+        "note": "In a formal comparison, neutral le stands for the idea after penser or croire."
+      },
+      {
+        "prompt": "Ce voyage a coûté moins cher que nous ne ___ craignions.",
+        "answer": [
+          "le"
+        ],
+        "en": "This trip cost less than we feared.",
+        "note": "After a comparison with que, ne + neutral le is the careful written form."
+      },
+      {
+        "prompt": "Tu tiens vraiment à partir ce soir ? — Oui, j'___ tiens.",
+        "answer": [
+          "y"
+        ],
+        "en": "Are you really set on leaving tonight? — Yes, I am.",
+        "note": "Tenir à + an idea is replaced by y."
+      },
+      {
+        "prompt": "Tu penses à ta sœur ? — Oui, je pense souvent à ___.",
+        "answer": [
+          "elle"
+        ],
+        "en": "Are you thinking of your sister? — Yes, I often think of her.",
+        "note": "With penser à, a person is replaced by à + stressed pronoun."
+      },
+      {
+        "prompt": "Tu te souviens de ton premier professeur ? — Oui, je me souviens bien de ___.",
+        "answer": [
+          "lui",
+          "elle"
+        ],
+        "en": "Do you remember your first teacher? — Yes, I remember him well.",
+        "note": "With de, a person is replaced by de + stressed pronoun, not en."
+      },
+      {
+        "prompt": "Prendre soin de ___, ce n'est pas de l'égoïsme.",
+        "answer": [
+          "soi"
+        ],
+        "en": "Taking care of yourself isn't selfishness.",
+        "note": "An infinitive with no subject takes soi as its stressed pronoun."
+      },
+      {
+        "prompt": "Je te ___ avais dit : il ne fallait pas lui faire confiance.",
+        "answer": [
+          "l'"
+        ],
+        "en": "I told you so: you shouldn't have trusted him.",
+        "note": "Neutral le stands for what was said and elides before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right pronoun.",
+    "items": [
+      {
+        "prompt": "Êtes-vous satisfaite du résultat ? — Oui, je ___ suis.",
+        "options": [
+          "le",
+          "la",
+          "les"
+        ],
+        "answer": [
+          "le"
+        ],
+        "en": "Are you satisfied with the result? — Yes, I am.",
+        "note": "An adjective is replaced by neutral le, whatever the gender of the speaker."
+      },
+      {
+        "prompt": "Êtes-vous la propriétaire de cette voiture ? — Oui, je ___ suis.",
+        "options": [
+          "la",
+          "le",
+          "les"
+        ],
+        "answer": [
+          "la"
+        ],
+        "en": "Are you the owner of this car? — Yes, I am.",
+        "note": "A noun with a definite article is traditionally replaced by a pronoun that agrees with it."
+      },
+      {
+        "prompt": "Quand on est malade, on reste chez ___.",
+        "options": [
+          "soi",
+          "lui",
+          "eux"
+        ],
+        "answer": [
+          "soi"
+        ],
+        "en": "When you're ill, you stay at home.",
+        "note": "After on, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "Ma sœur a toujours pensé d'abord à ___.",
+        "options": [
+          "elle",
+          "soi",
+          "lui"
+        ],
+        "answer": [
+          "elle"
+        ],
+        "en": "My sister has always thought of herself first.",
+        "note": "With a specific subject, use lui or elle; soi is for on, chacun, personne."
+      },
+      {
+        "prompt": "Tu as eu peur ? — Oh oui, ___ m'a fait très peur.",
+        "options": [
+          "ça",
+          "il",
+          "le"
+        ],
+        "answer": [
+          "ça"
+        ],
+        "en": "Were you scared? — Oh yes, it really scared me.",
+        "note": "Ça stands for a whole situation rather than a specific noun."
+      },
+      {
+        "prompt": "Dans une lettre : « ___ dit, nous restons à votre disposition. »",
+        "options": [
+          "Cela",
+          "Ça",
+          "Ce"
+        ],
+        "answer": [
+          "Cela"
+        ],
+        "en": "In a letter: 'That said, we remain at your disposal.'",
+        "note": "Formal writing uses cela rather than ça."
+      },
+      {
+        "prompt": "Tu crois qu'il va pleuvoir ? — Je crois que ___.",
+        "options": [
+          "oui",
+          "le",
+          "si"
+        ],
+        "answer": [
+          "oui"
+        ],
+        "en": "Do you think it will rain? — I think so.",
+        "note": "'I think so' needs no pronoun: croire que + oui or non."
+      },
+      {
+        "prompt": "Il va gagner le match ? — Je n'___ crois pas du tout.",
+        "options": [
+          "y",
+          "en",
+          "le"
+        ],
+        "answer": [
+          "y"
+        ],
+        "en": "Is he going to win the match? — I don't believe it at all.",
+        "note": "Croire à + an idea is replaced by y."
+      },
+      {
+        "prompt": "Cette solution n'est pas mauvaise en ___.",
+        "options": [
+          "soi",
+          "elle",
+          "lui"
+        ],
+        "answer": [
+          "soi"
+        ],
+        "en": "This solution isn't bad in itself.",
+        "note": "'In itself' is the fixed expression en soi."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the part in brackets with the right pronoun.",
+    "items": [
+      {
+        "prompt": "Elle est contente. (contente)",
+        "answer": [
+          "Elle l'est."
+        ],
+        "en": "She is.",
+        "note": "Neutral le replaces an adjective and elides before est."
+      },
+      {
+        "prompt": "Je savais qu'il mentait. (qu'il mentait)",
+        "answer": [
+          "Je le savais."
+        ],
+        "en": "I knew it.",
+        "note": "Neutral le replaces a whole clause."
+      },
+      {
+        "prompt": "Je pense souvent à ce problème. (à ce problème)",
+        "answer": [
+          "J'y pense souvent."
+        ],
+        "en": "I often think about it.",
+        "note": "Y replaces à + a thing or idea."
+      },
+      {
+        "prompt": "Je suis sûr de ce que j'ai vu. (de ce que j'ai vu)",
+        "answer": [
+          "J'en suis sûr."
+        ],
+        "en": "I'm sure of it.",
+        "note": "En replaces de + a clause or idea."
+      },
+      {
+        "prompt": "Nous pensons souvent à nos amis. (à nos amis)",
+        "answer": [
+          "Nous pensons souvent à eux."
+        ],
+        "en": "We often think of them.",
+        "note": "With penser à, people are replaced by à + stressed pronoun."
+      },
+      {
+        "prompt": "Je me méfie de mon voisin. (de mon voisin)",
+        "answer": [
+          "Je me méfie de lui."
+        ],
+        "en": "I don't trust him.",
+        "note": "With de, a person is replaced by de + stressed pronoun."
+      },
+      {
+        "prompt": "Je m'attendais à ce qu'il refuse. (à ce qu'il refuse)",
+        "answer": [
+          "Je m'y attendais."
+        ],
+        "en": "I expected it.",
+        "note": "À ce que + clause is an idea after à, so it is replaced by y."
+      },
+      {
+        "prompt": "Il ne s'est pas rendu compte de son erreur. (de son erreur)",
+        "answer": [
+          "Il ne s'en est pas rendu compte."
+        ],
+        "en": "He didn't realise it.",
+        "note": "Se rendre compte de + a thing is replaced by en, placed after the reflexive pronoun."
+      },
+      {
+        "prompt": "Elles sont médecins. (médecins)",
+        "answer": [
+          "Elles le sont."
+        ],
+        "en": "They are.",
+        "note": "A noun without an article after être is replaced by neutral le."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "soi / bien / on / chez / est",
+        "options": [
+          "soi",
+          "bien",
+          "on",
+          "chez",
+          "est"
+        ],
+        "answer": [
+          "On est bien chez soi."
+        ],
+        "en": "There's no place like home.",
+        "note": "After on, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "suis / le / pas / je / ne",
+        "options": [
+          "suis",
+          "le",
+          "pas",
+          "je",
+          "ne"
+        ],
+        "answer": [
+          "Je ne le suis pas."
+        ],
+        "en": "I'm not.",
+        "note": "Neutral le goes before the verb, inside ne … pas."
+      },
+      {
+        "prompt": "l'avais / dit / je / te",
+        "options": [
+          "l'avais",
+          "dit",
+          "je",
+          "te"
+        ],
+        "answer": [
+          "Je te l'avais dit."
+        ],
+        "en": "I told you so.",
+        "note": "Neutral le comes after te and elides before avais."
+      },
+      {
+        "prompt": "penses / il / le / tard / tu / est / que / ne / plus",
+        "options": [
+          "penses",
+          "il",
+          "le",
+          "tard",
+          "tu",
+          "est",
+          "que",
+          "ne",
+          "plus"
+        ],
+        "answer": [
+          "Il est plus tard que tu ne le penses."
+        ],
+        "en": "It's later than you think.",
+        "note": "In a formal comparison, ne and neutral le go before the second verb."
+      },
+      {
+        "prompt": "plus / n'y / pense / je",
+        "options": [
+          "plus",
+          "n'y",
+          "pense",
+          "je"
+        ],
+        "answer": [
+          "Je n'y pense plus."
+        ],
+        "en": "I don't think about it any more.",
+        "note": "Y goes before the verb, after ne."
+      },
+      {
+        "prompt": "sûre / n'en / je / pas / suis",
+        "options": [
+          "sûre",
+          "n'en",
+          "je",
+          "pas",
+          "suis"
+        ],
+        "answer": [
+          "Je n'en suis pas sûre."
+        ],
+        "en": "I'm not sure of it.",
+        "note": "En goes before the verb, after ne."
+      },
+      {
+        "prompt": "confiance / en / il / soi / avoir / faut",
+        "options": [
+          "confiance",
+          "en",
+          "il",
+          "soi",
+          "avoir",
+          "faut"
+        ],
+        "answer": [
+          "Il faut avoir confiance en soi."
+        ],
+        "en": "You have to believe in yourself.",
+        "note": "With il faut, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "soi / de / va / cela",
+        "options": [
+          "soi",
+          "de",
+          "va",
+          "cela"
+        ],
+        "answer": [
+          "Cela va de soi."
+        ],
+        "en": "That goes without saying.",
+        "note": "Cela va de soi is a fixed expression with soi."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake with a pronoun. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Fatiguée ? Oui, je la suis.",
+        "answer": [
+          "Fatiguée ? Oui, je le suis."
+        ],
+        "en": "Tired? Yes, I am.",
+        "note": "An adjective is replaced by neutral le, which never becomes la."
+      },
+      {
+        "prompt": "Il faut penser à lui-même de temps en temps.",
+        "answer": [
+          "Il faut penser à soi de temps en temps.",
+          "Il faut penser à soi-même de temps en temps."
+        ],
+        "en": "You have to think of yourself from time to time.",
+        "note": "With an impersonal subject like il faut, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "Ma grand-mère ? J'y pense souvent.",
+        "answer": [
+          "Ma grand-mère ? Je pense souvent à elle."
+        ],
+        "en": "My grandmother? I often think of her.",
+        "note": "With penser à, a person is replaced by à + stressed pronoun, not y."
+      },
+      {
+        "prompt": "Tu es sûr ? — Oui, j'y suis sûr.",
+        "answer": [
+          "Tu es sûr ? — Oui, j'en suis sûr."
+        ],
+        "en": "Are you sure? — Yes, I'm sure of it.",
+        "note": "Être sûr is built with de, so the pronoun is en."
+      },
+      {
+        "prompt": "Elles sont prêtes ? — Oui, elles les sont.",
+        "answer": [
+          "Elles sont prêtes ? — Oui, elles le sont."
+        ],
+        "en": "Are they ready? — Yes, they are.",
+        "note": "Neutral le replaces an adjective and does not agree."
+      },
+      {
+        "prompt": "Il est plus riche que tu ne la penses.",
+        "answer": [
+          "Il est plus riche que tu ne le penses.",
+          "Il est plus riche que tu ne penses."
+        ],
+        "en": "He is richer than you think.",
+        "note": "In a comparison, the pronoun stands for an idea, so it is neutral le."
+      },
+      {
+        "prompt": "Il va pleuvoir, je m'en attendais.",
+        "answer": [
+          "Il va pleuvoir, je m'y attendais."
+        ],
+        "en": "It's going to rain, I expected as much.",
+        "note": "S'attendre is built with à, so the pronoun is y."
+      },
+      {
+        "prompt": "Ce voyage ? Je me souviens très bien.",
+        "answer": [
+          "Ce voyage ? Je m'en souviens très bien."
+        ],
+        "en": "That trip? I remember it very well.",
+        "note": "Se souvenir de keeps en; the pronoun can't be dropped as in English."
+      },
+      {
+        "prompt": "Ça dit, je reste optimiste.",
+        "answer": [
+          "Cela dit, je reste optimiste.",
+          "Ceci dit, je reste optimiste."
+        ],
+        "en": "That said, I remain optimistic.",
+        "note": "The fixed expression 'that said' uses cela, never ça."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using the pronouns from the lesson.",
+    "items": [
+      {
+        "prompt": "There's no place like home.",
+        "answer": [
+          "On est bien chez soi.",
+          "On n'est jamais mieux que chez soi.",
+          "On n'est jamais aussi bien que chez soi.",
+          "Rien ne vaut son chez-soi."
+        ],
+        "note": "After on, the stressed pronoun is soi: chez soi."
+      },
+      {
+        "prompt": "Tired? Yes, I am.",
+        "answer": [
+          "Fatigué ? Oui, je le suis.",
+          "Fatiguée ? Oui, je le suis.",
+          "Fatigué ? Je le suis.",
+          "Fatiguée ? Je le suis."
+        ],
+        "note": "Neutral le replaces the adjective in the answer."
+      },
+      {
+        "prompt": "I knew it!",
+        "answer": [
+          "Je le savais !",
+          "Je le savais bien !"
+        ],
+        "note": "Neutral le stands for the idea that was known."
+      },
+      {
+        "prompt": "I'm sure of it.",
+        "answer": [
+          "J'en suis sûr.",
+          "J'en suis sûre.",
+          "J'en suis certain.",
+          "J'en suis certaine."
+        ],
+        "note": "Être sûr de ça becomes en suis sûr."
+      },
+      {
+        "prompt": "Everyone for themselves.",
+        "answer": [
+          "Chacun pour soi."
+        ],
+        "note": "After chacun, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "It's more expensive than I thought.",
+        "answer": [
+          "C'est plus cher que je ne le pensais.",
+          "C'est plus cher que je le pensais.",
+          "C'est plus cher que je pensais.",
+          "C'est plus cher que je ne pensais.",
+          "C'est plus cher que je ne le croyais.",
+          "C'est plus cher que je le croyais.",
+          "C'est plus cher que je croyais.",
+          "C'est plus cher que prévu."
+        ],
+        "note": "In careful French, a comparison takes ne + neutral le: que je ne le pensais."
+      },
+      {
+        "prompt": "I'm thinking about it.",
+        "answer": [
+          "J'y pense.",
+          "J'y réfléchis.",
+          "Je suis en train d'y penser.",
+          "Je suis en train d'y réfléchir."
+        ],
+        "note": "Penser à + an idea is replaced by y."
+      },
+      {
+        "prompt": "One must believe in oneself.",
+        "answer": [
+          "Il faut croire en soi.",
+          "Il faut avoir confiance en soi.",
+          "Il faut croire en soi-même.",
+          "Il faut avoir confiance en soi-même.",
+          "On doit croire en soi.",
+          "On doit avoir confiance en soi."
+        ],
+        "note": "With il faut or on, the stressed pronoun is soi."
+      },
+      {
+        "prompt": "That goes without saying.",
+        "answer": [
+          "Cela va de soi.",
+          "Ça va de soi.",
+          "Cela va sans dire.",
+          "Ça va sans dire."
+        ],
+        "note": "Cela va de soi is the fixed expression with soi."
+      }
+    ]
+  }
+]

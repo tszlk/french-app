@@ -1,0 +1,603 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each imagined situation: imparfait after si, conditionnel présent in the other half.",
+    "items": [
+      {
+        "prompt": "Si j'___ plus de temps, je ferais du sport. (avoir)",
+        "answer": [
+          "avais"
+        ],
+        "en": "If I had more time, I'd do sport.",
+        "note": "An imagined condition takes si + imparfait, never the conditionnel."
+      },
+      {
+        "prompt": "Si nous gagnions au loto, nous ___ une maison au bord de la mer. (acheter)",
+        "answer": [
+          "achèterions"
+        ],
+        "en": "If we won the lottery, we'd buy a house by the sea.",
+        "note": "After si + imparfait, the other half takes the conditionnel; acheter keeps its è."
+      },
+      {
+        "prompt": "S'il ___ beau, on irait se promener. (faire)",
+        "answer": [
+          "faisait"
+        ],
+        "en": "If the weather were nice, we'd go for a walk.",
+        "note": "The si half of an imagined situation takes the imparfait: il faisait."
+      },
+      {
+        "prompt": "Si tu parlais plus lentement, je te ___ mieux. (comprendre)",
+        "answer": [
+          "comprendrais"
+        ],
+        "en": "If you spoke more slowly, I'd understand you better.",
+        "note": "The result of si + imparfait is in the conditionnel: drop the e of -re, add -ais."
+      },
+      {
+        "prompt": "Si j'___ toi, j'accepterais ce travail. (être)",
+        "answer": [
+          "étais"
+        ],
+        "en": "If I were you, I'd accept this job.",
+        "note": "Advice starts with si j'étais toi; si is never followed by je serais."
+      },
+      {
+        "prompt": "À ta place, j'___ le médecin. (appeler)",
+        "answer": [
+          "appellerais"
+        ],
+        "en": "In your place, I'd call the doctor.",
+        "note": "À ta place gives advice with the conditionnel; appeler doubles its l in that stem."
+      },
+      {
+        "prompt": "Si elle habitait plus près, elle ___ nous voir plus souvent. (venir)",
+        "answer": [
+          "viendrait"
+        ],
+        "en": "If she lived closer, she'd come and see us more often.",
+        "note": "After si + imparfait, use the conditionnel; venir has the stem viendr-."
+      },
+      {
+        "prompt": "Vous ___ plus en forme si vous dormiez davantage. (être)",
+        "answer": [
+          "seriez"
+        ],
+        "en": "You'd be fitter if you slept more.",
+        "note": "When the si half comes second, the first half still takes the conditionnel."
+      },
+      {
+        "prompt": "Si mes amis ___ une voiture, ils partiraient en week-end. (avoir)",
+        "answer": [
+          "avaient"
+        ],
+        "en": "If my friends had a car, they'd go away for the weekend.",
+        "note": "Si takes the imparfait; a plural subject takes -aient."
+      },
+      {
+        "prompt": "Si on ___ à Paris, on irait au théâtre tous les soirs. (habiter)",
+        "answer": [
+          "habitait"
+        ],
+        "en": "If we lived in Paris, we'd go to the theatre every night.",
+        "note": "Si + imparfait for the imagined condition; on takes the il ending -ait."
+      },
+      {
+        "prompt": "Même si j'étais malade, j'___ à ce concert. (aller)",
+        "answer": [
+          "irais"
+        ],
+        "en": "Even if I were ill, I'd go to this concert.",
+        "note": "Même si works like si: imparfait after it, conditionnel in the other half."
+      },
+      {
+        "prompt": "Si vous ___ la réponse, vous me la diriez ? (savoir)",
+        "answer": [
+          "saviez"
+        ],
+        "en": "If you knew the answer, would you tell me?",
+        "note": "The si half takes the imparfait, never the conditionnel sauriez."
+      },
+      {
+        "prompt": "Qu'est-ce que tu ___ si tu étais président ? (faire)",
+        "answer": [
+          "ferais"
+        ],
+        "en": "What would you do if you were president?",
+        "note": "The question half takes the conditionnel because the si half is in the imparfait."
+      },
+      {
+        "prompt": "Si je ___, je partirais demain. (pouvoir)",
+        "answer": [
+          "pouvais"
+        ],
+        "en": "If I could, I'd leave tomorrow.",
+        "note": "'If I could' is si + imparfait: si je pouvais."
+      },
+      {
+        "prompt": "Même s'il ___ moins cher, je n'achèterais pas ce téléphone. (être)",
+        "answer": [
+          "était"
+        ],
+        "en": "Even if it were cheaper, I wouldn't buy this phone.",
+        "note": "After même si, an imagined situation takes the imparfait."
+      },
+      {
+        "prompt": "Si nous ___ plus tôt, nous ne serions pas toujours en retard. (partir)",
+        "answer": [
+          "partions"
+        ],
+        "en": "If we left earlier, we wouldn't always be late.",
+        "note": "Si + imparfait: nous stem part- plus -ions."
+      },
+      {
+        "prompt": "Ils ___ plus heureux s'ils travaillaient moins. (être)",
+        "answer": [
+          "seraient"
+        ],
+        "en": "They'd be happier if they worked less.",
+        "note": "The result of si + imparfait takes the conditionnel: être has the stem ser-."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Real possibility or imagined situation? Choose the right form.",
+    "items": [
+      {
+        "prompt": "S'il pleut demain, nous ___ au cinéma.",
+        "options": [
+          "irons",
+          "irions"
+        ],
+        "answer": [
+          "irons"
+        ],
+        "en": "If it rains tomorrow, we'll go to the cinema.",
+        "note": "A real possibility is si + présent, followed by the futur."
+      },
+      {
+        "prompt": "S'il pleuvait, nous ___ au cinéma.",
+        "options": [
+          "irons",
+          "irions"
+        ],
+        "answer": [
+          "irions"
+        ],
+        "en": "If it were raining, we'd go to the cinema.",
+        "note": "An imagined situation is si + imparfait, followed by the conditionnel."
+      },
+      {
+        "prompt": "Si j'___ un vélo, j'irais au travail à vélo.",
+        "options": [
+          "avais",
+          "aurais",
+          "aurai"
+        ],
+        "answer": [
+          "avais"
+        ],
+        "en": "If I had a bike, I'd cycle to work.",
+        "note": "Never put the futur or the conditionnel after si: use the imparfait."
+      },
+      {
+        "prompt": "Si tu ___ fatigué ce soir, tu pourras dormir ici.",
+        "options": [
+          "es",
+          "étais",
+          "serais"
+        ],
+        "answer": [
+          "es"
+        ],
+        "en": "If you're tired tonight, you'll be able to sleep here.",
+        "note": "The other half is in the futur, so this is a real possibility: si + présent."
+      },
+      {
+        "prompt": "Si j'étais toi, je ___ la vérité à tes parents.",
+        "options": [
+          "dirai",
+          "dirais",
+          "disais"
+        ],
+        "answer": [
+          "dirais"
+        ],
+        "en": "If I were you, I'd tell your parents the truth.",
+        "note": "After si j'étais toi, the advice takes the conditionnel, -rais with je."
+      },
+      {
+        "prompt": "Si vous ___ ce soir, appelez-moi.",
+        "options": [
+          "sortez",
+          "sortiez",
+          "sortiriez"
+        ],
+        "answer": [
+          "sortez"
+        ],
+        "en": "If you go out tonight, call me.",
+        "note": "With an imperative in the other half, si takes the présent."
+      },
+      {
+        "prompt": "Même si elle ___ le temps, elle ne viendrait pas.",
+        "options": [
+          "a",
+          "avait",
+          "aurait"
+        ],
+        "answer": [
+          "avait"
+        ],
+        "en": "Even if she had the time, she wouldn't come.",
+        "note": "Même si + imparfait goes with the conditionnel in the other half."
+      },
+      {
+        "prompt": "Si on ___ un taxi, on arriverait à l'heure.",
+        "options": [
+          "prenait",
+          "prendrait",
+          "prendra"
+        ],
+        "answer": [
+          "prenait"
+        ],
+        "en": "If we took a taxi, we'd arrive on time.",
+        "note": "The other half is in the conditionnel, so si takes the imparfait."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the right tense: présent or imparfait after si, futur or conditionnel présent in the other half.",
+    "items": [
+      {
+        "prompt": "Si tu m'aidais, je (finir) ___ plus vite.",
+        "answer": [
+          "finirais"
+        ],
+        "en": "If you helped me, I'd finish faster.",
+        "note": "Si + imparfait is followed by the conditionnel."
+      },
+      {
+        "prompt": "Si tu m'aides ce soir, je (finir) ___ avant minuit.",
+        "answer": [
+          "finirai"
+        ],
+        "en": "If you help me tonight, I'll finish before midnight.",
+        "note": "Si + présent is followed by the futur."
+      },
+      {
+        "prompt": "Si les enfants (être) ___ sages, on leur achèterait une glace.",
+        "answer": [
+          "étaient"
+        ],
+        "en": "If the children were good, we'd buy them an ice cream.",
+        "note": "The other half is in the conditionnel, so the si half takes the imparfait."
+      },
+      {
+        "prompt": "Si mes cousins (venir) ___ demain, je leur montrerai le jardin.",
+        "answer": [
+          "viennent"
+        ],
+        "en": "If my cousins come tomorrow, I'll show them the garden.",
+        "note": "The other half is in the futur, so the si half takes the présent, never the futur."
+      },
+      {
+        "prompt": "Si j'avais faim, je (manger) ___ une pomme.",
+        "answer": [
+          "mangerais"
+        ],
+        "en": "If I were hungry, I'd eat an apple.",
+        "note": "Si + imparfait is followed by the conditionnel: infinitive plus -ais."
+      },
+      {
+        "prompt": "Nous (déménager) ___ si nous trouvions un appartement plus grand.",
+        "answer": [
+          "déménagerions"
+        ],
+        "en": "We'd move if we found a bigger flat.",
+        "note": "With si + imparfait in the second half, the first half takes the conditionnel."
+      },
+      {
+        "prompt": "Si vous (vouloir) ___ venir samedi, vous serez les bienvenus.",
+        "answer": [
+          "voulez"
+        ],
+        "en": "If you'd like to come on Saturday, you'll be welcome.",
+        "note": "The other half is in the futur, so si takes the présent."
+      },
+      {
+        "prompt": "Même si on me (payer) ___ le double, je ne ferais pas ce travail.",
+        "answer": [
+          "payait"
+        ],
+        "en": "Even if they paid me double, I wouldn't do this job.",
+        "note": "Même si + imparfait, with the conditionnel in the other half."
+      },
+      {
+        "prompt": "Si j'étais à ta place, je ne (dire) ___ rien.",
+        "answer": [
+          "dirais"
+        ],
+        "en": "If I were in your place, I wouldn't say anything.",
+        "note": "Advice after si j'étais takes the conditionnel; ne ... rien goes around it."
+      },
+      {
+        "prompt": "S'il (neiger) ___ demain, l'école sera fermée.",
+        "answer": [
+          "neige"
+        ],
+        "en": "If it snows tomorrow, the school will be closed.",
+        "note": "A real possibility: si + présent, futur in the other half."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Change each real possibility into an imagined situation: si + imparfait, conditionnel in the other half.",
+    "items": [
+      {
+        "prompt": "Si j'ai de l'argent, j'achèterai une voiture.",
+        "answer": [
+          "Si j'avais de l'argent, j'achèterais une voiture."
+        ],
+        "en": "If I had money, I'd buy a car.",
+        "note": "Présent becomes imparfait after si, and the futur becomes the conditionnel."
+      },
+      {
+        "prompt": "S'il fait beau, nous mangerons dans le jardin.",
+        "answer": [
+          "S'il faisait beau, nous mangerions dans le jardin."
+        ],
+        "en": "If the weather were nice, we'd eat in the garden.",
+        "note": "The futur ending -rons becomes the conditionnel ending -rions."
+      },
+      {
+        "prompt": "Si tu viens à ma fête, je serai content.",
+        "answer": [
+          "Si tu venais à ma fête, je serais content."
+        ],
+        "en": "If you came to my party, I'd be happy.",
+        "note": "Si + imparfait (tu venais), then the conditionnel (je serais)."
+      },
+      {
+        "prompt": "Si vous partez maintenant, vous arriverez à l'heure.",
+        "answer": [
+          "Si vous partiez maintenant, vous arriveriez à l'heure."
+        ],
+        "en": "If you left now, you'd arrive on time.",
+        "note": "With vous, the imparfait ends in -iez and the conditionnel in -riez."
+      },
+      {
+        "prompt": "Si elle peut, elle t'aidera.",
+        "answer": [
+          "Si elle pouvait, elle t'aiderait."
+        ],
+        "en": "If she could, she'd help you.",
+        "note": "Pouvoir in the imparfait after si; the futur -ra becomes the conditionnel -rait."
+      },
+      {
+        "prompt": "On ira au restaurant si on a le temps.",
+        "answer": [
+          "On irait au restaurant si on avait le temps."
+        ],
+        "en": "We'd go to the restaurant if we had the time.",
+        "note": "The rule works with the si half second, too: conditionnel ... si + imparfait."
+      },
+      {
+        "prompt": "Si nous prenons le train, nous verrons la mer.",
+        "answer": [
+          "Si nous prenions le train, nous verrions la mer."
+        ],
+        "en": "If we took the train, we'd see the sea.",
+        "note": "Prendre in the imparfait is prenions; voir in the conditionnel is verrions."
+      },
+      {
+        "prompt": "Si mes parents savent la vérité, ils seront furieux.",
+        "answer": [
+          "Si mes parents savaient la vérité, ils seraient furieux."
+        ],
+        "en": "If my parents knew the truth, they'd be furious.",
+        "note": "Plural subjects take -aient in both the imparfait and the conditionnel."
+      },
+      {
+        "prompt": "Je t'appellerai si j'ai un problème.",
+        "answer": [
+          "Je t'appellerais si j'avais un problème."
+        ],
+        "en": "I'd call you if I had a problem.",
+        "note": "The futur -rai becomes the conditionnel -rais; j'ai becomes j'avais after si."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Si j'aurais le temps, je lirais plus.",
+        "answer": [
+          "Si j'avais le temps, je lirais plus."
+        ],
+        "en": "If I had the time, I'd read more.",
+        "note": "Never put the conditionnel after si: use the imparfait."
+      },
+      {
+        "prompt": "Si je serais toi, je partirais.",
+        "answer": [
+          "Si j'étais toi, je partirais."
+        ],
+        "en": "If I were you, I'd leave.",
+        "note": "'If I were you' is always si j'étais toi."
+      },
+      {
+        "prompt": "S'il faisait beau, on ira à la plage.",
+        "answer": [
+          "S'il faisait beau, on irait à la plage.",
+          "S'il fait beau, on ira à la plage."
+        ],
+        "en": "If it were nice, we'd go to the beach.",
+        "note": "Si + imparfait goes with the conditionnel; si + présent goes with the futur."
+      },
+      {
+        "prompt": "Si tu étudierais plus, tu réussirais tes examens.",
+        "answer": [
+          "Si tu étudiais plus, tu réussirais tes examens."
+        ],
+        "en": "If you studied more, you'd pass your exams.",
+        "note": "The conditionnel belongs in the other half, not after si."
+      },
+      {
+        "prompt": "Si il pleuvait, nous resterions à la maison.",
+        "answer": [
+          "S'il pleuvait, nous resterions à la maison."
+        ],
+        "en": "If it rained, we'd stay at home.",
+        "note": "Si becomes s' before il and ils."
+      },
+      {
+        "prompt": "Même si j'avais faim, je ne mange pas ça.",
+        "answer": [
+          "Même si j'avais faim, je ne mangerais pas ça."
+        ],
+        "en": "Even if I were hungry, I wouldn't eat that.",
+        "note": "Même si + imparfait needs the conditionnel in the other half."
+      },
+      {
+        "prompt": "Si nous avions une voiture, nous allons à la montagne.",
+        "answer": [
+          "Si nous avions une voiture, nous irions à la montagne."
+        ],
+        "en": "If we had a car, we'd go to the mountains.",
+        "note": "After si + imparfait, the result takes the conditionnel, not the présent."
+      },
+      {
+        "prompt": "S'ils seraient plus gentils, ils auraient plus d'amis.",
+        "answer": [
+          "S'ils étaient plus gentils, ils auraient plus d'amis."
+        ],
+        "en": "If they were nicer, they'd have more friends.",
+        "note": "The -rais forms never come straight after si."
+      },
+      {
+        "prompt": "Si je gagnerai au loto, j'arrêterais de travailler.",
+        "answer": [
+          "Si je gagnais au loto, j'arrêterais de travailler."
+        ],
+        "en": "If I won the lottery, I'd stop working.",
+        "note": "Neither the futur nor the conditionnel can follow si: use the imparfait."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "If I had a car, I would go to the mountains.",
+        "answer": [
+          "Si j'avais une voiture, j'irais à la montagne.",
+          "Si j'avais une voiture, j'irais en montagne.",
+          "J'irais à la montagne si j'avais une voiture.",
+          "J'irais en montagne si j'avais une voiture."
+        ],
+        "note": "Imagined: si + imparfait, then the conditionnel."
+      },
+      {
+        "prompt": "If I were you, I would accept.",
+        "answer": [
+          "Si j'étais toi, j'accepterais.",
+          "Si j'étais vous, j'accepterais.",
+          "À ta place, j'accepterais.",
+          "À votre place, j'accepterais.",
+          "J'accepterais si j'étais toi.",
+          "J'accepterais si j'étais vous.",
+          "J'accepterais à ta place.",
+          "J'accepterais à votre place."
+        ],
+        "note": "Advice: si j'étais toi (or à ta place), then the conditionnel."
+      },
+      {
+        "prompt": "If it rains tomorrow, we will stay at home.",
+        "answer": [
+          "S'il pleut demain, nous resterons à la maison.",
+          "S'il pleut demain, on restera à la maison.",
+          "S'il pleut demain, nous resterons chez nous.",
+          "S'il pleut demain, on restera chez nous.",
+          "Nous resterons à la maison s'il pleut demain.",
+          "On restera à la maison s'il pleut demain.",
+          "Nous resterons chez nous s'il pleut demain.",
+          "On restera chez nous s'il pleut demain."
+        ],
+        "note": "A real possibility: si + présent, then the futur."
+      },
+      {
+        "prompt": "Even if I were rich, I would work.",
+        "answer": [
+          "Même si j'étais riche, je travaillerais.",
+          "Je travaillerais même si j'étais riche."
+        ],
+        "note": "Même si + imparfait, then the conditionnel."
+      },
+      {
+        "prompt": "What would you do if you won the lottery?",
+        "answer": [
+          "Qu'est-ce que tu ferais si tu gagnais au loto ?",
+          "Que ferais-tu si tu gagnais au loto ?",
+          "Tu ferais quoi si tu gagnais au loto ?",
+          "Qu'est-ce que vous feriez si vous gagniez au loto ?",
+          "Que feriez-vous si vous gagniez au loto ?",
+          "Vous feriez quoi si vous gagniez au loto ?",
+          "Qu'est-ce que tu ferais si tu gagnais à la loterie ?",
+          "Que ferais-tu si tu gagnais à la loterie ?",
+          "Qu'est-ce que vous feriez si vous gagniez à la loterie ?",
+          "Que feriez-vous si vous gagniez à la loterie ?"
+        ],
+        "note": "The question half is in the conditionnel; the si half in the imparfait."
+      },
+      {
+        "prompt": "She would be happier if she lived in Paris.",
+        "answer": [
+          "Elle serait plus heureuse si elle habitait à Paris.",
+          "Elle serait plus heureuse si elle vivait à Paris.",
+          "Elle serait plus heureuse si elle habitait Paris.",
+          "Si elle habitait à Paris, elle serait plus heureuse.",
+          "Si elle vivait à Paris, elle serait plus heureuse.",
+          "Si elle habitait Paris, elle serait plus heureuse."
+        ],
+        "note": "The conditionnel half can come first; the si half still takes the imparfait."
+      },
+      {
+        "prompt": "If we left now, we would arrive on time.",
+        "answer": [
+          "Si nous partions maintenant, nous arriverions à l'heure.",
+          "Si on partait maintenant, on arriverait à l'heure.",
+          "Nous arriverions à l'heure si nous partions maintenant.",
+          "On arriverait à l'heure si on partait maintenant."
+        ],
+        "note": "Imagined: si + imparfait, then the conditionnel."
+      },
+      {
+        "prompt": "If you are tired, go to bed.",
+        "answer": [
+          "Si tu es fatigué, va te coucher.",
+          "Si tu es fatiguée, va te coucher.",
+          "Si vous êtes fatigué, allez vous coucher.",
+          "Si vous êtes fatiguée, allez vous coucher.",
+          "Si vous êtes fatigués, allez vous coucher.",
+          "Si vous êtes fatiguées, allez vous coucher."
+        ],
+        "note": "With an imperative in the other half, si takes the présent."
+      }
+    ]
+  }
+]

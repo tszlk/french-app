@@ -1,0 +1,666 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the right preposition (contracted if needed) or verb form.",
+    "items": [
+      {
+        "prompt": "Elle joue ___ violon depuis l'âge de six ans.",
+        "answer": [
+          "du"
+        ],
+        "en": "She has played the violin since the age of six.",
+        "note": "Jouer de + instrument, and de + le contracts to du."
+      },
+      {
+        "prompt": "Le dimanche, ils jouent ___ cartes en famille.",
+        "answer": [
+          "aux"
+        ],
+        "en": "On Sundays, they play cards as a family.",
+        "note": "Jouer à + game or sport, and à + les contracts to aux."
+      },
+      {
+        "prompt": "Ma famille me ___ énormément depuis que je vis à Montréal. (manquer, présent)",
+        "answer": [
+          "manque"
+        ],
+        "en": "I miss my family enormously since I've been living in Montreal.",
+        "note": "With manquer à, what is missed is the subject and the verb agrees with it."
+      },
+      {
+        "prompt": "Tu me ___ ! Reviens vite. (manquer, présent)",
+        "answer": [
+          "manques"
+        ],
+        "en": "I miss you! Come back soon.",
+        "note": "In 'I miss you', the person missed is the subject of manquer: tu."
+      },
+      {
+        "prompt": "Ce candidat manque ___ expérience. (lacks)",
+        "answer": [
+          "d'"
+        ],
+        "en": "This candidate lacks experience.",
+        "note": "Manquer de + noun means 'to lack' and takes no article."
+      },
+      {
+        "prompt": "Qu'est-ce que vous pensez ___ cette proposition ? (opinion)",
+        "answer": [
+          "de"
+        ],
+        "en": "What do you think of this proposal?",
+        "note": "Asking for an opinion uses penser de."
+      },
+      {
+        "prompt": "Je pense souvent ___ mes grands-parents. (think about)",
+        "answer": [
+          "à"
+        ],
+        "en": "I often think about my grandparents.",
+        "note": "Thinking about someone or something is penser à."
+      },
+      {
+        "prompt": "Pense ___ prendre ton passeport ! (remember to)",
+        "answer": [
+          "à"
+        ],
+        "en": "Remember to take your passport!",
+        "note": "Penser à + infinitive means 'to remember to do'."
+      },
+      {
+        "prompt": "Il ressemble beaucoup à son père : il tient ___ lui. (takes after)",
+        "answer": [
+          "de"
+        ],
+        "en": "He looks a lot like his father: he takes after him.",
+        "note": "Taking after a relative is tenir de."
+      },
+      {
+        "prompt": "Je tiens beaucoup ___ cette bague : c'était celle de ma mère. (attached to)",
+        "answer": [
+          "à"
+        ],
+        "en": "This ring means a lot to me: it was my mother's.",
+        "note": "Being attached to something is tenir à."
+      },
+      {
+        "prompt": "Les petits croient encore ___ père Noël.",
+        "answer": [
+          "au"
+        ],
+        "en": "The little ones still believe in Father Christmas.",
+        "note": "Croire à is for the existence of something, and à + le contracts to au."
+      },
+      {
+        "prompt": "Je crois ___ toi : tu vas réussir. (have faith in)",
+        "answer": [
+          "en"
+        ],
+        "en": "I believe in you: you're going to succeed.",
+        "note": "Faith or trust in a person or in God is croire en."
+      },
+      {
+        "prompt": "Profite ___ vacances pour te reposer.",
+        "answer": [
+          "des"
+        ],
+        "en": "Make the most of the holidays to rest.",
+        "note": "Profiter takes de, and de + les contracts to des."
+      },
+      {
+        "prompt": "Je ne m'attendais pas ___ ce qu'il réagisse si mal.",
+        "answer": [
+          "à"
+        ],
+        "en": "I didn't expect him to react so badly.",
+        "note": "S'attendre à becomes s'attendre à ce que + subjunctive before a clause."
+      },
+      {
+        "prompt": "Tu te souviens ___ notre premier voyage ensemble ?",
+        "answer": [
+          "de"
+        ],
+        "en": "Do you remember our first trip together?",
+        "note": "Se souvenir is built with de, unlike se rappeler."
+      },
+      {
+        "prompt": "Les soldats doivent obéir ___ règlement.",
+        "answer": [
+          "au"
+        ],
+        "en": "Soldiers must obey the regulations.",
+        "note": "Obéir takes à, so à + le contracts to au."
+      },
+      {
+        "prompt": "Veillez ___ ce que les fenêtres soient fermées.",
+        "answer": [
+          "à"
+        ],
+        "en": "Make sure the windows are closed.",
+        "note": "Veiller à becomes veiller à ce que + subjunctive before a clause."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right construction.",
+    "items": [
+      {
+        "prompt": "Je ___ cette journée comme si c'était hier.",
+        "options": [
+          "me rappelle",
+          "me souviens",
+          "me rappelle de"
+        ],
+        "answer": [
+          "me rappelle"
+        ],
+        "en": "I remember that day as if it were yesterday.",
+        "note": "Se rappeler takes a direct object; se souvenir needs de."
+      },
+      {
+        "prompt": "Ses enfants lui ___ beaucoup depuis son départ.",
+        "options": [
+          "manquent",
+          "manque",
+          "manquons"
+        ],
+        "answer": [
+          "manquent"
+        ],
+        "en": "She misses her children a lot since she left.",
+        "note": "With manquer à, the people missed are the subject, so the verb agrees with them."
+      },
+      {
+        "prompt": "Tu as eu des nouvelles de Marc ? — Oui, je ___ ai téléphoné hier.",
+        "options": [
+          "lui",
+          "l'",
+          "y"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "Have you heard from Marc? — Yes, I phoned him yesterday.",
+        "note": "Téléphoner takes à, so the person becomes an indirect object pronoun."
+      },
+      {
+        "prompt": "Mes voisins sont âgés, alors je ___ aide à porter leurs courses.",
+        "options": [
+          "les",
+          "leur",
+          "y"
+        ],
+        "answer": [
+          "les"
+        ],
+        "en": "My neighbours are elderly, so I help them carry their shopping.",
+        "note": "Aider takes a direct object, unlike English 'give help to'."
+      },
+      {
+        "prompt": "Elle m'a menti, mais je ___ pardonne.",
+        "options": [
+          "lui",
+          "la",
+          "le"
+        ],
+        "answer": [
+          "lui"
+        ],
+        "en": "She lied to me, but I forgive her.",
+        "note": "Pardonner à quelqu'un: the person is an indirect object."
+      },
+      {
+        "prompt": "Je tiens à ce que tout le monde ___ à l'heure.",
+        "options": [
+          "soit",
+          "est",
+          "sera"
+        ],
+        "answer": [
+          "soit"
+        ],
+        "en": "I insist that everyone be on time.",
+        "note": "Tenir à ce que expresses a wish, so it takes the subjunctive."
+      },
+      {
+        "prompt": "Il se plaint ___ ses collègues ne l'aident jamais.",
+        "options": [
+          "de ce que",
+          "à ce que",
+          "que de"
+        ],
+        "answer": [
+          "de ce que"
+        ],
+        "en": "He complains that his colleagues never help him.",
+        "note": "Se plaindre de becomes se plaindre de ce que before a clause."
+      },
+      {
+        "prompt": "Mon fils ne croit plus ___ fantômes.",
+        "options": [
+          "aux",
+          "en",
+          "des"
+        ],
+        "answer": [
+          "aux"
+        ],
+        "en": "My son no longer believes in ghosts.",
+        "note": "Believing in the existence of something is croire à."
+      },
+      {
+        "prompt": "J'ai ___ mon avion à cause des embouteillages.",
+        "options": [
+          "manqué",
+          "manqué de",
+          "manqué à"
+        ],
+        "answer": [
+          "manqué"
+        ],
+        "en": "I missed my plane because of the traffic jams.",
+        "note": "Manquer with a direct object means to miss a train, a plane or a class."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Replace the part in brackets with the right pronoun (le, la, les, lui, leur, y, en, or à / de + stressed pronoun).",
+    "items": [
+      {
+        "prompt": "Je pense souvent à mon enfance. (à mon enfance)",
+        "answer": [
+          "J'y pense souvent."
+        ],
+        "en": "I often think about it.",
+        "note": "Penser à + a thing or idea is replaced by y."
+      },
+      {
+        "prompt": "Je pense souvent à ma grand-mère. (à ma grand-mère)",
+        "answer": [
+          "Je pense souvent à elle."
+        ],
+        "en": "I often think about her.",
+        "note": "With penser à, a person becomes à + stressed pronoun, never lui."
+      },
+      {
+        "prompt": "Je me souviens très bien de ce voyage. (de ce voyage)",
+        "answer": [
+          "Je m'en souviens très bien."
+        ],
+        "en": "I remember it very well.",
+        "note": "Se souvenir de + a thing is replaced by en."
+      },
+      {
+        "prompt": "Je me rappelle très bien ce voyage. (ce voyage)",
+        "answer": [
+          "Je me le rappelle très bien."
+        ],
+        "en": "I remember it very well.",
+        "note": "Se rappeler takes a direct object, replaced by le, la or les."
+      },
+      {
+        "prompt": "Nous obéissons toujours à nos parents. (à nos parents)",
+        "answer": [
+          "Nous leur obéissons toujours."
+        ],
+        "en": "We always obey them.",
+        "note": "Obéir à + people is replaced by the indirect pronoun leur."
+      },
+      {
+        "prompt": "J'aide souvent mon voisin. (mon voisin)",
+        "answer": [
+          "Je l'aide souvent."
+        ],
+        "en": "I often help him.",
+        "note": "Aider takes a direct object, so the person becomes le or la."
+      },
+      {
+        "prompt": "Elle tient beaucoup à son vieux vélo. (à son vieux vélo)",
+        "answer": [
+          "Elle y tient beaucoup."
+        ],
+        "en": "She's very attached to it.",
+        "note": "Tenir à + a thing is replaced by y."
+      },
+      {
+        "prompt": "Paris manque beaucoup à mes enfants. (à mes enfants)",
+        "answer": [
+          "Paris leur manque beaucoup."
+        ],
+        "en": "My children miss Paris a lot.",
+        "note": "With manquer à, the person who misses is an indirect object: lui or leur."
+      },
+      {
+        "prompt": "Il profite bien de son séjour. (de son séjour)",
+        "answer": [
+          "Il en profite bien."
+        ],
+        "en": "He's making the most of it.",
+        "note": "Profiter de + a thing is replaced by en."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "pleuve / ne / à / je / ce / qu'il / m'attendais / pas",
+        "options": [
+          "pleuve",
+          "ne",
+          "à",
+          "je",
+          "ce",
+          "qu'il",
+          "m'attendais",
+          "pas"
+        ],
+        "answer": [
+          "Je ne m'attendais pas à ce qu'il pleuve."
+        ],
+        "en": "I didn't expect it to rain.",
+        "note": "S'attendre à ce que is followed by the subjunctive."
+      },
+      {
+        "prompt": "manques / beaucoup / me / tu",
+        "options": [
+          "manques",
+          "beaucoup",
+          "me",
+          "tu"
+        ],
+        "answer": [
+          "Tu me manques beaucoup."
+        ],
+        "en": "I miss you a lot.",
+        "note": "The person missed is the subject of manquer; the one who misses is the pronoun."
+      },
+      {
+        "prompt": "piano / sœur / joue / sa / du",
+        "options": [
+          "piano",
+          "sœur",
+          "joue",
+          "sa",
+          "du"
+        ],
+        "answer": [
+          "Sa sœur joue du piano."
+        ],
+        "en": "His sister plays the piano.",
+        "note": "An instrument takes jouer de."
+      },
+      {
+        "prompt": "toi / crois / je / en",
+        "options": [
+          "toi",
+          "crois",
+          "je",
+          "en"
+        ],
+        "answer": [
+          "Je crois en toi."
+        ],
+        "en": "I believe in you.",
+        "note": "Faith in a person is croire en."
+      },
+      {
+        "prompt": "mère / tient / elle / de / sa",
+        "options": [
+          "mère",
+          "tient",
+          "elle",
+          "de",
+          "sa"
+        ],
+        "answer": [
+          "Elle tient de sa mère."
+        ],
+        "en": "She takes after her mother.",
+        "note": "Taking after someone is tenir de."
+      },
+      {
+        "prompt": "veniez / tiens / ce / je / vous / à / que",
+        "options": [
+          "veniez",
+          "tiens",
+          "ce",
+          "je",
+          "vous",
+          "à",
+          "que"
+        ],
+        "answer": [
+          "Je tiens à ce que vous veniez."
+        ],
+        "en": "I really want you to come.",
+        "note": "Tenir à ce que takes the subjunctive."
+      },
+      {
+        "prompt": "plus / souviens / m'en / ne / je",
+        "options": [
+          "plus",
+          "souviens",
+          "m'en",
+          "ne",
+          "je"
+        ],
+        "answer": [
+          "Je ne m'en souviens plus."
+        ],
+        "en": "I no longer remember it.",
+        "note": "Se souvenir de + thing becomes s'en souvenir, with ne before the pronouns."
+      },
+      {
+        "prompt": "de / film / pensez / qu'est-ce / ce / vous / que",
+        "options": [
+          "de",
+          "film",
+          "pensez",
+          "qu'est-ce",
+          "ce",
+          "vous",
+          "que"
+        ],
+        "answer": [
+          "Qu'est-ce que vous pensez de ce film ?"
+        ],
+        "en": "What do you think of this film?",
+        "note": "An opinion is asked with penser de."
+      },
+      {
+        "prompt": "soir / lui / je / chaque / téléphone",
+        "options": [
+          "soir",
+          "lui",
+          "je",
+          "chaque",
+          "téléphone"
+        ],
+        "answer": [
+          "Je lui téléphone chaque soir.",
+          "Chaque soir je lui téléphone."
+        ],
+        "en": "I phone him every evening.",
+        "note": "Téléphoner takes à, so the person is the indirect pronoun lui."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in the verb construction. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je me rappelle de notre première rencontre.",
+        "answer": [
+          "Je me rappelle notre première rencontre.",
+          "Je me souviens de notre première rencontre."
+        ],
+        "en": "I remember our first meeting.",
+        "note": "Se rappeler takes a direct object; only se souvenir takes de."
+      },
+      {
+        "prompt": "Je manque mes amis depuis mon départ.",
+        "answer": [
+          "Mes amis me manquent depuis mon départ."
+        ],
+        "en": "I've missed my friends since I left.",
+        "note": "With manquer à, the people missed are the subject: mes amis me manquent."
+      },
+      {
+        "prompt": "Il faut obéir le règlement.",
+        "answer": [
+          "Il faut obéir au règlement."
+        ],
+        "en": "You must obey the rules.",
+        "note": "Obéir takes à, never a direct object."
+      },
+      {
+        "prompt": "Je lui aide à faire ses devoirs.",
+        "answer": [
+          "Je l'aide à faire ses devoirs."
+        ],
+        "en": "I help him do his homework.",
+        "note": "Aider takes a direct object, so the pronoun is l', not lui."
+      },
+      {
+        "prompt": "Je l'ai téléphoné hier soir.",
+        "answer": [
+          "Je lui ai téléphoné hier soir."
+        ],
+        "en": "I phoned him last night.",
+        "note": "Téléphoner takes à, so the pronoun is lui, not l'."
+      },
+      {
+        "prompt": "Elle joue de tennis le samedi.",
+        "answer": [
+          "Elle joue au tennis le samedi."
+        ],
+        "en": "She plays tennis on Saturdays.",
+        "note": "Sports and games take jouer à; jouer de is for instruments."
+      },
+      {
+        "prompt": "Je m'attends qu'il soit en retard.",
+        "answer": [
+          "Je m'attends à ce qu'il soit en retard."
+        ],
+        "en": "I expect him to be late.",
+        "note": "Before a clause, s'attendre à needs à ce que."
+      },
+      {
+        "prompt": "Profite le beau temps !",
+        "answer": [
+          "Profite du beau temps !"
+        ],
+        "en": "Make the most of the good weather!",
+        "note": "Profiter is built with de."
+      },
+      {
+        "prompt": "Je tiens à ce que tu viens demain.",
+        "answer": [
+          "Je tiens à ce que tu viennes demain."
+        ],
+        "en": "I insist that you come tomorrow.",
+        "note": "Tenir à ce que expresses a wish, so it takes the subjunctive."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Watch the construction of each verb.",
+    "items": [
+      {
+        "prompt": "I miss you.",
+        "answer": [
+          "Tu me manques.",
+          "Vous me manquez."
+        ],
+        "note": "With manquer à, the person missed is the subject: tu me manques."
+      },
+      {
+        "prompt": "She misses Paris.",
+        "answer": [
+          "Paris lui manque."
+        ],
+        "note": "What is missed is the subject of manquer; the person who misses is lui."
+      },
+      {
+        "prompt": "What do you think of my new car?",
+        "answer": [
+          "Qu'est-ce que tu penses de ma nouvelle voiture ?",
+          "Que penses-tu de ma nouvelle voiture ?",
+          "Tu penses quoi de ma nouvelle voiture ?",
+          "Qu'est-ce que vous pensez de ma nouvelle voiture ?",
+          "Que pensez-vous de ma nouvelle voiture ?",
+          "Vous pensez quoi de ma nouvelle voiture ?"
+        ],
+        "note": "An opinion is asked with penser de."
+      },
+      {
+        "prompt": "He takes after his grandfather.",
+        "answer": [
+          "Il tient de son grand-père."
+        ],
+        "note": "Taking after a relative is tenir de."
+      },
+      {
+        "prompt": "I remember that evening.",
+        "answer": [
+          "Je me souviens de cette soirée.",
+          "Je me rappelle cette soirée.",
+          "Je me souviens de ce soir-là.",
+          "Je me rappelle ce soir-là."
+        ],
+        "note": "Se souvenir takes de; se rappeler takes a direct object."
+      },
+      {
+        "prompt": "We didn't expect him to accept.",
+        "answer": [
+          "Nous ne nous attendions pas à ce qu'il accepte.",
+          "On ne s'attendait pas à ce qu'il accepte.",
+          "Nous ne nous sommes pas attendus à ce qu'il accepte."
+        ],
+        "note": "S'attendre à ce que + subjunctive: à ce qu'il accepte."
+      },
+      {
+        "prompt": "Make sure that nobody comes in.",
+        "answer": [
+          "Veillez à ce que personne n'entre.",
+          "Veille à ce que personne n'entre.",
+          "Veillez à ce que personne ne rentre.",
+          "Veille à ce que personne ne rentre."
+        ],
+        "note": "Veiller à ce que is followed by the subjunctive."
+      },
+      {
+        "prompt": "Do you play the guitar?",
+        "answer": [
+          "Tu joues de la guitare ?",
+          "Est-ce que tu joues de la guitare ?",
+          "Joues-tu de la guitare ?",
+          "Vous jouez de la guitare ?",
+          "Est-ce que vous jouez de la guitare ?",
+          "Jouez-vous de la guitare ?"
+        ],
+        "note": "An instrument takes jouer de."
+      },
+      {
+        "prompt": "I believe you.",
+        "answer": [
+          "Je te crois.",
+          "Je vous crois."
+        ],
+        "note": "Believing what someone says is croire + direct object."
+      }
+    ]
+  }
+]

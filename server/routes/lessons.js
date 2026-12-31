@@ -8,7 +8,7 @@ export function lessonsRoutes({ pool, llm }) {
   router.get('/lessons', async (req, res) => {
     const { rows } = await pool.query(
       `select slug, title, cefr_level, unit, seen_at from lessons
-        order by cefr_level, unit nulls last, sort_order, slug`,
+        order by cefr_level, sort_order, slug`,
     );
     const progress = await lessonProgress(pool);
     res.json(rows.map((l) => {

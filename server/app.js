@@ -12,6 +12,7 @@ import { readingRoutes } from './routes/reading.js';
 import { reportRoutes } from './routes/report.js';
 import { sessionRoutes } from './routes/session.js';
 import { settingsRoutes } from './routes/settings.js';
+import { translateRoutes } from './routes/translate.js';
 
 const PUBLIC_DIR = fileURLToPath(new URL('../public/', import.meta.url));
 
@@ -25,7 +26,7 @@ export function createApp({ pool, llm, config, logError = console.error, devRout
     '/api',
     sessionRoutes(deps), settingsRoutes(deps), healthRoutes(deps), levelsRoutes(deps),
     lessonsRoutes(deps), exercisesRoutes(deps), pairsRoutes(deps), readingRoutes(deps), libraryRoutes(deps), feedbackRoutes(deps),
-    chatRoutes(deps), reportRoutes(deps),
+    chatRoutes(deps), reportRoutes(deps), translateRoutes(deps),
   );
   if (devRoutes) app.use('/api', devLevelRoutes(deps));
   app.use('/api', (req, res) => res.status(404).json({ error: 'not found' }));

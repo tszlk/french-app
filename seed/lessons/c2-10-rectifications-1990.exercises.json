@@ -1,0 +1,419 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence. Where the traditional and the 1990 spellings differ, either is accepted.",
+    "items": [
+      {
+        "prompt": "Ce manteau d'hiver ___ vraiment trop cher. (coûter, present)",
+        "answer": ["coute", "coûte"],
+        "en": "This winter coat really costs too much.",
+        "note": "Since 1990 the circumflex on u may be dropped, so both spellings are correct."
+      },
+      {
+        "prompt": "Il ___ que le train aura du retard ce soir. (paraître, present)",
+        "answer": ["parait", "paraît"],
+        "en": "It seems the train will be late tonight.",
+        "note": "Since 1990 the circumflex on i may be dropped, so both spellings are correct."
+      },
+      {
+        "prompt": "Elle ___ tous les sentiers de la forêt. (connaître, present)",
+        "answer": ["connait", "connaît"],
+        "en": "She knows every path in the forest.",
+        "note": "Since 1990 the circumflex on i may be dropped, even before t."
+      },
+      {
+        "prompt": "Le prix de l'énergie ne cesse de ___. (croître, infinitive)",
+        "answer": ["croitre", "croître"],
+        "en": "The price of energy keeps rising.",
+        "note": "The infinitive cannot be confused with croire, so the 1990 rules allow it without a circumflex."
+      },
+      {
+        "prompt": "Ce melon n'est pas encore ___. (ripe, masculine singular)",
+        "answer": ["mûr"],
+        "en": "This melon isn't ripe yet.",
+        "note": "The masculine singular adjective keeps its circumflex to stay distinct from the noun for a wall."
+      },
+      {
+        "prompt": "Es-tu bien ___ de vouloir démissionner ? (certain, masculine singular)",
+        "answer": ["sûr"],
+        "en": "Are you quite sure you want to resign?",
+        "note": "The masculine singular adjective keeps its circumflex to stay distinct from the preposition on."
+      },
+      {
+        "prompt": "Le respect ___ aux anciens se perd. (devoir, past participle)",
+        "answer": ["dû"],
+        "en": "The respect owed to elders is being lost.",
+        "note": "The masculine singular past participle of devoir keeps its circumflex to stay distinct from the article."
+      },
+      {
+        "prompt": "Pendant le ramadan, le ___ dure du lever au coucher du soleil. (fasting, noun)",
+        "answer": ["jeûne"],
+        "en": "During Ramadan, the fast lasts from sunrise to sunset.",
+        "note": "This noun keeps its circumflex to stay distinct from the adjective meaning young."
+      },
+      {
+        "prompt": "Nous ___ stupéfaits par la nouvelle. (être, passé simple)",
+        "answer": ["fûmes"],
+        "en": "We were stunned by the news.",
+        "note": "The circumflex in passé simple endings with nous and vous is kept in both spellings."
+      },
+      {
+        "prompt": "Il fallait qu'il ___ prêt avant l'aube. (être, imparfait du subjonctif)",
+        "answer": ["fût"],
+        "en": "He had to be ready before dawn.",
+        "note": "The circumflex of the imperfect subjunctive is kept in both spellings."
+      },
+      {
+        "prompt": "L'eau de pluie ___ sur les vitres. (ruisseler, present)",
+        "answer": ["ruissèle", "ruisselle"],
+        "en": "Rainwater streams down the windows.",
+        "note": "Since 1990 verbs in -eler may take è and a single l, like peler."
+      },
+      {
+        "prompt": "La pharmacienne ___ chaque flacon avec soin. (étiqueter, present)",
+        "answer": ["étiquète", "étiquette"],
+        "en": "The pharmacist labels each bottle carefully.",
+        "note": "Since 1990 verbs in -eter may take è and a single t, like acheter."
+      },
+      {
+        "prompt": "Elle ___ son abonnement au théâtre chaque année. (renouveler, present)",
+        "answer": ["renouvèle", "renouvelle"],
+        "en": "She renews her theatre subscription every year.",
+        "note": "Since 1990 verbs in -eler may take è and a single l, like peler."
+      },
+      {
+        "prompt": "Je te ___ dès que j'aurai des nouvelles. (rappeler, present)",
+        "answer": ["rappelle"],
+        "en": "I'll call you back as soon as I have news.",
+        "note": "Appeler, jeter and their compounds keep the double consonant in both spellings."
+      },
+      {
+        "prompt": "Il ___ ses vieux journaux au recyclage. (jeter, present)",
+        "answer": ["jette"],
+        "en": "He throws his old newspapers in the recycling.",
+        "note": "Jeter and its compounds keep the double consonant in both spellings."
+      },
+      {
+        "prompt": "Je vous ___ ma place avec plaisir. (céder, futur simple)",
+        "answer": ["cèderai", "céderai"],
+        "en": "I'll gladly give you my seat.",
+        "note": "Since 1990 the future of verbs like céder may be written with è, matching the sound."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the 1990 (reformed) spelling.",
+    "items": [
+      {
+        "prompt": "Le ___ d'école surveille la cour. (1990 spelling)",
+        "options": ["maître", "maitre"],
+        "answer": ["maitre"],
+        "en": "The schoolteacher watches over the playground.",
+        "note": "The 1990 rules drop the circumflex on i."
+      },
+      {
+        "prompt": "Nous avons ___ très tard hier soir. (dîner, 1990 spelling)",
+        "options": ["dîné", "diné"],
+        "answer": ["diné"],
+        "en": "We had dinner very late last night.",
+        "note": "The 1990 rules drop the circumflex on i, in the verb and the noun."
+      },
+      {
+        "prompt": "On part en Normandie le ___ prochain. (1990 spelling)",
+        "options": ["week-end", "weekend"],
+        "answer": ["weekend"],
+        "en": "We're off to Normandy next weekend.",
+        "note": "The 1990 rules weld many common compounds into a single word."
+      },
+      {
+        "prompt": "J'ai oublié mon ___ dans le taxi. (1990 spelling)",
+        "options": ["porte-monnaie", "portemonnaie"],
+        "answer": ["portemonnaie"],
+        "en": "I left my purse in the taxi.",
+        "note": "The 1990 rules weld many verb + noun compounds into a single word."
+      },
+      {
+        "prompt": "Il coupe un ___ en pleurant. (1990 spelling)",
+        "options": ["oignon", "ognon"],
+        "answer": ["ognon"],
+        "en": "He cuts an onion, crying.",
+        "note": "The 1990 rules remove the silent letter that does not match the pronunciation."
+      },
+      {
+        "prompt": "Un ___ blanc flotte sur l'étang. (water lily, 1990 spelling)",
+        "options": ["nénuphar", "nénufar"],
+        "answer": ["nénufar"],
+        "en": "A white water lily floats on the pond.",
+        "note": "The 1990 rules restore the older spelling with f."
+      },
+      {
+        "prompt": "Nous passons nos ___ au jardin. (afternoons, 1990 spelling)",
+        "options": ["après-midi", "après-midis"],
+        "answer": ["après-midis"],
+        "en": "We spend our afternoons in the garden.",
+        "note": "Since 1990 a preposition + noun compound takes an s on its second part in the plural."
+      },
+      {
+        "prompt": "Ce concert sera l'___ de l'année. (event, 1990 spelling)",
+        "options": ["événement", "évènement"],
+        "answer": ["évènement"],
+        "en": "This concert will be the event of the year.",
+        "note": "The 1990 rules write è where the vowel sounds like è."
+      },
+      {
+        "prompt": "Sa réponse est restée ___. (ambiguous, feminine, 1990 spelling)",
+        "options": ["ambiguë", "ambigüe"],
+        "answer": ["ambigüe"],
+        "en": "Her answer remained ambiguous.",
+        "note": "The 1990 rules put the tréma on the vowel that is actually pronounced."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 2,
+    "instruction": "These forms resist the reform or follow one of its special rules. Choose the spelling that is correct under the 1990 rules.",
+    "items": [
+      {
+        "prompt": "Nous ___ les premiers à arriver au sommet. (être, passé simple, 1990 spelling)",
+        "options": ["fumes", "fûmes"],
+        "answer": ["fûmes"],
+        "en": "We were the first to reach the summit.",
+        "note": "Passé simple endings keep their circumflex, so the reform does not touch them."
+      },
+      {
+        "prompt": "Ce camembert est parfaitement ___. (ripe, 1990 spelling)",
+        "options": ["mur", "mûr"],
+        "answer": ["mûr"],
+        "en": "This camembert is perfectly ripe.",
+        "note": "The masculine singular adjective keeps its circumflex to stay distinct from a wall."
+      },
+      {
+        "prompt": "Le montant ___ sera prélevé demain. (owed, 1990 spelling)",
+        "options": ["du", "dû"],
+        "answer": ["dû"],
+        "en": "The amount owed will be debited tomorrow.",
+        "note": "The masculine singular participle of devoir keeps its circumflex to stay distinct from the article."
+      },
+      {
+        "prompt": "Mes parents m'___ tous les dimanches. (appeler, present, 1990 spelling)",
+        "options": ["appellent", "appèlent"],
+        "answer": ["appellent"],
+        "en": "My parents call me every Sunday.",
+        "note": "Appeler and its compounds are the exception to the -eler rule and keep ll."
+      },
+      {
+        "prompt": "Tu ___ toujours tes clés n'importe où ! (jeter, present, 1990 spelling)",
+        "options": ["jettes", "jètes"],
+        "answer": ["jettes"],
+        "en": "You always throw your keys down anywhere!",
+        "note": "Jeter and its compounds are the exception to the -eter rule and keep tt."
+      },
+      {
+        "prompt": "Le menuisier ___ ses outils chaque soir. (épousseter, present, 1990 spelling)",
+        "options": ["époussette", "époussète"],
+        "answer": ["époussète"],
+        "en": "The carpenter dusts his tools every evening.",
+        "note": "Under the 1990 rules, verbs in -eter other than jeter take è and a single t."
+      },
+      {
+        "prompt": "La chapelle possède deux ___ anciens. (prie-Dieu, plural, 1990 spelling)",
+        "options": ["prie-Dieu", "prie-Dieus"],
+        "answer": ["prie-Dieu"],
+        "en": "The chapel has two old prayer stools.",
+        "note": "A compound whose second part has a capital or an article stays invariable."
+      },
+      {
+        "prompt": "Elle s'est ___ tomber dans le fauteuil. (laisser, past participle, 1990 rule)",
+        "options": ["laissé", "laissée"],
+        "answer": ["laissé"],
+        "en": "She let herself drop into the armchair.",
+        "note": "Under the 1990 rules, laissé followed by an infinitive never agrees."
+      },
+      {
+        "prompt": "Le maire a pris un arrêté ___. (regulatory, 1990 spelling)",
+        "options": ["réglementaire", "règlementaire"],
+        "answer": ["règlementaire"],
+        "en": "The mayor issued a regulatory order.",
+        "note": "The 1990 rules write è where the vowel sounds like è, as in règle."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence in the 1990 spelling.",
+    "items": [
+      {
+        "prompt": "Mon grand-père connaît un raccourci.",
+        "answer": ["Mon grand-père connait un raccourci."],
+        "en": "My grandfather knows a shortcut.",
+        "note": "The 1990 rules drop the circumflex on i."
+      },
+      {
+        "prompt": "Ce billet coûte vingt et un euros.",
+        "answer": ["Ce billet coute vingt-et-un euros."],
+        "en": "This ticket costs twenty-one euros.",
+        "note": "The circumflex on u goes, and every part of a compound number is joined by a hyphen."
+      },
+      {
+        "prompt": "La chaîne de montagnes paraît immense.",
+        "answer": ["La chaine de montagnes parait immense."],
+        "en": "The mountain range looks huge.",
+        "note": "The 1990 rules drop the circumflex on i wherever it does not distinguish two words."
+      },
+      {
+        "prompt": "Le torrent ruisselle sous le vieux pont.",
+        "answer": ["Le torrent ruissèle sous le vieux pont."],
+        "en": "The mountain stream flows under the old bridge.",
+        "note": "Verbs in -eler other than appeler take è and a single l in the 1990 spelling."
+      },
+      {
+        "prompt": "Pour le dessert, j'ai pris un mille-feuille.",
+        "answer": ["Pour le dessert, j'ai pris un millefeuille."],
+        "en": "For dessert, I had a millefeuille.",
+        "note": "The 1990 rules weld many common compounds into a single word."
+      },
+      {
+        "prompt": "Après la sécheresse, la récolte est abîmée.",
+        "answer": ["Après la sècheresse, la récolte est abimée."],
+        "en": "After the drought, the harvest is damaged.",
+        "note": "The 1990 rules write è where it is heard and drop the circumflex on i."
+      },
+      {
+        "prompt": "L'infirmière se sert d'un compte-gouttes.",
+        "answer": ["L'infirmière se sert d'un compte-goutte."],
+        "en": "The nurse uses a dropper.",
+        "note": "Since 1990 a verb + noun compound takes no s in the singular."
+      },
+      {
+        "prompt": "Cette maison a deux cent trois ans.",
+        "answer": ["Cette maison a deux-cent-trois ans."],
+        "en": "This house is two hundred and three years old.",
+        "note": "In the 1990 spelling every part of a compound number is joined by a hyphen, even above one hundred."
+      },
+      {
+        "prompt": "Épuisée, elle s'est laissée tomber sur le canapé.",
+        "answer": ["Épuisée, elle s'est laissé tomber sur le canapé."],
+        "en": "Exhausted, she let herself drop onto the sofa.",
+        "note": "Under the 1990 rules, laissé followed by an infinitive never agrees."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one spelling that is wrong in both the traditional and the 1990 systems. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Nous fumes très heureux de vous revoir.",
+        "answer": ["Nous fûmes très heureux de vous revoir."],
+        "en": "We were very happy to see you again.",
+        "note": "Passé simple endings keep their circumflex in both spellings."
+      },
+      {
+        "prompt": "Il faut que tu m'appèles avant midi.",
+        "answer": ["Il faut que tu m'appelles avant midi."],
+        "en": "You must call me before noon.",
+        "note": "Appeler keeps the double consonant in both spellings."
+      },
+      {
+        "prompt": "Je ne suis pas sur qu'il vienne ce soir.",
+        "answer": ["Je ne suis pas sûr qu'il vienne ce soir."],
+        "en": "I'm not sure he'll come tonight.",
+        "note": "The masculine singular adjective keeps its circumflex to stay distinct from the preposition."
+      },
+      {
+        "prompt": "Il jète toujours ses tickets par terre.",
+        "answer": ["Il jette toujours ses tickets par terre."],
+        "en": "He always throws his tickets on the ground.",
+        "note": "Jeter keeps the double consonant in both spellings."
+      },
+      {
+        "prompt": "Elle a du partir plus tôt à cause de la grève.",
+        "answer": ["Elle a dû partir plus tôt à cause de la grève."],
+        "en": "She had to leave earlier because of the strike.",
+        "note": "The masculine singular participle of devoir keeps its circumflex in both spellings."
+      },
+      {
+        "prompt": "La direction rejète toutes nos propositions.",
+        "answer": ["La direction rejette toutes nos propositions."],
+        "en": "The management rejects all our proposals.",
+        "note": "The compounds of jeter keep the double consonant in both spellings."
+      },
+      {
+        "prompt": "Le jeune du ramadan commence demain.",
+        "answer": ["Le jeûne du ramadan commence demain."],
+        "en": "The Ramadan fast begins tomorrow.",
+        "note": "The noun for fasting keeps its circumflex in both spellings to stay distinct from young."
+      },
+      {
+        "prompt": "Il fallait qu'elle fut présente à la signature.",
+        "answer": ["Il fallait qu'elle fût présente à la signature."],
+        "en": "She had to be present at the signing.",
+        "note": "The imperfect subjunctive keeps its circumflex in both spellings, unlike the passé simple."
+      },
+      {
+        "prompt": "Le bureau de poste vend des pèse-lettre.",
+        "answer": ["Le bureau de poste vend des pèse-lettres."],
+        "en": "The post office sells letter scales.",
+        "note": "In the plural a verb + noun compound takes an s on its second part in both spellings."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Either the traditional or the 1990 spelling is accepted.",
+    "items": [
+      {
+        "prompt": "My neighbour knows the mayor well.",
+        "answer": ["Mon voisin connait bien le maire.", "Mon voisin connaît bien le maire.", "Ma voisine connait bien le maire.", "Ma voisine connaît bien le maire."],
+        "note": "The circumflex on i may be dropped since 1990, so both spellings are accepted."
+      },
+      {
+        "prompt": "We spent three afternoons at the museum.",
+        "answer": ["Nous avons passé trois après-midis au musée.", "Nous avons passé trois après-midi au musée.", "On a passé trois après-midis au musée.", "On a passé trois après-midi au musée."],
+        "note": "The traditional plural is invariable; the 1990 plural adds an s."
+      },
+      {
+        "prompt": "I've lost my purse.",
+        "answer": ["J'ai perdu mon portemonnaie.", "J'ai perdu mon porte-monnaie."],
+        "note": "The 1990 rules weld this compound; the hyphenated form remains correct."
+      },
+      {
+        "prompt": "The water streams down the walls.",
+        "answer": ["L'eau ruissèle sur les murs.", "L'eau ruisselle sur les murs.", "L'eau ruissèle le long des murs.", "L'eau ruisselle le long des murs."],
+        "note": "Ruisseler may take è and a single l since 1990, or keep ll."
+      },
+      {
+        "prompt": "Have a good weekend!",
+        "answer": ["Bon weekend !", "Bon week-end !", "Passe un bon weekend !", "Passe un bon week-end !", "Passez un bon weekend !", "Passez un bon week-end !", "Je te souhaite un bon weekend !", "Je te souhaite un bon week-end !", "Je vous souhaite un bon weekend !", "Je vous souhaite un bon week-end !"],
+        "note": "The 1990 rules weld this compound; the hyphenated form remains correct."
+      },
+      {
+        "prompt": "I will give up my seat to her.",
+        "answer": ["Je lui cèderai ma place.", "Je lui céderai ma place."],
+        "note": "The future of céder may be written with è since 1990, matching the sound."
+      },
+      {
+        "prompt": "It's an important event.",
+        "answer": ["C'est un évènement important.", "C'est un événement important."],
+        "note": "The 1990 spelling writes è where it is heard; the traditional é remains correct."
+      },
+      {
+        "prompt": "I'll call you tomorrow.",
+        "answer": ["Je t'appellerai demain.", "Je vous appellerai demain.", "Je t'appelle demain.", "Je vous appelle demain.", "Je vais t'appeler demain.", "Je vais vous appeler demain."],
+        "note": "Appeler keeps its double l before a silent e in both spellings."
+      },
+      {
+        "prompt": "She let herself fall onto the bed.",
+        "answer": ["Elle s'est laissé tomber sur le lit.", "Elle s'est laissée tomber sur le lit."],
+        "note": "Traditionally laissée agrees because she is the one falling; since 1990 laissé + infinitive may stay invariable."
+      }
+    ]
+  }
+]

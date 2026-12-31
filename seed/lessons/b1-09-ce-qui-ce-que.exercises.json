@@ -1,0 +1,621 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with ce qui, ce que (ce qu') or ce dont.",
+    "items": [
+      {
+        "prompt": "Je ne comprends pas ___ tu dis.",
+        "answer": [
+          "ce que"
+        ],
+        "en": "I don't understand what you're saying.",
+        "note": "A subject + verb follows, so the pronoun is a direct object: ce que."
+      },
+      {
+        "prompt": "___ m'intéresse, c'est la musique.",
+        "answer": [
+          "ce qui"
+        ],
+        "en": "What interests me is music.",
+        "note": "A verb follows directly, so the pronoun is the subject: ce qui."
+      },
+      {
+        "prompt": "Dis-moi ___ tu as besoin pour le voyage.",
+        "answer": [
+          "ce dont"
+        ],
+        "en": "Tell me what you need for the trip.",
+        "note": "Avoir besoin de takes ce dont."
+      },
+      {
+        "prompt": "Je ne sais pas ___ se passe dans la rue.",
+        "answer": [
+          "ce qui"
+        ],
+        "en": "I don't know what's happening in the street.",
+        "note": "A verb follows directly, so the pronoun is the subject: ce qui."
+      },
+      {
+        "prompt": "___ il veut, c'est dormir.",
+        "answer": [
+          "ce qu'"
+        ],
+        "en": "What he wants is to sleep.",
+        "note": "A subject + verb follows, so use ce que, which becomes ce qu' before a vowel."
+      },
+      {
+        "prompt": "C'est exactement ___ je pensais.",
+        "answer": [
+          "ce que"
+        ],
+        "en": "That's exactly what I was thinking.",
+        "note": "A subject + verb follows, so use ce que."
+      },
+      {
+        "prompt": "Tout ___ brille n'est pas or.",
+        "answer": [
+          "ce qui"
+        ],
+        "en": "All that glitters is not gold.",
+        "note": "A verb follows directly, so use tout ce qui."
+      },
+      {
+        "prompt": "Raconte-moi tout ___ tu as vu.",
+        "answer": [
+          "ce que"
+        ],
+        "en": "Tell me everything you saw.",
+        "note": "A subject + verb follows, so use tout ce que."
+      },
+      {
+        "prompt": "___ j'ai peur, c'est de rater mon train.",
+        "answer": [
+          "ce dont"
+        ],
+        "en": "What I'm afraid of is missing my train.",
+        "note": "Avoir peur de takes ce dont."
+      },
+      {
+        "prompt": "Fais ___ tu veux, ça m'est égal.",
+        "answer": [
+          "ce que"
+        ],
+        "en": "Do what you want, I don't mind.",
+        "note": "A subject + verb follows, so use ce que."
+      },
+      {
+        "prompt": "Je me demande ___ elle pense de moi.",
+        "answer": [
+          "ce qu'"
+        ],
+        "en": "I wonder what she thinks of me.",
+        "note": "An indirect question about an object takes ce que, or ce qu' before a vowel."
+      },
+      {
+        "prompt": "Voilà ___ me fait peur.",
+        "answer": [
+          "ce qui"
+        ],
+        "en": "That's what scares me.",
+        "note": "A verb follows directly, so use ce qui."
+      },
+      {
+        "prompt": "On a tout ___ il faut pour le pique-nique.",
+        "answer": [
+          "ce qu'"
+        ],
+        "en": "We've got everything we need for the picnic.",
+        "note": "Il faut has a subject (il), so use ce que, or ce qu' before a vowel."
+      },
+      {
+        "prompt": "___ je me souviens, c'est son sourire.",
+        "answer": [
+          "ce dont"
+        ],
+        "en": "What I remember is her smile.",
+        "note": "Se souvenir de takes ce dont."
+      },
+      {
+        "prompt": "Il ne sait pas ___ lui arrive.",
+        "answer": [
+          "ce qui"
+        ],
+        "en": "He doesn't know what's happening to him.",
+        "note": "A pronoun + verb follows (lui arrive) with no subject, so use ce qui."
+      },
+      {
+        "prompt": "Explique-moi ___ ne va pas.",
+        "answer": [
+          "ce qui"
+        ],
+        "en": "Explain to me what's wrong.",
+        "note": "Ne va pas has no subject of its own, so use ce qui."
+      },
+      {
+        "prompt": "C'est ___ tout le monde parle en ce moment.",
+        "answer": [
+          "ce dont"
+        ],
+        "en": "It's what everyone is talking about at the moment.",
+        "note": "Parler de takes ce dont."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word or words.",
+    "items": [
+      {
+        "prompt": "Je ne sais pas ___ tu veux pour ton anniversaire.",
+        "options": [
+          "qu'est-ce que",
+          "ce que"
+        ],
+        "answer": [
+          "ce que"
+        ],
+        "en": "I don't know what you want for your birthday.",
+        "note": "An indirect question uses ce que, not qu'est-ce que."
+      },
+      {
+        "prompt": "___ tu veux manger ce soir ?",
+        "options": [
+          "Qu'est-ce que",
+          "Ce que"
+        ],
+        "answer": [
+          "Qu'est-ce que"
+        ],
+        "en": "What do you want to eat tonight?",
+        "note": "A direct question uses qu'est-ce que."
+      },
+      {
+        "prompt": "Dis-moi ___ se passe chez toi.",
+        "options": [
+          "ce qui",
+          "ce que",
+          "qu'est-ce qui"
+        ],
+        "answer": [
+          "ce qui"
+        ],
+        "en": "Tell me what's going on at your place.",
+        "note": "An indirect question about the subject uses ce qui."
+      },
+      {
+        "prompt": "___ se passe ici ?",
+        "options": [
+          "Qu'est-ce qui",
+          "Ce qui",
+          "Qu'est-ce que"
+        ],
+        "answer": [
+          "Qu'est-ce qui"
+        ],
+        "en": "What's going on here?",
+        "note": "A direct question about the subject uses qu'est-ce qui."
+      },
+      {
+        "prompt": "Prends ___ tu as besoin.",
+        "options": [
+          "ce que",
+          "ce dont",
+          "ce qui"
+        ],
+        "answer": [
+          "ce dont"
+        ],
+        "en": "Take what you need.",
+        "note": "Avoir besoin de takes ce dont."
+      },
+      {
+        "prompt": "Tout ___ il dit est faux.",
+        "options": [
+          "ce qui",
+          "ce qu'",
+          "ce dont"
+        ],
+        "answer": [
+          "ce qu'"
+        ],
+        "en": "Everything he says is wrong.",
+        "note": "A subject + verb follows, so use ce que, or ce qu' before a vowel."
+      },
+      {
+        "prompt": "Je ne sais pas ___ il fait ce week-end.",
+        "options": [
+          "ce qu'",
+          "ce qui",
+          "qu'est-ce qu'"
+        ],
+        "answer": [
+          "ce qu'"
+        ],
+        "en": "I don't know what he's doing this weekend.",
+        "note": "An indirect question about an object uses ce que, or ce qu' before a vowel."
+      },
+      {
+        "prompt": "Tout ___ est dans ce placard est à moi.",
+        "options": [
+          "ce qui",
+          "ce que",
+          "ce dont"
+        ],
+        "answer": [
+          "ce qui"
+        ],
+        "en": "Everything in this cupboard is mine.",
+        "note": "A verb follows directly, so use tout ce qui."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Turn each direct question into an indirect one, starting with the words in brackets.",
+    "items": [
+      {
+        "prompt": "Qu'est-ce que tu veux comme cadeau ? (Je ne sais pas…)",
+        "answer": [
+          "Je ne sais pas ce que tu veux comme cadeau."
+        ],
+        "en": "I don't know what you'd like as a present.",
+        "note": "Qu'est-ce que becomes ce que in an indirect question."
+      },
+      {
+        "prompt": "Qu'est-ce qui se passe dehors ? (Dis-moi…)",
+        "answer": [
+          "Dis-moi ce qui se passe dehors."
+        ],
+        "en": "Tell me what's happening outside.",
+        "note": "Qu'est-ce qui becomes ce qui in an indirect question."
+      },
+      {
+        "prompt": "Qu'est-ce qu'il fait dans sa chambre ? (Je me demande…)",
+        "answer": [
+          "Je me demande ce qu'il fait dans sa chambre."
+        ],
+        "en": "I wonder what he's doing in his room.",
+        "note": "Qu'est-ce que becomes ce que, or ce qu' before a vowel."
+      },
+      {
+        "prompt": "Qu'est-ce qui ne va pas avec ta voiture ? (Explique-moi…)",
+        "answer": [
+          "Explique-moi ce qui ne va pas avec ta voiture."
+        ],
+        "en": "Explain to me what's wrong with your car.",
+        "note": "Qu'est-ce qui becomes ce qui in an indirect question."
+      },
+      {
+        "prompt": "Qu'est-ce que vous cherchez dans ce magasin ? (Je voudrais savoir…)",
+        "answer": [
+          "Je voudrais savoir ce que vous cherchez dans ce magasin."
+        ],
+        "en": "I'd like to know what you're looking for in this shop.",
+        "note": "Qu'est-ce que becomes ce que in an indirect question."
+      },
+      {
+        "prompt": "De quoi as-tu besoin pour demain ? (Dis-moi…)",
+        "answer": [
+          "Dis-moi ce dont tu as besoin pour demain."
+        ],
+        "en": "Tell me what you need for tomorrow.",
+        "note": "De quoi with a de-expression becomes ce dont."
+      },
+      {
+        "prompt": "Que penses-tu de ce restaurant ? (Je me demande…)",
+        "answer": [
+          "Je me demande ce que tu penses de ce restaurant."
+        ],
+        "en": "I wonder what you think of this restaurant.",
+        "note": "Que in a direct question becomes ce que, and the word order goes back to subject + verb."
+      },
+      {
+        "prompt": "Qu'est-ce qui t'intéresse à l'école ? (Je ne sais pas…)",
+        "answer": [
+          "Je ne sais pas ce qui t'intéresse à l'école."
+        ],
+        "en": "I don't know what interests you at school.",
+        "note": "Qu'est-ce qui becomes ce qui in an indirect question."
+      },
+      {
+        "prompt": "Qu'est-ce qu'elles ont acheté au marché ? (On ne sait pas…)",
+        "answer": [
+          "On ne sait pas ce qu'elles ont acheté au marché."
+        ],
+        "en": "We don't know what they bought at the market.",
+        "note": "Qu'est-ce que becomes ce que, or ce qu' before a vowel."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a sentence.",
+    "items": [
+      {
+        "prompt": "qu'il / pas / je / dit / ne / comprends / ce",
+        "options": [
+          "qu'il",
+          "pas",
+          "je",
+          "dit",
+          "ne",
+          "comprends",
+          "ce"
+        ],
+        "answer": [
+          "Je ne comprends pas ce qu'il dit."
+        ],
+        "en": "I don't understand what he's saying.",
+        "note": "Ce que (ce qu') is followed by a subject + verb."
+      },
+      {
+        "prompt": "c'est / m'intéresse, / ce / l'histoire / qui",
+        "options": [
+          "c'est",
+          "m'intéresse,",
+          "ce",
+          "l'histoire",
+          "qui"
+        ],
+        "answer": [
+          "Ce qui m'intéresse, c'est l'histoire."
+        ],
+        "en": "What interests me is history.",
+        "note": "Ce qui ... , c'est puts the idea first for emphasis."
+      },
+      {
+        "prompt": "dont / Dis-moi / besoin / ce / tu / as",
+        "options": [
+          "dont",
+          "Dis-moi",
+          "besoin",
+          "ce",
+          "tu",
+          "as"
+        ],
+        "answer": [
+          "Dis-moi ce dont tu as besoin."
+        ],
+        "en": "Tell me what you need.",
+        "note": "Avoir besoin de takes ce dont."
+      },
+      {
+        "prompt": "ce / tout / je / que / veux, / c'est / dormir",
+        "options": [
+          "ce",
+          "tout",
+          "je",
+          "que",
+          "veux,",
+          "c'est",
+          "dormir"
+        ],
+        "answer": [
+          "Tout ce que je veux, c'est dormir."
+        ],
+        "en": "All I want is to sleep.",
+        "note": "Tout ce que means everything that, all that."
+      },
+      {
+        "prompt": "se / ce / passe / sais / qui / tu",
+        "options": [
+          "se",
+          "ce",
+          "passe",
+          "sais",
+          "qui",
+          "tu"
+        ],
+        "answer": [
+          "Tu sais ce qui se passe ?"
+        ],
+        "en": "Do you know what's happening?",
+        "note": "An indirect question about the subject uses ce qui."
+      },
+      {
+        "prompt": "souviens / me / dont / je / c'est / ce",
+        "options": [
+          "souviens",
+          "me",
+          "dont",
+          "je",
+          "c'est",
+          "ce"
+        ],
+        "answer": [
+          "C'est ce dont je me souviens."
+        ],
+        "en": "That's what I remember.",
+        "note": "Se souvenir de takes ce dont."
+      },
+      {
+        "prompt": "qui / tout / ce / brille / pas / n'est / or",
+        "options": [
+          "qui",
+          "tout",
+          "ce",
+          "brille",
+          "pas",
+          "n'est",
+          "or"
+        ],
+        "answer": [
+          "Tout ce qui brille n'est pas or."
+        ],
+        "en": "All that glitters is not gold.",
+        "note": "Tout ce qui is followed directly by a verb."
+      },
+      {
+        "prompt": "ce / Faites / que / vous / voulez",
+        "options": [
+          "ce",
+          "Faites",
+          "que",
+          "vous",
+          "voulez"
+        ],
+        "answer": [
+          "Faites ce que vous voulez."
+        ],
+        "en": "Do what you want.",
+        "note": "Ce que is followed by a subject + verb."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je ne sais pas qu'est-ce qu'il veut faire.",
+        "answer": [
+          "Je ne sais pas ce qu'il veut faire."
+        ],
+        "en": "I don't know what he wants to do.",
+        "note": "An indirect question uses ce que, not qu'est-ce que."
+      },
+      {
+        "prompt": "Dis-moi ce que se passe.",
+        "answer": [
+          "Dis-moi ce qui se passe."
+        ],
+        "en": "Tell me what's happening.",
+        "note": "When a verb follows directly, use ce qui."
+      },
+      {
+        "prompt": "Ce que m'intéresse, c'est le cinéma.",
+        "answer": [
+          "Ce qui m'intéresse, c'est le cinéma."
+        ],
+        "en": "What interests me is cinema.",
+        "note": "When a verb follows directly, use ce qui."
+      },
+      {
+        "prompt": "Explique-moi qu'est-ce qui ne va pas.",
+        "answer": [
+          "Explique-moi ce qui ne va pas."
+        ],
+        "en": "Explain to me what's wrong.",
+        "note": "An indirect question uses ce qui, not qu'est-ce qui."
+      },
+      {
+        "prompt": "C'est ce que j'ai besoin.",
+        "answer": [
+          "C'est ce dont j'ai besoin."
+        ],
+        "en": "That's what I need.",
+        "note": "Avoir besoin de takes ce dont."
+      },
+      {
+        "prompt": "Tout ce qui tu dis est vrai.",
+        "answer": [
+          "Tout ce que tu dis est vrai."
+        ],
+        "en": "Everything you say is true.",
+        "note": "When a subject + verb follows, use ce que."
+      },
+      {
+        "prompt": "Je me demande qu'est-ce qu'elle pense.",
+        "answer": [
+          "Je me demande ce qu'elle pense."
+        ],
+        "en": "I wonder what she thinks.",
+        "note": "An indirect question uses ce que, not qu'est-ce que."
+      },
+      {
+        "prompt": "Ce dont je veux, c'est partir.",
+        "answer": [
+          "Ce que je veux, c'est partir."
+        ],
+        "en": "What I want is to leave.",
+        "note": "Vouloir takes a direct object, so use ce que."
+      },
+      {
+        "prompt": "Raconte-moi ce que t'est arrivé.",
+        "answer": [
+          "Raconte-moi ce qui t'est arrivé."
+        ],
+        "en": "Tell me what happened to you.",
+        "note": "Arriver has no subject of its own here, so use ce qui."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French.",
+    "items": [
+      {
+        "prompt": "I don't know what you want.",
+        "answer": [
+          "Je ne sais pas ce que tu veux.",
+          "Je ne sais pas ce que vous voulez."
+        ],
+        "note": "An indirect question about an object uses ce que."
+      },
+      {
+        "prompt": "What interests me is history.",
+        "answer": [
+          "Ce qui m'intéresse, c'est l'histoire.",
+          "Ce qui m'intéresse c'est l'histoire."
+        ],
+        "note": "Ce qui is the subject of the verb that follows."
+      },
+      {
+        "prompt": "Tell me what you need.",
+        "answer": [
+          "Dis-moi ce dont tu as besoin.",
+          "Dites-moi ce dont vous avez besoin."
+        ],
+        "note": "Avoir besoin de takes ce dont."
+      },
+      {
+        "prompt": "Everything he says is true.",
+        "answer": [
+          "Tout ce qu'il dit est vrai."
+        ],
+        "note": "Tout ce que means everything that; que becomes qu' before a vowel."
+      },
+      {
+        "prompt": "Do you know what's happening?",
+        "answer": [
+          "Tu sais ce qui se passe ?",
+          "Est-ce que tu sais ce qui se passe ?",
+          "Sais-tu ce qui se passe ?",
+          "Vous savez ce qui se passe ?",
+          "Est-ce que vous savez ce qui se passe ?",
+          "Savez-vous ce qui se passe ?"
+        ],
+        "note": "An indirect question about the subject uses ce qui."
+      },
+      {
+        "prompt": "What I'm afraid of is the exam.",
+        "answer": [
+          "Ce dont j'ai peur, c'est l'examen.",
+          "Ce dont j'ai peur c'est l'examen."
+        ],
+        "note": "Avoir peur de takes ce dont."
+      },
+      {
+        "prompt": "Do what you want.",
+        "answer": [
+          "Fais ce que tu veux.",
+          "Faites ce que vous voulez."
+        ],
+        "note": "Ce que is followed by a subject + verb."
+      },
+      {
+        "prompt": "I wonder what she thinks.",
+        "answer": [
+          "Je me demande ce qu'elle pense."
+        ],
+        "note": "An indirect question about an object uses ce que, or ce qu' before a vowel."
+      }
+    ]
+  }
+]

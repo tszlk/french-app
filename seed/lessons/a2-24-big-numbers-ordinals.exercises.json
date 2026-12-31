@@ -1,0 +1,613 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Write the number in words.",
+    "items": [
+      {
+        "prompt": "Ce manteau coûte ___ euros. (200)",
+        "answer": [
+          "deux cents",
+          "deux-cents"
+        ],
+        "en": "This coat costs 200 euros.",
+        "note": "Cent takes an s when it is multiplied and nothing follows it."
+      },
+      {
+        "prompt": "Il y a ___ pages dans ce livre. (350)",
+        "answer": [
+          "trois cent cinquante",
+          "trois-cent-cinquante"
+        ],
+        "en": "There are 350 pages in this book.",
+        "note": "Cent loses its s when another number follows it."
+      },
+      {
+        "prompt": "Mon grand-père a ___ ans aujourd'hui ! (101)",
+        "answer": [
+          "cent un",
+          "cent-un"
+        ],
+        "en": "My grandfather is 101 today!",
+        "note": "101 has no et and no un before cent."
+      },
+      {
+        "prompt": "La salle a ___ places. (1000)",
+        "answer": [
+          "mille"
+        ],
+        "en": "The hall has 1,000 seats.",
+        "note": "1,000 is just mille, never un mille."
+      },
+      {
+        "prompt": "Le vélo coûte ___ euros. (2000)",
+        "answer": [
+          "deux mille",
+          "deux-mille"
+        ],
+        "en": "The bike costs 2,000 euros.",
+        "note": "Mille never takes an s."
+      },
+      {
+        "prompt": "Je suis né en ___. (1995)",
+        "answer": [
+          "mille neuf cent quatre-vingt-quinze",
+          "mille-neuf-cent-quatre-vingt-quinze",
+          "dix-neuf cent quatre-vingt-quinze",
+          "dix-neuf-cent-quatre-vingt-quinze"
+        ],
+        "en": "I was born in 1995.",
+        "note": "Years are read like ordinary numbers: mille neuf cent + the rest."
+      },
+      {
+        "prompt": "Ma fille est née en ___. (2015)",
+        "answer": [
+          "deux mille quinze",
+          "deux-mille-quinze"
+        ],
+        "en": "My daughter was born in 2015.",
+        "note": "Years from 2000 start with deux mille."
+      },
+      {
+        "prompt": "La ville a ___ d'habitants. (1 000 000)",
+        "answer": [
+          "un million",
+          "un-million"
+        ],
+        "en": "The town has a million inhabitants.",
+        "note": "A million is un million, a noun followed by de."
+      },
+      {
+        "prompt": "Le voyage fait ___ kilomètres. (500)",
+        "answer": [
+          "cinq cents",
+          "cinq-cents"
+        ],
+        "en": "The journey is 500 kilometres.",
+        "note": "Cent takes an s when it is multiplied and nothing follows it."
+      },
+      {
+        "prompt": "Ça fait ___ euros en tout. (180)",
+        "answer": [
+          "cent quatre-vingts",
+          "cent-quatre-vingts"
+        ],
+        "en": "That makes 180 euros altogether.",
+        "note": "Quatre-vingts keeps its s when nothing follows it."
+      },
+      {
+        "prompt": "L'appartement fait ___ mètres carrés. (120)",
+        "answer": [
+          "cent vingt",
+          "cent-vingt"
+        ],
+        "en": "The flat is 120 square metres.",
+        "note": "Cent on its own has no s and no un before it."
+      },
+      {
+        "prompt": "Elle gagne ___ euros par mois. (2500)",
+        "answer": [
+          "deux mille cinq cents",
+          "deux-mille-cinq-cents"
+        ],
+        "en": "She earns 2,500 euros a month.",
+        "note": "Mille never changes; cents keeps its s at the end of the number."
+      },
+      {
+        "prompt": "Le stade peut accueillir ___ spectateurs. (60 000)",
+        "answer": [
+          "soixante mille",
+          "soixante-mille"
+        ],
+        "en": "The stadium holds 60,000 spectators.",
+        "note": "Mille never takes an s, even after soixante."
+      },
+      {
+        "prompt": "Il y a ___ jours dans une année. (365)",
+        "answer": [
+          "trois cent soixante-cinq",
+          "trois-cent-soixante-cinq"
+        ],
+        "en": "There are 365 days in a year.",
+        "note": "Cent loses its s when another number follows it."
+      },
+      {
+        "prompt": "Cette maison a été construite en ___. (1800)",
+        "answer": [
+          "mille huit cents",
+          "mille-huit-cents",
+          "dix-huit cents",
+          "dix-huit-cents"
+        ],
+        "en": "This house was built in 1800.",
+        "note": "Cents keeps its s when nothing follows it, even in a year."
+      },
+      {
+        "prompt": "J'ai ___ euros sur mon compte. (1001)",
+        "answer": [
+          "mille un",
+          "mille-un"
+        ],
+        "en": "I have 1,001 euros in my account.",
+        "note": "1001 has no et between mille and un."
+      },
+      {
+        "prompt": "La tour Eiffel mesure environ ___ mètres. (330)",
+        "answer": [
+          "trois cent trente",
+          "trois-cent-trente"
+        ],
+        "en": "The Eiffel Tower is about 330 metres tall.",
+        "note": "Cent loses its s when another number follows it."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right word.",
+    "items": [
+      {
+        "prompt": "J'ai payé quatre ___ euros. (400)",
+        "options": [
+          "cent",
+          "cents"
+        ],
+        "answer": [
+          "cents"
+        ],
+        "en": "I paid 400 euros.",
+        "note": "Cent takes an s when it is multiplied and nothing follows it."
+      },
+      {
+        "prompt": "Il y a six ___ trente élèves. (630)",
+        "options": [
+          "cents",
+          "cent"
+        ],
+        "answer": [
+          "cent"
+        ],
+        "en": "There are 630 pupils.",
+        "note": "Cent loses its s when another number follows it."
+      },
+      {
+        "prompt": "Trois ___ personnes sont venues. (3000)",
+        "options": [
+          "milles",
+          "mille"
+        ],
+        "answer": [
+          "mille"
+        ],
+        "en": "3,000 people came.",
+        "note": "Mille never takes an s."
+      },
+      {
+        "prompt": "La France a 68 ___ d'habitants.",
+        "options": [
+          "million",
+          "millions",
+          "mille"
+        ],
+        "answer": [
+          "millions"
+        ],
+        "en": "France has 68 million inhabitants.",
+        "note": "Million is a noun: it takes an s in the plural."
+      },
+      {
+        "prompt": "Il a gagné un million ___ euros.",
+        "options": [
+          "de",
+          "des",
+          "d'"
+        ],
+        "answer": [
+          "d'"
+        ],
+        "en": "He won a million euros.",
+        "note": "Million is followed by de (d' before a vowel) before a noun."
+      },
+      {
+        "prompt": "C'est mon ___ voyage en France. (1st)",
+        "options": [
+          "unième",
+          "premier",
+          "un"
+        ],
+        "answer": [
+          "premier"
+        ],
+        "en": "It's my first trip to France.",
+        "note": "First is premier (premier / première), never unième on its own."
+      },
+      {
+        "prompt": "Elle habite au ___ étage. (21st)",
+        "options": [
+          "vingt et premier",
+          "vingt et unième",
+          "vingt-un"
+        ],
+        "answer": [
+          "vingt et unième"
+        ],
+        "en": "She lives on the 21st floor.",
+        "note": "In 21st, 31st and so on, the ordinal of un is unième."
+      },
+      {
+        "prompt": "Aujourd'hui, nous sommes le ___ mars. (2)",
+        "options": [
+          "deuxième",
+          "second",
+          "deux"
+        ],
+        "answer": [
+          "deux"
+        ],
+        "en": "Today is the 2nd of March.",
+        "note": "Dates use cardinal numbers, except for the first of the month."
+      },
+      {
+        "prompt": "Il habite dans le ___ arrondissement. (9e)",
+        "options": [
+          "neufième",
+          "neuvième",
+          "neuvème"
+        ],
+        "answer": [
+          "neuvième"
+        ],
+        "en": "He lives in the 9th arrondissement.",
+        "note": "Neuf changes f to v before -ième."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence with the number in words.",
+    "items": [
+      {
+        "prompt": "C'est la 1re fois que je prends l'avion.",
+        "answer": [
+          "C'est la première fois que je prends l'avion."
+        ],
+        "en": "It's the first time I've flown.",
+        "note": "First agrees with its noun: premier, première."
+      },
+      {
+        "prompt": "J'habite au 3e étage.",
+        "answer": [
+          "J'habite au troisième étage."
+        ],
+        "en": "I live on the third floor.",
+        "note": "Most ordinals add -ième to the number."
+      },
+      {
+        "prompt": "Il est arrivé 2e de la course.",
+        "answer": [
+          "Il est arrivé deuxième de la course.",
+          "Il est arrivé second de la course."
+        ],
+        "en": "He came second in the race.",
+        "note": "Second is deuxième, or second (pronounced with a g sound)."
+      },
+      {
+        "prompt": "Nous vivons au 21e siècle.",
+        "answer": [
+          "Nous vivons au vingt et unième siècle.",
+          "Nous vivons au vingt-et-unième siècle."
+        ],
+        "en": "We live in the 21st century.",
+        "note": "Centuries use ordinals, and the 21st is vingt et unième."
+      },
+      {
+        "prompt": "Victor Hugo est né au 19e siècle.",
+        "answer": [
+          "Victor Hugo est né au dix-neuvième siècle."
+        ],
+        "en": "Victor Hugo was born in the 19th century.",
+        "note": "Neuf becomes neuv- before -ième, also inside dix-neuvième."
+      },
+      {
+        "prompt": "Mon anniversaire, c'est le 1er avril.",
+        "answer": [
+          "Mon anniversaire, c'est le premier avril."
+        ],
+        "en": "My birthday is the first of April.",
+        "note": "The first of the month is le premier."
+      },
+      {
+        "prompt": "La fête est le 21 juin.",
+        "answer": [
+          "La fête est le vingt et un juin.",
+          "La fête est le vingt-et-un juin."
+        ],
+        "en": "The party is on the 21st of June.",
+        "note": "Dates use cardinal numbers; only the first of the month is premier."
+      },
+      {
+        "prompt": "Prenez la 9e rue à gauche.",
+        "answer": [
+          "Prenez la neuvième rue à gauche."
+        ],
+        "en": "Take the ninth street on the left.",
+        "note": "Neuf changes f to v before -ième."
+      }
+    ]
+  },
+  {
+    "type": "fill",
+    "level": 2,
+    "instruction": "Dates, centuries and fractions: complete in words.",
+    "items": [
+      {
+        "prompt": "Il a mangé la ___ du gâteau. (1/2)",
+        "answer": [
+          "moitié"
+        ],
+        "en": "He ate half of the cake.",
+        "note": "Half of something is la moitié de."
+      },
+      {
+        "prompt": "Un ___ des élèves est absent. (1/3)",
+        "answer": [
+          "tiers"
+        ],
+        "en": "A third of the pupils are absent.",
+        "note": "A third is un tiers."
+      },
+      {
+        "prompt": "J'ai attendu trois ___ d'heure. (3/4)",
+        "answer": [
+          "quarts"
+        ],
+        "en": "I waited three quarters of an hour.",
+        "note": "A quarter is un quart, and it takes an s in the plural."
+      },
+      {
+        "prompt": "Il est parti il y a une ___-heure. (1/2)",
+        "answer": [
+          "demi"
+        ],
+        "en": "He left half an hour ago.",
+        "note": "Before a noun with a hyphen, demi never changes."
+      },
+      {
+        "prompt": "Il est deux heures et ___. (1/2)",
+        "answer": [
+          "demie"
+        ],
+        "en": "It's half past two.",
+        "note": "After a feminine noun, et demie agrees and takes an e."
+      },
+      {
+        "prompt": "La Révolution française a eu lieu au ___ siècle. (18e)",
+        "answer": [
+          "dix-huitième"
+        ],
+        "en": "The French Revolution took place in the 18th century.",
+        "note": "Centuries use ordinal numbers."
+      },
+      {
+        "prompt": "Le magasin ouvre le ___ septembre. (1er)",
+        "answer": [
+          "premier"
+        ],
+        "en": "The shop opens on the first of September.",
+        "note": "The first of the month is le premier."
+      },
+      {
+        "prompt": "Mon cousin se marie le ___ août. (2)",
+        "answer": [
+          "deux"
+        ],
+        "en": "My cousin is getting married on the 2nd of August.",
+        "note": "From the 2nd on, dates use cardinal numbers."
+      },
+      {
+        "prompt": "Un ___ de la population habite à la campagne. (1/5)",
+        "answer": [
+          "cinquième"
+        ],
+        "en": "A fifth of the population lives in the countryside.",
+        "note": "From 1/5 on, fractions use the ordinal."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "J'ai payé deux cent euros.",
+        "answer": [
+          "J'ai payé deux cents euros.",
+          "J'ai payé deux-cents euros."
+        ],
+        "en": "I paid 200 euros.",
+        "note": "Cent takes an s when it is multiplied and nothing follows it."
+      },
+      {
+        "prompt": "Il y a trois cents cinquante places.",
+        "answer": [
+          "Il y a trois cent cinquante places.",
+          "Il y a trois-cent-cinquante places."
+        ],
+        "en": "There are 350 seats.",
+        "note": "Cent loses its s when another number follows it."
+      },
+      {
+        "prompt": "Cette ville a deux milles habitants.",
+        "answer": [
+          "Cette ville a deux mille habitants.",
+          "Cette ville a deux-mille habitants."
+        ],
+        "en": "This town has 2,000 inhabitants.",
+        "note": "Mille never takes an s."
+      },
+      {
+        "prompt": "Le pays a dix millions habitants.",
+        "answer": [
+          "Le pays a dix millions d'habitants."
+        ],
+        "en": "The country has ten million inhabitants.",
+        "note": "Million is a noun, so it needs de (d') before another noun."
+      },
+      {
+        "prompt": "Nous sommes le un mai.",
+        "answer": [
+          "Nous sommes le premier mai."
+        ],
+        "en": "It's the first of May.",
+        "note": "The first of the month is le premier, not le un."
+      },
+      {
+        "prompt": "Le deuxième mars, je pars en vacances.",
+        "answer": [
+          "Le deux mars, je pars en vacances."
+        ],
+        "en": "On the 2nd of March, I'm going on holiday.",
+        "note": "Dates use cardinal numbers, except for the first of the month."
+      },
+      {
+        "prompt": "Il habite au neufième étage.",
+        "answer": [
+          "Il habite au neuvième étage."
+        ],
+        "en": "He lives on the ninth floor.",
+        "note": "Neuf changes f to v before -ième."
+      },
+      {
+        "prompt": "Nous vivons au vingt et un siècle.",
+        "answer": [
+          "Nous vivons au vingt et unième siècle.",
+          "Nous vivons au vingt-et-unième siècle."
+        ],
+        "en": "We live in the 21st century.",
+        "note": "Centuries use ordinal numbers."
+      },
+      {
+        "prompt": "Il a bu une demie-bouteille d'eau.",
+        "answer": [
+          "Il a bu une demi-bouteille d'eau."
+        ],
+        "en": "He drank half a bottle of water.",
+        "note": "Before a noun with a hyphen, demi never changes."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Write the numbers in words.",
+    "items": [
+      {
+        "prompt": "I was born in 1990.",
+        "answer": [
+          "Je suis né en mille neuf cent quatre-vingt-dix.",
+          "Je suis née en mille neuf cent quatre-vingt-dix.",
+          "Je suis né en mille-neuf-cent-quatre-vingt-dix.",
+          "Je suis née en mille-neuf-cent-quatre-vingt-dix.",
+          "Je suis né en dix-neuf cent quatre-vingt-dix.",
+          "Je suis née en dix-neuf cent quatre-vingt-dix.",
+          "Je suis né en dix-neuf-cent-quatre-vingt-dix.",
+          "Je suis née en dix-neuf-cent-quatre-vingt-dix."
+        ],
+        "note": "Years take en and are read like ordinary numbers."
+      },
+      {
+        "prompt": "It's the first time.",
+        "answer": [
+          "C'est la première fois."
+        ],
+        "note": "Fois is feminine, so first is première."
+      },
+      {
+        "prompt": "We are in the 21st century.",
+        "answer": [
+          "Nous sommes au vingt et unième siècle.",
+          "On est au vingt et unième siècle.",
+          "Nous sommes au vingt-et-unième siècle.",
+          "On est au vingt-et-unième siècle."
+        ],
+        "note": "Centuries use ordinals: au vingt et unième siècle."
+      },
+      {
+        "prompt": "This car costs 20,000 euros.",
+        "answer": [
+          "Cette voiture coûte vingt mille euros.",
+          "Cette voiture coûte vingt-mille euros."
+        ],
+        "note": "Mille never takes an s."
+      },
+      {
+        "prompt": "Half of the pupils are here.",
+        "answer": [
+          "La moitié des élèves sont là.",
+          "La moitié des élèves est là.",
+          "La moitié des élèves sont ici.",
+          "La moitié des élèves est ici."
+        ],
+        "note": "Half of is la moitié de; de + les becomes des."
+      },
+      {
+        "prompt": "My birthday is on the 1st of June.",
+        "answer": [
+          "Mon anniversaire est le premier juin.",
+          "Mon anniversaire, c'est le premier juin."
+        ],
+        "note": "The first of the month is le premier."
+      },
+      {
+        "prompt": "There are 300 people in the room.",
+        "answer": [
+          "Il y a trois cents personnes dans la salle.",
+          "Il y a trois-cents personnes dans la salle.",
+          "Il y a trois cents personnes dans la pièce.",
+          "Il y a trois-cents personnes dans la pièce."
+        ],
+        "note": "Cent takes an s when it is multiplied and nothing follows it."
+      },
+      {
+        "prompt": "She lives on the second floor.",
+        "answer": [
+          "Elle habite au deuxième étage.",
+          "Elle habite au second étage.",
+          "Elle vit au deuxième étage.",
+          "Elle vit au second étage."
+        ],
+        "note": "Second is deuxième or second."
+      },
+      {
+        "prompt": "I waited a quarter of an hour.",
+        "answer": [
+          "J'ai attendu un quart d'heure."
+        ],
+        "note": "A quarter is un quart, followed by de (d')."
+      }
+    ]
+  }
+]

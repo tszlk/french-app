@@ -1,0 +1,419 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each emphatic sentence with the missing word.",
+    "items": [
+      {
+        "prompt": "C'est en écoutant les autres ___ on apprend le plus. (cleft with a gerund)",
+        "answer": ["qu'"],
+        "en": "It's by listening to others that you learn the most.",
+        "note": "Anything other than the subject is highlighted with c'est … que, elided before a vowel."
+      },
+      {
+        "prompt": "C'est ___ ma sœur que j'ai confié mes clés. (confier quelque chose à quelqu'un)",
+        "answer": ["à"],
+        "en": "It's my sister I gave my keys to.",
+        "note": "The highlighted element keeps the preposition the verb requires."
+      },
+      {
+        "prompt": "C'est ___ ton avenir que je voulais te parler. (parler de)",
+        "answer": ["de"],
+        "en": "It's your future I wanted to talk to you about.",
+        "note": "The highlighted element keeps the preposition the verb requires, and the relative stays que."
+      },
+      {
+        "prompt": "C'est parce que la route était fermée ___ nous avons fait demi-tour. (cleft with a clause)",
+        "answer": ["que"],
+        "en": "It was because the road was closed that we turned back.",
+        "note": "A whole clause of cause can be highlighted between c'est and que."
+      },
+      {
+        "prompt": "C'est nous qui ___ organisé cette soirée. (avoir, passé composé)",
+        "answer": ["avons"],
+        "en": "It was us who organised this party.",
+        "note": "After c'est … qui, the verb agrees with the highlighted pronoun."
+      },
+      {
+        "prompt": "C'est toi qui ___ le plus de talent. (avoir, present)",
+        "answer": ["as"],
+        "en": "You're the one with the most talent.",
+        "note": "After c'est … qui, the verb agrees with the highlighted pronoun, not with c'est."
+      },
+      {
+        "prompt": "Ce ___ j'ai le plus besoin, c'est d'un peu de silence. (avoir besoin de)",
+        "answer": ["dont"],
+        "en": "What I need most is a little silence.",
+        "note": "A verb built with de takes ce dont in a pseudo-cleft."
+      },
+      {
+        "prompt": "Ce ___ quoi je rêve, c'est d'une maison au bord de la mer. (rêver de)",
+        "answer": ["de"],
+        "en": "What I dream of is a house by the sea.",
+        "note": "Ce + preposition + quoi follows the verb's construction; dont is the usual alternative for de."
+      },
+      {
+        "prompt": "Ce ___ m'agace, c'est son manque de ponctualité. (subject of agacer)",
+        "answer": ["qui"],
+        "en": "What annoys me is his lack of punctuality.",
+        "note": "When the announced element is the subject of the verb, the pseudo-cleft starts with ce qui."
+      },
+      {
+        "prompt": "Ce ___ je reproche à ce projet, c'est son coût. (object of reprocher)",
+        "answer": ["que"],
+        "en": "What I hold against this project is its cost.",
+        "note": "When the announced element is the direct object, the pseudo-cleft starts with ce que."
+      },
+      {
+        "prompt": "Ce tableau, je ___ lui ai vendu, à mon voisin. (double dislocation: the object)",
+        "answer": ["le"],
+        "en": "That painting, I sold it to my neighbour.",
+        "note": "A detached direct object is repeated by a direct object pronoun before the verb."
+      },
+      {
+        "prompt": "Ces chaussures, je ___ ai achetées en solde. (dislocation: the object)",
+        "answer": ["les"],
+        "en": "Those shoes, I bought them in the sales.",
+        "note": "A detached plural direct object is repeated by a plural pronoun, and the participle agrees with it."
+      },
+      {
+        "prompt": "___, je trouve cette idée excellente. (emphatic pronoun for je)",
+        "answer": ["Moi"],
+        "en": "Personally, I think this idea is excellent.",
+        "note": "A stressed pronoun placed first and repeated by the subject pronoun underlines the speaker."
+      },
+      {
+        "prompt": "Elle, ___ ne se plaint jamais. (subject pronoun after the emphatic pronoun)",
+        "answer": ["elle"],
+        "en": "She never complains.",
+        "note": "The detached stressed pronoun is repeated by the ordinary subject pronoun."
+      },
+      {
+        "prompt": "Il y a le facteur ___ sonne à la porte. (presentative)",
+        "answer": ["qui"],
+        "en": "There's the postman ringing at the door.",
+        "note": "Il y a … qui presents a new subject and what it is doing."
+      },
+      {
+        "prompt": "Voilà deux ans ___ je cherche un appartement. (presentative of duration)",
+        "answer": ["que"],
+        "en": "I've been looking for a flat for two years.",
+        "note": "Voilà + duration + que puts the length of time first, like depuis."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the word that completes the emphatic structure.",
+    "items": [
+      {
+        "prompt": "C'est ___ qui ai insisté pour venir.",
+        "options": ["moi", "je", "lui"],
+        "answer": ["moi"],
+        "en": "I'm the one who insisted on coming.",
+        "note": "C'est is followed by a stressed pronoun, and the verb ai shows which one."
+      },
+      {
+        "prompt": "C'est vous qui ___ le dernier mot.",
+        "options": ["avez", "a", "ont"],
+        "answer": ["avez"],
+        "en": "You have the last word.",
+        "note": "After c'est … qui, the verb agrees with the highlighted pronoun."
+      },
+      {
+        "prompt": "Ce ___ il se plaint, c'est du bruit des voisins.",
+        "options": ["dont", "que", "qui"],
+        "answer": ["dont"],
+        "en": "What he complains about is the neighbours' noise.",
+        "note": "Se plaindre is built with de, so the pseudo-cleft needs ce dont."
+      },
+      {
+        "prompt": "Ce à ___ je m'attendais, c'est à un refus poli.",
+        "options": ["quoi", "qui", "que"],
+        "answer": ["quoi"],
+        "en": "What I was expecting was a polite refusal.",
+        "note": "After ce and a preposition, a thing is referred to with quoi."
+      },
+      {
+        "prompt": "C'est ___ son enfance qu'elle se souvient le mieux.",
+        "options": ["de", "à", "dont"],
+        "answer": ["de"],
+        "en": "It's her childhood that she remembers best.",
+        "note": "Se souvenir is built with de, and the highlighted element keeps that preposition."
+      },
+      {
+        "prompt": "Ce sont eux ___ ont remporté le tournoi.",
+        "options": ["qui", "que", "qu'ils"],
+        "answer": ["qui"],
+        "en": "They're the ones who won the tournament.",
+        "note": "A highlighted subject is followed by qui, never by a repeated subject pronoun."
+      },
+      {
+        "prompt": "Eux, ___ ne viendront pas à la réunion.",
+        "options": ["ils", "elles", "eux"],
+        "answer": ["ils"],
+        "en": "As for them, they won't come to the meeting.",
+        "note": "A detached stressed pronoun is repeated by the matching subject pronoun."
+      },
+      {
+        "prompt": "___ belle soirée nous avons passée !",
+        "options": ["Quelle", "Quel", "Comme"],
+        "answer": ["Quelle"],
+        "en": "What a lovely evening we had!",
+        "note": "An exclamation on a noun uses quel agreeing with the noun, with no article."
+      },
+      {
+        "prompt": "N'est-il pas vrai ___ vous étiez absent ce jour-là ?",
+        "options": ["que", "qui", "dont"],
+        "answer": ["que"],
+        "en": "Isn't it true that you were absent that day?",
+        "note": "The rhetorical frame n'est-il pas vrai is followed by a clause introduced by que."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each sentence, highlighting the part in brackets with the structure asked for.",
+    "items": [
+      {
+        "prompt": "On apprend une langue en la parlant. (highlight: en la parlant)",
+        "answer": ["C'est en la parlant qu'on apprend une langue.", "C'est en la parlant que l'on apprend une langue."],
+        "en": "It's by speaking a language that you learn it.",
+        "note": "A gerund is highlighted between c'est and que."
+      },
+      {
+        "prompt": "Nous sommes restés à la maison parce qu'il neigeait. (highlight: parce qu'il neigeait)",
+        "answer": ["C'est parce qu'il neigeait que nous sommes restés à la maison."],
+        "en": "It was because it was snowing that we stayed at home.",
+        "note": "A clause of cause is highlighted between c'est and que, and the rest follows."
+      },
+      {
+        "prompt": "Elle a téléphoné à son avocat. (highlight: à son avocat)",
+        "answer": ["C'est à son avocat qu'elle a téléphoné."],
+        "en": "It was her lawyer she phoned.",
+        "note": "The highlighted element keeps its preposition, followed by que."
+      },
+      {
+        "prompt": "Mes voisins ont appelé les pompiers. (highlight: mes voisins)",
+        "answer": ["Ce sont mes voisins qui ont appelé les pompiers.", "C'est mes voisins qui ont appelé les pompiers."],
+        "en": "It was my neighbours who called the fire brigade.",
+        "note": "A highlighted subject is followed by qui, and careful French uses ce sont before a plural."
+      },
+      {
+        "prompt": "Nous avons pris cette décision. (highlight: nous)",
+        "answer": ["C'est nous qui avons pris cette décision."],
+        "en": "It was us who made this decision.",
+        "note": "A pronoun subject becomes a stressed pronoun after c'est, and the verb agrees with it."
+      },
+      {
+        "prompt": "Il a compris la situation quand il a vu les chiffres. (highlight: quand il a vu les chiffres)",
+        "answer": ["C'est quand il a vu les chiffres qu'il a compris la situation."],
+        "en": "It was when he saw the figures that he understood the situation.",
+        "note": "A clause of time is highlighted between c'est and que."
+      },
+      {
+        "prompt": "J'ai besoin de patience. (pseudo-cleft starting with ce dont)",
+        "answer": ["Ce dont j'ai besoin, c'est de patience.", "Ce dont j'ai besoin, c'est de la patience."],
+        "en": "What I need is patience.",
+        "note": "Avoir besoin de takes ce dont, and the preposition is usually repeated after c'est."
+      },
+      {
+        "prompt": "Je m'intéresse à l'histoire de l'art. (pseudo-cleft starting with ce à quoi)",
+        "answer": ["Ce à quoi je m'intéresse, c'est l'histoire de l'art.", "Ce à quoi je m'intéresse, c'est à l'histoire de l'art."],
+        "en": "What I'm interested in is art history.",
+        "note": "S'intéresser à takes ce à quoi, and the preposition may be repeated after c'est."
+      },
+      {
+        "prompt": "Sa gentillesse me touche. (pseudo-cleft starting with ce qui)",
+        "answer": ["Ce qui me touche, c'est sa gentillesse."],
+        "en": "What touches me is her kindness.",
+        "note": "When the announced element is the subject, the pseudo-cleft starts with ce qui."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make an emphatic or rhetorical sentence.",
+    "items": [
+      {
+        "prompt": "écrire / qu'on / c'est / à / lisant / apprend / en",
+        "options": ["écrire", "qu'on", "c'est", "à", "lisant", "apprend", "en"],
+        "answer": ["C'est en lisant qu'on apprend à écrire."],
+        "en": "It's by reading that you learn to write.",
+        "note": "The highlighted gerund sits between c'est and que."
+      },
+      {
+        "prompt": "changé / que / pas / n'est-il / a / vrai / tout",
+        "options": ["changé", "que", "pas", "n'est-il", "a", "vrai", "tout"],
+        "answer": ["N'est-il pas vrai que tout a changé ?"],
+        "en": "Isn't it true that everything has changed?",
+        "note": "A rhetorical question inverts il and est inside ne … pas, then adds a que clause."
+      },
+      {
+        "prompt": "injuste / trouvez-vous / que / ne / c'est / pas",
+        "options": ["injuste", "trouvez-vous", "que", "ne", "c'est", "pas"],
+        "answer": ["Ne trouvez-vous pas que c'est injuste ?"],
+        "en": "Don't you find it unfair?",
+        "note": "In a negative inverted question, ne comes first and pas follows the hyphenated verb and subject."
+      },
+      {
+        "prompt": "m'adresse / que / vous / c'est / je / à",
+        "options": ["m'adresse", "que", "vous", "c'est", "je", "à"],
+        "answer": ["C'est à vous que je m'adresse."],
+        "en": "It's you I'm speaking to.",
+        "note": "The highlighted element keeps its preposition between c'est and que."
+      },
+      {
+        "prompt": "porte / quelqu'un / il / à / frappe / y / la / a / qui",
+        "options": ["porte", "quelqu'un", "il", "à", "frappe", "y", "la", "a", "qui"],
+        "answer": ["Il y a quelqu'un qui frappe à la porte."],
+        "en": "There's someone knocking at the door.",
+        "note": "Il y a … qui presents a new subject and then what it is doing."
+      },
+      {
+        "prompt": "t'attends / heures / que / voilà / je / trois",
+        "options": ["t'attends", "heures", "que", "voilà", "je", "trois"],
+        "answer": ["Voilà trois heures que je t'attends."],
+        "en": "I've been waiting for you for three hours.",
+        "note": "Voilà + duration + que puts the length of time at the front."
+      },
+      {
+        "prompt": "l'idée / lui / eu / c'est / a / qui",
+        "options": ["l'idée", "lui", "eu", "c'est", "a", "qui"],
+        "answer": ["C'est lui qui a eu l'idée."],
+        "en": "He's the one who had the idea.",
+        "note": "A highlighted subject pronoun takes its stressed form after c'est, followed by qui."
+      },
+      {
+        "prompt": "maison / de / cette / souvenirs / dans / que",
+        "options": ["maison", "de", "cette", "souvenirs", "dans", "que"],
+        "answer": ["Que de souvenirs dans cette maison !"],
+        "en": "So many memories in this house!",
+        "note": "Que de + noun forms an exclamation without a verb."
+      },
+      {
+        "prompt": "comptent / petits / sont / qui / ce / détails / les",
+        "options": ["comptent", "petits", "sont", "qui", "ce", "détails", "les"],
+        "answer": ["Ce sont les petits détails qui comptent."],
+        "en": "It's the little details that count.",
+        "note": "Before a plural noun, careful French highlights with ce sont … qui."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake in its emphatic structure. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "C'est moi qui a raison, comme toujours.",
+        "answer": ["C'est moi qui ai raison, comme toujours."],
+        "en": "I'm the one who's right, as always.",
+        "note": "After c'est … qui, the verb agrees with the highlighted pronoun."
+      },
+      {
+        "prompt": "C'est Paul que j'ai prêté mon vélo.",
+        "answer": ["C'est à Paul que j'ai prêté mon vélo."],
+        "en": "It was Paul I lent my bike to.",
+        "note": "The highlighted element keeps the preposition the verb requires."
+      },
+      {
+        "prompt": "Ce que j'ai besoin, c'est de dormir.",
+        "answer": ["Ce dont j'ai besoin, c'est de dormir."],
+        "en": "What I need is to sleep.",
+        "note": "A verb built with de takes ce dont in a pseudo-cleft."
+      },
+      {
+        "prompt": "Ce que je pense, c'est à mon avenir.",
+        "answer": ["Ce à quoi je pense, c'est à mon avenir.", "Ce à quoi je pense, c'est mon avenir."],
+        "en": "What I think about is my future.",
+        "note": "Penser à takes ce à quoi in a pseudo-cleft."
+      },
+      {
+        "prompt": "C'est de ce problème dont je voudrais parler.",
+        "answer": ["C'est de ce problème que je voudrais parler.", "C'est ce problème dont je voudrais parler."],
+        "en": "It's this problem I'd like to talk about.",
+        "note": "The preposition de must not be marked twice, once before the noun and again in the relative."
+      },
+      {
+        "prompt": "Eux, il ne veulent rien entendre.",
+        "answer": ["Eux, ils ne veulent rien entendre."],
+        "en": "As for them, they won't hear a word of it.",
+        "note": "The subject pronoun repeating a detached pronoun must match it in number."
+      },
+      {
+        "prompt": "C'est vous qui ont gagné le premier prix.",
+        "answer": ["C'est vous qui avez gagné le premier prix."],
+        "en": "You're the ones who won first prize.",
+        "note": "After c'est … qui, the verb agrees with the highlighted pronoun."
+      },
+      {
+        "prompt": "C'est parce qu'il était malade donc il est resté chez lui.",
+        "answer": ["C'est parce qu'il était malade qu'il est resté chez lui."],
+        "en": "It was because he was ill that he stayed at home.",
+        "note": "A highlighted clause is always closed by que, which needs no other linking word."
+      },
+      {
+        "prompt": "Il y a mon voisin que fait du bruit toute la nuit.",
+        "answer": ["Il y a mon voisin qui fait du bruit toute la nuit."],
+        "en": "There's my neighbour making noise all night.",
+        "note": "In il y a … qui, the relative is the subject of the following verb."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, using an emphatic or rhetorical structure.",
+    "items": [
+      {
+        "prompt": "It's by practising that you make progress.",
+        "answer": ["C'est en pratiquant qu'on progresse.", "C'est en pratiquant que l'on progresse.", "C'est en s'entraînant qu'on progresse.", "C'est en s'entraînant que l'on progresse.", "C'est en pratiquant qu'on fait des progrès.", "C'est en pratiquant que l'on fait des progrès.", "C'est en s'entraînant qu'on fait des progrès.", "C'est en s'entraînant que l'on fait des progrès."],
+        "note": "A gerund is highlighted between c'est and que."
+      },
+      {
+        "prompt": "What I need is time.",
+        "answer": ["Ce dont j'ai besoin, c'est de temps.", "Ce dont j'ai besoin, c'est du temps."],
+        "note": "Avoir besoin de takes ce dont, and the de is usually repeated after c'est."
+      },
+      {
+        "prompt": "It was you who called me, wasn't it?",
+        "answer": ["C'est toi qui m'as appelé, n'est-ce pas ?", "C'est toi qui m'as appelée, n'est-ce pas ?", "C'est vous qui m'avez appelé, n'est-ce pas ?", "C'est vous qui m'avez appelée, n'est-ce pas ?"],
+        "note": "After c'est … qui, the verb agrees with the pronoun; the invariable tag is n'est-ce pas."
+      },
+      {
+        "prompt": "Me, I don't believe it.",
+        "answer": ["Moi, je n'y crois pas.", "Moi, je ne le crois pas.", "Moi, je ne crois pas ça.", "Moi, je n'en crois rien."],
+        "note": "The stressed pronoun goes first and is repeated by the subject pronoun."
+      },
+      {
+        "prompt": "What a beautiful view!",
+        "answer": ["Quelle belle vue !", "Quelle jolie vue !"],
+        "note": "An exclamation on a noun uses quel agreeing with it, without an article or a verb."
+      },
+      {
+        "prompt": "Isn't it true that he lied?",
+        "answer": ["N'est-il pas vrai qu'il a menti ?", "N'est-ce pas vrai qu'il a menti ?"],
+        "note": "A rhetorical question puts the inverted verb inside ne … pas, then a que clause."
+      },
+      {
+        "prompt": "That film, I loved it.",
+        "answer": ["Ce film, je l'ai adoré.", "Ce film, je l'ai beaucoup aimé.", "Ce film, je l'ai vraiment aimé.", "Ce film, je l'ai aimé.", "Je l'ai adoré, ce film."],
+        "note": "A detached object is repeated by a pronoun before the verb."
+      },
+      {
+        "prompt": "What surprises me is her silence.",
+        "answer": ["Ce qui me surprend, c'est son silence.", "Ce qui m'étonne, c'est son silence."],
+        "note": "When the announced element is the subject, the pseudo-cleft starts with ce qui."
+      },
+      {
+        "prompt": "It's to you that I'm speaking.",
+        "answer": ["C'est à toi que je parle.", "C'est à vous que je parle."],
+        "note": "The highlighted element keeps its preposition between c'est and que."
+      }
+    ]
+  }
+]

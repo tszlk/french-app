@@ -1,7 +1,7 @@
 ---
 level: A2
 unit: 23
-order: 5
+order: 6
 title: Past participle agreement
 ---
 # When does the past participle agree?

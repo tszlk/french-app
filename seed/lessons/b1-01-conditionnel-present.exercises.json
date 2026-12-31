@@ -1,0 +1,601 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence with the verb in the conditionnel présent.",
+    "items": [
+      {
+        "prompt": "Je ___ un café, s'il vous plaît. (vouloir, conditionnel)",
+        "answer": [
+          "voudrais"
+        ],
+        "en": "I'd like a coffee, please.",
+        "note": "Vouloir has the irregular stem voudr-; with je the ending is -ais."
+      },
+      {
+        "prompt": "___-vous m'aider à porter cette valise ? (pouvoir, conditionnel)",
+        "answer": [
+          "Pourriez"
+        ],
+        "en": "Could you help me carry this suitcase?",
+        "note": "Pouvoir has the stem pourr- with a double r; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Tu ___ te coucher plus tôt. (devoir, conditionnel)",
+        "answer": [
+          "devrais"
+        ],
+        "en": "You should go to bed earlier.",
+        "note": "Advice uses devoir in the conditionnel, stem devr- plus the imparfait ending."
+      },
+      {
+        "prompt": "Ce ___ génial de partir ensemble ! (être, conditionnel)",
+        "answer": [
+          "serait"
+        ],
+        "en": "It would be great to go away together!",
+        "note": "Être has the stem ser-; ce takes the il ending -ait."
+      },
+      {
+        "prompt": "Nous ___ visiter le Japon un jour. (aimer, conditionnel)",
+        "answer": [
+          "aimerions"
+        ],
+        "en": "We'd like to visit Japan one day.",
+        "note": "Regular -er verbs keep the whole infinitive as the stem; with nous the ending is -ions."
+      },
+      {
+        "prompt": "Avec plus de temps, j'___ au cinéma plus souvent. (aller, conditionnel)",
+        "answer": [
+          "irais"
+        ],
+        "en": "With more time, I'd go to the cinema more often.",
+        "note": "Aller has the very short stem ir-, the same as in the futur."
+      },
+      {
+        "prompt": "Vous ___ mieux de prendre un taxi. (faire, conditionnel)",
+        "answer": [
+          "feriez"
+        ],
+        "en": "You'd better take a taxi.",
+        "note": "Faire mieux de (had better) uses the stem fer-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Selon la radio, le ministre ___ malade. (être, conditionnel)",
+        "answer": [
+          "serait"
+        ],
+        "en": "According to the radio, the minister is reportedly ill.",
+        "note": "News that isn't confirmed is given in the conditionnel, often after selon or d'après."
+      },
+      {
+        "prompt": "Il ___ partir avant midi pour éviter les bouchons. (falloir, conditionnel)",
+        "answer": [
+          "faudrait"
+        ],
+        "en": "We ought to leave before noon to avoid the traffic jams.",
+        "note": "Falloir only has an il form; its conditionnel stem is faudr-."
+      },
+      {
+        "prompt": "___-tu l'heure, par hasard ? (avoir, conditionnel)",
+        "answer": [
+          "Aurais"
+        ],
+        "en": "Would you have the time, by any chance?",
+        "note": "Avoir has the stem aur-; with tu the ending is -ais."
+      },
+      {
+        "prompt": "À ta place, je ___ le train. (prendre, conditionnel)",
+        "answer": [
+          "prendrais"
+        ],
+        "en": "In your place, I'd take the train.",
+        "note": "For -re verbs, drop the final e of the infinitive, then add the imparfait ending."
+      },
+      {
+        "prompt": "Mes parents ___ venir avec nous. (vouloir, conditionnel)",
+        "answer": [
+          "voudraient"
+        ],
+        "en": "My parents would like to come with us.",
+        "note": "A plural subject takes -aient after the stem voudr-."
+      },
+      {
+        "prompt": "D'après le journal, il y ___ trois blessés. (avoir, conditionnel)",
+        "answer": [
+          "aurait"
+        ],
+        "en": "According to the paper, there are said to be three injured.",
+        "note": "Il y a becomes il y aurait in the conditionnel, here for unconfirmed news."
+      },
+      {
+        "prompt": "Avec une voiture, elle ___ ses grands-parents plus souvent. (voir, conditionnel)",
+        "answer": [
+          "verrait"
+        ],
+        "en": "With a car, she'd see her grandparents more often.",
+        "note": "Voir has the irregular stem verr- with a double r."
+      },
+      {
+        "prompt": "On ___ une carte à Mamie pour son anniversaire ? (envoyer, conditionnel)",
+        "answer": [
+          "enverrait"
+        ],
+        "en": "Shall we send Granny a card for her birthday?",
+        "note": "Envoyer has the irregular stem enverr-; on takes the il ending -ait."
+      },
+      {
+        "prompt": "Vous ___ où se trouve la gare ? (savoir, conditionnel)",
+        "answer": [
+          "sauriez"
+        ],
+        "en": "Would you know where the station is?",
+        "note": "Savoir has the stem saur-; with vous the ending is -iez."
+      },
+      {
+        "prompt": "Tes cousins ___ avec plaisir à ta fête. (venir, conditionnel)",
+        "answer": [
+          "viendraient"
+        ],
+        "en": "Your cousins would gladly come to your party.",
+        "note": "Venir has the stem viendr-; a plural subject takes -aient."
+      },
+      {
+        "prompt": "Je ___ bien une semaine au soleil. (passer, conditionnel)",
+        "answer": [
+          "passerais"
+        ],
+        "en": "I'd happily spend a week in the sun.",
+        "note": "A wish takes the conditionnel: infinitive stem plus -ais with je."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Choose the right form: futur or conditionnel?",
+    "items": [
+      {
+        "prompt": "Je ___ un kilo de tomates, s'il vous plaît.",
+        "options": [
+          "voudrais",
+          "voudrai",
+          "voudrait"
+        ],
+        "answer": [
+          "voudrais"
+        ],
+        "en": "I'd like a kilo of tomatoes, please.",
+        "note": "A polite request takes the conditionnel, and je ends in -rais, not -rai."
+      },
+      {
+        "prompt": "Demain, j'___ chercher mes parents à la gare.",
+        "options": [
+          "irai",
+          "irais",
+          "irait"
+        ],
+        "answer": [
+          "irai"
+        ],
+        "en": "Tomorrow I'll pick my parents up at the station.",
+        "note": "A sure plan takes the futur, with je ending in -rai; -rais would mean 'would'."
+      },
+      {
+        "prompt": "Selon des témoins, le voleur ___ encore en ville.",
+        "options": [
+          "serait",
+          "serais",
+          "seraient"
+        ],
+        "answer": [
+          "serait"
+        ],
+        "en": "According to witnesses, the thief is reportedly still in town.",
+        "note": "Unconfirmed news takes the conditionnel; a singular noun takes -ait."
+      },
+      {
+        "prompt": "L'année prochaine, j'___ dix-huit ans.",
+        "options": [
+          "aurai",
+          "aurais",
+          "aurait"
+        ],
+        "answer": [
+          "aurai"
+        ],
+        "en": "Next year I'll be eighteen.",
+        "note": "A certain fact about the future takes the futur, -rai with je."
+      },
+      {
+        "prompt": "Ça te ___ de m'aider ce soir ?",
+        "options": [
+          "dérangerait",
+          "dérangerais",
+          "dérangeraient"
+        ],
+        "answer": [
+          "dérangerait"
+        ],
+        "en": "Would you mind helping me this evening?",
+        "note": "Ça takes the il ending, and the conditionnel il ending is -ait."
+      },
+      {
+        "prompt": "Ce soir, nous ___ au restaurant : j'ai déjà réservé.",
+        "options": [
+          "irons",
+          "irions",
+          "irez"
+        ],
+        "answer": [
+          "irons"
+        ],
+        "en": "Tonight we'll go to the restaurant: I've already booked.",
+        "note": "A booked plan is certain, so it takes the futur; nous -rons, not -rions."
+      },
+      {
+        "prompt": "J'___ tellement partir en vacances en ce moment !",
+        "options": [
+          "aimerais",
+          "aimerai",
+          "aimais"
+        ],
+        "answer": [
+          "aimerais"
+        ],
+        "en": "I'd so love to go on holiday right now!",
+        "note": "A wish about now takes the conditionnel: j'aimerais means 'I'd like'."
+      },
+      {
+        "prompt": "Tu ___ arrêter de fumer.",
+        "options": [
+          "devrais",
+          "devrait",
+          "devriez"
+        ],
+        "answer": [
+          "devrais"
+        ],
+        "en": "You should stop smoking.",
+        "note": "Tu takes -ais in the conditionnel, after the stem devr-."
+      }
+    ]
+  },
+  {
+    "type": "conjugate",
+    "level": 2,
+    "instruction": "Write the verb in the conditionnel présent.",
+    "items": [
+      {
+        "prompt": "Nous (pouvoir) ___ manger dehors ce soir, non ?",
+        "answer": [
+          "pourrions"
+        ],
+        "en": "We could eat outside tonight, couldn't we?",
+        "note": "A suggestion uses pouvoir in the conditionnel: stem pourr-, nous ending -ions."
+      },
+      {
+        "prompt": "Vous (devoir) ___ vous reposer un peu.",
+        "answer": [
+          "devriez"
+        ],
+        "en": "You should rest a little.",
+        "note": "Advice uses devoir in the conditionnel: stem devr-, vous ending -iez."
+      },
+      {
+        "prompt": "Sans toi, je (ne pas / savoir) ___ quoi faire.",
+        "answer": [
+          "ne saurais pas"
+        ],
+        "en": "Without you, I wouldn't know what to do.",
+        "note": "Ne ... pas goes around the conditionnel verb, whose stem for savoir is saur-."
+      },
+      {
+        "prompt": "Elles (aimer) ___ habiter près de la mer.",
+        "answer": [
+          "aimeraient"
+        ],
+        "en": "They'd like to live near the sea.",
+        "note": "With ils or elles, the conditionnel ending is -aient."
+      },
+      {
+        "prompt": "Ça me (faire) ___ plaisir de te revoir.",
+        "answer": [
+          "ferait"
+        ],
+        "en": "It would make me happy to see you again.",
+        "note": "Faire has the stem fer-; ça takes the il ending -ait."
+      },
+      {
+        "prompt": "Avec un jardin, on (avoir) ___ un chien.",
+        "answer": [
+          "aurait"
+        ],
+        "en": "With a garden, we'd have a dog.",
+        "note": "An imagined situation takes the conditionnel; avoir has the stem aur-."
+      },
+      {
+        "prompt": "Tu (venir) ___ avec moi au marché ?",
+        "answer": [
+          "viendrais"
+        ],
+        "en": "Would you come to the market with me?",
+        "note": "Venir has the stem viendr-; with tu the ending is -ais."
+      },
+      {
+        "prompt": "D'après la télé, les manifestants (être) ___ plus de dix mille.",
+        "answer": [
+          "seraient"
+        ],
+        "en": "According to the TV, there are reportedly more than ten thousand protesters.",
+        "note": "Unconfirmed figures in the news take the conditionnel; a plural subject takes -aient."
+      },
+      {
+        "prompt": "Ma sœur (acheter) ___ bien ce manteau, mais il est trop cher.",
+        "answer": [
+          "achèterait"
+        ],
+        "en": "My sister would happily buy this coat, but it's too expensive.",
+        "note": "Acheter takes è in its future stem, and the conditionnel keeps it."
+      },
+      {
+        "prompt": "Vous (envoyer) ___ ce colis pour moi ?",
+        "answer": [
+          "enverriez"
+        ],
+        "en": "Would you send this parcel for me?",
+        "note": "Envoyer has the irregular stem enverr-; with vous the ending is -iez."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Put each sentence into the conditionnel présent to make it more polite, softer, or less certain.",
+    "items": [
+      {
+        "prompt": "Je veux un verre d'eau.",
+        "answer": [
+          "Je voudrais un verre d'eau."
+        ],
+        "en": "I'd like a glass of water.",
+        "note": "Je veux sounds blunt; the conditionnel of vouloir makes a polite request."
+      },
+      {
+        "prompt": "Pouvez-vous répéter la question, s'il vous plaît ?",
+        "answer": [
+          "Pourriez-vous répéter la question, s'il vous plaît ?"
+        ],
+        "en": "Could you repeat the question, please?",
+        "note": "Pouvoir in the conditionnel (stem pourr-) turns 'can you' into 'could you'."
+      },
+      {
+        "prompt": "Tu dois appeler ta mère plus souvent.",
+        "answer": [
+          "Tu devrais appeler ta mère plus souvent."
+        ],
+        "en": "You should call your mother more often.",
+        "note": "Devoir in the conditionnel turns an order ('must') into advice ('should')."
+      },
+      {
+        "prompt": "Le président est en vacances au Maroc.",
+        "answer": [
+          "Le président serait en vacances au Maroc."
+        ],
+        "en": "The president is reportedly on holiday in Morocco.",
+        "note": "The conditionnel presents news as unconfirmed."
+      },
+      {
+        "prompt": "Nous voulons réserver une chambre pour deux nuits.",
+        "answer": [
+          "Nous voudrions réserver une chambre pour deux nuits."
+        ],
+        "en": "We'd like to book a room for two nights.",
+        "note": "Vouloir has the stem voudr-; with nous the ending is -ions."
+      },
+      {
+        "prompt": "Vous avez un stylo à me prêter ?",
+        "answer": [
+          "Vous auriez un stylo à me prêter ?",
+          "Auriez-vous un stylo à me prêter ?"
+        ],
+        "en": "Would you have a pen to lend me?",
+        "note": "Avoir in the conditionnel (stem aur-) softens a question."
+      },
+      {
+        "prompt": "Il faut appeler un plombier tout de suite.",
+        "answer": [
+          "Il faudrait appeler un plombier tout de suite."
+        ],
+        "en": "We ought to call a plumber straight away.",
+        "note": "Il faut becomes il faudrait: 'it would be necessary', a softer 'we ought to'."
+      },
+      {
+        "prompt": "On peut aller voir une expo samedi.",
+        "answer": [
+          "On pourrait aller voir une expo samedi."
+        ],
+        "en": "We could go and see an exhibition on Saturday.",
+        "note": "Pouvoir in the conditionnel turns a statement into a suggestion."
+      },
+      {
+        "prompt": "Est-ce que tu sais où est la poste ?",
+        "answer": [
+          "Est-ce que tu saurais où est la poste ?"
+        ],
+        "en": "Would you know where the post office is?",
+        "note": "Savoir has the stem saur-; with tu the ending is -ais."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence has one mistake. Write the corrected sentence.",
+    "items": [
+      {
+        "prompt": "Je voudrai un thé, s'il vous plaît.",
+        "answer": [
+          "Je voudrais un thé, s'il vous plaît."
+        ],
+        "en": "I'd like a tea, please.",
+        "note": "A polite request takes the conditionnel, which ends in -rais with je."
+      },
+      {
+        "prompt": "Tu devrait parler à ton professeur.",
+        "answer": [
+          "Tu devrais parler à ton professeur."
+        ],
+        "en": "You should talk to your teacher.",
+        "note": "With tu, the conditionnel ending is -ais, never -ait."
+      },
+      {
+        "prompt": "Nous aimerons bien venir, mais nous sommes occupés.",
+        "answer": [
+          "Nous aimerions bien venir, mais nous sommes occupés."
+        ],
+        "en": "We'd love to come, but we're busy.",
+        "note": "'Would like' is the conditionnel, which ends in -rions with nous; -rons is the futur."
+      },
+      {
+        "prompt": "Vous pouriez fermer la porte ?",
+        "answer": [
+          "Vous pourriez fermer la porte ?"
+        ],
+        "en": "Could you close the door?",
+        "note": "The stem of pouvoir in the futur and the conditionnel has a double r."
+      },
+      {
+        "prompt": "Il voulerait un nouveau vélo pour Noël.",
+        "answer": [
+          "Il voudrait un nouveau vélo pour Noël."
+        ],
+        "en": "He'd like a new bike for Christmas.",
+        "note": "Vouloir has an irregular stem in the conditionnel, built on voudr-."
+      },
+      {
+        "prompt": "Selon les journaux, la chanteuse serais malade.",
+        "answer": [
+          "Selon les journaux, la chanteuse serait malade."
+        ],
+        "en": "According to the papers, the singer is reportedly ill.",
+        "note": "A singular noun takes the il ending -ait in the conditionnel."
+      },
+      {
+        "prompt": "Avec plus d'argent, ils alleraient en Italie.",
+        "answer": [
+          "Avec plus d'argent, ils iraient en Italie."
+        ],
+        "en": "With more money, they'd go to Italy.",
+        "note": "Aller does not use its infinitive as a stem: its stem is just ir-."
+      },
+      {
+        "prompt": "On faiserait mieux de rentrer avant la pluie.",
+        "answer": [
+          "On ferait mieux de rentrer avant la pluie."
+        ],
+        "en": "We'd better go home before the rain.",
+        "note": "Faire has the irregular conditionnel stem fer-."
+      },
+      {
+        "prompt": "J'envoierais une lettre, mais je n'ai pas de timbre.",
+        "answer": [
+          "J'enverrais une lettre, mais je n'ai pas de timbre."
+        ],
+        "en": "I'd send a letter, but I haven't got a stamp.",
+        "note": "Envoyer has the irregular stem enverr- in the futur and the conditionnel."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French. Use the conditionnel présent.",
+    "items": [
+      {
+        "prompt": "I would like a coffee, please.",
+        "answer": [
+          "Je voudrais un café, s'il vous plaît.",
+          "J'aimerais un café, s'il vous plaît.",
+          "Je voudrais un café, s'il te plaît.",
+          "J'aimerais un café, s'il te plaît."
+        ],
+        "note": "A polite 'I would like' is je voudrais or j'aimerais."
+      },
+      {
+        "prompt": "Could you help me?",
+        "answer": [
+          "Pourriez-vous m'aider ?",
+          "Vous pourriez m'aider ?",
+          "Est-ce que vous pourriez m'aider ?",
+          "Pourrais-tu m'aider ?",
+          "Tu pourrais m'aider ?",
+          "Est-ce que tu pourrais m'aider ?"
+        ],
+        "note": "'Could you' is pouvoir in the conditionnel, stem pourr-."
+      },
+      {
+        "prompt": "You should rest.",
+        "answer": [
+          "Tu devrais te reposer.",
+          "Vous devriez vous reposer."
+        ],
+        "note": "'Should' is devoir in the conditionnel, stem devr-."
+      },
+      {
+        "prompt": "That would be great!",
+        "answer": [
+          "Ce serait génial !",
+          "Ça serait génial !",
+          "Ce serait super !",
+          "Ça serait super !"
+        ],
+        "note": "'Would be' is être in the conditionnel, stem ser-."
+      },
+      {
+        "prompt": "We would like to live in the countryside.",
+        "answer": [
+          "Nous aimerions vivre à la campagne.",
+          "Nous aimerions habiter à la campagne.",
+          "Nous voudrions vivre à la campagne.",
+          "Nous voudrions habiter à la campagne.",
+          "On aimerait vivre à la campagne.",
+          "On aimerait habiter à la campagne.",
+          "On voudrait vivre à la campagne.",
+          "On voudrait habiter à la campagne."
+        ],
+        "note": "A wish takes the conditionnel: nous -ions, on -ait."
+      },
+      {
+        "prompt": "According to the newspaper, the minister is reportedly ill.",
+        "answer": [
+          "Selon le journal, le ministre serait malade.",
+          "D'après le journal, le ministre serait malade.",
+          "Le ministre serait malade, selon le journal.",
+          "Le ministre serait malade, d'après le journal."
+        ],
+        "note": "French gives unconfirmed news in the conditionnel instead of 'reportedly'."
+      },
+      {
+        "prompt": "You'd better take an umbrella.",
+        "answer": [
+          "Tu ferais mieux de prendre un parapluie.",
+          "Vous feriez mieux de prendre un parapluie."
+        ],
+        "note": "'You'd better' is faire mieux de in the conditionnel, stem fer-."
+      },
+      {
+        "prompt": "Would you have a pen?",
+        "answer": [
+          "Tu aurais un stylo ?",
+          "Est-ce que tu aurais un stylo ?",
+          "Aurais-tu un stylo ?",
+          "Vous auriez un stylo ?",
+          "Est-ce que vous auriez un stylo ?",
+          "Auriez-vous un stylo ?"
+        ],
+        "note": "Avoir in the conditionnel (stem aur-) makes a polite question."
+      }
+    ]
+  }
+]

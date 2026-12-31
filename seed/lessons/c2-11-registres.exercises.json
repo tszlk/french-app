@@ -1,0 +1,412 @@
+[
+  {
+    "type": "fill",
+    "level": 1,
+    "instruction": "Complete each sentence in the register given, replacing the word or form in brackets.",
+    "items": [
+      {
+        "prompt": "Ma ___ est encore tombée en panne. (bagnole → courant)",
+        "answer": ["voiture"],
+        "en": "My car has broken down again.",
+        "note": "Bagnole is familiar; the standard word for a car is feminine too."
+      },
+      {
+        "prompt": "Elle a enfin trouvé un ___ stable. (boulot → courant)",
+        "answer": ["travail", "emploi", "poste"],
+        "en": "She has finally found a steady job.",
+        "note": "Boulot is familiar; standard French uses a neutral word for a job."
+      },
+      {
+        "prompt": "Je n'ai plus d'___ à la fin du mois. (fric → courant)",
+        "answer": ["argent"],
+        "en": "I've got no money left at the end of the month.",
+        "note": "Fric and thune are familiar; the standard word for money begins with a vowel, hence d'."
+      },
+      {
+        "prompt": "Un ___ m'a demandé son chemin dans la rue. (mec → courant)",
+        "answer": ["homme", "monsieur"],
+        "en": "A man asked me for directions in the street.",
+        "note": "Mec and type are familiar; standard French uses the neutral word for a man."
+      },
+      {
+        "prompt": "Les ___ ont arrêté le cambrioleur. (flics → courant)",
+        "answer": ["policiers", "agents"],
+        "en": "The police officers arrested the burglar.",
+        "note": "Flic is familiar; the standard word is formed on police."
+      },
+      {
+        "prompt": "Qu'est-ce que c'est que cette ___ bizarre ? (truc → courant)",
+        "answer": ["chose"],
+        "en": "What is this strange thing?",
+        "note": "Truc is familiar; with cette, the standard word must be feminine."
+      },
+      {
+        "prompt": "Après le déménagement, je suis ___. (crevé → courant)",
+        "answer": ["fatigué", "fatiguée", "épuisé", "épuisée"],
+        "en": "After the move, I'm worn out.",
+        "note": "Crevé is familiar; standard French uses the ordinary adjectives for tiredness."
+      },
+      {
+        "prompt": "Son frère ___ dans une banque à Lyon. (bosse → courant)",
+        "answer": ["travaille"],
+        "en": "Her brother works in a bank in Lyon.",
+        "note": "Bosser is familiar; the standard verb is the ordinary one for working."
+      },
+      {
+        "prompt": "Cette ___ est la nouvelle voisine. (meuf, verlan → courant)",
+        "answer": ["femme", "dame"],
+        "en": "That woman is the new neighbour.",
+        "note": "Meuf is the verlan of the standard word, with its syllables reversed."
+      },
+      {
+        "prompt": "Ton cousin est vraiment ___ avec ses blagues. (relou, verlan → courant)",
+        "answer": ["lourd", "pénible", "agaçant", "énervant"],
+        "en": "Your cousin is really annoying with his jokes.",
+        "note": "Relou is the verlan of a standard adjective meaning heavy, used for tiresome people."
+      },
+      {
+        "prompt": "Ce type a un comportement ___. (chelou, verlan → courant)",
+        "answer": ["louche", "bizarre", "étrange"],
+        "en": "That guy is behaving strangely.",
+        "note": "Chelou is the verlan of a standard adjective meaning shady."
+      },
+      {
+        "prompt": "Le spectacle d'hier soir était ___ ! (ouf, verlan → courant)",
+        "answer": ["fou", "incroyable", "extraordinaire"],
+        "en": "Last night's show was amazing!",
+        "note": "Ouf is the verlan of a standard adjective meaning crazy."
+      },
+      {
+        "prompt": "Je ___ où il a garé la voiture. (sais pas → courant)",
+        "answer": ["ne sais pas"],
+        "en": "I don't know where he parked the car.",
+        "note": "Standard written French keeps both parts of the negation; dropping ne is a feature of speech."
+      },
+      {
+        "prompt": "Il ___ de place dans le parking. (y a pas → courant)",
+        "answer": ["n'y a pas"],
+        "en": "There's no space in the car park.",
+        "note": "Standard French restores il, ne and the full form of il y a."
+      },
+      {
+        "prompt": "___ m'étonnerait beaucoup. (ça → soutenu)",
+        "answer": ["Cela"],
+        "en": "That would surprise me a lot.",
+        "note": "Ça is the spoken form; formal writing uses the full demonstrative pronoun."
+      },
+      {
+        "prompt": "Je vous prie d'___, Madame, l'expression de mes salutations distinguées. (formal letter closing)",
+        "answer": ["agréer"],
+        "en": "Yours faithfully (literally: I beg you to accept, Madam, the expression of my distinguished greetings).",
+        "note": "The standard closing formula of a formal letter uses a verb meaning to accept graciously."
+      }
+    ]
+  },
+  {
+    "type": "choice",
+    "level": 1,
+    "instruction": "Which register is each sentence in?",
+    "items": [
+      {
+        "prompt": "T'as vu sa nouvelle caisse ?",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["familier"],
+        "en": "Have you seen his new car?",
+        "note": "Shortened tu as, a question by intonation and slang vocabulary mark informal speech."
+      },
+      {
+        "prompt": "Je vous saurais gré de bien vouloir me répondre.",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["soutenu"],
+        "en": "I would be grateful if you would kindly reply.",
+        "note": "Savoir gré and bien vouloir belong to formal letters."
+      },
+      {
+        "prompt": "Est-ce que tu as fini ton rapport ?",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["courant"],
+        "en": "Have you finished your report?",
+        "note": "A question with est-ce que and full, neutral words is standard French."
+      },
+      {
+        "prompt": "Puis-je vous être utile, Madame ?",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["soutenu"],
+        "en": "May I be of help, Madam?",
+        "note": "Inversion with the rare form puis-je is typical of formal French."
+      },
+      {
+        "prompt": "J'ai trop la flemme de bosser aujourd'hui.",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["familier"],
+        "en": "I really can't be bothered to work today.",
+        "note": "Avoir la flemme and bosser are informal vocabulary."
+      },
+      {
+        "prompt": "Il est parti sans mot dire.",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["soutenu"],
+        "en": "He left without a word.",
+        "note": "Sans mot dire, without an article, is a literary expression."
+      },
+      {
+        "prompt": "C'est un truc de ouf, ce concert !",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["familier"],
+        "en": "This concert is totally crazy!",
+        "note": "Truc and the verlan word ouf belong to informal speech."
+      },
+      {
+        "prompt": "Nous avons réservé une table pour quatre personnes.",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["courant"],
+        "en": "We booked a table for four.",
+        "note": "Neutral vocabulary and nous in an ordinary statement mark standard French."
+      },
+      {
+        "prompt": "Il ne cesse de se plaindre depuis son arrivée.",
+        "options": ["soutenu", "courant", "familier"],
+        "answer": ["soutenu"],
+        "en": "He hasn't stopped complaining since he arrived.",
+        "note": "Ne used alone, without pas, with cesser is a formal construction."
+      }
+    ]
+  },
+  {
+    "type": "transform",
+    "level": 2,
+    "instruction": "Rewrite each familiar sentence in standard written French (courant).",
+    "items": [
+      {
+        "prompt": "J'sais pas c'qu'il veut.",
+        "answer": ["Je ne sais pas ce qu'il veut."],
+        "en": "I don't know what he wants.",
+        "note": "Written French restores ne and the full forms of je and ce."
+      },
+      {
+        "prompt": "Y a plus de pain à la boulangerie.",
+        "answer": ["Il n'y a plus de pain à la boulangerie."],
+        "en": "There's no more bread at the bakery.",
+        "note": "Written French restores il, ne and the full form of il y a."
+      },
+      {
+        "prompt": "T'as vu mon chargeur ?",
+        "answer": ["Tu as vu mon chargeur ?", "Est-ce que tu as vu mon chargeur ?", "As-tu vu mon chargeur ?"],
+        "en": "Have you seen my charger?",
+        "note": "Written French never shortens tu before a vowel."
+      },
+      {
+        "prompt": "Mon boulot me crève.",
+        "answer": ["Mon travail me fatigue.", "Mon travail m'épuise.", "Mon emploi me fatigue.", "Mon emploi m'épuise."],
+        "en": "My job wears me out.",
+        "note": "Familiar words for work and tiredness have neutral standard equivalents."
+      },
+      {
+        "prompt": "Il a plein de fric.",
+        "answer": ["Il a beaucoup d'argent."],
+        "en": "He has loads of money.",
+        "note": "Plein de and fric are familiar; standard French uses an ordinary quantity word and the neutral noun."
+      },
+      {
+        "prompt": "C'est un mec vachement sympa.",
+        "answer": ["C'est un homme très sympathique.", "C'est un homme très gentil.", "C'est un homme très aimable."],
+        "en": "He's a really nice guy.",
+        "note": "Vachement, mec and the shortened sympa all belong to informal speech."
+      },
+      {
+        "prompt": "J'ai pas encore réparé ma bagnole.",
+        "answer": ["Je n'ai pas encore réparé ma voiture."],
+        "en": "I haven't repaired my car yet.",
+        "note": "Written French restores ne and uses the neutral word for a car."
+      },
+      {
+        "prompt": "Les flics sont arrivés super vite.",
+        "answer": ["Les policiers sont arrivés très vite.", "Les policiers sont arrivés très rapidement.", "La police est arrivée très vite.", "La police est arrivée très rapidement."],
+        "en": "The cops got there really fast.",
+        "note": "Flic and super as an intensifier are familiar."
+      },
+      {
+        "prompt": "Ça me plaît pas du tout, ce truc.",
+        "answer": ["Cela ne me plaît pas du tout.", "Cette chose ne me plaît pas du tout.", "Cet objet ne me plaît pas du tout.", "Ça ne me plaît pas du tout."],
+        "en": "I don't like that thing at all.",
+        "note": "Written French restores ne and avoids the vague truc and the repeated subject."
+      }
+    ]
+  },
+  {
+    "type": "order",
+    "level": 2,
+    "instruction": "Put the words in order to make a formal (soutenu) sentence.",
+    "items": [
+      {
+        "prompt": "salutations / vous / l'expression / d'agréer / distinguées / je / de / prie / mes",
+        "options": ["salutations", "vous", "l'expression", "d'agréer", "distinguées", "je", "de", "prie", "mes"],
+        "answer": ["Je vous prie d'agréer l'expression de mes salutations distinguées."],
+        "en": "Yours faithfully.",
+        "note": "The formal closing starts with je vous prie and ends with the adjective after salutations."
+      },
+      {
+        "prompt": "répondre / gré / me / saurais / de / je / vouloir / vous / bien",
+        "options": ["répondre", "gré", "me", "saurais", "de", "je", "vouloir", "vous", "bien"],
+        "answer": ["Je vous saurais gré de bien vouloir me répondre.", "Je vous saurais gré de vouloir bien me répondre."],
+        "en": "I would be grateful if you would kindly reply.",
+        "note": "Savoir gré à quelqu'un de faire quelque chose: the pronoun vous comes before the conditional verb."
+      },
+      {
+        "prompt": "chemin / m'indiquer / la / pourriez-vous / le / gare / de",
+        "options": ["chemin", "m'indiquer", "la", "pourriez-vous", "le", "gare", "de"],
+        "answer": ["Pourriez-vous m'indiquer le chemin de la gare ?"],
+        "en": "Could you show me the way to the station?",
+        "note": "A formal request uses the conditional with inversion, the subject joined to the verb by a hyphen."
+      },
+      {
+        "prompt": "proposition / pensez-vous / cette / que / de",
+        "options": ["proposition", "pensez-vous", "cette", "que", "de"],
+        "answer": ["Que pensez-vous de cette proposition ?"],
+        "en": "What do you think of this proposal?",
+        "note": "In a formal question the question word comes first, followed by the inverted verb and subject."
+      },
+      {
+        "prompt": "dire / trouve / ne / il / vous / où / saurais / se / je",
+        "options": ["dire", "trouve", "ne", "il", "vous", "où", "saurais", "se", "je"],
+        "answer": ["Je ne saurais vous dire où il se trouve."],
+        "en": "I could not tell you where he is.",
+        "note": "In formal French, savoir in the conditional can be negated with ne alone."
+      },
+      {
+        "prompt": "compréhension / remercie / de / par / vous / votre / je / avance",
+        "options": ["compréhension", "remercie", "de", "par", "vous", "votre", "je", "avance"],
+        "answer": ["Je vous remercie par avance de votre compréhension.", "Je vous remercie de votre compréhension par avance.", "Par avance je vous remercie de votre compréhension."],
+        "en": "Thank you in advance for your understanding.",
+        "note": "Remercier quelqu'un de quelque chose: the pronoun vous goes before the verb."
+      },
+      {
+        "prompt": "question / poser / puis-je / une / vous",
+        "options": ["question", "poser", "puis-je", "une", "vous"],
+        "answer": ["Puis-je vous poser une question ?"],
+        "en": "May I ask you a question?",
+        "note": "Puis-je is the formal inverted form of je peux, and the object pronoun goes before the infinitive."
+      },
+      {
+        "prompt": "ce / pleuvoir / ne / de / depuis / il / matin / cesse",
+        "options": ["ce", "pleuvoir", "ne", "de", "depuis", "il", "matin", "cesse"],
+        "answer": ["Il ne cesse de pleuvoir depuis ce matin.", "Depuis ce matin il ne cesse de pleuvoir."],
+        "en": "It hasn't stopped raining since this morning.",
+        "note": "In formal French, cesser can be negated with ne alone, without pas."
+      }
+    ]
+  },
+  {
+    "type": "fix",
+    "level": 3,
+    "instruction": "Each sentence comes from a formal letter but contains one familiar word or form. Write the corrected sentence in the formal register.",
+    "items": [
+      {
+        "prompt": "Madame, je vous écris car j'ai pas reçu ma commande.",
+        "answer": ["Madame, je vous écris car je n'ai pas reçu ma commande."],
+        "en": "Madam, I am writing because I have not received my order.",
+        "note": "Formal writing never drops the ne of a negation."
+      },
+      {
+        "prompt": "Monsieur le Directeur, ça fait trois semaines que j'attends votre réponse.",
+        "answer": ["Monsieur le Directeur, cela fait trois semaines que j'attends votre réponse.", "Monsieur le Directeur, voilà trois semaines que j'attends votre réponse.", "Monsieur le Directeur, j'attends votre réponse depuis trois semaines."],
+        "en": "Dear Director, I have been waiting for your reply for three weeks.",
+        "note": "Formal writing uses the full demonstrative pronoun rather than its spoken short form."
+      },
+      {
+        "prompt": "Pourriez-vous me rembourser le fric que j'ai versé ?",
+        "answer": ["Pourriez-vous me rembourser l'argent que j'ai versé ?", "Pourriez-vous me rembourser la somme que j'ai versée ?"],
+        "en": "Could you refund the money I paid?",
+        "note": "Fric is slang; a formal letter uses the neutral noun or a more precise one."
+      },
+      {
+        "prompt": "On vous remercie de votre réponse rapide.",
+        "answer": ["Nous vous remercions de votre réponse rapide.", "Je vous remercie de votre réponse rapide."],
+        "en": "We thank you for your prompt reply.",
+        "note": "In formal writing, on is not used to mean we."
+      },
+      {
+        "prompt": "Est-ce que vous pourriez m'envoyer le formulaire ?",
+        "answer": ["Pourriez-vous m'envoyer le formulaire ?"],
+        "en": "Could you send me the form?",
+        "note": "Formal questions use inversion rather than est-ce que."
+      },
+      {
+        "prompt": "Je souhaiterais savoir quand mon boulot commence.",
+        "answer": ["Je souhaiterais savoir quand mon travail commence.", "Je souhaiterais savoir quand commence mon travail.", "Je souhaiterais savoir quand mon emploi commence.", "Je souhaiterais savoir quand commence mon emploi.", "Je souhaiterais savoir quand mon contrat commence.", "Je souhaiterais savoir quand commence mon contrat."],
+        "en": "I would like to know when my job starts.",
+        "note": "Boulot is familiar; a formal letter needs a neutral word for a job."
+      },
+      {
+        "prompt": "Salut Monsieur Durand, je vous remercie de votre invitation.",
+        "answer": ["Monsieur Durand, je vous remercie de votre invitation.", "Cher Monsieur Durand, je vous remercie de votre invitation.", "Bonjour Monsieur Durand, je vous remercie de votre invitation.", "Monsieur, je vous remercie de votre invitation."],
+        "en": "Dear Mr Durand, thank you for your invitation.",
+        "note": "Salut is a greeting between friends and never opens a formal letter."
+      },
+      {
+        "prompt": "Monsieur, pourrais-tu me confirmer la date de l'entretien ?",
+        "answer": ["Monsieur, pourriez-vous me confirmer la date de l'entretien ?"],
+        "en": "Sir, could you confirm the date of the interview?",
+        "note": "A formal letter always addresses the reader with vous."
+      },
+      {
+        "prompt": "Je suis crevé après ce long voyage, mais je serai présent à la réunion.",
+        "answer": ["Je suis fatigué après ce long voyage, mais je serai présent à la réunion.", "Je suis épuisé après ce long voyage, mais je serai présent à la réunion."],
+        "en": "I am exhausted after this long journey, but I will attend the meeting.",
+        "note": "Crevé is familiar; a formal letter uses a neutral adjective for tiredness."
+      }
+    ]
+  },
+  {
+    "type": "translate",
+    "level": 3,
+    "instruction": "Translate into French, in the register given in brackets.",
+    "items": [
+      {
+        "prompt": "My car broke down again. (familier)",
+        "answer": ["Ma bagnole est encore tombée en panne.", "Ma caisse est encore tombée en panne.", "Ma bagnole est encore en panne.", "Ma caisse est encore en panne.", "Ma bagnole est de nouveau tombée en panne.", "Ma caisse est de nouveau tombée en panne."],
+        "note": "Familiar French has its own words for a car."
+      },
+      {
+        "prompt": "Where are you going? (soutenu, vous)",
+        "answer": ["Où allez-vous ?"],
+        "note": "Formal questions use inversion, with the subject joined to the verb by a hyphen."
+      },
+      {
+        "prompt": "There's no problem. (familier, as spoken)",
+        "answer": ["Y a pas de problème.", "Y a pas de souci.", "Il y a pas de problème.", "Il y a pas de souci.", "Y a pas d'problème.", "Pas de problème.", "Pas de souci."],
+        "note": "Spoken familiar French drops ne and often shortens il y a."
+      },
+      {
+        "prompt": "I'm exhausted, I worked all day. (familier)",
+        "answer": ["Je suis crevé, j'ai bossé toute la journée.", "Je suis crevée, j'ai bossé toute la journée.", "J'suis crevé, j'ai bossé toute la journée.", "J'suis crevée, j'ai bossé toute la journée.", "Chuis crevé, j'ai bossé toute la journée.", "Chuis crevée, j'ai bossé toute la journée."],
+        "note": "Familiar French has its own words for being worn out and for working."
+      },
+      {
+        "prompt": "We're leaving tomorrow. (courant, with on)",
+        "answer": ["On part demain.", "On s'en va demain."],
+        "note": "In everyday French, on with a singular verb often replaces nous."
+      },
+      {
+        "prompt": "Have you got any money? (familier, tu)",
+        "answer": ["T'as du fric ?", "Tu as du fric ?", "T'as de la thune ?", "Tu as de la thune ?", "T'as des sous ?", "Tu as des sous ?", "T'as du fric sur toi ?", "Tu as du fric sur toi ?"],
+        "note": "Familiar speech shortens tu as and uses a slang word for money, with a question by intonation."
+      },
+      {
+        "prompt": "Could you tell me the time? (soutenu, vous)",
+        "answer": ["Pourriez-vous me dire l'heure ?", "Pourriez-vous m'indiquer l'heure ?", "Pourriez-vous me donner l'heure ?", "Auriez-vous l'heure ?", "Sauriez-vous l'heure qu'il est ?"],
+        "note": "A formal request uses the conditional with inversion."
+      },
+      {
+        "prompt": "Please accept my best regards. (formal letter closing)",
+        "answer": ["Je vous prie d'agréer l'expression de mes salutations distinguées.", "Veuillez agréer l'expression de mes salutations distinguées.", "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "Je vous prie d'agréer mes salutations distinguées.", "Veuillez agréer mes salutations distinguées.", "Je vous prie de croire à l'expression de mes salutations distinguées."],
+        "note": "A formal letter ends with a full set formula built on agréer and salutations distinguées."
+      },
+      {
+        "prompt": "That guy is really weird. (familier, verlan)",
+        "answer": ["Ce mec est trop chelou.", "Ce mec est vraiment chelou.", "Ce type est trop chelou.", "Ce type est vraiment chelou.", "Il est trop chelou, ce mec.", "Il est vraiment chelou, ce mec.", "Il est vraiment chelou, ce type.", "Il est trop chelou, ce type."],
+        "note": "The verlan word for weird or shady comes from louche, and a familiar word replaces homme."
+      }
+    ]
+  }
+]
